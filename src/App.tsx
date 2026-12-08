@@ -2,7 +2,6 @@ import React from 'react';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { AppProvider } from './context/AppContext';
 import { PublicLayout } from './components/PublicLayout';
-import { AppShell } from './components/AppShell';
 import { HomePage } from './pages/public/HomePage';
 import { CoursesPage } from './pages/public/CoursesPage';
 import { SkillsPage } from './pages/public/SkillsPage';
@@ -29,7 +28,7 @@ export const App: React.FC = () => {
     <AppProvider>
       <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Routes>
-          {/* Public SEO Website */}
+          {/* Unified Website + Learning App Shell */}
           <Route element={<PublicLayout />}>
             <Route path="/" element={<HomePage />} />
             <Route path="/get-started" element={<GetStartedPage />} />
@@ -57,21 +56,19 @@ export const App: React.FC = () => {
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/tense-shekhar-sohoj-niyom" element={<BlogPage />} />
             <Route path="/free-test" element={<FreeTestPage />} />
-          </Route>
 
-          {/* Authenticated / App Shell (Web + Capacitor APK) */}
-          <Route path="/app" element={<AppShell />}>
-            <Route index element={<AppHomePage />} />
-            <Route path="learn" element={<AppLearnPage />} />
-            <Route path="lesson/:lessonId" element={<LessonPlayer />} />
-            <Route path="practice" element={<AppPracticePage />} />
-            <Route path="read-listen" element={<AppReadListenPage />} />
-            <Route path="stories" element={<AppStoriesPage />} />
-            <Route path="stories/:storyId" element={<StoryLessonPlayer />} />
-            <Route path="ielts" element={<AppIeltsPage />} />
-            <Route path="skills" element={<AppSkillsPage />} />
-            <Route path="live" element={<AppLivePage />} />
-            <Route path="profile" element={<AppProfilePage />} />
+            {/* Learning App Views inside the same unified site */}
+            <Route path="/app" element={<AppHomePage />} />
+            <Route path="/app/learn" element={<AppLearnPage />} />
+            <Route path="/app/lesson/:lessonId" element={<LessonPlayer />} />
+            <Route path="/app/practice" element={<AppPracticePage />} />
+            <Route path="/app/read-listen" element={<AppReadListenPage />} />
+            <Route path="/app/stories" element={<AppStoriesPage />} />
+            <Route path="/app/stories/:storyId" element={<StoryLessonPlayer />} />
+            <Route path="/app/ielts" element={<AppIeltsPage />} />
+            <Route path="/app/skills" element={<AppSkillsPage />} />
+            <Route path="/app/live" element={<AppLivePage />} />
+            <Route path="/app/profile" element={<AppProfilePage />} />
           </Route>
 
           <Route path="*" element={<Navigate to="/" replace />} />

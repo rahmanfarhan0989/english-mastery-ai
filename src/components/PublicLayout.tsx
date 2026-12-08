@@ -1,39 +1,63 @@
 import React, { useState } from 'react';
-import { Link, NavLink, Outlet } from 'react-router-dom';
-import { ChevronDown, Globe, Menu, Moon, Sparkles, Sun, X } from 'lucide-react';
+import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
+import {
+  BookOpen,
+  ChevronDown,
+  Flame,
+  Globe,
+  Home,
+  Menu,
+  Mic,
+  Moon,
+  Sparkles,
+  Sun,
+  Trophy,
+  X,
+  Zap,
+} from 'lucide-react';
 import { useApp } from '../context/AppContext';
+
+const LEARN_SUBMENU = [
+  { to: '/app', label: 'Learning Dashboard' },
+  { to: '/app/learn', label: 'Course Roadmap (A0–C1)' },
+  { to: '/app/stories', label: '40 Stories System (7 Sections)' },
+  { to: '/app/read-listen', label: 'Read & Listen Library' },
+  { to: '/courses', label: 'Full Syllabus Overview' },
+];
+
+const PRACTICE_SUBMENU = [
+  { to: '/app/practice', label: 'AI Chat Coach & Debate Arena' },
+  { to: '/app/skills', label: 'Career, Marketing & Sales' },
+  { to: '/app/live', label: 'Live Speaking Rooms' },
+  { to: '/free-test', label: 'Free 15-Min Level Test' },
+];
 
 const IELTS_SUBMENU = [
   { to: '/ielts/', label: 'IELTS Overview' },
-  { to: '/ielts/listening/', label: 'Listening' },
-  { to: '/ielts/reading/', label: 'Reading' },
+  { to: '/ielts/listening/', label: 'Listening Guide' },
+  { to: '/ielts/reading/', label: 'Reading Guide' },
   { to: '/ielts/writing/', label: 'Writing Hub' },
   { to: '/ielts/writing/task-1/', label: 'Writing Task 1' },
   { to: '/ielts/writing/task-2/', label: 'Writing Task 2' },
-  { to: '/ielts/speaking/', label: 'Speaking' },
+  { to: '/ielts/speaking/', label: 'Speaking Guide' },
   { to: '/ielts/test-information/', label: 'Test Info & Results' },
+  { to: '/app/ielts', label: 'Interactive IELTS Drills' },
   { to: '/ielts/faq/', label: 'IELTS FAQ (155+)' },
 ];
 
 export const PublicLayout: React.FC = () => {
-  const { profile, theme, toggleLang, toggleTheme, t } = useApp();
-  const [mobileOpen, setMobileOpen] = useState(false);
-  const [mobileIeltsOpen, setMobileIeltsOpen] = useState(false);
-  const [desktopIeltsOpen, setDesktopIeltsOpen] = useState(false);
+  const { profile, theme, toggleLang, toggleTheme } = useApp();
+  const location = useLocation();
+  const isAppRoute = location.pathname.startsWith('/app');
 
-  const navItems = [
-    { to: '/', label: t('navHome') },
-    { to: '/courses', label: t('navCourses') },
-    { to: '/skills', label: t('navSkills') },
-    { to: '/pricing', label: t('navPricing') },
-    { to: '/blog', label: t('navBlog') },
-    { to: '/free-test', label: t('navFreeTest') },
-  ];
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const [openMenu, setOpenMenu] = useState<'learn' | 'practice' | 'ielts' | null>(null);
+  const [mobileAccordion, setMobileAccordion] = useState<'learn' | 'practice' | 'ielts' | null>(null);
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 pb-16 md:pb-0">
       <header className="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
           <Link to="/" className="flex items-center gap-2 font-extrabold text-lg tracking-tight">
             <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-600 to-emerald-500 text-white">
               <Sparkles className="h-5 w-5" />
@@ -41,45 +65,42 @@ export const PublicLayout: React.FC = () => {
             <span>English Mastery AI</span>
           </Link>
 
-          {/* Desktop Nav (zero duplicates; IELTS grouped in dropdown) */}
+          {/* Unified Desktop Nav (zero duplicates) */}
           <nav className="hidden lg:flex items-center gap-5 text-sm font-medium">
-            {navItems.slice(0, 2).map((item) => (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                end={item.to === '/'}
-                className={({ isActive }) =>
-                  isActive
-                    ? 'text-emerald-500 font-semibold'
-                    : 'text-slate-600 dark:text-slate-300 hover:text-emerald-500 transition'
-                }
-              >
-                {item.label}
-              </NavLink>
-            ))}
+            <NavLink
+              to="/"
+              end
+              className={({ isActive }) =>
+                isActive
+                  ? 'text-emerald-500 font-semibold'
+                  : 'text-slate-600 dark:text-slate-300 hover:text-emerald-500 transition'
+              }
+            >
+              Home
+            </NavLink>
 
-            {/* IELTS Dropdown */}
+            {/* Learn Dropdown */}
             <div
               className="relative"
-              onMouseEnter={() => setDesktopIeltsOpen(true)}
-              onMouseLeave={() => setDesktopIeltsOpen(false)}
+              onMouseEnter={() => setOpenMenu('learn')}
+              onMouseLeave={() => setOpenMenu(null)}
             >
               <button
                 type="button"
-                aria-expanded={desktopIeltsOpen}
-                onClick={() => setDesktopIeltsOpen((v) => !v)}
+                aria-expanded={openMenu === 'learn'}
+                onClick={() => setOpenMenu((m) => (m === 'learn' ? null : 'learn'))}
                 className="inline-flex items-center gap-1 text-slate-600 dark:text-slate-300 hover:text-emerald-500 transition font-medium"
               >
-                IELTS <ChevronDown className="h-3.5 w-3.5" />
+                Learn <ChevronDown className="h-3.5 w-3.5" />
               </button>
-              {desktopIeltsOpen && (
-                <div className="absolute left-0 top-full pt-2 w-56 z-50">
+              {openMenu === 'learn' && (
+                <div className="absolute left-0 top-full pt-2 w-60 z-50">
                   <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-2 shadow-xl">
-                    {IELTS_SUBMENU.map((sub) => (
+                    {LEARN_SUBMENU.map((sub) => (
                       <NavLink
                         key={sub.to}
                         to={sub.to}
-                        onClick={() => setDesktopIeltsOpen(false)}
+                        onClick={() => setOpenMenu(null)}
                         className={({ isActive }) =>
                           `block rounded-xl px-3 py-2 text-xs font-semibold transition ${
                             isActive
@@ -96,26 +117,126 @@ export const PublicLayout: React.FC = () => {
               )}
             </div>
 
-            {navItems.slice(2).map((item) => (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                className={({ isActive }) =>
-                  isActive
-                    ? 'text-emerald-500 font-semibold'
-                    : 'text-slate-600 dark:text-slate-300 hover:text-emerald-500 transition'
-                }
+            {/* Practice Dropdown */}
+            <div
+              className="relative"
+              onMouseEnter={() => setOpenMenu('practice')}
+              onMouseLeave={() => setOpenMenu(null)}
+            >
+              <button
+                type="button"
+                aria-expanded={openMenu === 'practice'}
+                onClick={() => setOpenMenu((m) => (m === 'practice' ? null : 'practice'))}
+                className="inline-flex items-center gap-1 text-slate-600 dark:text-slate-300 hover:text-emerald-500 transition font-medium"
               >
-                {item.label}
-              </NavLink>
-            ))}
+                Practice <ChevronDown className="h-3.5 w-3.5" />
+              </button>
+              {openMenu === 'practice' && (
+                <div className="absolute left-0 top-full pt-2 w-60 z-50">
+                  <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-2 shadow-xl">
+                    {PRACTICE_SUBMENU.map((sub) => (
+                      <NavLink
+                        key={sub.to}
+                        to={sub.to}
+                        onClick={() => setOpenMenu(null)}
+                        className={({ isActive }) =>
+                          `block rounded-xl px-3 py-2 text-xs font-semibold transition ${
+                            isActive
+                              ? 'bg-emerald-500/15 text-emerald-500'
+                              : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
+                          }`
+                        }
+                      >
+                        {sub.label}
+                      </NavLink>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* IELTS Dropdown */}
+            <div
+              className="relative"
+              onMouseEnter={() => setOpenMenu('ielts')}
+              onMouseLeave={() => setOpenMenu(null)}
+            >
+              <button
+                type="button"
+                aria-expanded={openMenu === 'ielts'}
+                onClick={() => setOpenMenu((m) => (m === 'ielts' ? null : 'ielts'))}
+                className="inline-flex items-center gap-1 text-slate-600 dark:text-slate-300 hover:text-emerald-500 transition font-medium"
+              >
+                IELTS <ChevronDown className="h-3.5 w-3.5" />
+              </button>
+              {openMenu === 'ielts' && (
+                <div className="absolute left-0 top-full pt-2 w-56 z-50">
+                  <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-2 shadow-xl">
+                    {IELTS_SUBMENU.map((sub) => (
+                      <NavLink
+                        key={sub.to}
+                        to={sub.to}
+                        onClick={() => setOpenMenu(null)}
+                        className={({ isActive }) =>
+                          `block rounded-xl px-3 py-2 text-xs font-semibold transition ${
+                            isActive
+                              ? 'bg-emerald-500/15 text-emerald-500'
+                              : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
+                          }`
+                        }
+                      >
+                        {sub.label}
+                      </NavLink>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+
+            <NavLink
+              to="/pricing"
+              className={({ isActive }) =>
+                isActive
+                  ? 'text-emerald-500 font-semibold'
+                  : 'text-slate-600 dark:text-slate-300 hover:text-emerald-500 transition'
+              }
+            >
+              Pricing
+            </NavLink>
+            <NavLink
+              to="/blog"
+              className={({ isActive }) =>
+                isActive
+                  ? 'text-emerald-500 font-semibold'
+                  : 'text-slate-600 dark:text-slate-300 hover:text-emerald-500 transition'
+              }
+            >
+              Blog
+            </NavLink>
           </nav>
 
+          {/* Right Action Bar */}
           <div className="flex items-center gap-2">
+            <Link
+              to="/app/profile"
+              title="Streak & Profile"
+              className="hidden sm:inline-flex items-center gap-1 rounded-xl bg-amber-500/15 px-2.5 py-1.5 text-xs font-bold text-amber-600 dark:text-amber-300"
+            >
+              <Flame className="h-3.5 w-3.5" />
+              {profile.streak}
+            </Link>
+            <Link
+              to="/app"
+              title="XP & Dashboard"
+              className="hidden sm:inline-flex items-center gap-1 rounded-xl bg-indigo-500/15 px-2.5 py-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-300"
+            >
+              <Zap className="h-3.5 w-3.5" />
+              {profile.xp} XP
+            </Link>
             <button
               type="button"
               onClick={toggleLang}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-800 px-3 py-1.5 text-xs font-semibold hover:border-emerald-500"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-800 px-2.5 py-1.5 text-xs font-semibold hover:border-emerald-500"
             >
               <Globe className="h-3.5 w-3.5 text-emerald-500" />
               {profile.lang.toUpperCase()}
@@ -130,15 +251,9 @@ export const PublicLayout: React.FC = () => {
             </button>
             <Link
               to="/get-started"
-              className="hidden sm:inline-flex rounded-xl border border-indigo-500/40 bg-indigo-500/10 px-3.5 py-2 text-xs font-bold text-indigo-600 dark:text-indigo-300 hover:bg-indigo-500/20 transition"
+              className="hidden sm:inline-flex rounded-xl bg-emerald-500 px-3.5 py-2 text-xs font-bold text-slate-950 hover:bg-emerald-400 transition"
             >
               Get Started
-            </Link>
-            <Link
-              to="/app"
-              className="rounded-xl bg-emerald-500 px-3.5 py-2 text-xs sm:text-sm font-bold text-slate-950 hover:bg-emerald-400 transition"
-            >
-              {t('openApp')}
             </Link>
             <button
               type="button"
@@ -154,57 +269,67 @@ export const PublicLayout: React.FC = () => {
         {/* Mobile Collapsible Accordion Drawer */}
         {mobileOpen && (
           <div className="lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-4 space-y-2">
-            {navItems.map((item) => (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                end={item.to === '/'}
-                onClick={() => setMobileOpen(false)}
-                className={({ isActive }) =>
-                  `block rounded-xl px-3 py-2.5 text-sm font-semibold ${
-                    isActive
-                      ? 'bg-emerald-500/15 text-emerald-500'
-                      : 'text-slate-700 dark:text-slate-200'
-                  }`
-                }
-              >
-                {item.label}
-              </NavLink>
+            {(
+              [
+                { id: 'learn', title: 'Learn (Dashboard, 40 Stories, Library)', items: LEARN_SUBMENU },
+                { id: 'practice', title: 'Practice (AI Coach, Skills, Live)', items: PRACTICE_SUBMENU },
+                { id: 'ielts', title: 'IELTS Hub & 155+ FAQ', items: IELTS_SUBMENU },
+              ] as const
+            ).map((group) => (
+              <div key={group.id} className="rounded-xl border border-slate-200 dark:border-slate-800">
+                <button
+                  type="button"
+                  aria-expanded={mobileAccordion === group.id}
+                  onClick={() =>
+                    setMobileAccordion((cur) => (cur === group.id ? null : group.id))
+                  }
+                  className="flex w-full items-center justify-between px-3 py-2.5 text-sm font-bold text-slate-900 dark:text-white"
+                >
+                  <span>{group.title}</span>
+                  <ChevronDown
+                    className={`h-4 w-4 transition-transform ${
+                      mobileAccordion === group.id ? 'rotate-180' : ''
+                    }`}
+                  />
+                </button>
+                {mobileAccordion === group.id && (
+                  <div className="border-t border-slate-100 dark:border-slate-800 p-2 space-y-1">
+                    {group.items.map((sub) => (
+                      <NavLink
+                        key={sub.to}
+                        to={sub.to}
+                        onClick={() => setMobileOpen(false)}
+                        className="block rounded-lg px-3 py-2 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+                      >
+                        {sub.label}
+                      </NavLink>
+                    ))}
+                  </div>
+                )}
+              </div>
             ))}
 
-            {/* Mobile IELTS Accordion */}
-            <div className="rounded-xl border border-slate-200 dark:border-slate-800">
-              <button
-                type="button"
-                aria-expanded={mobileIeltsOpen}
-                onClick={() => setMobileIeltsOpen((v) => !v)}
-                className="flex w-full items-center justify-between px-3 py-2.5 text-sm font-bold text-slate-900 dark:text-white"
+            <div className="flex gap-2 pt-1">
+              <Link
+                to="/pricing"
+                onClick={() => setMobileOpen(false)}
+                className="flex-1 rounded-xl border border-slate-200 dark:border-slate-800 py-2 text-center text-xs font-semibold"
               >
-                <span>IELTS Hub &amp; FAQ</span>
-                <ChevronDown
-                  className={`h-4 w-4 transition-transform ${mobileIeltsOpen ? 'rotate-180' : ''}`}
-                />
-              </button>
-              {mobileIeltsOpen && (
-                <div className="border-t border-slate-100 dark:border-slate-800 p-2 space-y-1">
-                  {IELTS_SUBMENU.map((sub) => (
-                    <NavLink
-                      key={sub.to}
-                      to={sub.to}
-                      onClick={() => setMobileOpen(false)}
-                      className="block rounded-lg px-3 py-2 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
-                    >
-                      {sub.label}
-                    </NavLink>
-                  ))}
-                </div>
-              )}
+                Pricing
+              </Link>
+              <Link
+                to="/blog"
+                onClick={() => setMobileOpen(false)}
+                className="flex-1 rounded-xl border border-slate-200 dark:border-slate-800 py-2 text-center text-xs font-semibold"
+              >
+                Blog
+              </Link>
             </div>
 
             <Link
               to="/get-started"
               onClick={() => setMobileOpen(false)}
-              className="block rounded-xl bg-indigo-600 px-4 py-2.5 text-center text-sm font-bold text-white"
+              className="block rounded-xl bg-emerald-500 px-4 py-2.5 text-center text-sm font-bold text-slate-950"
             >
               60-Second Personalized Setup →
             </Link>
@@ -212,7 +337,7 @@ export const PublicLayout: React.FC = () => {
         )}
       </header>
 
-      <main className="flex-1">
+      <main className={isAppRoute ? 'mx-auto w-full max-w-6xl flex-1 px-4 py-6' : 'flex-1'}>
         <Outlet />
       </main>
 
@@ -220,14 +345,42 @@ export const PublicLayout: React.FC = () => {
         <div className="mx-auto max-w-6xl px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
           <p>© 2026 English Mastery AI · Practice material created for learning.</p>
           <div className="flex flex-wrap gap-5">
-            <Link to="/courses" className="hover:text-emerald-500">Courses</Link>
+            <Link to="/app/stories" className="hover:text-emerald-500">40 Stories</Link>
+            <Link to="/app/practice" className="hover:text-emerald-500">AI Practice</Link>
             <Link to="/ielts/" className="hover:text-emerald-500">IELTS</Link>
             <Link to="/ielts/faq/" className="hover:text-emerald-500">IELTS FAQ</Link>
-            <Link to="/get-started" className="hover:text-emerald-500">Get Started</Link>
             <Link to="/free-test" className="hover:text-emerald-500">Free Level Test</Link>
           </div>
         </div>
       </footer>
+
+      {/* Unified Mobile Bottom Bar */}
+      <nav className="fixed bottom-0 inset-x-0 z-40 grid grid-cols-5 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md md:hidden">
+        {[
+          { to: '/', label: 'Home', icon: Home, end: true },
+          { to: '/app', label: 'Dashboard', icon: Trophy, end: true },
+          { to: '/app/stories', label: 'Stories', icon: BookOpen, end: false },
+          { to: '/app/practice', label: 'Practice', icon: Mic, end: false },
+          { to: '/ielts/', label: 'IELTS', icon: Sparkles, end: false },
+        ].map((tab) => {
+          const Icon = tab.icon;
+          return (
+            <NavLink
+              key={tab.to}
+              to={tab.to}
+              end={tab.end}
+              className={({ isActive }) =>
+                `flex flex-col items-center justify-center py-2 text-[11px] font-semibold ${
+                  isActive ? 'text-emerald-500' : 'text-slate-500 dark:text-slate-400'
+                }`
+              }
+            >
+              <Icon className="h-4 w-4 mb-0.5" />
+              {tab.label}
+            </NavLink>
+          );
+        })}
+      </nav>
     </div>
   );
 };

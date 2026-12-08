@@ -104,6 +104,76 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
+      {/* Interactive Learning Hubs Launcher */}
+      <section className="mx-auto max-w-6xl px-4 pt-14">
+        <div className="flex flex-wrap items-end justify-between gap-4 mb-6">
+          <div>
+            <span className="text-xs font-bold uppercase tracking-wider text-emerald-500">
+              All-in-One Learning Platform
+            </span>
+            <h2 className="mt-1 text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">
+              Jump Straight Into Any Practice Hub
+            </h2>
+          </div>
+          <Link to="/app" className="text-sm font-semibold text-emerald-500 hover:underline">
+            Open Full Dashboard →
+          </Link>
+        </div>
+
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            {
+              to: '/app/stories',
+              badge: '40 Stories • 7 Sections Each',
+              title: '40-Story Learning System',
+              desc: 'Reading, Grammar, 15+ Vocab, Comprehension, Speaking, Writing & 60-Mark Mock.',
+            },
+            {
+              to: '/app/practice',
+              badge: '48 Prompts • Debate Arena',
+              title: 'AI Chat Coach & Error Clinic',
+              desc: 'Practice real client calls, interviews, 50-Q grammar test & fix mistakes.',
+            },
+            {
+              to: '/ielts/',
+              badge: '2026 Guide • 155+ FAQs',
+              title: 'Complete IELTS Hub & Drills',
+              desc: 'Listening, Reading, Writing Task 1 & 2, Speaking timers & full FAQ.',
+            },
+            {
+              to: '/app/read-listen',
+              badge: 'B1–C1 • Audio Sync',
+              title: 'Read & Listen Library',
+              desc: 'Sentence audio playback, speed control & tap-to-define dictionary.',
+            },
+            {
+              to: '/app/skills',
+              badge: 'Freelancing • Marketing',
+              title: 'Career & Leadership Skills',
+              desc: 'Offer formula, PAS copywriting, Local SEO, Sales objections & SBI+N.',
+            },
+            {
+              to: '/app',
+              badge: 'Mastery Bot • Leagues',
+              title: 'Personal Learning Dashboard',
+              desc: 'Track XP, streak freeze shield, daily idiom & weekly league rank.',
+            },
+          ].map((hub) => (
+            <Link
+              key={hub.to}
+              to={hub.to}
+              className="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 transition hover:border-emerald-500"
+            >
+              <span className="text-xs font-bold uppercase text-indigo-500">{hub.badge}</span>
+              <h3 className="mt-1.5 text-lg font-bold text-slate-900 group-hover:text-emerald-500 dark:text-white">
+                {hub.title}
+              </h3>
+              <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{hub.desc}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+
       {/* 6-Stage Roadmap */}
       <section className="mx-auto max-w-6xl px-4 py-16">
         <div className="flex flex-wrap items-end justify-between gap-4">
