@@ -153,6 +153,12 @@ export const HomePage: React.FC = () => {
               desc: 'Offer formula, PAS copywriting, Local SEO, Sales objections & SBI+N.',
             },
             {
+              to: '/app/basic-training',
+              badge: '5 Tracks • 51 Steps • 40 Quizzes',
+              title: 'Step-by-Step Basic Training',
+              desc: 'Grammar, Communication, IELTS, Marketing & Leadership with 30-day ladder.',
+            },
+            {
               to: '/app',
               badge: 'Mastery Bot • Leagues',
               title: 'Personal Learning Dashboard',
