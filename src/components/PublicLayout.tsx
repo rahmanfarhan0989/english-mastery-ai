@@ -18,19 +18,19 @@ import {
 import { useApp } from '../context/AppContext';
 
 const LEARN_SUBMENU = [
-  { to: '/app', label: 'Learning Dashboard' },
-  { to: '/app/expert-roadmap', label: 'Expert Roadmap (Basic to C1)' },
-  { to: '/app/basic-training', label: 'Step-by-Step Basic Training (5 Tracks)' },
-  { to: '/app/learn', label: 'Course Roadmap (A0–C1)' },
-  { to: '/app/stories', label: '40 Stories System (7 Sections)' },
-  { to: '/app/read-listen', label: 'Read & Listen Library' },
+  { to: '/#dashboard', label: 'Learning Dashboard' },
+  { to: '/expert-roadmap', label: 'Expert Roadmap (Basic to C1)' },
+  { to: '/basic-training', label: 'Step-by-Step Basic Training (5 Tracks)' },
+  { to: '/learn', label: 'Course Roadmap (A0–C1)' },
+  { to: '/stories', label: '40 Stories System (7 Sections)' },
+  { to: '/read-listen', label: 'Read & Listen Library' },
   { to: '/courses', label: 'Full Syllabus Overview' },
 ];
 
 const PRACTICE_SUBMENU = [
-  { to: '/app/practice', label: 'AI Chat Coach & Debate Arena' },
-  { to: '/app/skills', label: 'Career, Marketing & Sales' },
-  { to: '/app/live', label: 'Live Speaking Rooms' },
+  { to: '/practice', label: 'AI Chat Coach & Debate Arena' },
+  { to: '/skills', label: 'Career, Marketing & Sales' },
+  { to: '/live', label: 'Live Speaking Rooms' },
   { to: '/free-test', label: 'Free 15-Min Level Test' },
 ];
 
@@ -43,14 +43,28 @@ const IELTS_SUBMENU = [
   { to: '/ielts/writing/task-2/', label: 'Writing Task 2' },
   { to: '/ielts/speaking/', label: 'Speaking Guide' },
   { to: '/ielts/test-information/', label: 'Test Info & Results' },
-  { to: '/app/ielts', label: 'Interactive IELTS Drills' },
+  { to: '/ielts-drills', label: 'Interactive IELTS Drills' },
   { to: '/ielts/faq/', label: 'IELTS FAQ (155+)' },
 ];
 
 export const PublicLayout: React.FC = () => {
   const { profile, theme, toggleLang, toggleTheme } = useApp();
   const location = useLocation();
-  const isAppRoute = location.pathname.startsWith('/app');
+  const LEARNING_ROUTE_PREFIXES = [
+    '/learn',
+    '/lesson/',
+    '/practice',
+    '/read-listen',
+    '/stories',
+    '/basic-training',
+    '/expert-roadmap',
+    '/ielts-drills',
+    '/live',
+    '/profile',
+  ];
+  const isLearningRoute = LEARNING_ROUTE_PREFIXES.some(
+    (prefix) => location.pathname === prefix || location.pathname.startsWith(prefix.endsWith('/') ? prefix : `${prefix}/`),
+  );
 
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState<'learn' | 'practice' | 'ielts' | null>(null);
@@ -220,7 +234,7 @@ export const PublicLayout: React.FC = () => {
           {/* Right Action Bar */}
           <div className="flex items-center gap-2">
             <Link
-              to="/app/profile"
+              to="/profile"
               title="Streak & Profile"
               className="hidden sm:inline-flex items-center gap-1 rounded-xl bg-amber-500/15 px-2.5 py-1.5 text-xs font-bold text-amber-600 dark:text-amber-300"
             >
@@ -228,7 +242,7 @@ export const PublicLayout: React.FC = () => {
               {profile.streak}
             </Link>
             <Link
-              to="/app"
+              to="/"
               title="XP & Dashboard"
               className="hidden sm:inline-flex items-center gap-1 rounded-xl bg-indigo-500/15 px-2.5 py-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-300"
             >
@@ -339,7 +353,7 @@ export const PublicLayout: React.FC = () => {
         )}
       </header>
 
-      <main className={isAppRoute ? 'mx-auto w-full max-w-6xl flex-1 px-4 py-6' : 'flex-1'}>
+      <main className={isLearningRoute ? 'mx-auto w-full max-w-6xl flex-1 px-4 py-6' : 'flex-1'}>
         <Outlet />
       </main>
 
@@ -347,8 +361,8 @@ export const PublicLayout: React.FC = () => {
         <div className="mx-auto max-w-6xl px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
           <p>© 2026 English Mastery AI · Practice material created for learning.</p>
           <div className="flex flex-wrap gap-5">
-            <Link to="/app/stories" className="hover:text-emerald-500">40 Stories</Link>
-            <Link to="/app/practice" className="hover:text-emerald-500">AI Practice</Link>
+            <Link to="/stories" className="hover:text-emerald-500">40 Stories</Link>
+            <Link to="/practice" className="hover:text-emerald-500">AI Practice</Link>
             <Link to="/ielts/" className="hover:text-emerald-500">IELTS</Link>
             <Link to="/ielts/faq/" className="hover:text-emerald-500">IELTS FAQ</Link>
             <Link to="/free-test" className="hover:text-emerald-500">Free Level Test</Link>
@@ -360,9 +374,9 @@ export const PublicLayout: React.FC = () => {
       <nav className="fixed bottom-0 inset-x-0 z-40 grid grid-cols-5 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md md:hidden">
         {[
           { to: '/', label: 'Home', icon: Home, end: true },
-          { to: '/app', label: 'Dashboard', icon: Trophy, end: true },
-          { to: '/app/stories', label: 'Stories', icon: BookOpen, end: false },
-          { to: '/app/practice', label: 'Practice', icon: Mic, end: false },
+          { to: '/expert-roadmap', label: 'Roadmap', icon: Trophy, end: false },
+          { to: '/stories', label: 'Stories', icon: BookOpen, end: false },
+          { to: '/practice', label: 'Practice', icon: Mic, end: false },
           { to: '/ielts/', label: 'IELTS', icon: Sparkles, end: false },
         ].map((tab) => {
           const Icon = tab.icon;

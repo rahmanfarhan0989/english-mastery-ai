@@ -44,7 +44,7 @@ export const CoursesPage: React.FC = () => {
                   </h2>
                 </div>
                 <Link
-                  to="/app/learn"
+                  to="/learn"
                   className="rounded-xl bg-emerald-500/15 px-4 py-2 text-xs font-bold text-emerald-600 dark:text-emerald-300"
                 >
                   {bn ? 'অ্যাপে পড়ুন' : 'Study in App'}
@@ -54,7 +54,7 @@ export const CoursesPage: React.FC = () => {
                 {lessons.map((l) => (
                   <Link
                     key={l.id}
-                    to={`/app/lesson/${l.id}`}
+                    to={`/lesson/${l.id}`}
                     className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/60 p-4 hover:border-emerald-500 transition"
                   >
                     <div className="flex items-center justify-between text-xs text-slate-500">

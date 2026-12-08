@@ -131,7 +131,7 @@ export function buildDailyMission(input: DailyMissionInput): DailyMission[] {
   mission.push({
     title: input.nextLessonTitle ? `Learn: ${input.nextLessonTitle}` : 'Learn one core lesson',
     detail: 'Finish one lesson and say the examples out loud.',
-    href: '/app/learn',
+    href: '/learn',
     minutes: 20,
   });
 
@@ -141,14 +141,14 @@ export function buildDailyMission(input: DailyMissionInput): DailyMission[] {
         ? `Review ${input.dueReviews} due item${input.dueReviews === 1 ? '' : 's'}`
         : 'Review yesterday’s mistakes',
     detail: 'Retrieval practice is how words and rules stay in memory.',
-    href: '/app/practice',
+    href: '/practice',
     minutes: 10,
   });
 
   mission.push({
     title: 'Speak for 5 minutes',
     detail: 'Answer one communication question. Record, listen, and fix one error.',
-    href: '/app/practice',
+    href: '/practice',
     minutes: 5,
   });
 

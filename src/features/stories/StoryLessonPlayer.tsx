@@ -244,7 +244,7 @@ export const StoryLessonPlayer: React.FC = () => {
     <div className="space-y-6 pb-24">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <Link to="/app/stories" className="text-xs font-bold text-emerald-500 hover:underline">
+          <Link to="/stories" className="text-xs font-bold text-emerald-500 hover:underline">
             ← Back to 40 Stories Roadmap
           </Link>
           <div className="mt-1 flex flex-wrap items-center gap-2">
@@ -268,7 +268,7 @@ export const StoryLessonPlayer: React.FC = () => {
         <div className="flex gap-2">
           {story.id > 1 && (
             <Link
-              to={`/app/stories/${story.id - 1}`}
+              to={`/stories/${story.id - 1}`}
               className="rounded-xl border border-slate-300 dark:border-slate-700 px-3 py-2 text-xs font-semibold"
             >
               ← Prev
@@ -276,7 +276,7 @@ export const StoryLessonPlayer: React.FC = () => {
           )}
           {story.id < 40 && (
             <Link
-              to={`/app/stories/${story.id + 1}`}
+              to={`/stories/${story.id + 1}`}
               className="rounded-xl bg-emerald-500 px-3.5 py-2 text-xs font-bold text-slate-950"
             >
               Next Story →

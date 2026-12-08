@@ -48,25 +48,25 @@ const ENTRY_POINTS = [
   {
     title: 'Grammar & Lessons',
     detail: 'Learn the rule, see examples, then pass the quiz.',
-    href: '/app/learn',
+    href: '/learn',
     icon: BookOpen,
   },
   {
     title: 'Vocabulary Review',
     detail: 'Bring back missed items before you forget them.',
-    href: '/app/practice',
+    href: '/practice',
     icon: RefreshCw,
   },
   {
     title: 'Communication',
     detail: 'Answer real questions and fix one error at a time.',
-    href: '/app/practice',
+    href: '/practice',
     icon: MessageCircle,
   },
   {
     title: 'IELTS Skills',
     detail: 'Practise Listening, Reading, Writing, and Speaking separately.',
-    href: '/app/ielts',
+    href: '/ielts-drills',
     icon: GraduationCap,
   },
 ];

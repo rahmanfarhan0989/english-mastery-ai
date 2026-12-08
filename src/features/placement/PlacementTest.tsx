@@ -47,7 +47,7 @@ export const PlacementTest: React.FC = () => {
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <Link
-            to="/app/learn"
+            to="/learn"
             className="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-6 py-3 font-semibold text-slate-950 hover:bg-emerald-400"
           >
             {profile.lang === 'bn' ? 'শেখা শুরু করুন' : 'Start Learning'}

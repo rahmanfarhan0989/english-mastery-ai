@@ -88,7 +88,7 @@ export const AppHomePage: React.FC = () => {
       )}
 
       <Link
-        to="/app/expert-roadmap"
+        to="/expert-roadmap"
         className="block rounded-3xl border border-emerald-500/40 bg-emerald-500/10 p-6 transition hover:border-emerald-500"
       >
         <p className="text-xs font-bold uppercase tracking-wider text-emerald-500">
@@ -123,7 +123,7 @@ export const AppHomePage: React.FC = () => {
             </p>
           </div>
           <Link
-            to={`/app/lesson/${nextLesson.id}`}
+            to={`/lesson/${nextLesson.id}`}
             className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-500 px-5 py-3 text-sm font-bold text-slate-950 hover:bg-emerald-400"
           >
             {t('startLesson')}
@@ -153,7 +153,7 @@ export const AppHomePage: React.FC = () => {
             </p>
           </div>
           <Link
-            to="/app/practice"
+            to="/practice"
             className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 px-5 py-3 text-sm font-semibold hover:bg-slate-100 dark:hover:bg-slate-800"
           >
             {bn ? 'প্র্যাকটিস হাবে যান' : 'Open Practice Hub'}
@@ -165,7 +165,7 @@ export const AppHomePage: React.FC = () => {
       {/* Quick Access: AI Chat Coach, IELTS Hub, Read & Listen, Career Skills */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <Link
-          to="/app/practice"
+          to="/practice"
           className="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-5 transition hover:border-emerald-500"
         >
           <p className="text-xs font-bold uppercase text-emerald-500">48 Questions • 6 Scenarios</p>
@@ -177,7 +177,7 @@ export const AppHomePage: React.FC = () => {
           </p>
         </Link>
         <Link
-          to="/app/read-listen"
+          to="/read-listen"
           className="rounded-2xl border border-indigo-500/30 bg-indigo-500/5 p-5 transition hover:border-indigo-500"
         >
           <p className="text-xs font-bold uppercase text-indigo-500">B1–C1 • Audio Sync</p>
@@ -189,7 +189,7 @@ export const AppHomePage: React.FC = () => {
           </p>
         </Link>
         <Link
-          to="/app/stories"
+          to="/stories"
           className="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-5 transition hover:border-amber-500"
         >
           <p className="text-xs font-bold uppercase text-amber-500">40 Stories • 7 Sections Each</p>
@@ -201,7 +201,7 @@ export const AppHomePage: React.FC = () => {
           </p>
         </Link>
         <Link
-          to="/app/ielts"
+          to="/ielts-drills"
           className="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-5 transition hover:border-amber-500"
         >
           <p className="text-xs font-bold uppercase text-amber-500">Listening • Reading • Writing</p>
@@ -213,7 +213,7 @@ export const AppHomePage: React.FC = () => {
           </p>
         </Link>
         <Link
-          to="/app/skills"
+          to="/skills"
           className="rounded-2xl border border-rose-500/30 bg-rose-500/5 p-5 transition hover:border-rose-500"
         >
           <p className="text-xs font-bold uppercase text-rose-500">Marketing • Sales • SBI+N</p>

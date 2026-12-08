@@ -98,7 +98,7 @@ export const AppStoriesPage: React.FC = () => {
           return (
             <Link
               key={s.id}
-              to={`/app/stories/${s.id}`}
+              to={`/stories/${s.id}`}
               className="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 flex flex-col justify-between transition hover:border-emerald-500"
             >
               <div>

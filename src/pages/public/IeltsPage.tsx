@@ -64,7 +64,7 @@ export const IeltsPage: React.FC = () => {
 
       <div>
         <Link
-          to="/app/ielts"
+          to="/ielts-drills"
           className="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-5 py-3 text-sm font-bold text-slate-950 hover:bg-emerald-400"
         >
           {bn ? 'ইন্টারেক্টিভ IELTS হাব খুলুন →' : 'Open Interactive IELTS Hub →'}

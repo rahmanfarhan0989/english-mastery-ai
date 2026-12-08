@@ -66,7 +66,7 @@ export const GetStartedPage: React.FC = () => {
       dailyGoalMin,
       placementDone: true,
     });
-    navigate(goal === 'ielts' ? '/ielts/' : '/app');
+    navigate(goal === 'ielts' ? '/ielts/' : '/');
   };
 
   return (

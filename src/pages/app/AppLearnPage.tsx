@@ -48,7 +48,7 @@ export const AppLearnPage: React.FC = () => {
                 return unlocked ? (
                   <Link
                     key={lesson.id}
-                    to={`/app/lesson/${lesson.id}`}
+                    to={`/lesson/${lesson.id}`}
                     className={`rounded-2xl border p-4 transition ${
                       completed
                         ? 'border-emerald-500/40 bg-emerald-500/5'

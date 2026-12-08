@@ -69,7 +69,7 @@ export const IELTS_SKILL_PAGES: Record<IeltsPageKey, IeltsSkillPageConfig> = {
     ],
     faqCategories: ['General Test Info', 'Test Changes'],
     practiceCta: undefined as never,
-    practiceTo: '/app/ielts',
+    practiceTo: '/ielts-drills',
     practiceLabel: 'Open Interactive IELTS Practice Hub →',
   } as IeltsSkillPageConfig,
   listening: {
@@ -109,7 +109,7 @@ export const IELTS_SKILL_PAGES: Record<IeltsPageKey, IeltsSkillPageConfig> = {
       'Writing full words instead of option letters (A, B, C) in Multiple Choice.',
     ],
     faqCategories: ['Listening'],
-    practiceTo: '/app/ielts',
+    practiceTo: '/ielts-drills',
     practiceLabel: 'Practice IELTS Listening Drill →',
   },
   reading: {
@@ -149,7 +149,7 @@ export const IELTS_SKILL_PAGES: Record<IeltsPageKey, IeltsSkillPageConfig> = {
       'Exceeding the word limit when copying phrases into summary blanks.',
     ],
     faqCategories: ['Reading'],
-    practiceTo: '/app/ielts',
+    practiceTo: '/ielts-drills',
     practiceLabel: 'Practice IELTS Reading T/F/NG →',
   },
   writing: {
@@ -188,7 +188,7 @@ export const IELTS_SKILL_PAGES: Record<IeltsPageKey, IeltsSkillPageConfig> = {
       'Forgetting an Overview paragraph in Academic Task 1.',
     ],
     faqCategories: ['Writing - General'],
-    practiceTo: '/app/ielts',
+    practiceTo: '/ielts-drills',
     practiceLabel: 'View Band-8 Writing Models →',
   },
   'task-1': {
@@ -229,7 +229,7 @@ export const IELTS_SKILL_PAGES: Record<IeltsPageKey, IeltsSkillPageConfig> = {
       'Adding a separate conclusion that merely repeats the Overview.',
     ],
     faqCategories: ['Writing - Task 1 & 2'],
-    practiceTo: '/app/ielts',
+    practiceTo: '/ielts-drills',
     practiceLabel: 'Explore Task 1 Chart Models →',
   },
   'task-2': {
@@ -270,7 +270,7 @@ export const IELTS_SKILL_PAGES: Record<IeltsPageKey, IeltsSkillPageConfig> = {
       'Answering only one side of a two-part or "discuss both views" prompt.',
     ],
     faqCategories: ['Writing - Task 1 & 2'],
-    practiceTo: '/app/ielts',
+    practiceTo: '/ielts-drills',
     practiceLabel: 'Study Band-8 Task 2 Essays →',
   },
   speaking: {
@@ -309,7 +309,7 @@ export const IELTS_SKILL_PAGES: Record<IeltsPageKey, IeltsSkillPageConfig> = {
       'Giving personal stories in Part 3 instead of broader analytical reasons and examples.',
     ],
     faqCategories: ['Speaking'],
-    practiceTo: '/app/ielts',
+    practiceTo: '/ielts-drills',
     practiceLabel: 'Launch Speaking Cue Card Timer →',
   },
   'test-info': {

@@ -19,11 +19,11 @@ export const AppShell: React.FC = () => {
   const { profile, theme, toggleLang, toggleTheme, t } = useApp();
 
   const tabs = [
-    { to: '/app', label: t('appHome'), icon: Home, end: true },
-    { to: '/app/learn', label: t('appLearn'), icon: BookOpen, end: false },
-    { to: '/app/practice', label: t('appPractice'), icon: Mic, end: false },
-    { to: '/app/live', label: t('appLive'), icon: Users, end: false },
-    { to: '/app/profile', label: t('appProfile'), icon: User, end: false },
+    { to: '/', label: t('appHome'), icon: Home, end: true },
+    { to: '/learn', label: t('appLearn'), icon: BookOpen, end: false },
+    { to: '/practice', label: t('appPractice'), icon: Mic, end: false },
+    { to: '/live', label: t('appLive'), icon: Users, end: false },
+    { to: '/profile', label: t('appProfile'), icon: User, end: false },
   ];
 
   return (

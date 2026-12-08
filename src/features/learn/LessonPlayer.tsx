@@ -42,7 +42,7 @@ export const LessonPlayer: React.FC = () => {
     return (
       <div className="mx-auto max-w-2xl rounded-2xl border border-slate-200 dark:border-slate-800 p-8 text-center">
         <p className="text-lg font-semibold">Lesson not found.</p>
-        <Link to="/app/learn" className="mt-4 inline-block text-emerald-500 underline">
+        <Link to="/learn" className="mt-4 inline-block text-emerald-500 underline">
           Back to Roadmap
         </Link>
       </div>
@@ -72,7 +72,7 @@ export const LessonPlayer: React.FC = () => {
       <div className="flex flex-wrap items-center justify-between gap-4">
         <button
           type="button"
-          onClick={() => navigate('/app/learn')}
+          onClick={() => navigate('/learn')}
           className="inline-flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white"
         >
           <ArrowLeft className="h-4 w-4" />
@@ -318,7 +318,7 @@ export const LessonPlayer: React.FC = () => {
         ) : (
           nextLessonId && (
             <Link
-              to={`/app/lesson/${nextLessonId}`}
+              to={`/lesson/${nextLessonId}`}
               onClick={() => setStepIdx(0)}
               className="inline-flex items-center gap-2 rounded-xl bg-indigo-500 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-400"
             >

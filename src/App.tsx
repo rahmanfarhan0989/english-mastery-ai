@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import { AppProvider } from './context/AppContext';
 import { PublicLayout } from './components/PublicLayout';
 import { HomePage } from './pages/public/HomePage';
@@ -24,15 +24,44 @@ import { AppBasicTrainingPage } from './pages/app/AppBasicTrainingPage';
 import { AppExpertRoadmapPage } from './pages/app/AppExpertRoadmapPage';
 import { LessonPlayer } from './features/learn/LessonPlayer';
 import { StoryLessonPlayer } from './features/stories/StoryLessonPlayer';
+import { legacyAppRedirectTarget } from './utils/legacyAppRedirect';
+
+/** Root page: public home and the learning dashboard in one place. */
+const CombinedHomePage: React.FC = () => (
+  <>
+    <HomePage />
+    <section id="dashboard" className="mx-auto w-full max-w-6xl px-4 pb-16">
+      <AppHomePage />
+    </section>
+  </>
+);
+
+/** Skills page: public career tracks plus the interactive career hub. */
+const CombinedSkillsPage: React.FC = () => (
+  <>
+    <SkillsPage />
+    <section id="career-hub" className="mx-auto w-full max-w-6xl px-4 pb-16">
+      <AppSkillsPage />
+    </section>
+  </>
+);
+
+/** Silent redirect so old bookmarks land on the equivalent root path. */
+const LegacyAppRedirect: React.FC = () => {
+  const params = useParams();
+  const location = useLocation();
+  const target = legacyAppRedirectTarget(params['*'] ?? '');
+  return <Navigate to={`${target ?? '/'}${location.search}${location.hash}`} replace />;
+};
 
 export const App: React.FC = () => {
   return (
     <AppProvider>
       <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Routes>
-          {/* Unified Website + Learning App Shell */}
+          {/* One combined website at the root — no separate app section */}
           <Route element={<PublicLayout />}>
-            <Route path="/" element={<HomePage />} />
+            <Route path="/" element={<CombinedHomePage />} />
             <Route path="/get-started" element={<GetStartedPage />} />
             <Route path="/courses" element={<CoursesPage />} />
             <Route path="/ielts" element={<IeltsSkillTemplatePage pageKey="overview" />} />
@@ -53,26 +82,28 @@ export const App: React.FC = () => {
             <Route path="/ielts/test-information/" element={<IeltsSkillTemplatePage pageKey="test-info" />} />
             <Route path="/ielts/faq" element={<IeltsMasterFaqPage />} />
             <Route path="/ielts/faq/" element={<IeltsMasterFaqPage />} />
-            <Route path="/skills" element={<SkillsPage />} />
+            <Route path="/ielts-drills" element={<AppIeltsPage />} />
+            <Route path="/skills" element={<CombinedSkillsPage />} />
             <Route path="/pricing" element={<PricingPage />} />
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/tense-shekhar-sohoj-niyom" element={<BlogPage />} />
             <Route path="/free-test" element={<FreeTestPage />} />
 
-            {/* Learning App Views inside the same unified site */}
-            <Route path="/app" element={<AppHomePage />} />
-            <Route path="/app/learn" element={<AppLearnPage />} />
-            <Route path="/app/lesson/:lessonId" element={<LessonPlayer />} />
-            <Route path="/app/practice" element={<AppPracticePage />} />
-            <Route path="/app/read-listen" element={<AppReadListenPage />} />
-            <Route path="/app/stories" element={<AppStoriesPage />} />
-            <Route path="/app/stories/:storyId" element={<StoryLessonPlayer />} />
-            <Route path="/app/basic-training" element={<AppBasicTrainingPage />} />
-            <Route path="/app/expert-roadmap" element={<AppExpertRoadmapPage />} />
-            <Route path="/app/ielts" element={<AppIeltsPage />} />
-            <Route path="/app/skills" element={<AppSkillsPage />} />
-            <Route path="/app/live" element={<AppLivePage />} />
-            <Route path="/app/profile" element={<AppProfilePage />} />
+            {/* Learning pages, now at root-level paths */}
+            <Route path="/learn" element={<AppLearnPage />} />
+            <Route path="/lesson/:lessonId" element={<LessonPlayer />} />
+            <Route path="/practice" element={<AppPracticePage />} />
+            <Route path="/read-listen" element={<AppReadListenPage />} />
+            <Route path="/stories" element={<AppStoriesPage />} />
+            <Route path="/stories/:storyId" element={<StoryLessonPlayer />} />
+            <Route path="/basic-training" element={<AppBasicTrainingPage />} />
+            <Route path="/expert-roadmap" element={<AppExpertRoadmapPage />} />
+            <Route path="/live" element={<AppLivePage />} />
+            <Route path="/profile" element={<AppProfilePage />} />
+
+            {/* Old bookmarks only: silently redirect to the root equivalent */}
+            <Route path="/app" element={<LegacyAppRedirect />} />
+            <Route path="/app/*" element={<LegacyAppRedirect />} />
           </Route>
 
           <Route path="*" element={<Navigate to="/" replace />} />

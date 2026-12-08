@@ -61,7 +61,7 @@ export const HomePage: React.FC = () => {
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
-                to="/app"
+                to="/expert-roadmap"
                 className="inline-flex items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 px-6 py-3.5 text-sm font-semibold hover:bg-slate-100 dark:hover:bg-slate-900 transition"
               >
                 {t('heroCtaSecondary')}
@@ -115,7 +115,7 @@ export const HomePage: React.FC = () => {
               Jump Straight Into Any Practice Hub
             </h2>
           </div>
-          <Link to="/app" className="text-sm font-semibold text-emerald-500 hover:underline">
+          <Link to="/#dashboard" className="text-sm font-semibold text-emerald-500 hover:underline">
             Open Full Dashboard →
           </Link>
         </div>
@@ -123,13 +123,13 @@ export const HomePage: React.FC = () => {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {[
             {
-              to: '/app/stories',
+              to: '/stories',
               badge: '40 Stories • 7 Sections Each',
               title: '40-Story Learning System',
               desc: 'Reading, Grammar, 15+ Vocab, Comprehension, Speaking, Writing & 60-Mark Mock.',
             },
             {
-              to: '/app/practice',
+              to: '/practice',
               badge: '48 Prompts • Debate Arena',
               title: 'AI Chat Coach & Error Clinic',
               desc: 'Practice real client calls, interviews, 50-Q grammar test & fix mistakes.',
@@ -141,25 +141,25 @@ export const HomePage: React.FC = () => {
               desc: 'Listening, Reading, Writing Task 1 & 2, Speaking timers & full FAQ.',
             },
             {
-              to: '/app/read-listen',
+              to: '/read-listen',
               badge: 'B1–C1 • Audio Sync',
               title: 'Read & Listen Library',
               desc: 'Sentence audio playback, speed control & tap-to-define dictionary.',
             },
             {
-              to: '/app/skills',
+              to: '/skills',
               badge: 'Freelancing • Marketing',
               title: 'Career & Leadership Skills',
               desc: 'Offer formula, PAS copywriting, Local SEO, Sales objections & SBI+N.',
             },
             {
-              to: '/app/basic-training',
+              to: '/basic-training',
               badge: '5 Tracks • 51 Steps • 40 Quizzes',
               title: 'Step-by-Step Basic Training',
               desc: 'Grammar, Communication, IELTS, Marketing & Leadership with 30-day ladder.',
             },
             {
-              to: '/app',
+              to: '/#dashboard',
               badge: 'Mastery Bot • Leagues',
               title: 'Personal Learning Dashboard',
               desc: 'Track XP, streak freeze shield, daily idiom & weekly league rank.',
@@ -228,7 +228,7 @@ export const HomePage: React.FC = () => {
             </p>
           </div>
           <Link
-            to="/app/learn"
+            to="/learn"
             className="rounded-xl bg-emerald-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-emerald-400"
           >
             {bn ? 'রোডম্যাপ খুলুন' : 'Open Roadmap'}
