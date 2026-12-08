@@ -21,6 +21,7 @@ import { AppSkillsPage } from './pages/app/AppSkillsPage';
 import { AppReadListenPage } from './pages/app/AppReadListenPage';
 import { AppStoriesPage } from './pages/app/AppStoriesPage';
 import { AppBasicTrainingPage } from './pages/app/AppBasicTrainingPage';
+import { AppExpertRoadmapPage } from './pages/app/AppExpertRoadmapPage';
 import { LessonPlayer } from './features/learn/LessonPlayer';
 import { StoryLessonPlayer } from './features/stories/StoryLessonPlayer';
 
@@ -67,6 +68,7 @@ export const App: React.FC = () => {
             <Route path="/app/stories" element={<AppStoriesPage />} />
             <Route path="/app/stories/:storyId" element={<StoryLessonPlayer />} />
             <Route path="/app/basic-training" element={<AppBasicTrainingPage />} />
+            <Route path="/app/expert-roadmap" element={<AppExpertRoadmapPage />} />
             <Route path="/app/ielts" element={<AppIeltsPage />} />
             <Route path="/app/skills" element={<AppSkillsPage />} />
             <Route path="/app/live" element={<AppLivePage />} />

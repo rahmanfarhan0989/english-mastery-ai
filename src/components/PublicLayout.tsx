@@ -19,6 +19,7 @@ import { useApp } from '../context/AppContext';
 
 const LEARN_SUBMENU = [
   { to: '/app', label: 'Learning Dashboard' },
+  { to: '/app/expert-roadmap', label: 'Expert Roadmap (Basic to C1)' },
   { to: '/app/basic-training', label: 'Step-by-Step Basic Training (5 Tracks)' },
   { to: '/app/learn', label: 'Course Roadmap (A0–C1)' },
   { to: '/app/stories', label: '40 Stories System (7 Sections)' },

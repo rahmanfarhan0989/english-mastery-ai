@@ -87,6 +87,26 @@ export const AppHomePage: React.FC = () => {
         </div>
       )}
 
+      <Link
+        to="/app/expert-roadmap"
+        className="block rounded-3xl border border-emerald-500/40 bg-emerald-500/10 p-6 transition hover:border-emerald-500"
+      >
+        <p className="text-xs font-bold uppercase tracking-wider text-emerald-500">
+          Basic → Expert • Step by step
+        </p>
+        <div className="mt-2 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">Expert Roadmap</h2>
+            <p className="mt-1 max-w-2xl text-sm text-slate-600 dark:text-slate-300">
+              See your level, today’s mission, the next mastery gates, and your personal error log in one place.
+            </p>
+          </div>
+          <span className="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-4 py-2.5 text-sm font-bold text-slate-950">
+            Open roadmap <ArrowRight className="h-4 w-4" />
+          </span>
+        </div>
+      </Link>
+
       {/* Ajker Task */}
       <div className="grid gap-6 md:grid-cols-2">
         <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 flex flex-col justify-between">
