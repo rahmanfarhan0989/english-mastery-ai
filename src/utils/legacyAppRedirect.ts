@@ -10,6 +10,7 @@ const LEGACY_PATHS: Record<string, string> = {
   stories: '/stories',
   'basic-training': '/basic-training',
   'expert-roadmap': '/expert-roadmap',
+  'my-learning': '/my-learning',
   ielts: '/ielts-drills',
   skills: '/skills',
   live: '/live',

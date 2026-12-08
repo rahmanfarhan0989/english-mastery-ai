@@ -18,6 +18,7 @@ import {
 import { useApp } from '../context/AppContext';
 
 const LEARN_SUBMENU = [
+  { to: '/my-learning', label: 'My Learning (Library & Word Bank)' },
   { to: '/#dashboard', label: 'Learning Dashboard' },
   { to: '/expert-roadmap', label: 'Expert Roadmap (Basic to C1)' },
   { to: '/basic-training', label: 'Step-by-Step Basic Training (5 Tracks)' },
@@ -58,6 +59,7 @@ export const PublicLayout: React.FC = () => {
     '/stories',
     '/basic-training',
     '/expert-roadmap',
+    '/my-learning',
     '/ielts-drills',
     '/live',
     '/profile',
@@ -361,6 +363,7 @@ export const PublicLayout: React.FC = () => {
         <div className="mx-auto max-w-6xl px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
           <p>© 2026 English Mastery AI · Practice material created for learning.</p>
           <div className="flex flex-wrap gap-5">
+            <Link to="/my-learning" className="hover:text-emerald-500">My Learning</Link>
             <Link to="/stories" className="hover:text-emerald-500">40 Stories</Link>
             <Link to="/practice" className="hover:text-emerald-500">AI Practice</Link>
             <Link to="/ielts/" className="hover:text-emerald-500">IELTS</Link>
@@ -374,8 +377,8 @@ export const PublicLayout: React.FC = () => {
       <nav className="fixed bottom-0 inset-x-0 z-40 grid grid-cols-5 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md md:hidden">
         {[
           { to: '/', label: 'Home', icon: Home, end: true },
+          { to: '/my-learning', label: 'My Learning', icon: BookOpen, end: false },
           { to: '/expert-roadmap', label: 'Roadmap', icon: Trophy, end: false },
-          { to: '/stories', label: 'Stories', icon: BookOpen, end: false },
           { to: '/practice', label: 'Practice', icon: Mic, end: false },
           { to: '/ielts/', label: 'IELTS', icon: Sparkles, end: false },
         ].map((tab) => {

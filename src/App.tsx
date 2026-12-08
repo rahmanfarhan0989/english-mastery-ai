@@ -22,6 +22,7 @@ import { AppReadListenPage } from './pages/app/AppReadListenPage';
 import { AppStoriesPage } from './pages/app/AppStoriesPage';
 import { AppBasicTrainingPage } from './pages/app/AppBasicTrainingPage';
 import { AppExpertRoadmapPage } from './pages/app/AppExpertRoadmapPage';
+import { AppMyLearningPage } from './pages/app/AppMyLearningPage';
 import { LessonPlayer } from './features/learn/LessonPlayer';
 import { StoryLessonPlayer } from './features/stories/StoryLessonPlayer';
 import { legacyAppRedirectTarget } from './utils/legacyAppRedirect';
@@ -98,6 +99,7 @@ export const App: React.FC = () => {
             <Route path="/stories/:storyId" element={<StoryLessonPlayer />} />
             <Route path="/basic-training" element={<AppBasicTrainingPage />} />
             <Route path="/expert-roadmap" element={<AppExpertRoadmapPage />} />
+            <Route path="/my-learning" element={<AppMyLearningPage />} />
             <Route path="/live" element={<AppLivePage />} />
             <Route path="/profile" element={<AppProfilePage />} />
 

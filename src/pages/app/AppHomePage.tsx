@@ -88,6 +88,26 @@ export const AppHomePage: React.FC = () => {
       )}
 
       <Link
+        to="/my-learning"
+        className="block rounded-3xl border border-indigo-500/40 bg-indigo-500/10 p-6 transition hover:border-indigo-500"
+      >
+        <p className="text-xs font-bold uppercase tracking-wider text-indigo-500">
+          My Learning • Library &amp; Word Bank
+        </p>
+        <div className="mt-2 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">Continue your own path</h2>
+            <p className="mt-1 max-w-2xl text-sm text-slate-600 dark:text-slate-300">
+              Search lessons by level and skill, save lessons, set your daily goal, and build your personal Word Bank.
+            </p>
+          </div>
+          <span className="inline-flex items-center gap-2 rounded-xl bg-indigo-500 px-4 py-2.5 text-sm font-bold text-white">
+            Open My Learning <ArrowRight className="h-4 w-4" />
+          </span>
+        </div>
+      </Link>
+
+      <Link
         to="/expert-roadmap"
         className="block rounded-3xl border border-emerald-500/40 bg-emerald-500/10 p-6 transition hover:border-emerald-500"
       >
