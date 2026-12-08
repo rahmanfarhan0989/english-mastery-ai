@@ -27,7 +27,7 @@ import { StoryLessonPlayer } from './features/stories/StoryLessonPlayer';
 export const App: React.FC = () => {
   return (
     <AppProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Routes>
           {/* Public SEO Website */}
           <Route element={<PublicLayout />}>
