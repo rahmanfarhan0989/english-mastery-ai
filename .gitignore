@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+functions/node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Firebase & cache
+.firebase/
+firebase-debug.log*
+.vite/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log

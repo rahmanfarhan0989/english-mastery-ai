@@ -1,0 +1,84 @@
+import React from 'react';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { AppProvider } from './context/AppContext';
+import { PublicLayout } from './components/PublicLayout';
+import { AppShell } from './components/AppShell';
+import { HomePage } from './pages/public/HomePage';
+import { CoursesPage } from './pages/public/CoursesPage';
+import { SkillsPage } from './pages/public/SkillsPage';
+import { PricingPage } from './pages/public/PricingPage';
+import { BlogPage } from './pages/public/BlogPage';
+import { FreeTestPage } from './pages/public/FreeTestPage';
+import { GetStartedPage } from './pages/public/GetStartedPage';
+import { IeltsSkillTemplatePage } from './pages/public/ielts/IeltsSkillTemplatePage';
+import { IeltsMasterFaqPage } from './pages/public/ielts/IeltsMasterFaqPage';
+import { AppHomePage } from './pages/app/AppHomePage';
+import { AppLearnPage } from './pages/app/AppLearnPage';
+import { AppPracticePage } from './pages/app/AppPracticePage';
+import { AppLivePage } from './pages/app/AppLivePage';
+import { AppProfilePage } from './pages/app/AppProfilePage';
+import { AppIeltsPage } from './pages/app/AppIeltsPage';
+import { AppSkillsPage } from './pages/app/AppSkillsPage';
+import { AppReadListenPage } from './pages/app/AppReadListenPage';
+import { AppStoriesPage } from './pages/app/AppStoriesPage';
+import { LessonPlayer } from './features/learn/LessonPlayer';
+import { StoryLessonPlayer } from './features/stories/StoryLessonPlayer';
+
+export const App: React.FC = () => {
+  return (
+    <AppProvider>
+      <BrowserRouter>
+        <Routes>
+          {/* Public SEO Website */}
+          <Route element={<PublicLayout />}>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/get-started" element={<GetStartedPage />} />
+            <Route path="/courses" element={<CoursesPage />} />
+            <Route path="/ielts" element={<IeltsSkillTemplatePage pageKey="overview" />} />
+            <Route path="/ielts/" element={<IeltsSkillTemplatePage pageKey="overview" />} />
+            <Route path="/ielts/listening" element={<IeltsSkillTemplatePage pageKey="listening" />} />
+            <Route path="/ielts/listening/" element={<IeltsSkillTemplatePage pageKey="listening" />} />
+            <Route path="/ielts/reading" element={<IeltsSkillTemplatePage pageKey="reading" />} />
+            <Route path="/ielts/reading/" element={<IeltsSkillTemplatePage pageKey="reading" />} />
+            <Route path="/ielts/writing" element={<IeltsSkillTemplatePage pageKey="writing" />} />
+            <Route path="/ielts/writing/" element={<IeltsSkillTemplatePage pageKey="writing" />} />
+            <Route path="/ielts/writing/task-1" element={<IeltsSkillTemplatePage pageKey="task-1" />} />
+            <Route path="/ielts/writing/task-1/" element={<IeltsSkillTemplatePage pageKey="task-1" />} />
+            <Route path="/ielts/writing/task-2" element={<IeltsSkillTemplatePage pageKey="task-2" />} />
+            <Route path="/ielts/writing/task-2/" element={<IeltsSkillTemplatePage pageKey="task-2" />} />
+            <Route path="/ielts/speaking" element={<IeltsSkillTemplatePage pageKey="speaking" />} />
+            <Route path="/ielts/speaking/" element={<IeltsSkillTemplatePage pageKey="speaking" />} />
+            <Route path="/ielts/test-information" element={<IeltsSkillTemplatePage pageKey="test-info" />} />
+            <Route path="/ielts/test-information/" element={<IeltsSkillTemplatePage pageKey="test-info" />} />
+            <Route path="/ielts/faq" element={<IeltsMasterFaqPage />} />
+            <Route path="/ielts/faq/" element={<IeltsMasterFaqPage />} />
+            <Route path="/skills" element={<SkillsPage />} />
+            <Route path="/pricing" element={<PricingPage />} />
+            <Route path="/blog" element={<BlogPage />} />
+            <Route path="/blog/tense-shekhar-sohoj-niyom" element={<BlogPage />} />
+            <Route path="/free-test" element={<FreeTestPage />} />
+          </Route>
+
+          {/* Authenticated / App Shell (Web + Capacitor APK) */}
+          <Route path="/app" element={<AppShell />}>
+            <Route index element={<AppHomePage />} />
+            <Route path="learn" element={<AppLearnPage />} />
+            <Route path="lesson/:lessonId" element={<LessonPlayer />} />
+            <Route path="practice" element={<AppPracticePage />} />
+            <Route path="read-listen" element={<AppReadListenPage />} />
+            <Route path="stories" element={<AppStoriesPage />} />
+            <Route path="stories/:storyId" element={<StoryLessonPlayer />} />
+            <Route path="ielts" element={<AppIeltsPage />} />
+            <Route path="skills" element={<AppSkillsPage />} />
+            <Route path="live" element={<AppLivePage />} />
+            <Route path="profile" element={<AppProfilePage />} />
+          </Route>
+
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </BrowserRouter>
+    </AppProvider>
+  );
+};
+
+export default App;

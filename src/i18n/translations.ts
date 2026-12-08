@@ -1,0 +1,68 @@
+import type { Lang } from '../types/domain';
+
+export const translations = {
+  bn: {
+    brand: 'English Mastery AI',
+    tagline: 'Zero English থেকে IELTS ও Job Skill — এক অ্যাপেই',
+    heroPromise: 'প্রতিদিন মাত্র ২০–৩০ মিনিট প্র্যাকটিস, আর নিজের উন্নতি চোখে দেখুন।',
+    heroCtaPrimary: 'ফ্রি লেভেল টেস্ট দিন',
+    heroCtaSecondary: 'অ্যাপ ড্যাশবোর্ড দেখুন',
+    navHome: 'হোম',
+    navCourses: 'কোর্সসমূহ',
+    navIelts: 'IELTS',
+    navSkills: 'স্কিলস',
+    navPricing: 'প্রাইসিং',
+    navBlog: 'ব্লগ',
+    navFreeTest: 'ফ্রি টেস্ট',
+    openApp: 'অ্যাপ খুলুন',
+    appHome: 'হোম',
+    appLearn: 'শিখুন',
+    appPractice: 'প্র্যাকটিস',
+    appLive: 'লাইভ',
+    appProfile: 'প্রোফাইল',
+    todayTask: 'আজকের টাস্ক (২০–৩০ মিনিট)',
+    streakLabel: 'দিনের স্ট্রিক',
+    xpLabel: 'মোট XP',
+    currentLevel: 'বর্তমান লেভেল',
+    startLesson: 'লেসন শুরু করুন',
+    continueLesson: 'লেসন চালিয়ে যান',
+    retakePlacement: 'প্লেসমেন্ট টেস্ট আবার দিন',
+    srsDueTitle: 'ভুল প্রশ্নের রিভিশন (Spaced Repetition)',
+    unlockNote: 'পরবর্তী লেসন আনলক করতে কুইজে কমপক্ষে ৭০% নম্বর পেতে হবে।',
+  },
+  en: {
+    brand: 'English Mastery AI',
+    tagline: 'From Zero English to IELTS & Job Skills — All in One App',
+    heroPromise: 'Just 20–30 minutes of daily practice with visible, measurable progress.',
+    heroCtaPrimary: 'Take Free Placement Test',
+    heroCtaSecondary: 'Open Learning App',
+    navHome: 'Home',
+    navCourses: 'Courses',
+    navIelts: 'IELTS',
+    navSkills: 'Skills',
+    navPricing: 'Pricing',
+    navBlog: 'Blog',
+    navFreeTest: 'Free Test',
+    openApp: 'Open App',
+    appHome: 'Home',
+    appLearn: 'Learn',
+    appPractice: 'Practice',
+    appLive: 'Live',
+    appProfile: 'Profile',
+    todayTask: "Today's Task (20–30 min)",
+    streakLabel: 'Day Streak',
+    xpLabel: 'Total XP',
+    currentLevel: 'Current Level',
+    startLesson: 'Start Lesson',
+    continueLesson: 'Continue Lesson',
+    retakePlacement: 'Retake Placement Test',
+    srsDueTitle: 'Weak Item Revision (Spaced Repetition)',
+    unlockNote: 'Score at least 70% on the quiz to unlock the next lesson.',
+  },
+} as const;
+
+export type TranslationKey = keyof typeof translations.en;
+
+export function getTranslation(lang: Lang, key: TranslationKey): string {
+  return translations[lang][key];
+}

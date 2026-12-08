@@ -1,0 +1,255 @@
+import React, { createContext, useContext, useEffect, useState } from 'react';
+import type {
+  CefrLevel,
+  Lang,
+  LessonProgress,
+  PlanTier,
+  SrsItem,
+  Theme,
+  UserProfile,
+} from '../types/domain';
+import {
+  createDefaultProfile,
+  loadLessonProgress,
+  loadSrsQueue,
+  loadUserProfile,
+  saveLessonProgress,
+  saveSrsQueue,
+  saveUserProfile,
+} from '../services/dataService';
+import { getTranslation, type TranslationKey } from '../i18n/translations';
+import { isFirebaseConfigured } from '../services/firebase';
+
+interface AppContextValue {
+  profile: UserProfile;
+  progress: Record<string, LessonProgress>;
+  srsQueue: SrsItem[];
+  theme: Theme;
+  isReady: boolean;
+  isFirebaseLive: boolean;
+  t: (key: TranslationKey) => string;
+  toggleLang: () => void;
+  toggleTheme: () => void;
+  updateProfile: (patch: Partial<UserProfile>) => Promise<void>;
+  recordLessonAttempt: (
+    lessonId: string,
+    nextLessonId: string | undefined,
+    scorePct: number,
+    xpEarned: number
+  ) => Promise<{ unlockedNext: boolean }>;
+  upsertSrsItems: (items: SrsItem[]) => Promise<void>;
+  applyPlacementResult: (level: CefrLevel, scorePct: number, unlockedLessonIds: string[]) => Promise<void>;
+  setPlanTier: (plan: PlanTier) => Promise<void>;
+}
+
+const AppContext = createContext<AppContextValue | null>(null);
+
+export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const [profile, setProfile] = useState<UserProfile>(() => createDefaultProfile());
+  const [progress, setProgress] = useState<Record<string, LessonProgress>>({
+    'foundation-1': {
+      lessonId: 'foundation-1',
+      unlocked: true,
+      completed: false,
+      bestScore: 0,
+      attempts: 0,
+    },
+  });
+  const [srsQueue, setSrsQueue] = useState<SrsItem[]>([]);
+  const [theme, setTheme] = useState<Theme>('dark');
+  const [isReady, setIsReady] = useState(false);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', theme === 'dark');
+  }, [theme]);
+
+  useEffect(() => {
+    let active = true;
+    async function init() {
+      const uid = 'demo-user';
+      const [loadedProfile, loadedProgress, loadedSrs] = await Promise.all([
+        loadUserProfile(uid),
+        loadLessonProgress(uid),
+        loadSrsQueue(uid),
+      ]);
+      if (!active) return;
+
+      // Ensure Lesson 1 is always unlocked
+      const mergedProgress: Record<string, LessonProgress> = {
+        'foundation-1': {
+          lessonId: 'foundation-1',
+          unlocked: true,
+          completed: false,
+          bestScore: 0,
+          attempts: 0,
+        },
+        ...loadedProgress,
+      };
+      mergedProgress['foundation-1'].unlocked = true;
+
+      setProfile(loadedProfile);
+      setProgress(mergedProgress);
+      setSrsQueue(loadedSrs);
+      setIsReady(true);
+    }
+    void init();
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const updateProfile = async (patch: Partial<UserProfile>) => {
+    const next = { ...profile, ...patch };
+    setProfile(next);
+    await saveUserProfile(next);
+  };
+
+  const toggleLang = () => {
+    const nextLang: Lang = profile.lang === 'bn' ? 'en' : 'bn';
+    void updateProfile({ lang: nextLang });
+  };
+
+  const toggleTheme = () => {
+    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+  };
+
+  const recordLessonAttempt = async (
+    lessonId: string,
+    nextLessonId: string | undefined,
+    scorePct: number,
+    xpEarned: number
+  ): Promise<{ unlockedNext: boolean }> => {
+    const passed = scorePct >= 70;
+    const prev = progress[lessonId] ?? {
+      lessonId,
+      unlocked: true,
+      completed: false,
+      bestScore: 0,
+      attempts: 0,
+    };
+
+    const nextProgress: Record<string, LessonProgress> = {
+      ...progress,
+      [lessonId]: {
+        ...prev,
+        unlocked: true,
+        completed: prev.completed || passed,
+        bestScore: Math.max(prev.bestScore, scorePct),
+        attempts: prev.attempts + 1,
+        completedAt: passed ? new Date().toISOString() : prev.completedAt,
+      },
+    };
+
+    let unlockedNext = false;
+    if (passed && nextLessonId) {
+      const existingNext = nextProgress[nextLessonId];
+      nextProgress[nextLessonId] = {
+        lessonId: nextLessonId,
+        unlocked: true,
+        completed: existingNext?.completed ?? false,
+        bestScore: existingNext?.bestScore ?? 0,
+        attempts: existingNext?.attempts ?? 0,
+        completedAt: existingNext?.completedAt,
+      };
+      unlockedNext = true;
+    }
+
+    setProgress(nextProgress);
+    await saveLessonProgress(profile.uid, nextProgress);
+
+    // Update streak and XP
+    const today = new Date().toISOString().slice(0, 10);
+    const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+    let nextStreak = profile.streak;
+    if (profile.lastActiveDate === yesterday) {
+      nextStreak += 1;
+    } else if (profile.lastActiveDate !== today) {
+      nextStreak = 1;
+    }
+
+    await updateProfile({
+      xp: profile.xp + xpEarned,
+      streak: nextStreak,
+      lastActiveDate: today,
+    });
+
+    return { unlockedNext };
+  };
+
+  const upsertSrsItems = async (items: SrsItem[]) => {
+    const map = new Map<string, SrsItem>();
+    for (const existing of srsQueue) {
+      map.set(existing.questionId, existing);
+    }
+    for (const item of items) {
+      map.set(item.questionId, item);
+    }
+    const next = Array.from(map.values());
+    setSrsQueue(next);
+    await saveSrsQueue(profile.uid, next);
+  };
+
+  const applyPlacementResult = async (
+    level: CefrLevel,
+    scorePct: number,
+    unlockedLessonIds: string[]
+  ) => {
+    const nextProgress = { ...progress };
+    for (const id of unlockedLessonIds) {
+      const existing = nextProgress[id];
+      nextProgress[id] = {
+        lessonId: id,
+        unlocked: true,
+        completed: existing?.completed ?? false,
+        bestScore: existing?.bestScore ?? 0,
+        attempts: existing?.attempts ?? 0,
+        completedAt: existing?.completedAt,
+      };
+    }
+    setProgress(nextProgress);
+    await saveLessonProgress(profile.uid, nextProgress);
+    await updateProfile({
+      level,
+      placementDone: true,
+      placementScore: scorePct,
+      xp: profile.xp + 50,
+    });
+  };
+
+  const setPlanTier = async (plan: PlanTier) => {
+    await updateProfile({ plan });
+  };
+
+  const t = (key: TranslationKey) => getTranslation(profile.lang, key);
+
+  return (
+    <AppContext.Provider
+      value={{
+        profile,
+        progress,
+        srsQueue,
+        theme,
+        isReady,
+        isFirebaseLive: isFirebaseConfigured,
+        t,
+        toggleLang,
+        toggleTheme,
+        updateProfile,
+        recordLessonAttempt,
+        upsertSrsItems,
+        applyPlacementResult,
+        setPlanTier,
+      }}
+    >
+      {children}
+    </AppContext.Provider>
+  );
+};
+
+export function useApp(): AppContextValue {
+  const ctx = useContext(AppContext);
+  if (!ctx) {
+    throw new Error('useApp must be used within AppProvider');
+  }
+  return ctx;
+}
