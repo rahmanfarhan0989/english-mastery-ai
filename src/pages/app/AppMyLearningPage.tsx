@@ -201,10 +201,10 @@ export const AppMyLearningPage: React.FC = () => {
               Open practice <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
-              to="/expert-roadmap"
+              to="/#dashboard"
               className="inline-flex items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 px-5 py-3 text-sm font-bold hover:border-emerald-500"
             >
-              Expert Roadmap
+              Today’s mission
             </Link>
           </div>
         </div>
@@ -474,7 +474,7 @@ export const AppMyLearningPage: React.FC = () => {
               { to: '/read-listen', title: 'Read & Listen', detail: 'Audio, speed and dictionary' },
               { to: '/stories', title: '40 Stories', detail: 'Reading, vocabulary and writing' },
               { to: '/free-test', title: 'Level Check', detail: 'Placement and progress check' },
-              { to: '/expert-roadmap', title: 'Expert Roadmap', detail: 'Mastery gates and error log' },
+              { to: '/#dashboard', title: 'Today’s Mission', detail: 'What to do next, step by step' },
             ].map((tool) => (
               <Link
                 key={tool.to}

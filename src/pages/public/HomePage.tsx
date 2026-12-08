@@ -61,10 +61,10 @@ export const HomePage: React.FC = () => {
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
-                to="/expert-roadmap"
+                to="/my-learning"
                 className="inline-flex items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 px-6 py-3.5 text-sm font-semibold hover:bg-slate-100 dark:hover:bg-slate-900 transition"
               >
-                {t('heroCtaSecondary')}
+                Lesson Library
               </Link>
             </div>
           </div>
@@ -231,7 +231,7 @@ export const HomePage: React.FC = () => {
             to="/learn"
             className="rounded-xl bg-emerald-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-emerald-400"
           >
-            {bn ? 'রোডম্যাপ খুলুন' : 'Open Roadmap'}
+            {bn ? 'কোর্স খুলুন' : 'Open Course'}
           </Link>
         </div>
       </section>

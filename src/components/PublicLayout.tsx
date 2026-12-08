@@ -20,7 +20,6 @@ import { useApp } from '../context/AppContext';
 const LEARN_SUBMENU = [
   { to: '/my-learning', label: 'My Learning (Library & Word Bank)' },
   { to: '/#dashboard', label: 'Learning Dashboard' },
-  { to: '/expert-roadmap', label: 'Expert Roadmap (Basic to C1)' },
   { to: '/basic-training', label: 'Step-by-Step Basic Training (5 Tracks)' },
   { to: '/learn', label: 'Course Roadmap (A0–C1)' },
   { to: '/stories', label: '40 Stories System (7 Sections)' },
@@ -378,7 +377,7 @@ export const PublicLayout: React.FC = () => {
         {[
           { to: '/', label: 'Home', icon: Home, end: true },
           { to: '/my-learning', label: 'My Learning', icon: BookOpen, end: false },
-          { to: '/expert-roadmap', label: 'Roadmap', icon: Trophy, end: false },
+          { to: '/learn', label: 'Learn', icon: Trophy, end: false },
           { to: '/practice', label: 'Practice', icon: Mic, end: false },
           { to: '/ielts/', label: 'IELTS', icon: Sparkles, end: false },
         ].map((tab) => {

@@ -30,10 +30,11 @@ import { legacyAppRedirectTarget } from './utils/legacyAppRedirect';
 /** Root page: public home and the learning dashboard in one place. */
 const CombinedHomePage: React.FC = () => (
   <>
-    <HomePage />
-    <section id="dashboard" className="mx-auto w-full max-w-6xl px-4 pb-16">
+    {/* Guided dashboard first: entering the site says what to do today. */}
+    <section id="dashboard" className="mx-auto w-full max-w-6xl px-4 py-6 sm:py-8">
       <AppHomePage />
     </section>
+    <HomePage />
   </>
 );
 
