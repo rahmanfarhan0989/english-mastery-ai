@@ -2340,6 +2340,147 @@ const phrasalVerbsLesson: LessonContent = {
   },
 };
 
+
+const interviewListeningLesson: LessonContent = {
+  id: 'communicator-4',
+  courseId: 'communicator',
+  order: 4,
+  titleEn: 'Listening: Follow an Interview for Main Points & Opinions',
+  titleBn: 'Listening: Follow an Interview for Main Points & Opinions',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: in an interview, listen first for the main point, then listen again for details and opinions. Which sentence gives an opinion?',
+      promptBn: 'Warm-up: in an interview, listen first for the main point, then listen again for details and opinions. Which sentence gives an opinion?',
+      quickQuestion: 'Choose the opinion sentence:',
+      quickOptions: ['The library opens at nine.', 'I think short practice every day works best.', 'She started last year.'],
+      quickAnswer: 'I think short practice every day works best.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this two-listen method to follow a clear B1 interview: first catch who is speaking and the main point, then catch details, reasons and opinions.',
+      whenToUseEn: 'Use this two-listen method to follow a clear B1 interview: first catch who is speaking and the main point, then catch details, reasons and opinions.',
+      structure: 'Listen 1: Who? What is the main point? Listen 2: details (when, where, why) + opinion signals (I think, in my opinion, the best part is, because).',
+      rulesBn: [
+        'Do not stop at every new word. Keep listening for the whole message first.',
+        'Opinion signals: I think, I believe, in my opinion, for me, the hardest part is.',
+        'Reason signals: because, so, that is why. They explain an opinion or a choice.',
+        'Change signals: but, however, actually. The real answer often comes after these words.',
+        'After listening, summarise in your own words: who, what, opinion, plan.',
+      ],
+      commonMistake: {
+        wrong: 'She said the word difficult, so she hates her work.',
+        right: 'She said one part is difficult, but she enjoys the work overall.',
+        noteBn: 'One detail is not the main point. Listen to the whole answer, especially after but.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Host: Nadia, you help children read at the community library every Saturday.', bn: 'Main point setup: who, where and when.' },
+        { en: 'Nadia: Yes, I started last year because my own daughter loved story time there.', bn: 'Detail + reason: started last year, because...' },
+        { en: 'Host: What is the hardest part of the work?', bn: 'The host asks for a difficulty, not the main idea.' },
+        { en: 'Nadia: Some children are shy at first, so I let them choose the book.', bn: 'Problem and solution: shy children, so she lets them choose.' },
+        { en: 'Host: Do you think children should read for a long time every day?', bn: 'The host asks for an opinion with Do you think...?' },
+        { en: 'Nadia: In my opinion, fifteen minutes every day is better than two hours once a week.', bn: 'Opinion signal: In my opinion...' },
+        { en: 'Nadia: Short practice feels easy, so children do not give up.', bn: 'Reason for the opinion: because it feels easy.' },
+        { en: 'Host: What is your plan for next month? Nadia: We will start a small reading club for parents too.', bn: 'Future plan detail: a reading club for parents.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-4-p1', lessonId: 'communicator-4', type: 'listen_type',
+          prompt: 'Listening: listen and type the opinion sentence.',
+          promptBn: 'Listening: listen and type the opinion sentence.',
+          audioText: 'In my opinion, fifteen minutes every day is better than two hours once a week.',
+          answer: 'In my opinion, fifteen minutes every day is better than two hours once a week.',
+          explanationBn: 'In my opinion signals Nadia\'s view, not a fact.',
+          explanationEn: 'In my opinion signals Nadia\'s view, not a fact.',
+        },
+        {
+          id: 'communicator-4-p2', lessonId: 'communicator-4', type: 'fill_blank',
+          prompt: 'Fill in: Some children are shy at first, ___ I let them choose the book. (result word)',
+          promptBn: 'Fill in: Some children are shy at first, ___ I let them choose the book. (result word)',
+          answer: 'so',
+          explanationBn: 'So introduces the result or solution after a problem.',
+          explanationEn: 'So introduces the result or solution after a problem.',
+        },
+        {
+          id: 'communicator-4-p3', lessonId: 'communicator-4', type: 'speak_check',
+          prompt: 'Speaking: summarise aloud, "Nadia helps children read on Saturdays, and she thinks short daily practice works best."',
+          promptBn: 'Speaking: summarise aloud, "Nadia helps children read on Saturdays, and she thinks short daily practice works best."',
+          answer: 'Nadia helps children read on Saturdays, and she thinks short daily practice works best.',
+          explanationBn: 'A good summary keeps the main point and the opinion, not every detail.',
+          explanationEn: 'A good summary keeps the main point and the opinion, not every detail.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: summarise the interview in four sentences: who Nadia is, what she does, her opinion about reading practice, and her plan. Speaking: read your summary aloud.',
+      promptEn: 'Writing task: summarise the interview in four sentences: who Nadia is, what she does, her opinion about reading practice, and her plan. Speaking: read your summary aloud.',
+      sampleAnswer:
+        'Nadia is a volunteer at a community library. She helps children read every Saturday. She thinks fifteen minutes of practice every day is better than a long session once a week. Next month, she plans to start a reading club for parents too.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-4-q1', lessonId: 'communicator-4', type: 'mcq',
+          prompt: 'What is the main point of the interview?',
+          options: ['Nadia explains her library reading work and her view on practice.', 'Nadia asks the host for a new job.', 'Nadia describes how to build a library.'],
+          answer: 'Nadia explains her library reading work and her view on practice.',
+          explanationBn: 'The whole interview is about her reading work and opinion, not one small detail.',
+          explanationEn: 'The whole interview is about her reading work and opinion, not one small detail.',
+        },
+        {
+          id: 'communicator-4-q2', lessonId: 'communicator-4', type: 'mcq',
+          prompt: 'Why did Nadia start volunteering?',
+          options: ['Her daughter loved story time at the library.', 'The library paid her every Saturday.', 'She wanted to write a book.'],
+          answer: 'Her daughter loved story time at the library.',
+          explanationBn: 'She gives the reason after because: her daughter loved story time there.',
+          explanationEn: 'She gives the reason after because: her daughter loved story time there.',
+        },
+        {
+          id: 'communicator-4-q3', lessonId: 'communicator-4', type: 'fill_blank',
+          prompt: 'Fill in the opinion signal: In my ___, fifteen minutes every day is better.',
+          answer: 'opinion',
+          explanationBn: 'In my opinion is a clear opinion signal.',
+          explanationEn: 'In my opinion is a clear opinion signal.',
+        },
+        {
+          id: 'communicator-4-q4', lessonId: 'communicator-4', type: 'mcq',
+          prompt: 'What does Nadia do when children are shy?',
+          options: ['She lets them choose the book.', 'She reads faster.', 'She sends them home.'],
+          answer: 'She lets them choose the book.',
+          explanationBn: 'After so, she gives her solution: she lets shy children choose the book.',
+          explanationEn: 'After so, she gives her solution: she lets shy children choose the book.',
+        },
+        {
+          id: 'communicator-4-q5', lessonId: 'communicator-4', type: 'matching',
+          prompt: 'Match each signal with its job:',
+          promptBn: 'Match each signal with its job:',
+          pairs: [
+            ['in my opinion', 'gives a view'],
+            ['because', 'gives a reason'],
+            ['but', 'shows a change or contrast'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Signal words tell you whether you are hearing a view, a reason or a contrast.',
+          explanationEn: 'Signal words tell you whether you are hearing a view, a reason or a contrast.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -2348,11 +2489,11 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'communicator-4', courseId: 'communicator', order: 4, titleEn: 'Passive Voice', titleBn: 'Passive Voice' },
   { id: 'communicator-5', courseId: 'communicator', order: 5, titleEn: 'Storytelling', titleBn: 'গল্প বলা (Storytelling)' },
   { id: 'communicator-6', courseId: 'communicator', order: 6, titleEn: 'Agree & Disagree', titleBn: 'সম্মতি ও দ্বিমত প্রকাশ' },
   { id: 'communicator-7', courseId: 'communicator', order: 7, titleEn: 'First & Second Conditional', titleBn: 'First ও Second Conditional' },
   { id: 'communicator-8', courseId: 'communicator', order: 8, titleEn: 'Paragraph Writing', titleBn: 'প্যারাগ্রাফ লেখা' },
+  { id: 'communicator-9', courseId: 'communicator', order: 9, titleEn: 'Passive Voice', titleBn: 'Passive Voice' },
   { id: 'advanced-1', courseId: 'advanced', order: 1, titleEn: 'Relative Clauses', titleBn: 'Relative Clause' },
   { id: 'advanced-2', courseId: 'advanced', order: 2, titleEn: 'Reported Speech', titleBn: 'Reported Speech' },
   { id: 'advanced-3', courseId: 'advanced', order: 3, titleEn: 'Mixed Conditionals', titleBn: 'Mixed Conditionals' },
@@ -2371,7 +2512,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
