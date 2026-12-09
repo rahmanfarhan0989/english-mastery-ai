@@ -86,6 +86,17 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         ...loadedProgress,
       };
       mergedProgress['foundation-1'].unlocked = true;
+      // Learners who finished Builder before builder-9 was added keep access
+      // to the new lesson without losing any existing progress.
+      if (mergedProgress['builder-8']?.completed && !mergedProgress['builder-9']) {
+        mergedProgress['builder-9'] = {
+          lessonId: 'builder-9',
+          unlocked: true,
+          completed: false,
+          bestScore: 0,
+          attempts: 0,
+        };
+      }
 
       setProfile(loadedProfile);
       setProgress(mergedProgress);

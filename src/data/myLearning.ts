@@ -122,7 +122,7 @@ export function levelForStage(stageId: StageId): CefrLevel {
 
 export function skillForLesson(lesson: LessonContent): LessonSkill {
   const title = lesson.titleEn.toLowerCase();
-  if (/(greeting|introduction|question|agree|disagree|debate|presentation|storytelling)/.test(title)) {
+  if (/(greeting|introduction|question|agree|disagree|debate|presentation|storytelling|doctor|symptom|appointment)/.test(title)) {
     return 'Speaking';
   }
   if (/(alphabet|phonics|vowel|consonant|sound)/.test(title)) return 'Listening';

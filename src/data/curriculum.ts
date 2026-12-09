@@ -823,6 +823,174 @@ const builderSeeds: LessonSeed[] = [
   },
 ];
 
+
+// Original A2 pack (2026-12-09 research run): routine health conversation.
+// Research basis: British Council A2 can-do guidance, Cambridge A2 Key
+// "Health, medicine and exercise" topic, and the CEFR A2 global scale.
+// All dialogue and exercises below were written for FluentUp.
+const doctorLesson: LessonContent = {
+  id: 'builder-9',
+  courseId: 'builder',
+  order: 9,
+  titleEn: 'At the Doctor: Symptoms & Appointments',
+  titleBn: 'At the Doctor: Symptoms & Appointments',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: You do not feel well. Which sentence is clear and polite?',
+      promptBn: 'Warm-up: You do not feel well. Which sentence is clear and polite?',
+      quickQuestion: 'Choose the best sentence for a clinic receptionist:',
+      quickOptions: [
+        'I would like to make an appointment, please.',
+        'Give me doctor now.',
+        'I am appointment tomorrow.',
+      ],
+      quickAnswer: 'I would like to make an appointment, please.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this lesson to make an appointment, describe symptoms clearly, say how long you have felt ill, and understand simple advice.',
+      whenToUseEn: 'Use this lesson to make an appointment, describe symptoms clearly, say how long you have felt ill, and understand simple advice.',
+      structure: 'I have + symptom (a cough / a fever) · I feel + adjective (dizzy / weak) · My ___ hurts · since + start time · for + length of time',
+      rulesBn: [
+        'Key words: appointment = a fixed time to meet; symptom = a sign of illness; fever = a high body temperature.',
+        'Key words: cough = air pushed out of the throat; sore throat = pain in the throat; prescription = the doctor\u2019s written medicine plan.',
+        'Say "I have a headache" for a named problem, but "I feel dizzy" for a general feeling.',
+        'Use since with a starting point (since Monday) and for with a length of time (for two days).',
+        'If advice is not clear, ask: "Could you say that again slowly, please?"',
+      ],
+      commonMistake: {
+        wrong: 'I am fever since two days.',
+        right: 'I have had a fever for two days.',
+        noteBn: 'Use have had for a symptom that started earlier and is still true; use for with two days.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Receptionist: Good afternoon. How can I help you?', bn: 'Dialogue line 1: a polite opening question.' },
+        { en: 'Rafi: I would like to make an appointment with a doctor, please.', bn: 'Key phrase: I would like to make an appointment.' },
+        { en: 'Receptionist: Is tomorrow at ten o\u2019clock OK for you?', bn: 'Key word: appointment time.' },
+        { en: 'Rafi: Yes, thank you. I have had a cough since Monday.', bn: 'Grammar: since + starting point.' },
+        { en: 'Doctor: Hello, Rafi. What symptoms do you have?', bn: 'Key word: symptoms.' },
+        { en: 'Rafi: I have a sore throat, and I feel weak. My head hurts too.', bn: 'Grammar: I have + symptom; I feel + adjective; My head hurts.' },
+        { en: 'Doctor: You have a small fever. Rest at home and drink water often.', bn: 'Key words: fever and rest.' },
+        { en: 'Rafi: Should I take any medicine?', bn: 'Key phrase: Should I take...?' },
+        { en: 'Doctor: Yes. Take one tablet after food, twice a day, for three days.', bn: 'Advice: how often and for how long.' },
+        { en: 'Rafi: Thank you. If I feel worse, I will call the clinic.', bn: 'Key phrase: If I feel worse, I will...' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'builder-9-p1',
+          lessonId: 'builder-9',
+          type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I would like to make an appointment, please.',
+          answer: 'I would like to make an appointment, please.',
+          explanationBn: 'This is a polite way to ask for a fixed meeting time.',
+          explanationEn: 'This is a polite way to ask for a fixed meeting time.',
+        },
+        {
+          id: 'builder-9-p2',
+          lessonId: 'builder-9',
+          type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I have had a cough since Monday."',
+          promptBn: 'Speaking: say aloud, "I have had a cough since Monday."',
+          answer: 'I have had a cough since Monday',
+          explanationBn: 'Since Monday shows when the cough started.',
+          explanationEn: 'Since Monday shows when the cough started.',
+        },
+        {
+          id: 'builder-9-p3',
+          lessonId: 'builder-9',
+          type: 'fill_blank',
+          prompt: 'Reading check: In the dialogue, Rafi should take one tablet after ___.',
+          promptBn: 'Reading check: In the dialogue, Rafi should take one tablet after ___.',
+          answer: 'food',
+          explanationBn: 'The doctor says: after food, twice a day, for three days.',
+          explanationEn: 'The doctor says: after food, twice a day, for three days.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Reading: read the dialogue again and note Rafi\u2019s two symptoms. Speaking: role-play a clinic visit in 6 lines. Writing: write a 4-sentence message to a clinic asking for an appointment and describing how you feel.',
+      promptEn: 'Reading: read the dialogue again and note Rafi\u2019s two symptoms. Speaking: role-play a clinic visit in 6 lines. Writing: write a 4-sentence message to a clinic asking for an appointment and describing how you feel.',
+      sampleAnswer:
+        'Hello, I would like to make an appointment tomorrow morning. I have had a sore throat since yesterday. I also feel tired and my head hurts. Please tell me a suitable time. Thank you.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'builder-9-q1',
+          lessonId: 'builder-9',
+          type: 'mcq',
+          prompt: 'Which sentence describes a symptom correctly?',
+          options: ['I am a cough.', 'I have a cough.', 'I cough is.'],
+          answer: 'I have a cough.',
+          explanationBn: 'Use I have + a named symptom.',
+          explanationEn: 'Use I have + a named symptom.',
+        },
+        {
+          id: 'builder-9-q2',
+          lessonId: 'builder-9',
+          type: 'mcq',
+          prompt: 'I have felt weak ___ two days.',
+          options: ['since', 'for', 'at'],
+          answer: 'for',
+          explanationBn: 'Use for with a length of time: for two days.',
+          explanationEn: 'Use for with a length of time: for two days.',
+        },
+        {
+          id: 'builder-9-q3',
+          lessonId: 'builder-9',
+          type: 'fill_blank',
+          prompt: 'Fill in: My back ___ when I sit for a long time.',
+          answer: 'hurts',
+          explanationBn: 'Use hurts after a singular body part: My back hurts.',
+          explanationEn: 'Use hurts after a singular body part: My back hurts.',
+        },
+        {
+          id: 'builder-9-q4',
+          lessonId: 'builder-9',
+          type: 'reorder',
+          prompt: 'Arrange the words into a correct sentence:',
+          promptBn: 'Arrange the words into a correct sentence:',
+          options: ['appointment', 'make', 'an', 'I', 'would', 'like', 'to'],
+          answer: ['I', 'would', 'like', 'to', 'make', 'an', 'appointment'],
+          explanationBn: 'Correct sentence: I would like to make an appointment.',
+          explanationEn: 'Correct sentence: I would like to make an appointment.',
+        },
+        {
+          id: 'builder-9-q5',
+          lessonId: 'builder-9',
+          type: 'matching',
+          prompt: 'Match each word with its meaning:',
+          promptBn: 'Match each word with its meaning:',
+          pairs: [
+            ['fever', 'high body temperature'],
+            ['symptom', 'a sign of illness'],
+            ['prescription', 'written medicine plan'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Review these three health words before a clinic visit.',
+          explanationEn: 'Review these three health words before a clinic visit.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -855,7 +1023,7 @@ const foundationBuilt = [
   buildLesson(foundationSeeds[6]),
 ];
 
-const builderBuilt = builderSeeds.map(buildLesson);
+const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson];
 
 const upperBuilt = upperSyllabus.map((item) =>
   buildLesson({
