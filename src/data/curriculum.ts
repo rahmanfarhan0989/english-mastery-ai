@@ -2197,6 +2197,152 @@ const hotelDialogueLesson: LessonContent = {
 };
 
 
+// Speaking rotation pack. Research basis: British Council LearnEnglish
+// B1-B2 conditionals (first: if + present simple, will + base verb for a
+// real or possible future; second: if + past simple, would + base verb for
+// an imaginary or unlikely situation; no will/would after if).
+// All dialogue lines, examples, drills and questions below are original.
+const conditionalDialogueLesson: LessonContent = {
+  id: 'communicator-10',
+  courseId: 'communicator',
+  order: 10,
+  titleEn: 'Speaking Dialogue: Make Plans with If — First & Second Conditional',
+  titleBn: 'Speaking Dialogue: Make Plans with If — First & Second Conditional',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: your friend says, "If I win a prize, I will buy a bicycle." Does your friend think the prize is real or imaginary?',
+      promptBn: 'Warm-up: your friend says, "If I win a prize, I will buy a bicycle." Does your friend think the prize is real or imaginary?',
+      quickQuestion: 'Choose the meaning:',
+      quickOptions: ['A real, possible future.', 'An imaginary situation.', 'A past event.'],
+      quickAnswer: 'A real, possible future.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this speaking pattern to make a real plan with a friend: use the first conditional for a plan that can really happen, and the second conditional to imagine a different plan.',
+      whenToUseEn: 'Use this speaking pattern to make a real plan with a friend: use the first conditional for a plan that can really happen, and the second conditional to imagine a different plan.',
+      structure: 'First conditional: If + present simple, will + base verb (real or possible future). Second conditional: If + past simple, would + base verb (imaginary or unlikely). No will or would after if. If I were you = advice.',
+      rulesBn: [
+        'First conditional is for a real plan: If it is sunny, we will go. Present simple after if, will in the result.',
+        'Second conditional is for an imagined plan: If I had a car, I would drive. Past simple after if, would in the result — the past form shows distance, not past time.',
+        'Never put will or would after if: not If it will rain, and not If I would have money.',
+        'Use If I were you for advice: If I were you, I would bring a jacket. Were is correct for all people here.',
+        'Put a comma after the if-clause when it comes first: If it rains, we will stay at home. No comma when the result comes first: We will stay at home if it rains.',
+      ],
+      commonMistake: {
+        wrong: 'If it will rain tomorrow, we will stay home. If I would have a car, I will drive.',
+        right: 'If it rains tomorrow, we will stay at home. If I had a car, I would drive.',
+        noteBn: 'After if, use present simple for a real plan and past simple for an imagined plan — never will or would.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Rafi: If it is sunny on Saturday, we will go to the beach. What do you think?', bn: 'First conditional: a real plan.' },
+        { en: 'Nila: Good idea. If we leave at eight, we will reach there before the crowd.', bn: 'If + present simple, will + base verb.' },
+        { en: 'Rafi: If the bus is late, we will take a rickshaw to the station.', bn: 'A back-up plan, still real.' },
+        { en: 'Nila: And if it rains, we will visit the museum instead.', bn: 'Another real plan.' },
+        { en: 'Rafi: If I had a car, I would drive us all the way. But I do not, so the bus is fine.', bn: 'Second conditional: imagined, not true now.' },
+        { en: 'Nila: If we had more money, we would stay for the sunset boat ride.', bn: 'Would shows the imagined result.' },
+        { en: 'Rafi: If I were you, I would bring a light jacket. The sea wind is cold in the evening.', bn: 'If I were you gives advice.' },
+        { en: 'Nila: Deal. So if the weather stays good, we will meet at eight at the college gate, right?', bn: 'Confirm the real plan before you finish.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-10-p1', lessonId: 'communicator-10', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'If it is sunny on Saturday, we will go to the beach.',
+          answer: 'If it is sunny on Saturday, we will go to the beach.',
+          explanationBn: 'If + present simple, will + base verb for a real plan.',
+          explanationEn: 'If + present simple, will + base verb for a real plan.',
+        },
+        {
+          id: 'communicator-10-p2', lessonId: 'communicator-10', type: 'fill_blank',
+          prompt: 'Fill in: If we ___ early, we will reach before the crowd.',
+          promptBn: 'Fill in: If we ___ early, we will reach before the crowd.',
+          answer: 'leave',
+          explanationBn: 'First conditional: present simple after if.',
+          explanationEn: 'First conditional: present simple after if.',
+        },
+        {
+          id: 'communicator-10-p3', lessonId: 'communicator-10', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "If I had more time, I would visit the museum with you."',
+          promptBn: 'Speaking: say aloud, "If I had more time, I would visit the museum with you."',
+          answer: 'If I had more time, I would visit the museum with you.',
+          explanationBn: 'Second conditional: past simple after if, would in the result.',
+          explanationEn: 'Second conditional: past simple after if, would in the result.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: plan a Saturday with a friend aloud. Use two first-conditional sentences for the real plan (weather, time, transport) and two second-conditional sentences for an imagined plan, then confirm the meeting time and place.',
+      promptEn: 'Speaking task: plan a Saturday with a friend aloud. Use two first-conditional sentences for the real plan (weather, time, transport) and two second-conditional sentences for an imagined plan, then confirm the meeting time and place.',
+      sampleAnswer:
+        'If it is sunny, we will go to the park. If we leave at nine, we will find a good place to sit. If I had a bicycle, I would ride all the way. If we had more time, we would watch the sunset. So we will meet at nine at the park gate, right?',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-10-q1', lessonId: 'communicator-10', type: 'mcq',
+          prompt: 'Choose the real future plan:',
+          options: ['If it rains, we will stay at home.', 'If it will rain, we will stay at home.', 'If it rained, we will stay at home.'],
+          answer: 'If it rains, we will stay at home.',
+          explanationBn: 'First conditional: present simple after if, will in the result.',
+          explanationEn: 'First conditional: present simple after if, will in the result.',
+        },
+        {
+          id: 'communicator-10-q2', lessonId: 'communicator-10', type: 'mcq',
+          prompt: 'Which sentence imagines an unlikely situation?',
+          options: ['If I had a car, I would drive to the beach.', 'If I have a car, I will drive to the beach.', 'If I will have a car, I drive to the beach.'],
+          answer: 'If I had a car, I would drive to the beach.',
+          explanationBn: 'Second conditional: past simple after if, would in the result.',
+          explanationEn: 'Second conditional: past simple after if, would in the result.',
+        },
+        {
+          id: 'communicator-10-q3', lessonId: 'communicator-10', type: 'fill_blank',
+          prompt: 'Fill in: If I ___ you, I would bring a jacket.',
+          answer: 'were',
+          explanationBn: 'If I were you gives advice; were is correct for all people.',
+          explanationEn: 'If I were you gives advice; were is correct for all people.',
+        },
+        {
+          id: 'communicator-10-q4', lessonId: 'communicator-10', type: 'mcq',
+          prompt: 'What is wrong here: If it will be sunny, we will go out?',
+          options: ['No will after if — say If it is sunny.', 'Nothing is wrong.', 'Use would, not will.'],
+          answer: 'No will after if — say If it is sunny.',
+          explanationBn: 'Never put will after if in the first conditional.',
+          explanationEn: 'Never put will after if in the first conditional.',
+        },
+        {
+          id: 'communicator-10-q5', lessonId: 'communicator-10', type: 'matching',
+          prompt: 'Match each pattern with its meaning:',
+          promptBn: 'Match each pattern with its meaning:',
+          pairs: [
+            ['first conditional', 'real or possible future'],
+            ['second conditional', 'imaginary or unlikely situation'],
+            ['if I were you', 'advice'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Choose the pattern by how real the situation is.',
+          explanationEn: 'Choose the pattern by how real the situation is.',
+        },
+      ],
+    },
+  },
+};
+
+
 // Vocabulary rotation pack. Research basis: British Council LearnEnglish
 // B1-B2 phrasal verbs (verb + particle can change meaning; separable and
 // inseparable word order). All sentences and questions below are original.
@@ -3204,7 +3350,6 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'communicator-10', courseId: 'communicator', order: 10, titleEn: 'First & Second Conditional', titleBn: 'First ও Second Conditional' },
   { id: 'communicator-11', courseId: 'communicator', order: 11, titleEn: 'Paragraph Writing', titleBn: 'প্যারাগ্রাফ লেখা' },
   { id: 'advanced-1', courseId: 'advanced', order: 1, titleEn: 'Relative Clauses', titleBn: 'Relative Clause' },
   { id: 'advanced-2', courseId: 'advanced', order: 2, titleEn: 'Reported Speech', titleBn: 'Reported Speech' },
@@ -3224,7 +3369,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
