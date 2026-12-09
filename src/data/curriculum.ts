@@ -991,6 +991,167 @@ const doctorLesson: LessonContent = {
   },
 };
 
+// Original A2 vocabulary pack (2026-12-09 research run, Vocabulary rotation):
+// weather words for describing today and planning tomorrow. Research basis:
+// British Council A1-A2 weather vocabulary topic and the Cambridge A2 Key
+// "Natural world and weather" topic list. All text below was written for FluentUp.
+const weatherLesson: LessonContent = {
+  id: 'builder-10',
+  courseId: 'builder',
+  order: 10,
+  titleEn: 'Weather Vocabulary: Describe Today & Plan Tomorrow',
+  titleBn: 'Weather Vocabulary: Describe Today & Plan Tomorrow',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: Look outside. Which sentence describes the weather correctly?',
+      promptBn: 'Warm-up: Look outside. Which sentence describes the weather correctly?',
+      quickQuestion: 'Choose the correct sentence:',
+      quickOptions: ['It is sunny today.', 'Today is a sunny weather.', 'Sunny is today it.'],
+      quickAnswer: 'It is sunny today.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this lesson to describe today\u2019s weather, read a simple forecast, and choose clothes or plans for tomorrow.',
+      whenToUseEn: 'Use this lesson to describe today\u2019s weather, read a simple forecast, and choose clothes or plans for tomorrow.',
+      structure: 'What is the weather like? \u00b7 It is + adjective (sunny / cloudy / windy / foggy / humid) \u00b7 It is raining now \u00b7 It will be + adjective tomorrow',
+      rulesBn: [
+        'Key words: sunny = bright with sunshine; cloudy = many clouds in the sky; windy = with strong wind.',
+        'Key words: foggy = hard to see because of fog; humid = warm air that feels wet; a shower = short rain.',
+        'A forecast tells us the weather that is coming. Temperature is measured in degrees.',
+        'Use It is + adjective for a general state, and It is raining for rain falling now.',
+        'Weather is uncountable: say The weather is nice, not a nice weather.',
+      ],
+      commonMistake: {
+        wrong: 'How is the weather like today?',
+        right: 'What is the weather like today?',
+        noteBn: 'Ask What is the weather like? or How is the weather? Do not mix the two patterns.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Nila: What is the weather like this morning?', bn: 'Key question: What is the weather like?' },
+        { en: 'Arif: It is cloudy and a little windy.', bn: 'Key words: cloudy and windy.' },
+        { en: 'Nila: Is it raining now?', bn: 'Pattern: Is it raining now?' },
+        { en: 'Arif: No, but the forecast says there will be showers in the afternoon.', bn: 'Key words: forecast and showers.' },
+        { en: 'Nila: Then I will take an umbrella to class.', bn: 'Plan: I will take an umbrella.' },
+        { en: 'Arif: Good idea. It is also humid, so wear light clothes.', bn: 'Key word: humid.' },
+        { en: 'Nila: What will the weather be like tomorrow?', bn: 'Future question: What will the weather be like?' },
+        { en: 'Arif: It will be sunny and warm, about thirty degrees.', bn: 'Key words: sunny, warm, degrees.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'builder-10-p1',
+          lessonId: 'builder-10',
+          type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'It is cloudy and a little windy today.',
+          answer: 'It is cloudy and a little windy today.',
+          explanationBn: 'Cloudy means many clouds; windy means strong wind.',
+          explanationEn: 'Cloudy means many clouds; windy means strong wind.',
+        },
+        {
+          id: 'builder-10-p2',
+          lessonId: 'builder-10',
+          type: 'speak_check',
+          prompt: 'Speaking: say aloud, "The forecast says it will be sunny tomorrow."',
+          promptBn: 'Speaking: say aloud, "The forecast says it will be sunny tomorrow."',
+          answer: 'The forecast says it will be sunny tomorrow',
+          explanationBn: 'Use will be for tomorrow\u2019s weather.',
+          explanationEn: 'Use will be for tomorrow\u2019s weather.',
+        },
+        {
+          id: 'builder-10-p3',
+          lessonId: 'builder-10',
+          type: 'fill_blank',
+          prompt: 'Reading check: In the dialogue, Nila will take an ___ to class.',
+          promptBn: 'Reading check: In the dialogue, Nila will take an ___ to class.',
+          answer: 'umbrella',
+          explanationBn: 'She takes an umbrella because showers are coming.',
+          explanationEn: 'She takes an umbrella because showers are coming.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking: describe today\u2019s weather in 3 sentences. Writing: write a 4-sentence plan for tomorrow using the forecast, one weather adjective, degrees, and one thing you will take or wear.',
+      promptEn: 'Speaking: describe today\u2019s weather in 3 sentences. Writing: write a 4-sentence plan for tomorrow using the forecast, one weather adjective, degrees, and one thing you will take or wear.',
+      sampleAnswer:
+        'The forecast says it will be rainy tomorrow. It will be cool, about twenty-four degrees. I will take an umbrella when I go out. I will also wear shoes that can get wet.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'builder-10-q1',
+          lessonId: 'builder-10',
+          type: 'mcq',
+          prompt: 'Which question asks about the weather correctly?',
+          options: ['What is the weather like?', 'How is the weather like?', 'What weather likes it?'],
+          answer: 'What is the weather like?',
+          explanationBn: 'The fixed pattern is What is the weather like?',
+          explanationEn: 'The fixed pattern is What is the weather like?',
+        },
+        {
+          id: 'builder-10-q2',
+          lessonId: 'builder-10',
+          type: 'mcq',
+          prompt: 'It is hard to see the road because of fog. It is ___.',
+          options: ['sunny', 'foggy', 'humid'],
+          answer: 'foggy',
+          explanationBn: 'Foggy means hard to see because of fog.',
+          explanationEn: 'Foggy means hard to see because of fog.',
+        },
+        {
+          id: 'builder-10-q3',
+          lessonId: 'builder-10',
+          type: 'fill_blank',
+          prompt: 'Fill in: The ___ says it will rain this evening.',
+          answer: 'forecast',
+          explanationBn: 'A forecast tells us the weather that is coming.',
+          explanationEn: 'A forecast tells us the weather that is coming.',
+        },
+        {
+          id: 'builder-10-q4',
+          lessonId: 'builder-10',
+          type: 'reorder',
+          prompt: 'Arrange the words into a correct sentence:',
+          promptBn: 'Arrange the words into a correct sentence:',
+          options: ['tomorrow', 'will', 'It', 'sunny', 'be'],
+          answer: ['It', 'will', 'be', 'sunny', 'tomorrow'],
+          explanationBn: 'Correct sentence: It will be sunny tomorrow.',
+          explanationEn: 'Correct sentence: It will be sunny tomorrow.',
+        },
+        {
+          id: 'builder-10-q5',
+          lessonId: 'builder-10',
+          type: 'matching',
+          prompt: 'Match each word with its meaning:',
+          promptBn: 'Match each word with its meaning:',
+          pairs: [
+            ['humid', 'warm air that feels wet'],
+            ['a shower', 'short rain'],
+            ['degrees', 'units for temperature'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Review these three weather words before reading a forecast.',
+          explanationEn: 'Review these three weather words before reading a forecast.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -1023,7 +1184,7 @@ const foundationBuilt = [
   buildLesson(foundationSeeds[6]),
 ];
 
-const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson];
+const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson];
 
 const upperBuilt = upperSyllabus.map((item) =>
   buildLesson({

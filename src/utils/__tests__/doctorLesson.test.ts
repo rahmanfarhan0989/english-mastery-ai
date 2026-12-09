@@ -12,7 +12,7 @@ describe('A2 doctor lesson pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'builder-9')).toHaveLength(1);
     expect(getNextLessonId('builder-8')).toBe('builder-9');
-    expect(getNextLessonId('builder-9')).toBe('communicator-1');
+    expect(getNextLessonId('builder-9')).toBe('builder-10');
   });
 
   it('contains dialogue, practice, task and answerable quiz questions', () => {
