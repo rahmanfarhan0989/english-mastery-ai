@@ -2196,6 +2196,150 @@ const hotelDialogueLesson: LessonContent = {
   },
 };
 
+
+// Vocabulary rotation pack. Research basis: British Council LearnEnglish
+// B1-B2 phrasal verbs (verb + particle can change meaning; separable and
+// inseparable word order). All sentences and questions below are original.
+const phrasalVerbsLesson: LessonContent = {
+  id: 'communicator-3',
+  courseId: 'communicator',
+  order: 3,
+  titleEn: 'Vocabulary: Phrasal Verbs for Daily Plans',
+  titleBn: 'Vocabulary: Phrasal Verbs for Daily Plans',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a phrasal verb is a verb plus a small word such as up, off or after, and together they can have a new meaning. Which sentence means cancel?',
+      promptBn: 'Warm-up: a phrasal verb is a verb plus a small word such as up, off or after, and together they can have a new meaning. Which sentence means cancel?',
+      quickQuestion: 'Choose the sentence that means cancel:',
+      quickOptions: ['We called off the picnic because of rain.', 'We called the office at noon.', 'We called out to our friends.'],
+      quickAnswer: 'We called off the picnic because of rain.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use these eight common phrasal verbs to talk about daily plans, help, forms, offers and problems in natural everyday English.',
+      whenToUseEn: 'Use these eight common phrasal verbs to talk about daily plans, help, forms, offers and problems in natural everyday English.',
+      structure: 'Verb + particle: call off (cancel), fill in (complete a form), pick up (collect), turn down (refuse), look after (take care of), come across (find by chance), look into (check a problem), come up with (think of an idea).',
+      rulesBn: [
+        'Learn the whole phrase, not each word alone: look means see, but look after means take care of.',
+        'Separable verbs can split around a noun: fill in the form or fill the form in; pick up your sister or pick your sister up.',
+        'With a pronoun, separable verbs must split: fill it in, pick her up, turn it down, call it off.',
+        'Inseparable verbs stay together, even with a pronoun: look after her, come across it, look into it.',
+        'Come up with also stays together: come up with a plan, come up with it.',
+      ],
+      commonMistake: {
+        wrong: 'Please fill in it and pick up me at five.',
+        right: 'Please fill it in and pick me up at five.',
+        noteBn: 'With separable phrasal verbs, a pronoun goes between the verb and the particle.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Dark clouds made us call off the outdoor class.', bn: 'Call off = cancel a planned event.' },
+        { en: 'Please fill in your name and phone number on this page.', bn: 'Fill in = complete a form.' },
+        { en: 'I will pick up my younger brother from his coaching centre.', bn: 'Pick up = collect a person.' },
+        { en: 'She turned down the extra shift because she needed rest.', bn: 'Turn down = refuse an offer.' },
+        { en: 'Can you look after my plants while I visit my village?', bn: 'Look after = take care of.' },
+        { en: 'I came across an old school photo in a drawer.', bn: 'Come across = find by chance.' },
+        { en: 'The manager promised to look into the late delivery.', bn: 'Look into = check and investigate a problem.' },
+        { en: 'Our team came up with a simple plan for the study group.', bn: 'Come up with = think of an idea.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-3-p1', lessonId: 'communicator-3', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Please pick me up after class and help me fill in this form.',
+          answer: 'Please pick me up after class and help me fill in this form.',
+          explanationBn: 'Pick me up splits around the pronoun me; fill in this form keeps the noun after the particle.',
+          explanationEn: 'Pick me up splits around the pronoun me; fill in this form keeps the noun after the particle.',
+        },
+        {
+          id: 'communicator-3-p2', lessonId: 'communicator-3', type: 'fill_blank',
+          prompt: 'Fill in: The form is short, so please fill ___ in now. (one pronoun)',
+          promptBn: 'Fill in: The form is short, so please fill ___ in now. (one pronoun)',
+          answer: 'it',
+          explanationBn: 'Fill in is separable, so the pronoun it goes between fill and in.',
+          explanationEn: 'Fill in is separable, so the pronoun it goes between fill and in.',
+        },
+        {
+          id: 'communicator-3-p3', lessonId: 'communicator-3', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "We had to call off the match, but we came up with a new date."',
+          promptBn: 'Speaking: say aloud, "We had to call off the match, but we came up with a new date."',
+          answer: 'We had to call off the match, but we came up with a new date.',
+          explanationBn: 'Call off means cancel; come up with means think of an idea.',
+          explanationEn: 'Call off means cancel; come up with means think of an idea.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write four sentences about a real or imagined day. Use call off or turn down, pick up, look after, and come up with. Speaking: read all four aloud and check the pronoun order.',
+      promptEn: 'Writing task: write four sentences about a real or imagined day. Use call off or turn down, pick up, look after, and come up with. Speaking: read all four aloud and check the pronoun order.',
+      sampleAnswer:
+        'Rain made us call off our walk in the park. I picked up my cousin from the bus stop instead. At home, I looked after my little sister while she did her homework. Later, we came up with a plan to cook together.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-3-q1', lessonId: 'communicator-3', type: 'mcq',
+          prompt: 'Choose the correct sentence:',
+          options: ['Please pick up me at six.', 'Please pick me up at six.', 'Please pick up at six me.'],
+          answer: 'Please pick me up at six.',
+          explanationBn: 'Pick up is separable, so the pronoun me goes between pick and up.',
+          explanationEn: 'Pick up is separable, so the pronoun me goes between pick and up.',
+        },
+        {
+          id: 'communicator-3-q2', lessonId: 'communicator-3', type: 'mcq',
+          prompt: 'What does look after mean in "She looks after her grandmother"?',
+          options: ['She takes care of her grandmother.', 'She searches for her grandmother.', 'She watches her grandmother leave.'],
+          answer: 'She takes care of her grandmother.',
+          explanationBn: 'Look after means take care of a person or thing.',
+          explanationEn: 'Look after means take care of a person or thing.',
+        },
+        {
+          id: 'communicator-3-q3', lessonId: 'communicator-3', type: 'fill_blank',
+          prompt: 'Fill in: Heavy rain made the school call ___ the sports day.',
+          answer: 'off',
+          explanationBn: 'Call off means cancel a planned event.',
+          explanationEn: 'Call off means cancel a planned event.',
+        },
+        {
+          id: 'communicator-3-q4', lessonId: 'communicator-3', type: 'mcq',
+          prompt: 'Choose the correct sentence:',
+          options: ['Can you look her after tonight?', 'Can you look after her tonight?', 'Can you after look her tonight?'],
+          answer: 'Can you look after her tonight?',
+          explanationBn: 'Look after is inseparable, so it stays together before the pronoun.',
+          explanationEn: 'Look after is inseparable, so it stays together before the pronoun.',
+        },
+        {
+          id: 'communicator-3-q5', lessonId: 'communicator-3', type: 'matching',
+          prompt: 'Match each phrasal verb with its meaning:',
+          promptBn: 'Match each phrasal verb with its meaning:',
+          pairs: [
+            ['turn down', 'refuse an offer'],
+            ['come across', 'find by chance'],
+            ['come up with', 'think of an idea'],
+          ],
+          answer: 'matched',
+          explanationBn: 'The particle changes the meaning, so learn each whole phrase.',
+          explanationEn: 'The particle changes the meaning, so learn each whole phrase.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -2204,11 +2348,10 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'communicator-3', courseId: 'communicator', order: 3, titleEn: 'First & Second Conditional', titleBn: 'First ও Second Conditional' },
   { id: 'communicator-4', courseId: 'communicator', order: 4, titleEn: 'Passive Voice', titleBn: 'Passive Voice' },
   { id: 'communicator-5', courseId: 'communicator', order: 5, titleEn: 'Storytelling', titleBn: 'গল্প বলা (Storytelling)' },
   { id: 'communicator-6', courseId: 'communicator', order: 6, titleEn: 'Agree & Disagree', titleBn: 'সম্মতি ও দ্বিমত প্রকাশ' },
-  { id: 'communicator-7', courseId: 'communicator', order: 7, titleEn: 'Phrasal Verbs', titleBn: 'Phrasal Verbs' },
+  { id: 'communicator-7', courseId: 'communicator', order: 7, titleEn: 'First & Second Conditional', titleBn: 'First ও Second Conditional' },
   { id: 'communicator-8', courseId: 'communicator', order: 8, titleEn: 'Paragraph Writing', titleBn: 'প্যারাগ্রাফ লেখা' },
   { id: 'advanced-1', courseId: 'advanced', order: 1, titleEn: 'Relative Clauses', titleBn: 'Relative Clause' },
   { id: 'advanced-2', courseId: 'advanced', order: 2, titleEn: 'Reported Speech', titleBn: 'Reported Speech' },
@@ -2228,7 +2371,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
