@@ -1475,6 +1475,153 @@ const storyWritingLesson: LessonContent = {
 };
 
 
+// Original A2 communication pack (2026-12-09 research run, Communication
+// rotation): changing a plan politely on the phone. Research basis: British
+// Council making-arrangements phrases (are you free / on + day / at + time)
+// and Cambridge A2 Key functional language for suggestions. All dialogue and
+// exercises below were written for FluentUp.
+const changePlanLesson: LessonContent = {
+  id: 'builder-13',
+  courseId: 'builder',
+  order: 13,
+  titleEn: 'Communication: Change a Plan Politely on the Phone',
+  titleBn: 'Communication: Change a Plan Politely on the Phone',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: You cannot meet at 4 pm. What is the polite first step?',
+      promptBn: 'Warm-up: You cannot meet at 4 pm. What is the polite first step?',
+      quickQuestion: 'Choose the best start:',
+      quickOptions: ['Sorry, I cannot come at four. Can we meet later?', 'No. Four is bad.', 'You must change it now.'],
+      quickAnswer: 'Sorry, I cannot come at four. Can we meet later?',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this lesson to phone a friend, explain a problem, suggest a new time, and confirm the new plan clearly.',
+      whenToUseEn: 'Use this lesson to phone a friend, explain a problem, suggest a new time, and confirm the new plan clearly.',
+      structure: 'Sorry, I cannot ___ because ___ . Are you free on ___ at ___? How about ___? Great, see you on ___ at ___.',
+      rulesBn: [
+        'Start politely and give a short reason: "Sorry, I cannot come at four because my class finishes late."',
+        'Suggest a new time, do not only say no: "Are you free on Friday at five?" or "How about Saturday morning?"',
+        'Use on with days and at with times: on Friday, at five o\'clock. Use in the morning / in the evening.',
+        'Check the other person: "Does that work for you?" If not, offer one more choice.',
+        'Confirm at the end: repeat the day, time and place so both people have the same plan.',
+      ],
+      commonMistake: {
+        wrong: 'We meet in Friday at evening.',
+        right: 'We meet on Friday in the evening.',
+        noteBn: 'Use on + day, at + clock time, and in the morning/evening.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Nabil: Hi, Ruma. It is Nabil. Sorry, I cannot meet at four today.', bn: 'Start: name + sorry + problem.' },
+        { en: 'Ruma: Oh no. Is everything okay?', bn: 'Check: ask about the reason.' },
+        { en: 'Nabil: Yes, but my class finishes late because of a test.', bn: 'Reason: because + short reason.' },
+        { en: 'Ruma: No problem. Are you free at six instead?', bn: 'New time: Are you free at six?' },
+        { en: 'Nabil: Six is difficult. How about seven at the library gate?', bn: 'Alternative: How about seven?' },
+        { en: 'Ruma: Seven works for me. I will bring the notes.', bn: 'Accept: That works for me.' },
+        { en: 'Nabil: Great. So, today at seven, at the library gate.', bn: 'Confirm: day, time and place.' },
+        { en: 'Ruma: Perfect. See you then. Call me if you are late.', bn: 'Close politely.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'builder-13-p1', lessonId: 'builder-13', type: 'listen_type',
+          prompt: 'Listening: listen and type the suggestion sentence.',
+          promptBn: 'Listening: listen and type the suggestion sentence.',
+          audioText: 'How about seven at the library gate?',
+          answer: 'How about seven at the library gate?',
+          explanationBn: 'How about + time/place makes a friendly suggestion.',
+          explanationEn: 'How about + time/place makes a friendly suggestion.',
+        },
+        {
+          id: 'builder-13-p2', lessonId: 'builder-13', type: 'fill_blank',
+          prompt: 'Fill in: Are you free ___ Friday ___ five?',
+          promptBn: 'Fill in: Are you free ___ Friday ___ five?',
+          answer: 'on at',
+          explanationBn: 'Use on with days and at with clock times: on Friday at five.',
+          explanationEn: 'Use on with days and at with clock times: on Friday at five.',
+        },
+        {
+          id: 'builder-13-p3', lessonId: 'builder-13', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Sorry, I cannot come at four. How about seven?"',
+          promptBn: 'Speaking: say aloud, "Sorry, I cannot come at four. How about seven?"',
+          answer: 'Sorry, I cannot come at four. How about seven?',
+          explanationBn: 'Say sorry, give the problem, then suggest a new time.',
+          explanationEn: 'Say sorry, give the problem, then suggest a new time.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking: phone a friend and change a plan. Say sorry, give a reason with because, suggest a new day and time, and confirm the place. Writing: write your 4 sentences first.',
+      promptEn: 'Speaking: phone a friend and change a plan. Say sorry, give a reason with because, suggest a new day and time, and confirm the place. Writing: write your 4 sentences first.',
+      sampleAnswer:
+        'Hi, it is Arif. Sorry, I cannot meet on Thursday at three because I have a dentist visit. Are you free on Friday at four instead? Great, see you on Friday at four at the college gate.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'builder-13-q1', lessonId: 'builder-13', type: 'mcq',
+          prompt: 'Which sentence changes a plan politely?',
+          options: ['No, four is bad. Change it.', 'Sorry, I cannot come at four. How about seven?', 'I am not coming. Bye.'],
+          answer: 'Sorry, I cannot come at four. How about seven?',
+          explanationBn: 'Sorry plus a new suggestion is polite and helpful.',
+          explanationEn: 'Sorry plus a new suggestion is polite and helpful.',
+        },
+        {
+          id: 'builder-13-q2', lessonId: 'builder-13', type: 'mcq',
+          prompt: 'Choose the correct time phrase:',
+          options: ['in Friday at evening', 'on Friday in the evening', 'at Friday on evening'],
+          answer: 'on Friday in the evening',
+          explanationBn: 'Use on + day and in the evening.',
+          explanationEn: 'Use on + day and in the evening.',
+        },
+        {
+          id: 'builder-13-q3', lessonId: 'builder-13', type: 'fill_blank',
+          prompt: 'Fill in: I cannot meet at three ___ my class finishes late.',
+          answer: 'because',
+          explanationBn: 'Because gives the reason.',
+          explanationEn: 'Because gives the reason.',
+        },
+        {
+          id: 'builder-13-q4', lessonId: 'builder-13', type: 'reorder',
+          prompt: 'Arrange the words into a correct sentence:',
+          promptBn: 'Arrange the words into a correct sentence:',
+          options: ['free', 'Are', 'Friday', 'you', 'on'],
+          answer: ['Are', 'you', 'free', 'on', 'Friday'],
+          explanationBn: 'Correct sentence: Are you free on Friday?',
+          explanationEn: 'Correct sentence: Are you free on Friday?',
+        },
+        {
+          id: 'builder-13-q5', lessonId: 'builder-13', type: 'matching',
+          prompt: 'Match each phrase with its job:',
+          promptBn: 'Match each phrase with its job:',
+          pairs: [
+            ['Sorry, I cannot come.', 'say the problem politely'],
+            ['How about seven?', 'suggest a new time'],
+            ['See you at seven at the gate.', 'confirm the plan'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Problem, suggestion, confirmation: a clear phone plan.',
+          explanationEn: 'Problem, suggestion, confirmation: a clear phone plan.',
+        },
+      ],
+    },
+  },
+};
+
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -1507,7 +1654,7 @@ const foundationBuilt = [
   buildLesson(foundationSeeds[6]),
 ];
 
-const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson];
+const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson];
 
 const upperBuilt = upperSyllabus.map((item) =>
   buildLesson({

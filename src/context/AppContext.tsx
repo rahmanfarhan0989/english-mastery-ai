@@ -124,6 +124,15 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
           attempts: 0,
         };
       }
+      if (mergedProgress['builder-12']?.completed && !mergedProgress['builder-13']) {
+        mergedProgress['builder-13'] = {
+          lessonId: 'builder-13',
+          unlocked: true,
+          completed: false,
+          bestScore: 0,
+          attempts: 0,
+        };
+      }
 
       setProfile(loadedProfile);
       setProgress(mergedProgress);

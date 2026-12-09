@@ -32,12 +32,12 @@ export function evaluatePlacement(
   if (scorePct >= 80) {
     level = 'B2';
     for (let i = 1; i <= 8; i++) unlocked.push(`foundation-${i}`);
-    for (let i = 1; i <= 12; i++) unlocked.push(`builder-${i}`);
+    for (let i = 1; i <= 13; i++) unlocked.push(`builder-${i}`);
     unlocked.push('communicator-1', 'advanced-1');
   } else if (scorePct >= 60) {
     level = 'B1';
     for (let i = 1; i <= 8; i++) unlocked.push(`foundation-${i}`);
-    for (let i = 1; i <= 12; i++) unlocked.push(`builder-${i}`);
+    for (let i = 1; i <= 13; i++) unlocked.push(`builder-${i}`);
     unlocked.push('communicator-1');
   } else if (scorePct >= 35) {
     level = 'A2';
