@@ -1152,6 +1152,167 @@ const weatherLesson: LessonContent = {
   },
 };
 
+// Original A2 listening/reading pack (2026-12-09 research run, Listening/Reading
+// rotation): catching times, platforms and changes in transport announcements.
+// Research basis: British Council A2 "Transport announcements" listening topic
+// and Cambridge A2 Key everyday announcements/signs. All text written for FluentUp.
+const announcementLesson: LessonContent = {
+  id: 'builder-11',
+  courseId: 'builder',
+  order: 11,
+  titleEn: 'Listening: Transport Announcements & Platform Changes',
+  titleBn: 'Listening: Transport Announcements & Platform Changes',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: A board says "Delayed 15 min". What does it mean?',
+      promptBn: 'Warm-up: A board says "Delayed 15 min". What does it mean?',
+      quickQuestion: 'Choose the correct meaning:',
+      quickOptions: ['The train will leave 15 minutes late.', 'The train leaves in 15 minutes from now, on time.', 'The ticket costs 15 taka less.'],
+      quickAnswer: 'The train will leave 15 minutes late.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this lesson to listen to a station announcement and catch the three things that matter: the time, the platform, and any change or delay.',
+      whenToUseEn: 'Use this lesson to listen to a station announcement and catch the three things that matter: the time, the platform, and any change or delay.',
+      structure: 'Listen for: destination + time + platform \u00b7 delayed by + minutes \u00b7 will now leave from Platform ___ \u00b7 please make your way to ___',
+      rulesBn: [
+        'Key words: an announcement = spoken information for everyone; a platform = where you wait for a train; a passenger = a person travelling.',
+        'Delayed means late: "delayed by ten minutes" = ten minutes late. Depart means leave; arrive means come in.',
+        'Announcements often change one detail. Listen for "now": "will now leave from Platform 4" means the platform changed.',
+        'Numbers are the answer: write the time, platform and delay minutes as soon as you hear them.',
+        'Reading tip: on a departure board, find your destination first, then read across for time, platform and status.',
+      ],
+      commonMistake: {
+        wrong: 'I heard Platform 2, so I stopped listening.',
+        right: 'I listened to the end, because the platform changed to Platform 4.',
+        noteBn: 'The first platform is not always the final one. Always listen for a change at the end.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Announcement: Passengers for the 9:40 train to Cumilla, please listen carefully.', bn: 'Listen for: destination and time.' },
+        { en: 'Announcement: This train is delayed by fifteen minutes.', bn: 'Key phrase: delayed by fifteen minutes.' },
+        { en: 'Announcement: It will now leave from Platform 4, not Platform 2.', bn: 'Change: now Platform 4.' },
+        { en: 'Announcement: Please make your way to Platform 4 and keep your ticket ready.', bn: 'Action: make your way to Platform 4.' },
+        { en: 'Rahim: Did you hear that? Our train is fifteen minutes late.', bn: 'Check: fifteen minutes late.' },
+        { en: 'Sadia: Yes, and we must move to Platform 4 now.', bn: 'Action: move to Platform 4.' },
+        { en: 'Rahim: The board also says "Delayed" next to 9:40.', bn: 'Reading: board status Delayed.' },
+        { en: 'Sadia: Good. We still have time for tea before we board.', bn: 'Key word: board = get on the train.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'builder-11-p1',
+          lessonId: 'builder-11',
+          type: 'listen_type',
+          prompt: 'Listening: listen and type the announcement sentence.',
+          promptBn: 'Listening: listen and type the announcement sentence.',
+          audioText: 'The train to Cumilla will now leave from Platform 4.',
+          answer: 'The train to Cumilla will now leave from Platform 4.',
+          explanationBn: 'Listen for "now" - it signals a platform change.',
+          explanationEn: 'Listen for "now" - it signals a platform change.',
+        },
+        {
+          id: 'builder-11-p2',
+          lessonId: 'builder-11',
+          type: 'fill_blank',
+          prompt: 'Reading check: On the board, the 9:40 train is delayed by ___ minutes.',
+          promptBn: 'Reading check: On the board, the 9:40 train is delayed by ___ minutes.',
+          answer: 'fifteen',
+          explanationBn: 'The announcement says delayed by fifteen minutes.',
+          explanationEn: 'The announcement says delayed by fifteen minutes.',
+        },
+        {
+          id: 'builder-11-p3',
+          lessonId: 'builder-11',
+          type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Please make your way to Platform 4."',
+          promptBn: 'Speaking: say aloud, "Please make your way to Platform 4."',
+          answer: 'Please make your way to Platform 4',
+          explanationBn: 'Make your way to means go to.',
+          explanationEn: 'Make your way to means go to.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing: write a short station announcement (3 sentences) for a bus or train: destination, a delay in minutes, and a new platform or gate. Speaking: read it aloud slowly like an announcer.',
+      promptEn: 'Writing: write a short station announcement (3 sentences) for a bus or train: destination, a delay in minutes, and a new platform or gate. Speaking: read it aloud slowly like an announcer.',
+      sampleAnswer:
+        'Passengers for the 6:15 bus to Sylhet, please listen carefully. This bus is delayed by twenty minutes. It will now leave from Gate 3, so please make your way to Gate 3.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'builder-11-q1',
+          lessonId: 'builder-11',
+          type: 'mcq',
+          prompt: 'In the lesson announcement, which platform must passengers go to?',
+          options: ['Platform 2', 'Platform 4', 'Platform 9'],
+          answer: 'Platform 4',
+          explanationBn: 'The platform changed: it will now leave from Platform 4.',
+          explanationEn: 'The platform changed: it will now leave from Platform 4.',
+        },
+        {
+          id: 'builder-11-q2',
+          lessonId: 'builder-11',
+          type: 'mcq',
+          prompt: '"Delayed by fifteen minutes" means the train is ___.',
+          options: ['fifteen minutes early', 'fifteen minutes late', 'fifteen minutes long'],
+          answer: 'fifteen minutes late',
+          explanationBn: 'Delayed means late.',
+          explanationEn: 'Delayed means late.',
+        },
+        {
+          id: 'builder-11-q3',
+          lessonId: 'builder-11',
+          type: 'fill_blank',
+          prompt: 'Fill in: Please make your ___ to Platform 4.',
+          answer: 'way',
+          explanationBn: 'The fixed phrase is make your way to.',
+          explanationEn: 'The fixed phrase is make your way to.',
+        },
+        {
+          id: 'builder-11-q4',
+          lessonId: 'builder-11',
+          type: 'reorder',
+          prompt: 'Arrange the words into a correct sentence:',
+          promptBn: 'Arrange the words into a correct sentence:',
+          options: ['now', 'leave', 'will', 'It', 'Platform', 'from', '4'],
+          answer: ['It', 'will', 'now', 'leave', 'from', 'Platform', '4'],
+          explanationBn: 'Correct sentence: It will now leave from Platform 4.',
+          explanationEn: 'Correct sentence: It will now leave from Platform 4.',
+        },
+        {
+          id: 'builder-11-q5',
+          lessonId: 'builder-11',
+          type: 'matching',
+          prompt: 'Match each word with its meaning:',
+          promptBn: 'Match each word with its meaning:',
+          pairs: [
+            ['passenger', 'a person travelling'],
+            ['depart', 'leave'],
+            ['board', 'get on a train or bus'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Review these three announcement words before your next trip.',
+          explanationEn: 'Review these three announcement words before your next trip.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -1184,7 +1345,7 @@ const foundationBuilt = [
   buildLesson(foundationSeeds[6]),
 ];
 
-const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson];
+const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson];
 
 const upperBuilt = upperSyllabus.map((item) =>
   buildLesson({

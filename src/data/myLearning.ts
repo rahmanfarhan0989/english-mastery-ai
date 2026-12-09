@@ -125,7 +125,7 @@ export function skillForLesson(lesson: LessonContent): LessonSkill {
   if (/(greeting|introduction|question|agree|disagree|debate|presentation|storytelling|doctor|symptom|appointment)/.test(title)) {
     return 'Speaking';
   }
-  if (/(alphabet|phonics|vowel|consonant|sound)/.test(title)) return 'Listening';
+  if (/(alphabet|phonics|vowel|consonant|sound|listening|announcement)/.test(title)) return 'Listening';
   if (/(writing|paragraph|email|formal)/.test(title)) return 'Writing';
   if (/(family|objects|numbers|collocation|phrasal|vocabulary)/.test(title)) return 'Vocabulary';
   if (/(reading|story)/.test(title)) return 'Reading';

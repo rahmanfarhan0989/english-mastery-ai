@@ -12,7 +12,7 @@ describe('A2 weather vocabulary pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'builder-10')).toHaveLength(1);
     expect(getNextLessonId('builder-9')).toBe('builder-10');
-    expect(getNextLessonId('builder-10')).toBe('communicator-1');
+    expect(getNextLessonId('builder-10')).toBe('builder-11');
   });
 
   it('contains examples, practice, task and answerable quiz questions', () => {
