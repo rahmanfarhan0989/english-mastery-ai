@@ -2481,6 +2481,147 @@ const interviewListeningLesson: LessonContent = {
   },
 };
 
+const b1StoryWritingLesson: LessonContent = {
+  id: 'communicator-5',
+  courseId: 'communicator',
+  order: 5,
+  titleEn: 'Writing: Tell a B1 Story with Background and Events',
+  titleBn: 'Writing: Tell a B1 Story with Background and Events',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a good B1 story has a background, main events and an ending. Which sentence sets the background?',
+      promptBn: 'Warm-up: a good B1 story has a background, main events and an ending. Which sentence sets the background?',
+      quickQuestion: 'Choose the background sentence:',
+      quickOptions: ['Suddenly, the bell rang.', 'Rain was falling and people were running for shelter.', 'In the end, we went home.'],
+      quickAnswer: 'Rain was falling and people were running for shelter.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this plan to write a short B1 story of about 100 words: set the scene, tell the main events in order, then finish with a result or feeling.',
+      whenToUseEn: 'Use this plan to write a short B1 story of about 100 words: set the scene, tell the main events in order, then finish with a result or feeling.',
+      structure: 'Background: was/were + verb-ing. Main events: past simple. Linkers: when, while, suddenly, after that, in the end.',
+      rulesBn: [
+        'Past continuous (was/were + verb-ing) shows what was already happening around the story.',
+        'Past simple moves the story forward: opened, saw, ran, decided.',
+        'Use while with the longer background action and when with the short event.',
+        'Plan one problem or surprise only. A short story needs a clear ending, not three adventures.',
+        'Keep the same person and past time from the first sentence to the last.',
+      ],
+      commonMistake: {
+        wrong: 'While I walked home, I was seeing a lost dog.',
+        right: 'While I was walking home, I saw a lost dog.',
+        noteBn: 'The long background action uses was walking; the short event uses saw.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'It was early evening, and dark clouds were moving over the river.', bn: 'Background: time, weather and movement already in progress.' },
+        { en: 'Mina was cycling home when she heard a small cry near the bridge.', bn: 'Long action was cycling + short event heard.' },
+        { en: 'She stopped and looked behind a pile of wet leaves.', bn: 'Main events in past simple: stopped, looked.' },
+        { en: 'A tiny kitten was shaking under an old box.', bn: 'Background detail: the kitten was already shaking.' },
+        { en: 'Mina wrapped it in her scarf and called her brother.', bn: 'Next main events: wrapped, called.' },
+        { en: 'While they were waiting for the rain to stop, the kitten fell asleep.', bn: 'While + long action; fell asleep is the event.' },
+        { en: 'After that, they took it to a neighbour who knew how to help animals.', bn: 'After that moves the story to the next step.' },
+        { en: 'In the end, Mina felt proud because she had stopped instead of riding past.', bn: 'Ending: result and feeling.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-5-p1', lessonId: 'communicator-5', type: 'listen_type',
+          prompt: 'Listening: listen and type the background-and-event sentence.',
+          promptBn: 'Listening: listen and type the background-and-event sentence.',
+          audioText: 'Mina was cycling home when she heard a small cry near the bridge.',
+          answer: 'Mina was cycling home when she heard a small cry near the bridge.',
+          explanationBn: 'Was cycling is the background; heard is the short event.',
+          explanationEn: 'Was cycling is the background; heard is the short event.',
+        },
+        {
+          id: 'communicator-5-p2', lessonId: 'communicator-5', type: 'fill_blank',
+          prompt: 'Fill in: While they ___ waiting, the kitten fell asleep. (past continuous helper)',
+          promptBn: 'Fill in: While they ___ waiting, the kitten fell asleep. (past continuous helper)',
+          answer: 'were',
+          explanationBn: 'They takes were in the past continuous: they were waiting.',
+          explanationEn: 'They takes were in the past continuous: they were waiting.',
+        },
+        {
+          id: 'communicator-5-p3', lessonId: 'communicator-5', type: 'speak_check',
+          prompt: 'Speaking: say the ending aloud, "In the end, Mina felt proud because she had stopped to help."',
+          promptBn: 'Speaking: say the ending aloud, "In the end, Mina felt proud because she had stopped to help."',
+          answer: 'In the end, Mina felt proud because she had stopped to help.',
+          explanationBn: 'A clear ending gives the result and the character feeling.',
+          explanationEn: 'A clear ending gives the result and the character feeling.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write a story of about 100 words. Begin with this sentence: "The bus was leaving when Arif remembered his bag." Add background, two or three main events and an ending with a feeling. Speaking: read your story aloud.',
+      promptEn: 'Writing task: write a story of about 100 words. Begin with this sentence: "The bus was leaving when Arif remembered his bag." Add background, two or three main events and an ending with a feeling. Speaking: read your story aloud.',
+      sampleAnswer:
+        'The bus was leaving when Arif remembered his bag. It was still on the bench, and people were pushing past him to find seats. He shouted to the driver and ran back as fast as he could. Suddenly, an old man picked up the bag and waved it in the air. Arif took it, thanked him and jumped onto the bus just before the doors closed. His heart was beating quickly, but he laughed with relief. In the end, he promised himself to check his bag before every journey.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-5-q1', lessonId: 'communicator-5', type: 'mcq',
+          prompt: 'Which sentence gives background in a story?',
+          options: ['People were running for shelter.', 'Suddenly, the door opened.', 'In the end, we laughed.'],
+          answer: 'People were running for shelter.',
+          explanationBn: 'Were running shows an action already in progress around the main events.',
+          explanationEn: 'Were running shows an action already in progress around the main events.',
+        },
+        {
+          id: 'communicator-5-q2', lessonId: 'communicator-5', type: 'mcq',
+          prompt: 'Choose the correct sentence:',
+          options: ['While I was walking home, I saw a lost dog.', 'While I walked home, I was seeing a lost dog.', 'While I am walking home yesterday, I saw a lost dog.'],
+          answer: 'While I was walking home, I saw a lost dog.',
+          explanationBn: 'While introduces the long action in past continuous; saw is the short event.',
+          explanationEn: 'While introduces the long action in past continuous; saw is the short event.',
+        },
+        {
+          id: 'communicator-5-q3', lessonId: 'communicator-5', type: 'fill_blank',
+          prompt: 'Fill in the linker: ___ that, they took the kitten to a neighbour.',
+          answer: 'After',
+          explanationBn: 'After that moves the story to the next event in order.',
+          explanationEn: 'After that moves the story to the next event in order.',
+        },
+        {
+          id: 'communicator-5-q4', lessonId: 'communicator-5', type: 'mcq',
+          prompt: 'What does a short B1 story need most?',
+          options: ['A clear beginning, main events and an ending.', 'Ten characters and three adventures.', 'Present tense in every sentence.'],
+          answer: 'A clear beginning, main events and an ending.',
+          explanationBn: 'One clear problem with a beginning, events and ending fits a short story.',
+          explanationEn: 'One clear problem with a beginning, events and ending fits a short story.',
+        },
+        {
+          id: 'communicator-5-q5', lessonId: 'communicator-5', type: 'matching',
+          prompt: 'Match each form with its job:',
+          promptBn: 'Match each form with its job:',
+          pairs: [
+            ['was cycling', 'background action'],
+            ['heard', 'short main event'],
+            ['in the end', 'ending signal'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Past continuous sets the background, past simple tells events, and in the end signals the finish.',
+          explanationEn: 'Past continuous sets the background, past simple tells events, and in the end signals the finish.',
+        },
+      ],
+    },
+  },
+};
+
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -2489,7 +2630,6 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'communicator-5', courseId: 'communicator', order: 5, titleEn: 'Storytelling', titleBn: 'গল্প বলা (Storytelling)' },
   { id: 'communicator-6', courseId: 'communicator', order: 6, titleEn: 'Agree & Disagree', titleBn: 'সম্মতি ও দ্বিমত প্রকাশ' },
   { id: 'communicator-7', courseId: 'communicator', order: 7, titleEn: 'First & Second Conditional', titleBn: 'First ও Second Conditional' },
   { id: 'communicator-8', courseId: 'communicator', order: 8, titleEn: 'Paragraph Writing', titleBn: 'প্যারাগ্রাফ লেখা' },
@@ -2512,7 +2652,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
