@@ -1909,6 +1909,150 @@ const ieltsHeadingsLesson: LessonContent = {
   },
 };
 
+// Grammar rotation pack. Research basis: British Council LearnEnglish
+// present perfect (have/has + past participle; experience, recent news,
+// unfinished time; past simple for finished time) and Cambridge Dictionary
+// have as auxiliary. All sentences and questions below are original.
+const presentPerfectLesson: LessonContent = {
+  id: 'communicator-1',
+  courseId: 'communicator',
+  order: 1,
+  titleEn: 'Grammar: Present Perfect for Experience and Recent News',
+  titleBn: 'Grammar: Present Perfect for Experience and Recent News',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: The present perfect connects a past action to now. Which sentence tells us about experience up to now, without a finished time?',
+      promptBn: 'Warm-up: The present perfect connects a past action to now. Which sentence tells us about experience up to now, without a finished time?',
+      quickQuestion: 'Choose the present perfect sentence:',
+      quickOptions: ['I visited Sylhet last year.', 'I have visited Sylhet twice.', 'I visit Sylhet every year.'],
+      quickAnswer: 'I have visited Sylhet twice.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use the present perfect for life experience, recent news with a result now, and situations that started in the past and are still true.',
+      whenToUseEn: 'Use the present perfect for life experience, recent news with a result now, and situations that started in the past and are still true.',
+      structure: 'Subject + have/has + past participle. Question: Have/Has + subject + past participle? Negative: have/has not + past participle.',
+      rulesBn: [
+        'Experience up to now: ever in questions, never for zero times. Example pattern: Have you ever tried...? I have never tried...',
+        'Recent news: just (a short time ago), already (sooner than expected), yet (in questions and negatives, at the end).',
+        'Still true now: for + a period of time (for three years), since + a starting point (since 2022).',
+        'Finished time words such as yesterday, last week and in 2019 need the past simple, not the present perfect.',
+        'Learn common past participles: been, seen, done, written, taken, bought, taught, lost.',
+      ],
+      commonMistake: {
+        wrong: 'I have sent the email yesterday.',
+        right: 'I sent the email yesterday. / I have just sent the email.',
+        noteBn: 'Yesterday is finished time, so use past simple. With just and no finished time, present perfect fits.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Have you ever cooked for a big family party?', bn: 'Experience question with ever.' },
+        { en: 'I have never flown in a plane, but I want to try one day.', bn: 'Never means zero times up to now.' },
+        { en: 'She has just finished her homework, so she can rest now.', bn: 'Recent action, result now.' },
+        { en: 'We have already booked our train tickets for Friday.', bn: 'Already: done earlier than expected.' },
+        { en: 'Has the shop opened yet? No, it has not opened yet.', bn: 'Yet goes at the end in questions and negatives.' },
+        { en: 'They have lived in this building for six years.', bn: 'For + period of time, still true.' },
+        { en: 'He has known his best friend since primary school.', bn: 'Since + starting point, still true.' },
+        { en: 'I lost my umbrella last Monday, so I bought a new one.', bn: 'Finished time: past simple, not present perfect.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-1-p1', lessonId: 'communicator-1', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I have never tried sushi, but I have eaten many kinds of fish.',
+          answer: 'I have never tried sushi, but I have eaten many kinds of fish.',
+          explanationBn: 'Never + past participle talks about experience up to now.',
+          explanationEn: 'Never + past participle talks about experience up to now.',
+        },
+        {
+          id: 'communicator-1-p2', lessonId: 'communicator-1', type: 'fill_blank',
+          prompt: 'Fill in: She has worked at this school ___ 2021.',
+          promptBn: 'Fill in: She has worked at this school ___ 2021.',
+          answer: 'since',
+          explanationBn: 'Since goes with a starting point such as 2021.',
+          explanationEn: 'Since goes with a starting point such as 2021.',
+        },
+        {
+          id: 'communicator-1-p3', lessonId: 'communicator-1', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Have you ever travelled by train at night? I have done it twice."',
+          promptBn: 'Speaking: say aloud, "Have you ever travelled by train at night? I have done it twice."',
+          answer: 'Have you ever travelled by train at night? I have done it twice.',
+          explanationBn: 'Ever asks about experience; twice counts it up to now.',
+          explanationEn: 'Ever asks about experience; twice counts it up to now.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write four sentences about yourself: one with ever or never, one with just or already, one with for or since, and one past simple sentence with a finished time such as last week. Speaking: read all four aloud.',
+      promptEn: 'Writing task: write four sentences about yourself: one with ever or never, one with just or already, one with for or since, and one past simple sentence with a finished time such as last week. Speaking: read all four aloud.',
+      sampleAnswer:
+        'I have never ridden a horse. I have just finished reading a short English story. I have lived in my city for ten years. Last week, I visited my cousin and we cooked together.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-1-q1', lessonId: 'communicator-1', type: 'mcq',
+          prompt: 'Choose the correct sentence about experience:',
+          options: ['Have you ever seen snow?', 'Did you ever saw snow?', 'Have you ever see snow?'],
+          answer: 'Have you ever seen snow?',
+          explanationBn: 'Have + subject + ever + past participle (seen).',
+          explanationEn: 'Have + subject + ever + past participle (seen).',
+        },
+        {
+          id: 'communicator-1-q2', lessonId: 'communicator-1', type: 'mcq',
+          prompt: 'Which sentence is correct?',
+          options: ['I have met him yesterday.', 'I met him yesterday.', 'I have meet him yesterday.'],
+          answer: 'I met him yesterday.',
+          explanationBn: 'Yesterday is finished time, so use the past simple.',
+          explanationEn: 'Yesterday is finished time, so use the past simple.',
+        },
+        {
+          id: 'communicator-1-q3', lessonId: 'communicator-1', type: 'fill_blank',
+          prompt: 'Fill in: We have waited here ___ two hours.',
+          answer: 'for',
+          explanationBn: 'For goes with a period of time: for two hours.',
+          explanationEn: 'For goes with a period of time: for two hours.',
+        },
+        {
+          id: 'communicator-1-q4', lessonId: 'communicator-1', type: 'mcq',
+          prompt: 'Choose the best reply: "Is the report ready?"',
+          options: ['Yes, I have already sent it.', 'Yes, I already send it yesterday.', 'Yes, I have send it already yesterday.'],
+          answer: 'Yes, I have already sent it.',
+          explanationBn: 'Already + past participle (sent) shows recent news with a result now.',
+          explanationEn: 'Already + past participle (sent) shows recent news with a result now.',
+        },
+        {
+          id: 'communicator-1-q5', lessonId: 'communicator-1', type: 'matching',
+          prompt: 'Match each word with its job:',
+          promptBn: 'Match each word with its job:',
+          pairs: [
+            ['ever', 'experience in questions'],
+            ['never', 'zero times up to now'],
+            ['since', 'starting point in time'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Ever, never and since are key present perfect signal words.',
+          explanationEn: 'Ever, never and since are key present perfect signal words.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -1917,7 +2061,6 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'communicator-1', courseId: 'communicator', order: 1, titleEn: 'Present Perfect', titleBn: 'Present Perfect' },
   { id: 'communicator-2', courseId: 'communicator', order: 2, titleEn: 'Modal Verbs', titleBn: 'Modal Verbs (can, should, must)' },
   { id: 'communicator-3', courseId: 'communicator', order: 3, titleEn: 'First & Second Conditional', titleBn: 'First ও Second Conditional' },
   { id: 'communicator-4', courseId: 'communicator', order: 4, titleEn: 'Passive Voice', titleBn: 'Passive Voice' },
@@ -1943,7 +2086,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
@@ -1971,8 +2114,7 @@ const upperBuilt = upperSyllabus.map((item) =>
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })
-);
+  }))];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
