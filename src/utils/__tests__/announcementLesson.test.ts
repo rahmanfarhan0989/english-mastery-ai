@@ -12,7 +12,7 @@ describe('A2 transport announcements listening pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'builder-11')).toHaveLength(1);
     expect(getNextLessonId('builder-10')).toBe('builder-11');
-    expect(getNextLessonId('builder-11')).toBe('communicator-1');
+    expect(getNextLessonId('builder-11')).toBe('builder-12');
   });
 
   it('contains examples, practice, task and answerable quiz questions', () => {

@@ -1313,6 +1313,168 @@ const announcementLesson: LessonContent = {
   },
 };
 
+// Original A2 writing pack (2026-12-09 research run, Writing rotation):
+// a short story in time order. Research basis: British Council A2 writing
+// (short, simple texts) and Cambridge A2 Key Part 7 short story format.
+// All story text and exercises below were written for FluentUp.
+const storyWritingLesson: LessonContent = {
+  id: 'builder-12',
+  courseId: 'builder',
+  order: 12,
+  titleEn: 'Writing: Tell a Short Story in Order',
+  titleBn: 'Writing: Tell a Short Story in Order',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: Which word starts a story in time order?',
+      promptBn: 'Warm-up: Which word starts a story in time order?',
+      quickQuestion: 'Choose the best first word:',
+      quickOptions: ['Finally,', 'First,', 'Yesterday finally,'],
+      quickAnswer: 'First,',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this lesson to write a short story (35 words or more) about a finished day or event, in clear time order.',
+      whenToUseEn: 'Use this lesson to write a short story (35 words or more) about a finished day or event, in clear time order.',
+      structure: 'First, ___ . Then ___ . After that, ___ . Finally, ___ . + past simple verbs + a feeling at the end',
+      rulesBn: [
+        'Plan three moments before you write: a start, a middle problem or action, and an end.',
+        'Use time connectors: First, / Then / After that, / Finally, - they show the reader the order.',
+        'Keep finished events in the past simple: went, saw, bought, helped, smiled. Do not jump to present tense in the middle.',
+        'Link short ideas with and, but, because and so: "I was tired, but I was happy."',
+        'End with a feeling or result: "Finally, we went home tired and happy."',
+      ],
+      commonMistake: {
+        wrong: 'First, I go to the market. Then I buy a bag. Finally, I am happy yesterday.',
+        right: 'First, I went to the market. Then I bought a bag. Finally, I went home happy.',
+        noteBn: 'A finished story stays in the past simple from the first sentence to the last.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Last Friday, Mina went to the book fair with her brother.', bn: 'Start: who, where and when.' },
+        { en: 'First, she looked for a story book, but the shop was very busy.', bn: 'Connector: First, + but.' },
+        { en: 'Then a kind seller helped her find a small book about the sea.', bn: 'Connector: Then.' },
+        { en: 'After that, they drank tea because they were tired.', bn: 'Connector: After that, + because.' },
+        { en: 'Finally, Mina went home and read the first page to her mother.', bn: 'Connector: Finally,' },
+        { en: 'She felt proud because she chose the book herself.', bn: 'End feeling: felt proud.' },
+        { en: 'Useful past verbs: went, saw, bought, took, gave, helped, smiled.', bn: 'Word bank: past simple verbs.' },
+        { en: 'Check your story: start, middle, end, past verbs, one feeling.', bn: 'Writing checklist.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'builder-12-p1',
+          lessonId: 'builder-12',
+          type: 'listen_type',
+          prompt: 'Listening: listen and type the story sentence.',
+          promptBn: 'Listening: listen and type the story sentence.',
+          audioText: 'After that, they drank tea because they were tired.',
+          answer: 'After that, they drank tea because they were tired.',
+          explanationBn: 'After that shows the next moment in the story.',
+          explanationEn: 'After that shows the next moment in the story.',
+        },
+        {
+          id: 'builder-12-p2',
+          lessonId: 'builder-12',
+          type: 'fill_blank',
+          prompt: 'Writing check: First, I ___ (go) to the market with my sister.',
+          promptBn: 'Writing check: First, I ___ (go) to the market with my sister.',
+          answer: 'went',
+          explanationBn: 'The past simple of go is went.',
+          explanationEn: 'The past simple of go is went.',
+        },
+        {
+          id: 'builder-12-p3',
+          lessonId: 'builder-12',
+          type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Finally, we went home tired and happy."',
+          promptBn: 'Speaking: say aloud, "Finally, we went home tired and happy."',
+          answer: 'Finally, we went home tired and happy',
+          explanationBn: 'Finally closes the story and happy gives the feeling.',
+          explanationEn: 'Finally closes the story and happy gives the feeling.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing: write a short story of 35 words or more about a day out. Use First, Then, After that and Finally, past simple verbs, and a feeling at the end. Speaking: read your story aloud.',
+      promptEn: 'Writing: write a short story of 35 words or more about a day out. Use First, Then, After that and Finally, past simple verbs, and a feeling at the end. Speaking: read your story aloud.',
+      sampleAnswer:
+        'Last Sunday, I went to the river with my cousin. First, we walked along the bank and saw many boats. Then we bought hot tea from a small stall. After that, rain started, so we ran under a big tree. Finally, the sun came out and we went home wet but happy.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'builder-12-q1',
+          lessonId: 'builder-12',
+          type: 'mcq',
+          prompt: 'Which sentence is correct for a finished story?',
+          options: ['Then I buy a ticket yesterday.', 'Then I bought a ticket.', 'Then I am buying a ticket yesterday.'],
+          answer: 'Then I bought a ticket.',
+          explanationBn: 'Bought is the past simple of buy.',
+          explanationEn: 'Bought is the past simple of buy.',
+        },
+        {
+          id: 'builder-12-q2',
+          lessonId: 'builder-12',
+          type: 'mcq',
+          prompt: 'Which connector best closes a story?',
+          options: ['First,', 'Finally,', 'Because,'],
+          answer: 'Finally,',
+          explanationBn: 'Finally shows the last moment.',
+          explanationEn: 'Finally shows the last moment.',
+        },
+        {
+          id: 'builder-12-q3',
+          lessonId: 'builder-12',
+          type: 'fill_blank',
+          prompt: 'Fill in: We ran under a tree ___ it started to rain.',
+          answer: 'because',
+          explanationBn: 'Because gives the reason.',
+          explanationEn: 'Because gives the reason.',
+        },
+        {
+          id: 'builder-12-q4',
+          lessonId: 'builder-12',
+          type: 'reorder',
+          prompt: 'Arrange the words into a correct sentence:',
+          promptBn: 'Arrange the words into a correct sentence:',
+          options: ['home', 'Finally,', 'went', 'we', 'happy'],
+          answer: ['Finally,', 'we', 'went', 'home', 'happy'],
+          explanationBn: 'Correct sentence: Finally, we went home happy.',
+          explanationEn: 'Correct sentence: Finally, we went home happy.',
+        },
+        {
+          id: 'builder-12-q5',
+          lessonId: 'builder-12',
+          type: 'matching',
+          prompt: 'Match each connector with its job:',
+          promptBn: 'Match each connector with its job:',
+          pairs: [
+            ['First,', 'the start'],
+            ['After that,', 'the next moment'],
+            ['Finally,', 'the end'],
+          ],
+          answer: 'matched',
+          explanationBn: 'These three connectors keep your story in clear order.',
+          explanationEn: 'These three connectors keep your story in clear order.',
+        },
+      ],
+    },
+  },
+};
+
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -1345,7 +1507,7 @@ const foundationBuilt = [
   buildLesson(foundationSeeds[6]),
 ];
 
-const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson];
+const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson];
 
 const upperBuilt = upperSyllabus.map((item) =>
   buildLesson({
