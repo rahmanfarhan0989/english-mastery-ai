@@ -3051,6 +3051,151 @@ const ieltsFormLesson: LessonContent = {
   },
 };
 
+
+// Grammar rotation pack. Research basis: British Council LearnEnglish
+// B1-B2 Passives (be + past participle, focus change, by-agent optional).
+// All examples below are original.
+const passiveVoiceLesson: LessonContent = {
+  id: 'communicator-9',
+  courseId: 'communicator',
+  order: 9,
+  titleEn: 'Grammar: Passive Voice — Focus on the Result',
+  titleBn: 'Grammar: Passive Voice — Focus on the Result',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: Someone repaired my bicycle yesterday. Which sentence focuses on the bicycle, not the person?',
+      promptBn: 'Warm-up: Someone repaired my bicycle yesterday. Which sentence focuses on the bicycle, not the person?',
+      quickQuestion: 'Choose the passive sentence:',
+      quickOptions: ['My bicycle was repaired yesterday.', 'My bicycle repaired yesterday.', 'My bicycle was repair yesterday.'],
+      quickAnswer: 'My bicycle was repaired yesterday.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use the passive when the result or thing is more important than the person, when the person is unknown or obvious, or in formal notices and reports.',
+      whenToUseEn: 'Use the passive when the result or thing is more important than the person, when the person is unknown or obvious, or in formal notices and reports.',
+      structure: 'Object + be (in the right tense) + past participle (+ by + person, only if useful). Present: is/are made. Past: was/were built. Future: will be sent. Present perfect: has/have been cleaned.',
+      rulesBn: [
+        'Only the verb be changes for tense; the past participle stays the same: is made, was made, will be made.',
+        'Add by + person only when that information matters: The bridge was designed by a local engineer.',
+        'Leave out by someone / by people: My bag was taken. (not: was taken by someone)',
+        'Match be to the new subject: The rooms were cleaned. The room was cleaned.',
+        'Use the passive for processes and notices: Rice is grown here. The office will be closed on Friday.',
+        'Do not use the passive when the person is the main news: My sister won the prize. (active is clearer)',
+      ],
+      commonMistake: {
+        wrong: 'The new library was build last year.',
+        right: 'The new library was built last year.',
+        noteBn: 'After was/were, use the past participle built, not the base verb build.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Active: Workers clean the classrooms every evening. Passive: The classrooms are cleaned every evening.', bn: 'Present simple passive: are + cleaned.' },
+        { en: 'Active: Someone stole my phone on the bus. Passive: My phone was stolen on the bus.', bn: 'Person unknown, so no by-phrase.' },
+        { en: 'Active: A local artist painted this wall. Passive: This wall was painted by a local artist.', bn: 'By-phrase kept because the artist matters.' },
+        { en: 'Active: They will announce the results tomorrow. Passive: The results will be announced tomorrow.', bn: 'Future passive: will be + announced.' },
+        { en: 'Active: Someone has fixed the leaking tap. Passive: The leaking tap has been fixed.', bn: 'Present perfect passive: has been + fixed.' },
+        { en: 'Active: Farmers grow tea in this district. Passive: Tea is grown in this district.', bn: 'Process/fact: is + grown.' },
+        { en: 'Active: The school cancelled the match because of rain. Passive: The match was cancelled because of rain.', bn: 'Focus on the match, not the school.' },
+        { en: 'Active: You must return the books by Monday. Passive: The books must be returned by Monday.', bn: 'Modal passive: must be + returned.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-9-p1', lessonId: 'communicator-9', type: 'listen_type',
+          prompt: 'Listening: listen and type the passive sentence.',
+          promptBn: 'Listening: listen and type the passive sentence.',
+          audioText: 'The results will be announced tomorrow morning.',
+          answer: 'The results will be announced tomorrow morning.',
+          explanationBn: 'Will be + announced is the future passive.',
+          explanationEn: 'Will be + announced is the future passive.',
+        },
+        {
+          id: 'communicator-9-p2', lessonId: 'communicator-9', type: 'fill_blank',
+          prompt: 'Fill in: The classrooms ___ cleaned every evening. (present simple passive)',
+          promptBn: 'Fill in: The classrooms ___ cleaned every evening. (present simple passive)',
+          answer: 'are',
+          explanationBn: 'Classrooms is plural, so are + cleaned.',
+          explanationEn: 'Classrooms is plural, so are + cleaned.',
+        },
+        {
+          id: 'communicator-9-p3', lessonId: 'communicator-9', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "My phone was stolen, but it has been found."',
+          promptBn: 'Speaking: say aloud, "My phone was stolen, but it has been found."',
+          answer: 'My phone was stolen, but it has been found.',
+          explanationBn: 'Was stolen (past) and has been found (present perfect) both use be + past participle.',
+          explanationEn: 'Was stolen (past) and has been found (present perfect) both use be + past participle.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing and speaking task: write 4 passive sentences about your school, office or town: one present (is/are), one past (was/were), one future (will be) and one present perfect (has/have been). Read them aloud.',
+      promptEn: 'Writing and speaking task: write 4 passive sentences about your school, office or town: one present (is/are), one past (was/were), one future (will be) and one present perfect (has/have been). Read them aloud.',
+      sampleAnswer:
+        'English is taught in our school every day. The new gate was built last year. The library will be opened next month. The classrooms have been painted this week.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-9-q1', lessonId: 'communicator-9', type: 'mcq',
+          prompt: 'Choose the correct passive: Someone cleaned the rooms.',
+          options: ['The rooms were cleaned.', 'The rooms was cleaned.', 'The rooms were clean yesterday by someone.'],
+          answer: 'The rooms were cleaned.',
+          explanationBn: 'Rooms is plural (were) + past participle cleaned; by someone is unnecessary.',
+          explanationEn: 'Rooms is plural (were) + past participle cleaned; by someone is unnecessary.',
+        },
+        {
+          id: 'communicator-9-q2', lessonId: 'communicator-9', type: 'mcq',
+          prompt: 'The results ___ announced tomorrow.',
+          options: ['will be', 'will', 'are be'],
+          answer: 'will be',
+          explanationBn: 'Future passive is will be + past participle.',
+          explanationEn: 'Future passive is will be + past participle.',
+        },
+        {
+          id: 'communicator-9-q3', lessonId: 'communicator-9', type: 'fill_blank',
+          prompt: 'Fill in: This wall was painted ___ a local artist.',
+          answer: 'by',
+          explanationBn: 'Use by before the person who did the action, when that person matters.',
+          explanationEn: 'Use by before the person who did the action, when that person matters.',
+        },
+        {
+          id: 'communicator-9-q4', lessonId: 'communicator-9', type: 'mcq',
+          prompt: 'Which sentence is best in the passive?',
+          options: ['My bag was taken on the bus.', 'My sister was won the prize.', 'I was went to school.'],
+          answer: 'My bag was taken on the bus.',
+          explanationBn: 'The person is unknown and the bag is the focus, so the passive fits.',
+          explanationEn: 'The person is unknown and the bag is the focus, so the passive fits.',
+        },
+        {
+          id: 'communicator-9-q5', lessonId: 'communicator-9', type: 'matching',
+          prompt: 'Match each passive form with its tense:',
+          promptBn: 'Match each passive form with its tense:',
+          pairs: [
+            ['is made', 'present simple'],
+            ['was built', 'past simple'],
+            ['has been fixed', 'present perfect'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Only be changes: is / was / has been, while the participle stays.',
+          explanationEn: 'Only be changes: is / was / has been, while the participle stays.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -3059,7 +3204,6 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'communicator-9', courseId: 'communicator', order: 9, titleEn: 'Passive Voice', titleBn: 'Passive Voice' },
   { id: 'communicator-10', courseId: 'communicator', order: 10, titleEn: 'First & Second Conditional', titleBn: 'First ও Second Conditional' },
   { id: 'communicator-11', courseId: 'communicator', order: 11, titleEn: 'Paragraph Writing', titleBn: 'প্যারাগ্রাফ লেখা' },
   { id: 'advanced-1', courseId: 'advanced', order: 1, titleEn: 'Relative Clauses', titleBn: 'Relative Clause' },
@@ -3080,7 +3224,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
