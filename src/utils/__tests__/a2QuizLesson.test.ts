@@ -12,7 +12,7 @@ describe('A2 everyday English quiz pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'builder-14')).toHaveLength(1);
     expect(getNextLessonId('builder-13')).toBe('builder-14');
-    expect(getNextLessonId('builder-14')).toBe('communicator-1');
+    expect(getNextLessonId('builder-14')).toBe('builder-15');
   });
 
   it('contains review examples, practice, task and answerable quiz questions', () => {

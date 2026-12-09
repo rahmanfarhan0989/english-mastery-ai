@@ -1766,6 +1766,149 @@ const a2QuizLesson: LessonContent = {
   },
 };
 
+// IELTS rotation pack. Research basis: British Council Matching Headings
+// guidance (heading = main idea of a paragraph; more headings than paragraphs)
+// and IELTS Reading format. All paragraphs and questions below are original.
+const ieltsHeadingsLesson: LessonContent = {
+  id: 'builder-15',
+  courseId: 'builder',
+  order: 15,
+  titleEn: 'IELTS Starter Reading: Matching Headings by Main Idea',
+  titleBn: 'IELTS Starter Reading: Matching Headings by Main Idea',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: In IELTS Reading, a heading must match the main idea of a whole paragraph, not one small detail. Which sentence sounds like a main idea?',
+      promptBn: 'Warm-up: In IELTS Reading, a heading must match the main idea of a whole paragraph, not one small detail. Which sentence sounds like a main idea?',
+      quickQuestion: 'Choose the main-idea sentence:',
+      quickOptions: ['One student planted tomatoes in March.', 'A school garden can teach science, food and teamwork.', 'The garden gate is painted green.'],
+      quickAnswer: 'A school garden can teach science, food and teamwork.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this starter drill before full IELTS Reading practice: choose the heading that covers the whole paragraph.',
+      whenToUseEn: 'Use this starter drill before full IELTS Reading practice: choose the heading that covers the whole paragraph.',
+      structure: 'Skim the first and last sentences, say the paragraph topic in 3-5 words, then match the heading with the same main idea. Extra headings are not used.',
+      rulesBn: [
+        'A heading is a short summary of the whole paragraph, not a copy of one example or number.',
+        'Read the first and last sentences first. They often carry the main idea.',
+        'Watch for synonyms: the heading may say "saving water" while the paragraph says "using less water".',
+        'Cross out headings that are too narrow (one detail) or too wide (the whole text).',
+        'There are more headings than paragraphs, so some headings stay unused. That is normal.',
+      ],
+      commonMistake: {
+        wrong: 'The paragraph mentions tomatoes once, so I choose the heading "How to grow tomatoes".',
+        right: 'The paragraph is mainly about learning through a school garden, so I choose that heading.',
+        noteBn: 'One repeated word can be a trap. Ask: what is this paragraph mostly about?',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Paragraph A: A small garden behind a school can become an outdoor classroom. Pupils measure rainfall, watch insects and record how fast beans grow, so science lessons feel real and easy to remember.', bn: 'Main idea: learning science in a garden.' },
+        { en: 'Heading for A: "A garden that works as a classroom"', bn: 'Covers the whole paragraph.' },
+        { en: 'Paragraph B: Growing food also changes what children choose to eat. When pupils pick their own carrots and herbs, many try vegetables they once refused at home.', bn: 'Main idea: healthier food choices.' },
+        { en: 'Heading for B: "Tasting food you grew yourself"', bn: 'Synonym match: pick = taste your own food.' },
+        { en: 'Paragraph C: A garden needs care every week, so classes share jobs such as watering, weeding and collecting seeds. Working in small teams, pupils learn to plan, wait and help each other.', bn: 'Main idea: teamwork and responsibility.' },
+        { en: 'Heading for C: "Sharing jobs and learning patience"', bn: 'Covers all the shared jobs.' },
+        { en: 'Unused heading: "The best month to plant tomatoes"', bn: 'Too narrow: one detail only.' },
+        { en: 'Unused heading: "Farming around the world"', bn: 'Too wide: bigger than the paragraph.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'builder-15-p1', lessonId: 'builder-15', type: 'listen_type',
+          prompt: 'Listening: listen and type the main-idea sentence.',
+          promptBn: 'Listening: listen and type the main-idea sentence.',
+          audioText: 'A heading must cover the whole paragraph, not one small detail.',
+          answer: 'A heading must cover the whole paragraph, not one small detail.',
+          explanationBn: 'Main idea first, details second.',
+          explanationEn: 'Main idea first, details second.',
+        },
+        {
+          id: 'builder-15-p2', lessonId: 'builder-15', type: 'fill_blank',
+          prompt: 'Fill in: Before choosing a heading, read the first and ___ sentences of the paragraph.',
+          promptBn: 'Fill in: Before choosing a heading, read the first and ___ sentences of the paragraph.',
+          answer: 'last',
+          explanationBn: 'First and last sentences often carry the main idea.',
+          explanationEn: 'First and last sentences often carry the main idea.',
+        },
+        {
+          id: 'builder-15-p3', lessonId: 'builder-15', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "This paragraph is mainly about teamwork, so this heading fits best."',
+          promptBn: 'Speaking: say aloud, "This paragraph is mainly about teamwork, so this heading fits best."',
+          answer: 'This paragraph is mainly about teamwork, so this heading fits best.',
+          explanationBn: 'Say the topic in your own words before you choose.',
+          explanationEn: 'Say the topic in your own words before you choose.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: read Paragraph B again. Write your own heading for it in 4-7 words, then write one sentence explaining why it covers the whole paragraph. Speaking: read both sentences aloud.',
+      promptEn: 'Writing task: read Paragraph B again. Write your own heading for it in 4-7 words, then write one sentence explaining why it covers the whole paragraph. Speaking: read both sentences aloud.',
+      sampleAnswer:
+        'Heading: Children eat vegetables they grow. This heading covers the whole paragraph because every sentence is about pupils choosing healthier food after growing it themselves.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'builder-15-q1', lessonId: 'builder-15', type: 'mcq',
+          prompt: 'Paragraph A is mainly about pupils measuring rainfall and watching beans grow in a school garden. Best heading?',
+          options: ['How to measure rainfall', 'A garden that works as a classroom', 'Insects that live near schools'],
+          answer: 'A garden that works as a classroom',
+          explanationBn: 'Rainfall and insects are details; learning in the garden is the main idea.',
+          explanationEn: 'Rainfall and insects are details; learning in the garden is the main idea.',
+        },
+        {
+          id: 'builder-15-q2', lessonId: 'builder-15', type: 'mcq',
+          prompt: 'Paragraph C describes classes sharing watering, weeding and seed collecting. Best heading?',
+          options: ['Sharing jobs and learning patience', 'The fastest way to collect seeds', 'Why gardens need water'],
+          answer: 'Sharing jobs and learning patience',
+          explanationBn: 'The paragraph covers all the shared jobs and what pupils learn from them.',
+          explanationEn: 'The paragraph covers all the shared jobs and what pupils learn from them.',
+        },
+        {
+          id: 'builder-15-q3', lessonId: 'builder-15', type: 'mcq',
+          prompt: 'A heading says "saving water" and the paragraph says "using less water". What should you notice?',
+          options: ['The words must match exactly', 'Headings often use synonyms', 'The heading is always wrong'],
+          answer: 'Headings often use synonyms',
+          explanationBn: 'IELTS headings often paraphrase the paragraph with different words.',
+          explanationEn: 'IELTS headings often paraphrase the paragraph with different words.',
+        },
+        {
+          id: 'builder-15-q4', lessonId: 'builder-15', type: 'fill_blank',
+          prompt: 'Fill in: Some headings are not used because there are more headings than ___.',
+          answer: 'paragraphs',
+          explanationBn: 'Extra headings are normal in Matching Headings tasks.',
+          explanationEn: 'Extra headings are normal in Matching Headings tasks.',
+        },
+        {
+          id: 'builder-15-q5', lessonId: 'builder-15', type: 'matching',
+          prompt: 'Match each paragraph with its main idea:',
+          promptBn: 'Match each paragraph with its main idea:',
+          pairs: [
+            ['Paragraph A', 'science learning outdoors'],
+            ['Paragraph B', 'healthier food choices'],
+            ['Paragraph C', 'teamwork and responsibility'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Each paragraph has one main idea; details support it.',
+          explanationEn: 'Each paragraph has one main idea; details support it.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -1798,7 +1941,7 @@ const foundationBuilt = [
   buildLesson(foundationSeeds[6]),
 ];
 
-const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson];
+const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
 const upperBuilt = upperSyllabus.map((item) =>
   buildLesson({
