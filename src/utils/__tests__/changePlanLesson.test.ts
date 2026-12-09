@@ -12,7 +12,7 @@ describe('A2 change-a-plan communication pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'builder-13')).toHaveLength(1);
     expect(getNextLessonId('builder-12')).toBe('builder-13');
-    expect(getNextLessonId('builder-13')).toBe('communicator-1');
+    expect(getNextLessonId('builder-13')).toBe('builder-14');
   });
 
   it('contains dialogue, practice, task and answerable quiz questions', () => {

@@ -10,7 +10,8 @@ export type LessonSkill =
   | 'Listening'
   | 'Reading'
   | 'Writing'
-  | 'Conversation';
+  | 'Conversation'
+  | 'Quiz';
 
 export const LESSON_SKILLS: LessonSkill[] = [
   'Grammar',
@@ -20,6 +21,7 @@ export const LESSON_SKILLS: LessonSkill[] = [
   'Reading',
   'Writing',
   'Conversation',
+  'Quiz',
 ];
 
 export interface WordBankEntry {
@@ -122,6 +124,7 @@ export function levelForStage(stageId: StageId): CefrLevel {
 
 export function skillForLesson(lesson: LessonContent): LessonSkill {
   const title = lesson.titleEn.toLowerCase();
+  if (/quiz/.test(title)) return 'Quiz';
   if (/(communication|phone|change a plan)/.test(title)) return 'Conversation';
   if (/(greeting|introduction|question|agree|disagree|debate|presentation|storytelling|doctor|symptom|appointment)/.test(title)) {
     return 'Speaking';

@@ -1622,6 +1622,150 @@ const changePlanLesson: LessonContent = {
 };
 
 
+// Quiz rotation pack. Research basis: Cambridge A2 Key format (reading,
+// writing, listening and speaking in everyday situations) and British Council
+// A2 everyday topics. All questions below were written for FluentUp.
+const a2QuizLesson: LessonContent = {
+  id: 'builder-14',
+  courseId: 'builder',
+  order: 14,
+  titleEn: 'Quiz: A2 Everyday English Check',
+  titleBn: 'Quiz: A2 Everyday English Check',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: This check mixes health, weather, travel, story and phone English. Which area feels weakest for you?',
+      promptBn: 'Warm-up: This check mixes health, weather, travel, story and phone English. Which area feels weakest for you?',
+      quickQuestion: 'Choose the best sentence:',
+      quickOptions: ['I have a headache since yesterday.', 'I have had a headache since yesterday.', 'I am headache since yesterday.'],
+      quickAnswer: 'I have had a headache since yesterday.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this quiz to check your A2 everyday English in one place, then go back and review only the topics you missed.',
+      whenToUseEn: 'Use this quiz to check your A2 everyday English in one place, then go back and review only the topics you missed.',
+      structure: 'Read or listen for the key word first: symptom, forecast, platform, connector, or new time. Then choose.',
+      rulesBn: [
+        'Health: "I have a fever" and "My throat hurts" describe symptoms. Use since + start time, for + length of time.',
+        'Weather: "It is cloudy" describes today. "It will rain tomorrow" uses will for a forecast.',
+        'Announcements: listen for three things only: the time, the place or platform, and any change or delay.',
+        'Story order: First, Then, After that and Finally show the order. Verbs stay in the past simple.',
+        'Changing a plan: say sorry, give a reason with because, suggest a new time, and confirm day, time and place.',
+      ],
+      commonMistake: {
+        wrong: 'The train leaves from platform four yesterday at six.',
+        right: 'The train leaves from platform four today at six.',
+        noteBn: 'Check the time word first: yesterday needs a past verb, today can use a timetable present.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Health: I have a cough and my chest hurts.', bn: 'Symptom pattern.' },
+        { en: 'Weather: It is humid today, but it will be sunny tomorrow.', bn: 'Today + forecast.' },
+        { en: 'Announcement: The bus to the airport is delayed by ten minutes.', bn: 'Listen for the delay.' },
+        { en: 'Notice: Please wait behind the yellow line.', bn: 'Short real-world text.' },
+        { en: 'Story: First we bought tickets. Then we found our seats.', bn: 'Order connectors.' },
+        { en: 'Phone: Sorry, I cannot come at three. How about five?', bn: 'Polite change.' },
+        { en: 'Shopping: This bag is cheaper than that one.', bn: 'Comparative review.' },
+        { en: 'Directions: Turn left at the bank. The clinic is opposite the market.', bn: 'Place words review.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'builder-14-p1', lessonId: 'builder-14', type: 'listen_type',
+          prompt: 'Listening: listen and type the announcement sentence.',
+          promptBn: 'Listening: listen and type the announcement sentence.',
+          audioText: 'The train to Chattogram leaves from platform three at half past six.',
+          answer: 'The train to Chattogram leaves from platform three at half past six.',
+          explanationBn: 'Key details: place, platform three, half past six.',
+          explanationEn: 'Key details: place, platform three, half past six.',
+        },
+        {
+          id: 'builder-14-p2', lessonId: 'builder-14', type: 'fill_blank',
+          prompt: 'Fill in: It will rain tomorrow, so take an ___ with you.',
+          promptBn: 'Fill in: It will rain tomorrow, so take an ___ with you.',
+          answer: 'umbrella',
+          explanationBn: 'Rain tomorrow means you need an umbrella.',
+          explanationEn: 'Rain tomorrow means you need an umbrella.',
+        },
+        {
+          id: 'builder-14-p3', lessonId: 'builder-14', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "First I woke up early. Then I went to the market. Finally I cooked lunch."',
+          promptBn: 'Speaking: say aloud, "First I woke up early. Then I went to the market. Finally I cooked lunch."',
+          answer: 'First I woke up early. Then I went to the market. Finally I cooked lunch.',
+          explanationBn: 'Connectors plus past verbs tell a clear short story.',
+          explanationEn: 'Connectors plus past verbs tell a clear short story.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing check: write 4 sentences about your day. Use one weather sentence, one past story sentence with First or Then, one plan with will, and one polite change with How about. Speaking: read your 4 sentences aloud.',
+      promptEn: 'Writing check: write 4 sentences about your day. Use one weather sentence, one past story sentence with First or Then, one plan with will, and one polite change with How about. Speaking: read your 4 sentences aloud.',
+      sampleAnswer:
+        'It is cloudy today. First I finished my class, then I bought some fruit. Tomorrow I will visit my cousin. Sorry, I cannot come at four. How about six?',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'builder-14-q1', lessonId: 'builder-14', type: 'mcq',
+          prompt: 'At the doctor, which sentence is correct?',
+          options: ['I have a fever since two days.', 'I have had a fever for two days.', 'I am fever for two days.'],
+          answer: 'I have had a fever for two days.',
+          explanationBn: 'Use for + length of time: for two days.',
+          explanationEn: 'Use for + length of time: for two days.',
+        },
+        {
+          id: 'builder-14-q2', lessonId: 'builder-14', type: 'mcq',
+          prompt: 'Forecast: "Tomorrow will be sunny and warm." What should you wear?',
+          options: ['A heavy rain coat', 'Light clothes and sunglasses', 'Winter gloves'],
+          answer: 'Light clothes and sunglasses',
+          explanationBn: 'Sunny and warm weather needs light clothes.',
+          explanationEn: 'Sunny and warm weather needs light clothes.',
+        },
+        {
+          id: 'builder-14-q3', lessonId: 'builder-14', type: 'fill_blank',
+          prompt: 'Announcement: "Your bus is ___ by fifteen minutes." Fill in the missing word.',
+          answer: 'delayed',
+          explanationBn: 'Delayed means later than the planned time.',
+          explanationEn: 'Delayed means later than the planned time.',
+        },
+        {
+          id: 'builder-14-q4', lessonId: 'builder-14', type: 'reorder',
+          prompt: 'Arrange the words into a correct sentence:',
+          promptBn: 'Arrange the words into a correct sentence:',
+          options: ['Finally', 'home', 'we', 'went'],
+          answer: ['Finally', 'we', 'went', 'home'],
+          explanationBn: 'Correct sentence: Finally we went home.',
+          explanationEn: 'Correct sentence: Finally we went home.',
+        },
+        {
+          id: 'builder-14-q5', lessonId: 'builder-14', type: 'matching',
+          prompt: 'Match each sentence with its job:',
+          promptBn: 'Match each sentence with its job:',
+          pairs: [
+            ['My throat hurts.', 'describe a symptom'],
+            ['It will be windy tomorrow.', 'give a forecast'],
+            ['How about meeting at six?', 'suggest a new time'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Symptom, forecast and suggestion are three A2 everyday jobs.',
+          explanationEn: 'Symptom, forecast and suggestion are three A2 everyday jobs.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -1654,7 +1798,7 @@ const foundationBuilt = [
   buildLesson(foundationSeeds[6]),
 ];
 
-const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson];
+const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson];
 
 const upperBuilt = upperSyllabus.map((item) =>
   buildLesson({
