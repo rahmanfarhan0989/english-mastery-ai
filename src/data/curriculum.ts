@@ -2906,6 +2906,151 @@ const b1QuizLesson: LessonContent = {
 };
 
 
+
+// IELTS rotation pack. Research basis: British Council Take IELTS Listening
+// format and Part 1 form-completion guidance (predict answer type, respect the
+// word limit, answers follow audio order). All dialogue details below are original.
+const ieltsFormLesson: LessonContent = {
+  id: 'communicator-8',
+  courseId: 'communicator',
+  order: 8,
+  titleEn: 'IELTS Listening: Form Completion & Word Limits',
+  titleBn: 'IELTS Listening: Form Completion & Word Limits',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: the instruction says ONE WORD AND/OR A NUMBER. The speaker says, "The class starts at half past six." What is the safest answer for Start time: ___?',
+      promptBn: 'Warm-up: the instruction says ONE WORD AND/OR A NUMBER. The speaker says, "The class starts at half past six." What is the safest answer for Start time: ___?',
+      quickQuestion: 'Choose the answer inside the word limit:',
+      quickOptions: ['half past six', '6.30', 'at half past six'],
+      quickAnswer: '6.30',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this IELTS starter drill for Listening Part 1 form completion: predict what each gap needs, write only the final confirmed detail, and stay inside the word limit.',
+      whenToUseEn: 'Use this IELTS starter drill for Listening Part 1 form completion: predict what each gap needs, write only the final confirmed detail, and stay inside the word limit.',
+      structure: 'Before listening: read the limit, predict name/number/date/place for each gap. While listening: follow the order, watch for corrections, copy spelling exactly.',
+      rulesBn: [
+        'Read the instruction first: ONE WORD ONLY means one word; NO MORE THAN TWO WORDS AND/OR A NUMBER means up to two words, a number, or both.',
+        'Predict the answer type from the label: Surname needs a name, Start date needs a date, Fee needs a number, Room needs a place or number.',
+        'Answers come in the same order as the form, so move down the form as the conversation moves on.',
+        'Speakers often correct a detail: "Tuesday, sorry, Thursday" means the final answer is Thursday.',
+        'Do not repeat words already printed on the form, and check spelling letter by letter for names.',
+        'Extra words can lose the mark even when the meaning is right, so keep every answer inside the limit.',
+      ],
+      commonMistake: {
+        wrong: 'Form: Class day: ___ . Speaker: "It was on Tuesday, but from this week it is Thursday." Answer written: Tuesday.',
+        right: 'Answer written: Thursday.',
+        noteBn: 'Tuesday was the old detail. The final confirmed detail, Thursday, is the answer.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Receptionist: Can I take your surname? Caller: Yes, Rahman. R-A-H-M-A-N.', bn: 'Form gap: Surname: Rahman (spelling copied exactly).' },
+        { en: 'Caller: I would like the Saturday swimming class. Receptionist: That class is full, but Sunday morning has places.', bn: 'Final day: Sunday, not Saturday.' },
+        { en: 'Receptionist: The course starts on 14 March and ends on 18 April.', bn: 'Start date: 14 March (a number and one word).' },
+        { en: 'Caller: How much is the fee? Receptionist: It was 40 pounds, but this month it is 35 pounds.', bn: 'Fee: 35 (final corrected number).' },
+        { en: 'Receptionist: Bring a towel and a lock for your bag.', bn: 'Bring: towel / lock (one word each).' },
+        { en: 'Caller: Where do I meet the teacher? Receptionist: At the main desk, not the side door.', bn: 'Meeting place: main desk (two words).' },
+        { en: 'Receptionist: Your membership number is 7-2-9-4.', bn: 'Number copied digit by digit: 7294.' },
+        { en: 'Caller: Is parking free? Receptionist: Yes, the car park behind the pool is free.', bn: 'Parking: car park (do not add extra words).' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-8-p1', lessonId: 'communicator-8', type: 'listen_type',
+          prompt: 'Listening: listen and type the final corrected sentence.',
+          promptBn: 'Listening: listen and type the final corrected sentence.',
+          audioText: 'The class was on Tuesday, but from this week it is on Thursday.',
+          answer: 'The class was on Tuesday, but from this week it is on Thursday.',
+          explanationBn: 'But signals a correction: Thursday is the final day.',
+          explanationEn: 'But signals a correction: Thursday is the final day.',
+        },
+        {
+          id: 'communicator-8-p2', lessonId: 'communicator-8', type: 'fill_blank',
+          prompt: 'Fill in: Instruction: NO MORE THAN TWO WORDS AND/OR A NUMBER. Speaker: "Meet me at the main desk." Form: Meeting place: ___ ___',
+          promptBn: 'Fill in: Instruction: NO MORE THAN TWO WORDS AND/OR A NUMBER. Speaker: "Meet me at the main desk." Form: Meeting place: ___ ___',
+          answer: 'main desk',
+          explanationBn: 'Main desk is two words and repeats no printed word.',
+          explanationEn: 'Main desk is two words and repeats no printed word.',
+        },
+        {
+          id: 'communicator-8-p3', lessonId: 'communicator-8', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Before listening, I predict each answer and check the word limit."',
+          promptBn: 'Speaking: say aloud, "Before listening, I predict each answer and check the word limit."',
+          answer: 'Before listening, I predict each answer and check the word limit.',
+          explanationBn: 'Prediction plus the word limit prevents most form-completion mistakes.',
+          explanationEn: 'Prediction plus the word limit prevents most form-completion mistakes.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing and speaking task: make a 5-gap registration form for a class you know (name, day, start date, fee, room). Write the word-limit instruction, then write your five answers inside the limit and read them aloud.',
+      promptEn: 'Writing and speaking task: make a 5-gap registration form for a class you know (name, day, start date, fee, room). Write the word-limit instruction, then write your five answers inside the limit and read them aloud.',
+      sampleAnswer:
+        'Instruction: NO MORE THAN TWO WORDS AND/OR A NUMBER. Surname: Rahman. Class day: Thursday. Start date: 14 March. Fee: 35. Room: main hall. Every answer fits the limit and uses the final detail.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-8-q1', lessonId: 'communicator-8', type: 'mcq',
+          prompt: 'Instruction: ONE WORD ONLY. Speaker: "Bring a comfortable towel." Form: Bring: ___ . Best answer?',
+          options: ['comfortable towel', 'towel', 'a towel'],
+          answer: 'towel',
+          explanationBn: 'One word only, so towel fits; the other answers use two words.',
+          explanationEn: 'One word only, so towel fits; the other answers use two words.',
+        },
+        {
+          id: 'communicator-8-q2', lessonId: 'communicator-8', type: 'mcq',
+          prompt: 'Speaker: "The fee was 40 pounds, but this month it is 35 pounds." Form: Fee: ___ pounds. Answer?',
+          options: ['40', '35', '40 pounds'],
+          answer: '35',
+          explanationBn: 'But gives the final corrected fee, and pounds is already printed on the form.',
+          explanationEn: 'But gives the final corrected fee, and pounds is already printed on the form.',
+        },
+        {
+          id: 'communicator-8-q3', lessonId: 'communicator-8', type: 'fill_blank',
+          prompt: 'Fill in: Before listening, predict the answer ___ for each gap: name, number, date or place.',
+          answer: 'type',
+          explanationBn: 'Predicting the answer type tells your ear what to listen for.',
+          explanationEn: 'Predicting the answer type tells your ear what to listen for.',
+        },
+        {
+          id: 'communicator-8-q4', lessonId: 'communicator-8', type: 'mcq',
+          prompt: 'Instruction: NO MORE THAN TWO WORDS AND/OR A NUMBER. Which answer is inside the limit?',
+          options: ['the main desk', '14 March', 'on 14 March'],
+          answer: '14 March',
+          explanationBn: '14 March is a number plus one word; the others use three words.',
+          explanationEn: '14 March is a number plus one word; the others use three words.',
+        },
+        {
+          id: 'communicator-8-q5', lessonId: 'communicator-8', type: 'matching',
+          prompt: 'Match each form label with the answer type to predict:',
+          promptBn: 'Match each form label with the answer type to predict:',
+          pairs: [
+            ['Surname', 'a name, spelled exactly'],
+            ['Start date', 'a number and a month'],
+            ['Fee', 'a number'],
+          ],
+          answer: 'matched',
+          explanationBn: 'The label predicts the answer type before the audio starts.',
+          explanationEn: 'The label predicts the answer type before the audio starts.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -2914,9 +3059,9 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'communicator-8', courseId: 'communicator', order: 8, titleEn: 'Paragraph Writing', titleBn: 'প্যারাগ্রাফ লেখা' },
   { id: 'communicator-9', courseId: 'communicator', order: 9, titleEn: 'Passive Voice', titleBn: 'Passive Voice' },
   { id: 'communicator-10', courseId: 'communicator', order: 10, titleEn: 'First & Second Conditional', titleBn: 'First ও Second Conditional' },
+  { id: 'communicator-11', courseId: 'communicator', order: 11, titleEn: 'Paragraph Writing', titleBn: 'প্যারাগ্রাফ লেখা' },
   { id: 'advanced-1', courseId: 'advanced', order: 1, titleEn: 'Relative Clauses', titleBn: 'Relative Clause' },
   { id: 'advanced-2', courseId: 'advanced', order: 2, titleEn: 'Reported Speech', titleBn: 'Reported Speech' },
   { id: 'advanced-3', courseId: 'advanced', order: 3, titleEn: 'Mixed Conditionals', titleBn: 'Mixed Conditionals' },
@@ -2935,7 +3080,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
