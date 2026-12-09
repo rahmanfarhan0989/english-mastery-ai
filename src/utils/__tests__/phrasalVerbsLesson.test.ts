@@ -13,7 +13,7 @@ describe('B1 phrasal verbs vocabulary pack', () => {
     expect(getNextLessonId('communicator-2')).toBe('communicator-3');
     expect(getNextLessonId('communicator-3')).toBe('communicator-4');
     // The conditional topic displaced from order 3 stays in the B1 syllabus.
-    expect(getLessonById('communicator-7')?.titleEn).toContain('Conditional');
+    expect(getLessonById('communicator-10')?.titleEn).toContain('Conditional');
   });
 
   it('contains examples, practice, a task and answerable quiz questions', () => {

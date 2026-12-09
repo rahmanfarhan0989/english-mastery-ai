@@ -2763,6 +2763,149 @@ const agreeDisagreeLesson: LessonContent = {
 };
 
 
+
+const b1QuizLesson: LessonContent = {
+  id: 'communicator-7',
+  courseId: 'communicator',
+  order: 7,
+  titleEn: 'Quiz: B1 Everyday English Check',
+  titleBn: 'Quiz: B1 Everyday English Check',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: which sentence talks about experience up to now, with no finished time?',
+      promptBn: 'Warm-up: which sentence talks about experience up to now, with no finished time?',
+      quickQuestion: 'Choose the present perfect sentence:',
+      quickOptions: ['I visited Cox\'s Bazar last year.', 'I have visited Cox\'s Bazar twice.', 'I visit Cox\'s Bazar yesterday.'],
+      quickAnswer: 'I have visited Cox\'s Bazar twice.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this mixed check after the first six B1 lessons to find which topic needs more practice: present perfect, polite requests, phrasal verbs, interview opinions, story background, and agreeing or disagreeing.',
+      whenToUseEn: 'Use this mixed check after the first six B1 lessons to find which topic needs more practice: present perfect, polite requests, phrasal verbs, interview opinions, story background, and agreeing or disagreeing.',
+      structure: 'Check one topic at a time: time word, polite modal, phrasal verb, opinion signal, background tense, agree phrase.',
+      rulesBn: [
+        'Present perfect (have/has + past participle) fits experience and recent news; a finished time like yesterday or last year needs past simple.',
+        'Could you...? makes a polite request; should gives advice and must shows a strong rule or need.',
+        'With separable phrasal verbs, a pronoun goes in the middle: pick it up, not pick up it.',
+        'In an interview, I think, in my opinion and because signal an opinion and its reason; however signals contrast.',
+        'In a story, past continuous gives the background and past simple gives the main event: I was walking home when it started to rain.',
+        'Agree is a verb: I agree with you, and I see your point, but... partly agrees politely.',
+      ],
+      commonMistake: {
+        wrong: 'I have visited Cox\'s Bazar last year, and I am agree it was beautiful.',
+        right: 'I visited Cox\'s Bazar last year, and I agree it was beautiful.',
+        noteBn: 'Last year is finished time, so use past simple; agree is a verb, so no am is needed.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'I have just finished my homework, so I can help you now.', bn: 'Present perfect: recent news with just.' },
+        { en: 'Excuse me, could you change my room? The shower is not working.', bn: 'Polite hotel request with could.' },
+        { en: 'We had to call off the picnic because of heavy rain.', bn: 'Phrasal verb: call off means cancel.' },
+        { en: 'In my opinion, reading every day helps because new words stay in your memory.', bn: 'Interview opinion + reason.' },
+        { en: 'I was waiting at the station when the train finally arrived.', bn: 'Story background + main event.' },
+        { en: 'I see your point, but online classes are hard without a good connection.', bn: 'Partly agree politely.' },
+        { en: 'She has lived in Chattogram since 2021.', bn: 'Present perfect with since + start time.' },
+        { en: 'Please fill in this form and pick up your card at the desk.', bn: 'Phrasal verbs: fill in, pick up.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-7-p1', lessonId: 'communicator-7', type: 'listen_type',
+          prompt: 'Listening: listen and type the story sentence with background and main event.',
+          promptBn: 'Listening: listen and type the story sentence with background and main event.',
+          audioText: 'I was waiting at the station when the train finally arrived.',
+          answer: 'I was waiting at the station when the train finally arrived.',
+          explanationBn: 'Was waiting is the background; arrived is the main event.',
+          explanationEn: 'Was waiting is the background; arrived is the main event.',
+        },
+        {
+          id: 'communicator-7-p2', lessonId: 'communicator-7', type: 'fill_blank',
+          prompt: 'Fill in: We had to call ___ the picnic because of heavy rain. (cancel)',
+          promptBn: 'Fill in: We had to call ___ the picnic because of heavy rain. (cancel)',
+          answer: 'off',
+          explanationBn: 'Call off means cancel a plan or event.',
+          explanationEn: 'Call off means cancel a plan or event.',
+        },
+        {
+          id: 'communicator-7-p3', lessonId: 'communicator-7', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I see your point, but I have not finished my homework yet."',
+          promptBn: 'Speaking: say aloud, "I see your point, but I have not finished my homework yet."',
+          answer: 'I see your point, but I have not finished my homework yet.',
+          explanationBn: 'Partly agree with I see your point, but...; yet fits a negative present perfect sentence.',
+          explanationEn: 'Partly agree with I see your point, but...; yet fits a negative present perfect sentence.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing and speaking check: write four sentences about your week. Use one present perfect sentence, one phrasal verb, one story background sentence, and one opinion with because. Then read them aloud.',
+      promptEn: 'Writing and speaking check: write four sentences about your week. Use one present perfect sentence, one phrasal verb, one story background sentence, and one opinion with because. Then read them aloud.',
+      sampleAnswer:
+        'I have just finished a new English lesson. Yesterday I picked up a story book from the library. I was reading it on the bus when my friend called me. In my opinion, short daily practice works because it is easy to continue.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-7-q1', lessonId: 'communicator-7', type: 'mcq',
+          prompt: 'Choose the correct sentence:',
+          options: ['I have seen that film last week.', 'I saw that film last week.', 'I have saw that film last week.'],
+          answer: 'I saw that film last week.',
+          explanationBn: 'Last week is finished time, so past simple is correct.',
+          explanationEn: 'Last week is finished time, so past simple is correct.',
+        },
+        {
+          id: 'communicator-7-q2', lessonId: 'communicator-7', type: 'mcq',
+          prompt: 'At a hotel, which request is polite?',
+          options: ['Change my room now.', 'Could you change my room, please? The shower is not working.', 'You must to change my room.'],
+          answer: 'Could you change my room, please? The shower is not working.',
+          explanationBn: 'Could you...? plus a clear problem makes a polite, helpful request.',
+          explanationEn: 'Could you...? plus a clear problem makes a polite, helpful request.',
+        },
+        {
+          id: 'communicator-7-q3', lessonId: 'communicator-7', type: 'fill_blank',
+          prompt: 'Fill in the missing word: Your bag is on the floor. Please pick ___ up.',
+          answer: 'it',
+          explanationBn: 'With pick up, a pronoun goes in the middle: pick it up.',
+          explanationEn: 'With pick up, a pronoun goes in the middle: pick it up.',
+        },
+        {
+          id: 'communicator-7-q4', lessonId: 'communicator-7', type: 'mcq',
+          prompt: 'Which sentence gives a story background and then a main event?',
+          options: ['I was cooking dinner when the electricity went out.', 'I cook dinner when the electricity goes out yesterday.', 'I have cooked dinner when the electricity went out.'],
+          answer: 'I was cooking dinner when the electricity went out.',
+          explanationBn: 'Past continuous (was cooking) is the background; past simple (went out) is the main event.',
+          explanationEn: 'Past continuous (was cooking) is the background; past simple (went out) is the main event.',
+        },
+        {
+          id: 'communicator-7-q5', lessonId: 'communicator-7', type: 'matching',
+          prompt: 'Match each phrase with its job:',
+          promptBn: 'Match each phrase with its job:',
+          pairs: [
+            ['In my opinion, ... because...', 'opinion with a reason'],
+            ['I see your point, but...', 'partly agree politely'],
+            ['I have just finished...', 'recent news in present perfect'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Opinion signals, partly-agree phrases and present perfect recent news each have a clear job.',
+          explanationEn: 'Opinion signals, partly-agree phrases and present perfect recent news each have a clear job.',
+        },
+      ],
+    },
+  },
+};
+
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -2771,9 +2914,9 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'communicator-7', courseId: 'communicator', order: 7, titleEn: 'First & Second Conditional', titleBn: 'First ও Second Conditional' },
   { id: 'communicator-8', courseId: 'communicator', order: 8, titleEn: 'Paragraph Writing', titleBn: 'প্যারাগ্রাফ লেখা' },
   { id: 'communicator-9', courseId: 'communicator', order: 9, titleEn: 'Passive Voice', titleBn: 'Passive Voice' },
+  { id: 'communicator-10', courseId: 'communicator', order: 10, titleEn: 'First & Second Conditional', titleBn: 'First ও Second Conditional' },
   { id: 'advanced-1', courseId: 'advanced', order: 1, titleEn: 'Relative Clauses', titleBn: 'Relative Clause' },
   { id: 'advanced-2', courseId: 'advanced', order: 2, titleEn: 'Reported Speech', titleBn: 'Reported Speech' },
   { id: 'advanced-3', courseId: 'advanced', order: 3, titleEn: 'Mixed Conditionals', titleBn: 'Mixed Conditionals' },
@@ -2792,7 +2935,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
