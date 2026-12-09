@@ -162,6 +162,16 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         };
       }
 
+      if (mergedProgress['communicator-1']?.completed && !mergedProgress['communicator-2']) {
+        mergedProgress['communicator-2'] = {
+          lessonId: 'communicator-2',
+          unlocked: true,
+          completed: false,
+          bestScore: 0,
+          attempts: 0,
+        };
+      }
+
       setProfile(loadedProfile);
       setProgress(mergedProgress);
       setSrsQueue(loadedSrs);

@@ -126,7 +126,7 @@ export function skillForLesson(lesson: LessonContent): LessonSkill {
   const title = lesson.titleEn.toLowerCase();
   if (/quiz/.test(title)) return 'Quiz';
   if (/(communication|phone|change a plan)/.test(title)) return 'Conversation';
-  if (/(greeting|introduction|question|agree|disagree|debate|presentation|storytelling|doctor|symptom|appointment)/.test(title)) {
+  if (/(greeting|introduction|question|agree|disagree|debate|presentation|storytelling|doctor|symptom|appointment|hotel)/.test(title)) {
     return 'Speaking';
   }
   if (/(alphabet|phonics|vowel|consonant|sound|listening|announcement)/.test(title)) return 'Listening';

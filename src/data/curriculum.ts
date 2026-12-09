@@ -2053,6 +2053,149 @@ const presentPerfectLesson: LessonContent = {
   },
 };
 
+// Speaking rotation pack. Research basis: British Council LearnEnglish
+// modal verbs and requests/offers (could/would for polite requests; modal
+// + base verb). All dialogue, sentences and questions below are original.
+const hotelDialogueLesson: LessonContent = {
+  id: 'communicator-2',
+  courseId: 'communicator',
+  order: 2,
+  titleEn: 'Speaking Dialogue: Solve a Hotel Problem Politely',
+  titleBn: 'Speaking Dialogue: Solve a Hotel Problem Politely',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: your hotel room has no hot water. Which sentence asks for help politely?',
+      promptBn: 'Warm-up: your hotel room has no hot water. Which sentence asks for help politely?',
+      quickQuestion: 'Choose the polite request:',
+      quickOptions: ['Fix it now.', 'Could you send someone to check it, please?', 'You must to fix it.'],
+      quickAnswer: 'Could you send someone to check it, please?',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this three-step speaking pattern at a hotel desk: greet politely, explain the problem clearly, then ask for one clear solution and confirm it.',
+      whenToUseEn: 'Use this three-step speaking pattern at a hotel desk: greet politely, explain the problem clearly, then ask for one clear solution and confirm it.',
+      structure: 'Excuse me + problem (There is no... / The ... is not working). Polite request: Could you + base verb...? / Would it be possible to + base verb...? Advice or need: should / must + base verb (no to, no -s).',
+      rulesBn: [
+        'Step 1, start soft: Excuse me, I am sorry, but there is a problem with my room.',
+        'Step 2, name the problem exactly: The shower has no hot water. The air conditioner is not working. My key card does not open the door.',
+        'Step 3, ask for a solution with could: Could you send someone to check it? Could I move to another room tonight?',
+        'Use should for advice (You should keep your key card away from your phone) and must for a strong need or rule (Guests must show ID at check-in).',
+        'Finish by confirming: So someone will come at seven, is that right? Thank you for your help.',
+      ],
+      commonMistake: {
+        wrong: 'Could you to send someone? He musts check it.',
+        right: 'Could you send someone? He must check it.',
+        noteBn: 'After could, should and must, use the base verb only: no to and no -s.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Guest: Excuse me, there is a problem with my room. The shower has no hot water.', bn: 'Polite start + exact problem.' },
+        { en: 'Receptionist: I am sorry about that. Could you tell me your room number, please?', bn: 'Sorry + polite could question.' },
+        { en: 'Guest: Room 214. Could you send someone to check it this evening?', bn: 'Clear request with a time.' },
+        { en: 'Receptionist: Of course. Our technician should arrive within thirty minutes.', bn: 'Should: expected, not promised.' },
+        { en: 'Guest: Thank you. If it cannot be fixed, could I move to another room?', bn: 'A second polite option.' },
+        { en: 'Receptionist: Yes, we can move you if needed. You must bring your key card to the desk.', bn: 'Must: a necessary rule.' },
+        { en: 'Guest: So I should wait in my room until seven thirty, is that right?', bn: 'Confirm the plan before you leave.' },
+        { en: 'Receptionist: That is right. Thank you for telling us, and sorry again for the trouble.', bn: 'Friendly closing.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-2-p1', lessonId: 'communicator-2', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Excuse me, the air conditioner in my room is not working.',
+          answer: 'Excuse me, the air conditioner in my room is not working.',
+          explanationBn: 'Excuse me starts politely; then name the exact problem.',
+          explanationEn: 'Excuse me starts politely; then name the exact problem.',
+        },
+        {
+          id: 'communicator-2-p2', lessonId: 'communicator-2', type: 'fill_blank',
+          prompt: 'Fill in: Could you ___ someone to check the shower, please?',
+          promptBn: 'Fill in: Could you ___ someone to check the shower, please?',
+          answer: 'send',
+          explanationBn: 'Could you + base verb: send, with no to.',
+          explanationEn: 'Could you + base verb: send, with no to.',
+        },
+        {
+          id: 'communicator-2-p3', lessonId: 'communicator-2', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Excuse me, my key card does not open the door. Could you make a new one, please?"',
+          promptBn: 'Speaking: say aloud, "Excuse me, my key card does not open the door. Could you make a new one, please?"',
+          answer: 'Excuse me, my key card does not open the door. Could you make a new one, please?',
+          explanationBn: 'Problem first, then a polite could request.',
+          explanationEn: 'Problem first, then a polite could request.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: role-play both sides aloud. You are the guest: greet the desk, explain one room problem, ask for a solution with could, and confirm the time. Then answer as the receptionist with sorry, should and one clear plan.',
+      promptEn: 'Speaking task: role-play both sides aloud. You are the guest: greet the desk, explain one room problem, ask for a solution with could, and confirm the time. Then answer as the receptionist with sorry, should and one clear plan.',
+      sampleAnswer:
+        'Guest: Excuse me, the Wi-Fi in my room is not working. Could you check it, please? Receptionist: I am sorry about that. Someone should call your room in ten minutes. Guest: So I should wait by the phone, is that right? Thank you.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-2-q1', lessonId: 'communicator-2', type: 'mcq',
+          prompt: 'Choose the polite request:',
+          options: ['Could you change my room, please?', 'Could you to change my room?', 'You coulds change my room.'],
+          answer: 'Could you change my room, please?',
+          explanationBn: 'Could you + base verb is a polite request.',
+          explanationEn: 'Could you + base verb is a polite request.',
+        },
+        {
+          id: 'communicator-2-q2', lessonId: 'communicator-2', type: 'mcq',
+          prompt: 'Which sentence gives advice?',
+          options: ['You should keep your key card in your bag.', 'You must to keep your key card.', 'You shoulds keep your key card.'],
+          answer: 'You should keep your key card in your bag.',
+          explanationBn: 'Should + base verb gives advice.',
+          explanationEn: 'Should + base verb gives advice.',
+        },
+        {
+          id: 'communicator-2-q3', lessonId: 'communicator-2', type: 'fill_blank',
+          prompt: 'Fill in: Guests ___ show ID at check-in. It is a hotel rule.',
+          answer: 'must',
+          explanationBn: 'Must shows a strong need or rule.',
+          explanationEn: 'Must shows a strong need or rule.',
+        },
+        {
+          id: 'communicator-2-q4', lessonId: 'communicator-2', type: 'mcq',
+          prompt: 'What is the best first line at the desk?',
+          options: ['Excuse me, there is a problem with my room.', 'Your hotel is bad. Fix everything.', 'Give me another room now.'],
+          answer: 'Excuse me, there is a problem with my room.',
+          explanationBn: 'A soft start helps the other person listen and help.',
+          explanationEn: 'A soft start helps the other person listen and help.',
+        },
+        {
+          id: 'communicator-2-q5', lessonId: 'communicator-2', type: 'matching',
+          prompt: 'Match each word with its job:',
+          promptBn: 'Match each word with its job:',
+          pairs: [
+            ['could', 'polite request'],
+            ['should', 'advice or expected plan'],
+            ['must', 'strong need or rule'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Could, should and must change how strong your message sounds.',
+          explanationEn: 'Could, should and must change how strong your message sounds.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -2061,7 +2204,6 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'communicator-2', courseId: 'communicator', order: 2, titleEn: 'Modal Verbs', titleBn: 'Modal Verbs (can, should, must)' },
   { id: 'communicator-3', courseId: 'communicator', order: 3, titleEn: 'First & Second Conditional', titleBn: 'First ও Second Conditional' },
   { id: 'communicator-4', courseId: 'communicator', order: 4, titleEn: 'Passive Voice', titleBn: 'Passive Voice' },
   { id: 'communicator-5', courseId: 'communicator', order: 5, titleEn: 'Storytelling', titleBn: 'গল্প বলা (Storytelling)' },
@@ -2086,7 +2228,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
