@@ -2622,6 +2622,147 @@ const b1StoryWritingLesson: LessonContent = {
 };
 
 
+const agreeDisagreeLesson: LessonContent = {
+  id: 'communicator-6',
+  courseId: 'communicator',
+  order: 6,
+  titleEn: 'Communication: Agree, Partly Agree & Disagree Politely',
+  titleBn: 'Communication: Agree, Partly Agree & Disagree Politely',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a friend says, "Online classes are always better." Which reply disagrees politely?',
+      promptBn: 'Warm-up: a friend says, "Online classes are always better." Which reply disagrees politely?',
+      quickQuestion: 'Choose the polite reply:',
+      quickOptions: ['No. You are wrong.', 'I see your point, but I prefer a real classroom for speaking practice.', 'I am agree with you.'],
+      quickAnswer: 'I see your point, but I prefer a real classroom for speaking practice.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use these phrases in a discussion when you want to agree, partly agree, or disagree and give a reason without sounding rude.',
+      whenToUseEn: 'Use these phrases in a discussion when you want to agree, partly agree, or disagree and give a reason without sounding rude.',
+      structure: 'Agree: I agree because... Partly agree: I see your point, but... Disagree: I am not so sure because...',
+      rulesBn: [
+        'Agree fully with I agree, I think you are right, or That is a good point, then add one short reason.',
+        'Partly agree by naming the true part first: I see your point, but... or That is true, but...',
+        'Disagree with the idea, not the person: I am not so sure, or I see it differently, then explain why.',
+        'Agree is a verb, so say I agree and I disagree, never I am agree.',
+        'Finish by asking back: What do you think? This keeps the conversation moving.',
+      ],
+      commonMistake: {
+        wrong: 'I am agree with you, but I am disagree about the price.',
+        right: 'I agree with you about the quality, but I disagree about the price.',
+        noteBn: 'Agree and disagree are verbs, so they do not need am before them.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Nadia: I think our study group should meet on Friday evening.', bn: 'An opinion to respond to.' },
+        { en: 'Rafi: I agree. Friday is easier because nobody has classes then.', bn: 'Full agreement + reason.' },
+        { en: 'Nadia: We could also meet online every week.', bn: 'A new suggestion.' },
+        { en: 'Rafi: I see your point, but speaking practice is better face to face.', bn: 'Partly agree: true part first, then but.' },
+        { en: 'Nadia: Online meetings save travel time, though.', bn: 'A reason for the other side.' },
+        { en: 'Rafi: That is true, but some students have a weak internet connection.', bn: 'Partly agree with a problem.' },
+        { en: 'Nadia: So maybe we can meet online once a month instead.', bn: 'A middle idea both sides can accept.' },
+        { en: 'Rafi: That sounds fair. What do the others think?', bn: 'Agree with the compromise and ask back.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-6-p1', lessonId: 'communicator-6', type: 'listen_type',
+          prompt: 'Listening: listen and type the polite partly-agree sentence.',
+          promptBn: 'Listening: listen and type the polite partly-agree sentence.',
+          audioText: 'I see your point, but speaking practice is better face to face.',
+          answer: 'I see your point, but speaking practice is better face to face.',
+          explanationBn: 'I see your point accepts part of the idea; but introduces your different view.',
+          explanationEn: 'I see your point accepts part of the idea; but introduces your different view.',
+        },
+        {
+          id: 'communicator-6-p2', lessonId: 'communicator-6', type: 'fill_blank',
+          prompt: 'Fill in: I ___ with you because Friday is easier for everyone. (agree verb)',
+          promptBn: 'Fill in: I ___ with you because Friday is easier for everyone. (agree verb)',
+          answer: 'agree',
+          explanationBn: 'Say I agree with you. Agree is a verb, so no am is needed.',
+          explanationEn: 'Say I agree with you. Agree is a verb, so no am is needed.',
+        },
+        {
+          id: 'communicator-6-p3', lessonId: 'communicator-6', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I am not so sure because some students have a weak internet connection."',
+          promptBn: 'Speaking: say aloud, "I am not so sure because some students have a weak internet connection."',
+          answer: 'I am not so sure because some students have a weak internet connection.',
+          explanationBn: 'I am not so sure disagrees politely, and because gives your reason.',
+          explanationEn: 'I am not so sure disagrees politely, and because gives your reason.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: respond to this opinion in three sentences: "Students should do all homework online." Agree, partly agree, or disagree politely, give one reason, and ask a question back. Writing: write your three sentences first.',
+      promptEn: 'Speaking task: respond to this opinion in three sentences: "Students should do all homework online." Agree, partly agree, or disagree politely, give one reason, and ask a question back. Writing: write your three sentences first.',
+      sampleAnswer:
+        'I see your point because online homework is easy to send and check. However, I am not so sure it should be all online, because writing by hand helps me remember new words. What do you think about using both?',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-6-q1', lessonId: 'communicator-6', type: 'mcq',
+          prompt: 'Which reply partly agrees?',
+          options: ['That is true, but the price is still too high.', 'Yes, definitely. Let us do it.', 'No. You are wrong.'],
+          answer: 'That is true, but the price is still too high.',
+          explanationBn: 'That is true accepts one part, and but adds the part you do not accept.',
+          explanationEn: 'That is true accepts one part, and but adds the part you do not accept.',
+        },
+        {
+          id: 'communicator-6-q2', lessonId: 'communicator-6', type: 'mcq',
+          prompt: 'Choose the correct sentence:',
+          options: ['I agree with you about the quality.', 'I am agree with you about the quality.', 'I agreeing with you about the quality.'],
+          answer: 'I agree with you about the quality.',
+          explanationBn: 'Agree is a verb: I agree with you, with no am.',
+          explanationEn: 'Agree is a verb: I agree with you, with no am.',
+        },
+        {
+          id: 'communicator-6-q3', lessonId: 'communicator-6', type: 'fill_blank',
+          prompt: 'Fill in the missing word: I see your point, ___ I prefer a real classroom.',
+          answer: 'but',
+          explanationBn: 'But connects the part you accept with your different view.',
+          explanationEn: 'But connects the part you accept with your different view.',
+        },
+        {
+          id: 'communicator-6-q4', lessonId: 'communicator-6', type: 'mcq',
+          prompt: 'What makes a disagreement polite and clear?',
+          options: ['A soft phrase plus a reason about the idea.', 'Saying the other person is wrong, loudly.', 'Giving no reason at all.'],
+          answer: 'A soft phrase plus a reason about the idea.',
+          explanationBn: 'I am not so sure plus because... challenges the idea, not the person.',
+          explanationEn: 'I am not so sure plus because... challenges the idea, not the person.',
+        },
+        {
+          id: 'communicator-6-q5', lessonId: 'communicator-6', type: 'matching',
+          prompt: 'Match each phrase with its job:',
+          promptBn: 'Match each phrase with its job:',
+          pairs: [
+            ['I agree because...', 'full agreement with a reason'],
+            ['I see your point, but...', 'partly agree'],
+            ['What do you think?', 'ask back and keep talking'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Agree fully with a reason, partly agree with but, and ask back to continue the discussion.',
+          explanationEn: 'Agree fully with a reason, partly agree with but, and ask back to continue the discussion.',
+        },
+      ],
+    },
+  },
+};
+
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -2630,7 +2771,6 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'communicator-6', courseId: 'communicator', order: 6, titleEn: 'Agree & Disagree', titleBn: 'সম্মতি ও দ্বিমত প্রকাশ' },
   { id: 'communicator-7', courseId: 'communicator', order: 7, titleEn: 'First & Second Conditional', titleBn: 'First ও Second Conditional' },
   { id: 'communicator-8', courseId: 'communicator', order: 8, titleEn: 'Paragraph Writing', titleBn: 'প্যারাগ্রাফ লেখা' },
   { id: 'communicator-9', courseId: 'communicator', order: 9, titleEn: 'Passive Voice', titleBn: 'Passive Voice' },
@@ -2652,7 +2792,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
