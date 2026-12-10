@@ -11,8 +11,8 @@ describe('B1 paragraph writing pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'communicator-12')).toHaveLength(1);
     expect(getNextLessonId('communicator-13')).toBe('communicator-12');
-    // The Communicator path is now complete: paragraph writing is the last B1 lesson.
-    expect(getNextLessonId('communicator-12')).toBe('advanced-1');
+    // Small talk follows paragraph writing; the Communicator path now has 14 lessons.
+    expect(getNextLessonId('communicator-12')).toBe('communicator-14');
   });
 
   it('contains examples, practice, a task and answerable quiz questions', () => {

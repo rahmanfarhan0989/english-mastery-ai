@@ -3778,6 +3778,151 @@ const passiveVoiceLesson: LessonContent = {
   },
 };
 
+// Communication rotation pack. Research basis: British Council English
+// Online guide to small talk (soft openers, safe topics, follow-up
+// questions, polite endings) and BBC Learning English "How to make small
+// talk" (keep the chat going after the greeting; ask about one detail).
+// All dialogue lines, examples, drills and questions below are original.
+const smallTalkLesson: LessonContent = {
+  id: 'communicator-14',
+  courseId: 'communicator',
+  order: 14,
+  titleEn: 'Communication: Small Talk with a New Colleague',
+  titleBn: 'Communication: Small Talk with a New Colleague',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you meet a new colleague at the office kitchen. Which opener is friendly? "Hi, I am Tanvir. I just joined the design team." or "What is your salary?"?',
+      promptBn: 'Warm-up: you meet a new colleague at the office kitchen. Which opener is friendly? "Hi, I am Tanvir. I just joined the design team." or "What is your salary?"?',
+      quickQuestion: 'Choose the friendly opener for a first chat:',
+      quickOptions: ['Hi, I am Tanvir. I just joined the design team.', 'What is your salary?', 'Who do you vote for?'],
+      quickAnswer: 'Hi, I am Tanvir. I just joined the design team.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use small talk for a short friendly chat with a colleague: at the office kitchen, before a meeting, or on the first day with someone new.',
+      whenToUseEn: 'Use small talk for a short friendly chat with a colleague: at the office kitchen, before a meeting, or on the first day with someone new.',
+      structure: 'Greet + introduce yourself: "Morning! I am Tanvir. I just joined the design team." Ask one safe question: "How was your weekend?" or "How was your first week?" React + share a little: "Oh, nice! I watched a film with my family." Ask one follow-up question from the answer. End politely: "Well, I should get back to my desk. Catch you later!"',
+      rulesBn: [
+        'Start with a soft opener about the situation, not a personal question: the weekend, the weather, the journey, or work in general.',
+        'Safe topics: weekend plans, holidays, hobbies, sport, films, food, the journey to work. Avoid salary, politics, religion, gossip and personal health.',
+        'Listen for one detail in the answer and ask a follow-up question about it: "I went hiking." → "Oh, nice! Where did you go?"',
+        'Share a little about yourself too, then ask back: "I watched a film with my family. What about you?"',
+        'End the chat politely before you leave: "Well, I should get back to my desk. Catch you later!"',
+      ],
+      commonMistake: {
+        wrong: 'A: "How was your weekend?" B: "Good." (silence)',
+        right: 'A: "How was your weekend?" B: "Good, thanks. I visited my cousin in Cumilla. How about you?"',
+        noteBn: 'A one-word answer stops the chat. Add one detail and ask back, so the other person has something to answer.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Tanvir: "Morning! I am Tanvir. I just joined the design team."', bn: 'Line 1, introduce yourself first when you meet someone new.' },
+        { en: 'Nusrat: "Nice to meet you, Tanvir. I am Nusrat. How was your first week?"', bn: 'Line 2, welcome the new colleague and ask a safe question.' },
+        { en: 'Tanvir: "It was good, thanks. I spent most of it learning the new system."', bn: 'Line 3, a short answer with one detail to talk about.' },
+        { en: 'Nusrat: "Oh, nice! What did you do before you joined us?"', bn: 'Line 4, a follow-up question from the detail in the answer.' },
+        { en: 'Tanvir: "I worked in a small shop in Chattogram. How about you — how long have you worked here?"', bn: 'Line 5, answer the question, then ask back.' },
+        { en: 'Nusrat: "Three years now. Did you have a good weekend?"', bn: 'Line 6, share a little, then move to a new safe topic.' },
+        { en: 'Tanvir: "Yes, I watched a film with my family. What about you?"', bn: 'Line 7, a short answer with a detail, then ask back.' },
+        { en: 'Tanvir: "Well, I should get back to my desk. Catch you later, Nusrat!"', bn: 'Line 8, end the chat politely before you leave.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-14-p1', lessonId: 'communicator-14', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Morning! I am Tanvir. I just joined the design team.',
+          answer: 'Morning! I am Tanvir. I just joined the design team.',
+          explanationBn: 'Introduce yourself first when you meet someone new.',
+          explanationEn: 'Introduce yourself first when you meet someone new.',
+        },
+        {
+          id: 'communicator-14-p2', lessonId: 'communicator-14', type: 'fill_blank',
+          prompt: 'Fill in: Well, I should get back to my desk. ___ you later!',
+          promptBn: 'Fill in: Well, I should get back to my desk. ___ you later!',
+          answer: 'Catch',
+          explanationBn: 'Catch you later is a friendly way to end small talk.',
+          explanationEn: 'Catch you later is a friendly way to end small talk.',
+        },
+        {
+          id: 'communicator-14-p3', lessonId: 'communicator-14', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Well, I should get back to my desk. Catch you later, Nusrat!"',
+          promptBn: 'Speaking: say aloud, "Well, I should get back to my desk. Catch you later, Nusrat!"',
+          answer: 'Well, I should get back to my desk. Catch you later, Nusrat!',
+          explanationBn: 'Say the polite ending before you leave.',
+          explanationEn: 'Say the polite ending before you leave.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: role-play small talk with a new colleague at the office kitchen. Greet and introduce yourself, ask about their weekend, ask one follow-up question about their answer, and end politely. Say 4 or 5 short lines. Speaking: say your lines aloud.',
+      promptEn: 'Speaking task: role-play small talk with a new colleague at the office kitchen. Greet and introduce yourself, ask about their weekend, ask one follow-up question about their answer, and end politely. Say 4 or 5 short lines. Speaking: say your lines aloud.',
+      sampleAnswer:
+        'You: "Morning! I am Tanvir. I just joined the design team. How was your weekend?" Colleague: "Good, thanks. I went to the park with my children." You: "Oh, nice! Is the park near your home?" Colleague: "Yes, just ten minutes away." You: "Well, I should get back to my desk. Catch you later!"',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-14-q1', lessonId: 'communicator-14', type: 'mcq',
+          prompt: 'Which question is safe small talk with a new colleague?',
+          options: ['How was your weekend?', 'How much do you earn?', 'Who do you vote for?'],
+          answer: 'How was your weekend?',
+          explanationBn: 'The weekend is a safe topic; salary and politics are not.',
+          explanationEn: 'The weekend is a safe topic; salary and politics are not.',
+        },
+        {
+          id: 'communicator-14-q2', lessonId: 'communicator-14', type: 'mcq',
+          prompt: 'Your colleague says, "I went hiking on Saturday." What keeps the chat going?',
+          options: ['Oh, nice! Where did you go?', 'OK.', 'I must go now.'],
+          answer: 'Oh, nice! Where did you go?',
+          explanationBn: 'A follow-up question about one detail keeps the chat going.',
+          explanationEn: 'A follow-up question about one detail keeps the chat going.',
+        },
+        {
+          id: 'communicator-14-q3', lessonId: 'communicator-14', type: 'fill_blank',
+          prompt: 'Fill in: Well, I should get back to my ___. Catch you later!',
+          answer: 'desk',
+          explanationBn: 'I should get back to my desk ends the chat politely.',
+          explanationEn: 'I should get back to my desk ends the chat politely.',
+        },
+        {
+          id: 'communicator-14-q4', lessonId: 'communicator-14', type: 'mcq',
+          prompt: 'Which is the best way to end small talk?',
+          options: ['Well, I should get back to my desk. Catch you later!', 'Goodbye forever.', 'Walk away without a word.'],
+          answer: 'Well, I should get back to my desk. Catch you later!',
+          explanationBn: 'A short polite ending is friendly; leaving without a word is not.',
+          explanationEn: 'A short polite ending is friendly; leaving without a word is not.',
+        },
+        {
+          id: 'communicator-14-q5', lessonId: 'communicator-14', type: 'matching',
+          prompt: 'Match each line with its job in small talk:',
+          promptBn: 'Match each line with its job in small talk:',
+          pairs: [
+            ['How was your weekend?', 'safe topic'],
+            ['I am Tanvir. I just joined the design team.', 'introduce yourself'],
+            ['Catch you later!', 'end politely'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Open with a safe topic, introduce yourself first, and end politely.',
+          explanationEn: 'Open with a safe topic, introduce yourself first, and end politely.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -3804,7 +3949,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
