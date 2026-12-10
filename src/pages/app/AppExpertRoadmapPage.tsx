@@ -158,7 +158,7 @@ export const AppExpertRoadmapPage: React.FC = () => {
             </p>
           </div>
           <div className="rounded-2xl bg-white/80 px-5 py-4 text-center dark:bg-slate-900/80">
-            <p className="text-2xl font-extrabold text-emerald-500">
+            <p className="text-2xl font-extrabold text-emerald-600">
               {completedGates}/{totalGates}
             </p>
             <p className="text-xs font-semibold text-slate-500">Mastery gates checked</p>
@@ -188,7 +188,7 @@ export const AppExpertRoadmapPage: React.FC = () => {
       <section className="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-indigo-500">
+            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-indigo-600">
               <Target className="h-4 w-4" /> Today’s mission
             </p>
             <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
@@ -211,7 +211,7 @@ export const AppExpertRoadmapPage: React.FC = () => {
                 </span>
                 <span>
                   <span className="block font-bold text-slate-900 dark:text-white">
-                    {item.title} <span className="text-xs text-emerald-500">• {item.minutes} min</span>
+                    {item.title} <span className="text-xs text-emerald-600">• {item.minutes} min</span>
                   </span>
                   <span className="mt-1 block text-sm leading-5 text-slate-500 dark:text-slate-400">
                     {item.detail}
@@ -224,7 +224,7 @@ export const AppExpertRoadmapPage: React.FC = () => {
       </section>
 
       <section id="mastery-gates" className="scroll-mt-24 rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
-        <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-500">
+        <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600">
           <ClipboardCheck className="h-4 w-4" /> A1–C1 mastery gates
         </p>
         <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
@@ -281,7 +281,7 @@ export const AppExpertRoadmapPage: React.FC = () => {
                 <span>
                   <span className="flex items-center gap-2 font-bold text-slate-900 dark:text-white">
                     {gate.label}
-                    {checked && <CheckCircle2 className="h-4 w-4 text-emerald-500" />}
+                    {checked && <CheckCircle2 className="h-4 w-4 text-emerald-600" />}
                   </span>
                   <span className="mt-1 block text-sm leading-5 text-slate-500 dark:text-slate-400">
                     {gate.check}
@@ -305,7 +305,7 @@ export const AppExpertRoadmapPage: React.FC = () => {
               to={entry.href}
               className="rounded-2xl border border-slate-200 bg-white p-5 transition hover:border-emerald-500 dark:border-slate-800 dark:bg-slate-900"
             >
-              <Icon className="h-6 w-6 text-emerald-500" />
+              <Icon className="h-6 w-6 text-emerald-600" />
               <h3 className="mt-3 font-extrabold text-slate-900 dark:text-white">{entry.title}</h3>
               <p className="mt-1 text-sm leading-5 text-slate-500 dark:text-slate-400">{entry.detail}</p>
               <span className="mt-3 inline-flex items-center gap-1 text-sm font-bold text-emerald-600 dark:text-emerald-300">

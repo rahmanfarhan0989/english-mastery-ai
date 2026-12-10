@@ -42,7 +42,7 @@ export const LessonPlayer: React.FC = () => {
     return (
       <div className="mx-auto max-w-2xl rounded-2xl border border-slate-200 dark:border-slate-800 p-8 text-center">
         <p className="text-lg font-semibold">Lesson not found.</p>
-        <Link to="/learn" className="mt-4 inline-block text-emerald-500 underline">
+        <Link to="/learn" className="mt-4 inline-block text-emerald-600 underline">
           Back to Roadmap
         </Link>
       </div>
@@ -105,7 +105,7 @@ export const LessonPlayer: React.FC = () => {
               type="button"
               key={tab.key}
               onClick={() => setStepIdx(idx)}
-              className={`rounded-xl border px-3 py-2 text-left text-xs transition ${
+              className={`rounded-full border px-3 py-2 text-left text-xs transition ${
                 idx === stepIdx
                   ? 'border-emerald-500 bg-emerald-500/15 font-bold text-emerald-600 dark:text-emerald-300'
                   : idx < stepIdx
@@ -142,7 +142,7 @@ export const LessonPlayer: React.FC = () => {
                     className={`rounded-xl border p-3.5 text-left text-sm font-medium transition ${
                       chosen
                         ? isCorrect
-                          ? 'border-emerald-500 bg-emerald-500/15 text-emerald-600 dark:text-emerald-300'
+                          ? 'border-success-500 bg-success-500/15 text-success-600 dark:text-success-300'
                           : 'border-rose-500 bg-rose-500/10 text-rose-500'
                         : 'border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
                     }`}
@@ -157,7 +157,7 @@ export const LessonPlayer: React.FC = () => {
 
         {currentTab.key === 'explanation' && (
           <div className="space-y-5">
-            <div className="flex items-center gap-2 text-emerald-500 font-semibold text-sm">
+            <div className="flex items-center gap-2 text-emerald-600 font-semibold text-sm">
               <BookOpen className="h-4 w-4" />
               {lang === 'bn' ? 'বাংলায় সহজ ব্যাখ্যা' : 'Clear Bangla & English Guide'}
             </div>
@@ -172,7 +172,7 @@ export const LessonPlayer: React.FC = () => {
             <ul className="space-y-2 text-sm text-slate-700 dark:text-slate-300">
               {lesson.stages.explanation.rulesBn.map((rule) => (
                 <li key={rule} className="flex items-start gap-2">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-500" />
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
                   <span>{rule}</span>
                 </li>
               ))}
@@ -187,7 +187,7 @@ export const LessonPlayer: React.FC = () => {
                   {lesson.stages.explanation.commonMistake.wrong}
                 </span>{' '}
                 →{' '}
-                <span className="font-semibold text-emerald-600 dark:text-emerald-400">
+                <span className="font-semibold text-success-600 dark:text-success-400">
                   {lesson.stages.explanation.commonMistake.right}
                 </span>
               </p>
@@ -200,7 +200,7 @@ export const LessonPlayer: React.FC = () => {
 
         {currentTab.key === 'examples' && (
           <div className="space-y-4">
-            <div className="flex items-center gap-2 text-sm font-semibold text-sky-500">
+            <div className="flex items-center gap-2 text-sm font-semibold text-sky-600">
               <Headphones className="h-4 w-4" />
               {lang === 'bn' ? 'উদাহরণ শুনুন ও পড়ুন' : 'Listen & Read Examples'}
             </div>
@@ -239,7 +239,7 @@ export const LessonPlayer: React.FC = () => {
 
         {currentTab.key === 'task' && (
           <div className="space-y-4">
-            <div className="flex items-center gap-2 text-sm font-semibold text-indigo-500">
+            <div className="flex items-center gap-2 text-sm font-semibold text-indigo-600">
               <MessageSquare className="h-4 w-4" />
               {lesson.stages.task.mode.toUpperCase()} TASK (3 min)
             </div>
@@ -260,7 +260,7 @@ export const LessonPlayer: React.FC = () => {
             <button
               type="button"
               onClick={() => setShowSample((s) => !s)}
-              className="text-sm font-medium text-emerald-500 hover:underline"
+              className="text-sm font-medium text-emerald-600 hover:underline"
             >
               {showSample
                 ? lang === 'bn'
@@ -300,7 +300,7 @@ export const LessonPlayer: React.FC = () => {
           type="button"
           disabled={stepIdx === 0}
           onClick={() => setStepIdx((s) => Math.max(0, s - 1))}
-          className="inline-flex items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 px-4 py-2.5 text-sm font-medium disabled:opacity-40"
+          className="inline-flex items-center gap-2 rounded-full border border-slate-300 dark:border-slate-700 px-4 py-2.5 text-sm font-medium disabled:opacity-40"
         >
           <ArrowLeft className="h-4 w-4" />
           {lang === 'bn' ? 'আগের ধাপ' : 'Previous'}
@@ -310,7 +310,7 @@ export const LessonPlayer: React.FC = () => {
           <button
             type="button"
             onClick={() => setStepIdx((s) => Math.min(STAGE_TABS.length - 1, s + 1))}
-            className="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-slate-950 hover:bg-emerald-400"
+            className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-slate-950 shadow-gold hover:bg-emerald-400"
           >
             {lang === 'bn' ? 'পরবর্তী ধাপ' : 'Next Stage'}
             <ArrowRight className="h-4 w-4" />
@@ -320,7 +320,7 @@ export const LessonPlayer: React.FC = () => {
             <Link
               to={`/lesson/${nextLessonId}`}
               onClick={() => setStepIdx(0)}
-              className="inline-flex items-center gap-2 rounded-xl bg-indigo-500 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-400"
+              className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-slate-950 shadow-gold hover:bg-emerald-400"
             >
               {lang === 'bn' ? 'পরবর্তী লেসনে যান' : 'Go to Next Lesson'}
               <ArrowRight className="h-4 w-4" />

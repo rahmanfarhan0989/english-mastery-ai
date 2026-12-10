@@ -46,7 +46,7 @@ export const PricingPage: React.FC = () => {
   const { profile, setPlanTier } = useApp();
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-12 space-y-8">
+    <div className="mx-auto max-w-5xl px-4 py-16 space-y-8">
       <SeoHead
         title="Pricing — Free, Premium & Pro | English Mastery AI"
         description="Affordable plans via bKash, Nagad, and Card. Start free with Foundation lessons and daily quizzes."
@@ -74,11 +74,11 @@ export const PricingPage: React.FC = () => {
             >
               <div>
                 <h2 className="text-xl font-bold text-slate-900 dark:text-white">{tier.name}</h2>
-                <p className="mt-2 text-2xl font-extrabold text-emerald-500">{tier.price}</p>
+                <p className="mt-2 text-2xl font-extrabold text-emerald-600">{tier.price}</p>
                 <ul className="mt-5 space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
                   {tier.features.map((f) => (
                     <li key={f} className="flex items-start gap-2">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-500" />
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
                       <span>{f}</span>
                     </li>
                   ))}

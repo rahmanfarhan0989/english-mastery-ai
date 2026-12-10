@@ -70,7 +70,7 @@ export const GetStartedPage: React.FC = () => {
   };
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10 space-y-6 pb-24">
+    <div className="mx-auto max-w-3xl px-4 py-14 space-y-6 pb-24">
       <SeoHead
         title="Get Started — Personalized English Roadmap | English Mastery AI"
         description="Build your custom English & IELTS study plan in 60 seconds with a quick speaking check."
@@ -78,7 +78,7 @@ export const GetStartedPage: React.FC = () => {
 
       {/* Progress */}
       <div className="space-y-2">
-        <div className="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-emerald-500">
+        <div className="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-emerald-600">
           <span>Step {step} of 4</span>
           <span>60-Second Setup</span>
         </div>
@@ -93,7 +93,7 @@ export const GetStartedPage: React.FC = () => {
       {/* Step 1: Goal */}
       {step === 1 && (
         <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 space-y-5">
-          <div className="flex items-center gap-2 text-indigo-500 text-xs font-bold uppercase">
+          <div className="flex items-center gap-2 text-indigo-600 text-xs font-bold uppercase">
             <Target className="h-4 w-4" /> Step 1 • Primary Goal
           </div>
           <h1 className="text-2xl font-extrabold text-slate-900 dark:text-white">
@@ -137,7 +137,7 @@ export const GetStartedPage: React.FC = () => {
       {/* Step 2: Level */}
       {step === 2 && (
         <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 space-y-5">
-          <div className="flex items-center gap-2 text-indigo-500 text-xs font-bold uppercase">
+          <div className="flex items-center gap-2 text-indigo-600 text-xs font-bold uppercase">
             <Compass className="h-4 w-4" /> Step 2 • Current Level
           </div>
           <h2 className="text-2xl font-extrabold text-slate-900 dark:text-white">
@@ -188,7 +188,7 @@ export const GetStartedPage: React.FC = () => {
       {/* Step 3: Daily Commitment */}
       {step === 3 && (
         <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 space-y-5">
-          <div className="flex items-center gap-2 text-indigo-500 text-xs font-bold uppercase">
+          <div className="flex items-center gap-2 text-indigo-600 text-xs font-bold uppercase">
             <Clock className="h-4 w-4" /> Step 3 • Daily Micro-Goal
           </div>
           <h2 className="text-2xl font-extrabold text-slate-900 dark:text-white">
@@ -212,7 +212,7 @@ export const GetStartedPage: React.FC = () => {
                 <div className="text-lg font-extrabold text-slate-900 dark:text-white">
                   {d.label}
                 </div>
-                <div className="mt-1 text-xs font-medium text-emerald-500">{d.tag}</div>
+                <div className="mt-1 text-xs font-medium text-emerald-600">{d.tag}</div>
               </button>
             ))}
           </div>
@@ -241,7 +241,7 @@ export const GetStartedPage: React.FC = () => {
       {/* Step 4: Quick Speaking Diagnostic */}
       {step === 4 && (
         <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 space-y-5">
-          <div className="flex items-center gap-2 text-emerald-500 text-xs font-bold uppercase">
+          <div className="flex items-center gap-2 text-emerald-600 text-xs font-bold uppercase">
             <Sparkles className="h-4 w-4" /> Step 4 • 30-Second Speaking Check
           </div>
           <h2 className="text-2xl font-extrabold text-slate-900 dark:text-white">
@@ -269,7 +269,7 @@ export const GetStartedPage: React.FC = () => {
                 {listening ? 'Listening...' : 'Speak with Mic'}
               </button>
             )}
-            <div className="text-xs font-semibold text-emerald-500 flex items-center gap-1.5">
+            <div className="text-xs font-semibold text-emerald-600 flex items-center gap-1.5">
               <CheckCircle2 className="h-4 w-4" />
               {micSample.trim()
                 ? `${micSample.trim().split(/\s+/).length} words captured — Ready!`

@@ -123,7 +123,7 @@ export const AppPracticePage: React.FC = () => {
                   setTestDoneSummary(null);
                   setShow50Test((v) => !v);
                 }}
-                className="rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-indigo-500"
+                className="rounded-xl bg-slate-900 dark:bg-white px-4 py-2.5 text-sm font-bold text-white dark:text-slate-950 hover:bg-slate-800 dark:hover:bg-slate-100"
               >
                 {show50Test
                   ? bn
@@ -215,7 +215,7 @@ export const AppPracticePage: React.FC = () => {
                         {userTry && (
                           <p
                             className={`text-xs font-semibold ${
-                              isExact ? 'text-emerald-500' : 'text-amber-500'
+                              isExact ? 'text-emerald-600' : 'text-amber-600'
                             }`}
                           >
                             {isExact
@@ -247,12 +247,12 @@ export const AppPracticePage: React.FC = () => {
           {/* 12 Tenses Master Table */}
           <section className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-4">
             <div className="flex items-center gap-2">
-              <BookOpen className="h-5 w-5 text-emerald-500" />
+              <BookOpen className="h-5 w-5 text-emerald-600" />
               <h2 className="text-lg font-bold text-slate-900 dark:text-white">
                 {bn ? '১২টি Tense মাস্টার টেবিল' : '12 Tenses Master Table'}
               </h2>
             </div>
-            <div className="overflow-x-auto">
+            <div className="table-box overflow-x-auto">
               <table className="w-full text-left text-sm">
                 <thead>
                   <tr className="border-b border-slate-200 dark:border-slate-800 text-xs uppercase text-slate-500">
@@ -348,7 +348,7 @@ export const AppPracticePage: React.FC = () => {
                       <button
                         type="button"
                         onClick={() => speakText(p.en)}
-                        className="shrink-0 rounded-lg bg-emerald-500/15 p-1.5 text-emerald-500"
+                        className="shrink-0 rounded-lg bg-emerald-500/15 p-1.5 text-emerald-600"
                       >
                         <Volume2 className="h-4 w-4" />
                       </button>
@@ -365,7 +365,7 @@ export const AppPracticePage: React.FC = () => {
       {activeTab === 'srs' && (
         <div className="space-y-6">
           <section className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-4">
-            <div className="flex items-center gap-2 text-amber-500 font-bold">
+            <div className="flex items-center gap-2 text-amber-600 font-bold">
               <RefreshCw className="h-5 w-5" />
               <h2>{bn ? 'ভুল প্রশ্নের রিভিশন (1, 3, 7, 14 দিন)' : 'Spaced Repetition Queue'}</h2>
             </div>
@@ -385,7 +385,7 @@ export const AppPracticePage: React.FC = () => {
                     <p className="font-semibold text-sm">{item.prompt}</p>
                     {revealed[item.questionId] ? (
                       <div className="space-y-2">
-                        <p className="text-sm text-emerald-500 font-bold">Answer: {item.answerText}</p>
+                        <p className="text-sm text-emerald-600 font-bold">Answer: {item.answerText}</p>
                         <p className="text-xs text-slate-500">{item.explanationBn}</p>
                         <div className="flex gap-2">
                           <button
@@ -408,7 +408,7 @@ export const AppPracticePage: React.FC = () => {
                       <button
                         type="button"
                         onClick={() => setRevealed((p) => ({ ...p, [item.questionId]: true }))}
-                        className="text-xs font-semibold text-emerald-500 hover:underline"
+                        className="text-xs font-semibold text-emerald-600 hover:underline"
                       >
                         {bn ? 'উত্তর দেখুন' : 'Show Answer'}
                       </button>
@@ -430,11 +430,11 @@ export const AppPracticePage: React.FC = () => {
                   className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/60 p-4"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="text-base font-bold text-emerald-500">{w.word}</span>
+                    <span className="text-base font-bold text-emerald-600">{w.word}</span>
                     <button
                       type="button"
                       onClick={() => speakText(`${w.word}. ${w.example}`)}
-                      className="rounded-lg bg-emerald-500/15 p-1.5 text-emerald-500"
+                      className="rounded-lg bg-emerald-500/15 p-1.5 text-emerald-600"
                     >
                       <Volume2 className="h-4 w-4" />
                     </button>

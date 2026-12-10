@@ -13,7 +13,7 @@ const SKILL_COURSES = [
 
 export const SkillsPage: React.FC = () => {
   return (
-    <div className="mx-auto max-w-5xl px-4 py-12 space-y-8">
+    <div className="mx-auto max-w-5xl px-4 py-16 space-y-8">
       <SeoHead
         title="Job & Freelancing Skills — English Mastery AI"
         description="Self-paced career courses with real projects and certificates: Job Ready, Freelancing, Digital Marketing, Computer, Soft Skills, AI Tools."

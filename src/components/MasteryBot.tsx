@@ -30,7 +30,7 @@ export const MasteryBot: React.FC<{ streak: number }> = ({ streak }) => {
           type="button"
           onClick={handleTap}
           aria-label="Tap Mastery Bot for voice encouragement"
-          className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-indigo-600 text-white shadow-lg shadow-indigo-500/25 transition-transform hover:scale-105 active:scale-95 ${
+          className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-950 shadow-lg shadow-amber-500/25 transition-transform hover:scale-105 active:scale-95 ${
             bouncing ? '-translate-y-1.5 scale-110' : ''
           }`}
         >
@@ -53,7 +53,7 @@ export const MasteryBot: React.FC<{ streak: number }> = ({ streak }) => {
       <button
         type="button"
         onClick={handleTap}
-        className="shrink-0 inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-3.5 py-2 text-xs font-bold text-white hover:bg-indigo-500"
+        className="shrink-0 inline-flex items-center gap-1.5 rounded-xl bg-slate-900 dark:bg-white px-3.5 py-2 text-xs font-bold text-white dark:text-slate-950 hover:bg-slate-800 dark:hover:bg-slate-100"
       >
         <Volume2 className="h-3.5 w-3.5" />
         Talk

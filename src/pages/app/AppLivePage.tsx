@@ -9,7 +9,7 @@ export const AppLivePage: React.FC = () => {
   return (
     <div className="space-y-6">
       <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
-        <div className="flex items-center gap-2 text-xs font-bold uppercase text-indigo-400">
+        <div className="flex items-center gap-2 text-xs font-bold uppercase text-indigo-600">
           <Video className="h-4 w-4" />
           Phase 4 · LiveKit / Jitsi Integration
         </div>
@@ -24,13 +24,13 @@ export const AppLivePage: React.FC = () => {
       </div>
 
       <div className="rounded-3xl border border-amber-500/30 bg-amber-500/10 p-6 space-y-3">
-        <div className="flex items-center gap-2 font-bold text-amber-500">
+        <div className="flex items-center gap-2 font-bold text-amber-600">
           <ShieldAlert className="h-5 w-5" />
           {bn ? 'সেফটি ও প্রাইভেসি নীতি' : 'Live Room Safety Guardrails'}
         </div>
         <ul className="space-y-2 text-sm text-slate-700 dark:text-slate-300">
           <li className="flex items-center gap-2">
-            <Users className="h-4 w-4 text-amber-500 shrink-0" />
+            <Users className="h-4 w-4 text-amber-600 shrink-0" />
             <span>
               {bn
                 ? 'বয়স অনুযায়ী আলাদা রুম: Under-18 শিক্ষার্থীদের কখনো র‍্যান্ডম অ্যাডাল্টের সাথে ম্যাচ করা হবে না।'

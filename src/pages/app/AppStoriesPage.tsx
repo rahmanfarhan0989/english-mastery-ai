@@ -38,7 +38,7 @@ export const AppStoriesPage: React.FC = () => {
       <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-500">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-600">
               <BookOpen className="h-3.5 w-3.5" /> 40-Story Complete English System
             </span>
             <h1 className="mt-2 text-2xl font-extrabold text-slate-900 dark:text-white">
@@ -49,7 +49,7 @@ export const AppStoriesPage: React.FC = () => {
             </p>
           </div>
           <div className="text-right">
-            <div className="text-2xl font-extrabold text-emerald-500">
+            <div className="text-2xl font-extrabold text-emerald-600">
               {overall.completedStories} / {overall.total}
             </div>
             <div className="text-xs text-slate-500">Stories Completed ({overall.pct}%)</div>
@@ -103,18 +103,18 @@ export const AppStoriesPage: React.FC = () => {
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
-                  <span className="rounded-lg bg-indigo-500/15 px-2.5 py-0.5 text-[11px] font-bold text-indigo-400">
+                  <span className="rounded-lg bg-indigo-500/15 px-2.5 py-0.5 text-[11px] font-bold text-indigo-600">
                     #{s.id} • {s.difficulty}
                   </span>
                   {complete ? (
-                    <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-500">
+                    <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-600">
                       <CheckCircle2 className="h-4 w-4" /> Complete
                     </span>
                   ) : (
                     <span className="text-xs font-semibold text-slate-500">{doneCount}/7</span>
                   )}
                 </div>
-                <h2 className="mt-3 text-base font-bold text-slate-900 group-hover:text-emerald-500 dark:text-white">
+                <h2 className="mt-3 text-base font-bold text-slate-900 group-hover:text-emerald-600 dark:text-white">
                   {s.title}
                 </h2>
                 <p className="mt-1 text-xs text-slate-500 dark:text-slate-400 line-clamp-2">

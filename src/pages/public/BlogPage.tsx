@@ -8,7 +8,7 @@ export const BlogPage: React.FC = () => {
   const bn = profile.lang === 'bn';
 
   return (
-    <div className="mx-auto max-w-4xl px-4 py-12 space-y-8">
+    <div className="mx-auto max-w-4xl px-4 py-16 space-y-8">
       <SeoHead
         title={
           bn
@@ -30,7 +30,7 @@ export const BlogPage: React.FC = () => {
         }}
       />
       <article className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-8 space-y-5">
-        <span className="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-500">
+        <span className="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-600">
           Grammar Guide • Tenses Made Easy
         </span>
         <h1 className="text-3xl font-extrabold text-slate-900 dark:text-white">

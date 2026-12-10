@@ -93,13 +93,13 @@ export const AppHomePage: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* First screen: start here */}
-      <section className="overflow-hidden rounded-3xl border border-emerald-500/30 bg-gradient-to-br from-emerald-500/15 via-white to-indigo-500/10 p-6 dark:via-slate-900 sm:p-8">
-        <p className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-300">
-          <Sparkles className="h-4 w-4" /> Start here today
+      <section className="hero-grid overflow-hidden rounded-3xl border border-emerald-500/30 bg-gradient-to-br from-emerald-500/15 via-white to-indigo-500/10 p-6 shadow-sm dark:via-slate-900 sm:p-8">
+        <p className="eyebrow">
+          Start here today
         </p>
         <div className="mt-3 flex flex-wrap items-end justify-between gap-5">
           <div className="max-w-2xl">
-            <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">
+            <h1 className="text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl">
               Welcome back, {profile.name}. Here is what to do next.
             </h1>
             <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-300 sm:text-base">
@@ -113,13 +113,13 @@ export const AppHomePage: React.FC = () => {
             <div className="mt-5 flex flex-wrap gap-3">
               <Link
                 to={primaryCta.to}
-                className="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-6 py-3.5 text-sm font-extrabold text-slate-950 shadow-sm transition hover:bg-emerald-400"
+                className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-6 py-3.5 text-sm font-extrabold text-slate-950 shadow-gold transition hover:bg-emerald-400"
               >
                 <PlayCircle className="h-5 w-5" /> {primaryCta.label}
               </Link>
               <Link
                 to="/my-learning"
-                className="inline-flex items-center gap-2 rounded-2xl border border-slate-300 bg-white/80 px-6 py-3.5 text-sm font-bold text-slate-800 transition hover:border-emerald-500 dark:border-slate-700 dark:bg-slate-900/80 dark:text-slate-100"
+                className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white/80 px-6 py-3.5 text-sm font-bold text-slate-800 transition hover:border-emerald-500 dark:border-slate-700 dark:bg-slate-900/80 dark:text-slate-100"
               >
                 <Library className="h-5 w-5" /> Lesson Library
               </Link>
@@ -127,19 +127,19 @@ export const AppHomePage: React.FC = () => {
           </div>
           <div className="grid grid-cols-3 gap-3 text-center">
             <div className="rounded-2xl bg-white/85 px-4 py-3 dark:bg-slate-900/85">
-              <p className="flex items-center justify-center gap-1 text-lg font-extrabold text-amber-500">
+              <p className="flex items-center justify-center gap-1 text-lg font-extrabold text-amber-600">
                 <Flame className="h-5 w-5" /> {profile.streak}
               </p>
               <p className="text-[11px] font-semibold text-slate-500">Day streak</p>
             </div>
             <div className="rounded-2xl bg-white/85 px-4 py-3 dark:bg-slate-900/85">
-              <p className="flex items-center justify-center gap-1 text-lg font-extrabold text-indigo-500">
+              <p className="flex items-center justify-center gap-1 text-lg font-extrabold text-indigo-600">
                 <Zap className="h-5 w-5" /> {profile.xp}
               </p>
               <p className="text-[11px] font-semibold text-slate-500">XP</p>
             </div>
             <div className="rounded-2xl bg-white/85 px-4 py-3 dark:bg-slate-900/85">
-              <p className="flex items-center justify-center gap-1 text-lg font-extrabold text-emerald-500">
+              <p className="flex items-center justify-center gap-1 text-lg font-extrabold text-emerald-600">
                 <Target className="h-5 w-5" /> {completedCount}
               </p>
               <p className="text-[11px] font-semibold text-slate-500">Lessons done</p>
@@ -152,7 +152,7 @@ export const AppHomePage: React.FC = () => {
       <section className={cardClass} aria-label="Today's mission">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <p className="text-xs font-extrabold uppercase tracking-wider text-indigo-500">
+            <p className="eyebrow">
               Today’s mission
             </p>
             <h2 className="mt-1 text-2xl font-extrabold text-slate-900 dark:text-white">
@@ -194,7 +194,7 @@ export const AppHomePage: React.FC = () => {
       <section className="grid gap-6 md:grid-cols-2">
         <div className={`${cardClass} flex flex-col justify-between`}>
           <div>
-            <p className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-emerald-500">
+            <p className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-emerald-600">
               <BookOpen className="h-4 w-4" /> Your next lesson
             </p>
             {nextLesson ? (
@@ -219,7 +219,7 @@ export const AppHomePage: React.FC = () => {
           </div>
           <Link
             to={nextLesson ? `/lesson/${nextLesson.id}` : '/my-learning'}
-            className="mt-5 inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-extrabold text-slate-950 transition hover:bg-emerald-400"
+            className="mt-5 inline-flex items-center justify-center gap-2 rounded-full bg-emerald-500 px-5 py-3 text-sm font-extrabold text-slate-950 shadow-gold transition hover:bg-emerald-400"
           >
             {nextLesson ? 'Start this lesson' : 'Open lesson library'}{' '}
             <ArrowRight className="h-4 w-4" />
@@ -228,7 +228,7 @@ export const AppHomePage: React.FC = () => {
 
         <div className={`${cardClass} flex flex-col justify-between`}>
           <div>
-            <p className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-amber-500">
+            <p className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-amber-600">
               <RefreshCw className="h-4 w-4" /> Review &amp; Word Bank
             </p>
             <h2 className="mt-2 text-2xl font-extrabold text-slate-900 dark:text-white">
@@ -246,13 +246,13 @@ export const AppHomePage: React.FC = () => {
           <div className="mt-5 flex flex-wrap gap-3">
             <Link
               to="/practice"
-              className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl border border-slate-300 px-5 py-3 text-sm font-bold transition hover:border-emerald-500 dark:border-slate-700"
+              className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-slate-300 px-5 py-3 text-sm font-bold transition hover:border-emerald-500 dark:border-slate-700"
             >
               Review now <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               to="/my-learning"
-              className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl border border-slate-300 px-5 py-3 text-sm font-bold transition hover:border-emerald-500 dark:border-slate-700"
+              className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-slate-300 px-5 py-3 text-sm font-bold transition hover:border-emerald-500 dark:border-slate-700"
             >
               <Bookmark className="h-4 w-4" /> Word Bank
             </Link>
@@ -264,7 +264,7 @@ export const AppHomePage: React.FC = () => {
       <section id="mastery-gates" className={`${cardClass} scroll-mt-24`}>
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <p className="text-xs font-extrabold uppercase tracking-wider text-emerald-500">
+            <p className="eyebrow">
               Your path • Basics to expert
             </p>
             <h2 className="mt-1 text-2xl font-extrabold text-slate-900 dark:text-white">
@@ -302,7 +302,7 @@ export const AppHomePage: React.FC = () => {
                     {isCurrent ? ' • You' : ''}
                   </span>
                   {gatesDone === level.gates.length && (
-                    <CheckCircle2 className="h-5 w-5 text-emerald-500" aria-label="Level checks complete" />
+                    <CheckCircle2 className="h-5 w-5 text-emerald-600" aria-label="Level checks complete" />
                   )}
                 </div>
                 <h3 className="mt-3 font-extrabold text-slate-900 dark:text-white">{level.title}</h3>
@@ -412,10 +412,10 @@ export const AppHomePage: React.FC = () => {
               <Link
                 key={`${tool.to}-${tool.title}`}
                 to={tool.to}
-                className="rounded-2xl border border-slate-200 bg-white p-5 transition hover:border-emerald-500 dark:border-slate-800 dark:bg-slate-900"
+                className="rounded-2xl border border-slate-200 bg-white p-5 transition hover:-translate-y-1 hover:border-emerald-500 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
               >
-                <Icon className="h-6 w-6 text-emerald-500" />
-                <p className="mt-3 text-[11px] font-extrabold uppercase tracking-wide text-indigo-500">
+                <Icon className="h-6 w-6 text-emerald-600" />
+                <p className="mt-3 text-[11px] font-extrabold uppercase tracking-wide text-indigo-600">
                   {tool.badge}
                 </p>
                 <h3 className="mt-1 font-extrabold text-slate-900 dark:text-white">{tool.title}</h3>

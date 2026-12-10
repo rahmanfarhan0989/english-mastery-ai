@@ -26,7 +26,7 @@ export const AppLearnPage: React.FC = () => {
           >
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <span className="text-xs font-bold uppercase tracking-wider text-emerald-500">
+                <span className="text-xs font-bold uppercase tracking-wider text-emerald-600">
                   {stage.level} · {stage.weeks}
                 </span>
                 <h2 className="text-xl font-bold text-slate-900 dark:text-white">
@@ -58,9 +58,9 @@ export const AppLearnPage: React.FC = () => {
                     <div className="flex items-center justify-between text-xs">
                       <span className="font-semibold text-slate-500">#{lesson.order}</span>
                       {completed ? (
-                        <CheckCircle2 className="h-4 w-4 text-emerald-500" />
+                        <CheckCircle2 className="h-4 w-4 text-emerald-600" />
                       ) : (
-                        <PlayCircle className="h-4 w-4 text-emerald-500" />
+                        <PlayCircle className="h-4 w-4 text-emerald-600" />
                       )}
                     </div>
                     <p className="mt-2 text-sm font-bold text-slate-900 dark:text-white">

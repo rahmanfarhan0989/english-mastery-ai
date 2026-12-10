@@ -75,7 +75,7 @@ export const AppSkillsPage: React.FC = () => {
             {bn ? 'মার্কেটিং ও কমিউনিকেশন কুইজ' : 'Marketing & Leadership Knowledge Check'}
           </h2>
           {quizScore !== null && (
-            <span className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500/15 px-3 py-1.5 text-sm font-bold text-emerald-500">
+            <span className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500/15 px-3 py-1.5 text-sm font-bold text-emerald-600">
               <CheckCircle2 className="h-4 w-4" />
               Score: {quizScore}%
             </span>

@@ -10,7 +10,7 @@ export const CoursesPage: React.FC = () => {
   const bn = profile.lang === 'bn';
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12 space-y-10">
+    <div className="mx-auto max-w-6xl px-4 py-16 space-y-10">
       <SeoHead
         title="Spoken English Course Bangla — Foundation to Advanced | English Mastery AI"
         description="Structured spoken English course in Bangla from A0-A1 Foundation to B2 Advanced."
@@ -36,7 +36,7 @@ export const CoursesPage: React.FC = () => {
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
-                  <span className="text-xs font-bold uppercase tracking-wider text-emerald-500">
+                  <span className="text-xs font-bold uppercase tracking-wider text-emerald-600">
                     {stage.level} · {stage.weeks}
                   </span>
                   <h2 className="text-xl font-bold text-slate-900 dark:text-white">
@@ -60,7 +60,7 @@ export const CoursesPage: React.FC = () => {
                     <div className="flex items-center justify-between text-xs text-slate-500">
                       <span>Lesson {l.order}</span>
                       {l.isReady ? (
-                        <CheckCircle2 className="h-4 w-4 text-emerald-500" />
+                        <CheckCircle2 className="h-4 w-4 text-emerald-600" />
                       ) : (
                         <Lock className="h-3.5 w-3.5 text-slate-400" />
                       )}

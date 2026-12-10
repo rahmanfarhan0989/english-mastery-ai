@@ -33,12 +33,12 @@ export const PlacementTest: React.FC = () => {
   if (result) {
     return (
       <div className="mx-auto max-w-2xl rounded-3xl border border-emerald-500/30 bg-white dark:bg-slate-900 p-8 text-center shadow-xl">
-        <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-500/15 text-emerald-500">
+        <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-500/15 text-emerald-600">
           <Award className="h-9 w-9" />
         </div>
         <h2 className="mt-4 text-2xl font-extrabold text-slate-900 dark:text-white">
           {profile.lang === 'bn' ? 'আপনার নির্ধারিত লেভেল:' : 'Your Assigned Level:'}{' '}
-          <span className="text-emerald-500">{result.level}</span>
+          <span className="text-emerald-600">{result.level}</span>
         </h2>
         <p className="mt-2 text-slate-600 dark:text-slate-300">
           {profile.lang === 'bn'
@@ -48,7 +48,7 @@ export const PlacementTest: React.FC = () => {
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <Link
             to="/learn"
-            className="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-6 py-3 font-semibold text-slate-950 hover:bg-emerald-400"
+            className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-6 py-3 font-semibold text-slate-950 shadow-gold hover:bg-emerald-400"
           >
             {profile.lang === 'bn' ? 'শেখা শুরু করুন' : 'Start Learning'}
             <ArrowRight className="h-4 w-4" />
@@ -60,7 +60,7 @@ export const PlacementTest: React.FC = () => {
               setAnswers({});
               setSecondsLeft(15 * 60);
             }}
-            className="rounded-xl border border-slate-300 dark:border-slate-700 px-5 py-3 text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800"
+            className="rounded-full border border-slate-300 dark:border-slate-700 px-5 py-3 text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800"
           >
             {profile.lang === 'bn' ? 'আবার টেস্ট দিন' : 'Retake Test'}
           </button>
@@ -82,7 +82,7 @@ export const PlacementTest: React.FC = () => {
             Vocabulary · Grammar · Listening · Speaking
           </p>
         </div>
-        <div className="inline-flex items-center gap-2 rounded-xl bg-amber-500/15 px-3.5 py-2 text-sm font-semibold text-amber-600 dark:text-amber-300">
+        <div className="inline-flex items-center gap-2 rounded-full bg-amber-500/15 px-3.5 py-2 text-sm font-semibold text-amber-600 dark:text-amber-300">
           <Clock className="h-4 w-4" />
           {mins}:{secs}
         </div>
@@ -143,7 +143,7 @@ export const PlacementTest: React.FC = () => {
 
       <button
         type="submit"
-        className="w-full rounded-xl bg-emerald-500 px-6 py-3.5 font-bold text-slate-950 hover:bg-emerald-400 transition"
+        className="w-full rounded-full bg-emerald-500 px-6 py-3.5 font-bold text-slate-950 shadow-gold hover:bg-emerald-400 transition"
       >
         {profile.lang === 'bn' ? 'লেভেল ফলাফল দেখুন' : 'Calculate My Level'}
       </button>

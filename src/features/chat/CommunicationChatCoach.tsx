@@ -235,7 +235,7 @@ export const CommunicationChatCoach: React.FC<{ lang: Lang }> = ({ lang }) => {
       <div className="space-y-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-500">
+            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-600">
               <Award className="h-6 w-6" />
             </div>
             <div>
@@ -260,7 +260,7 @@ export const CommunicationChatCoach: React.FC<{ lang: Lang }> = ({ lang }) => {
             <button
               type="button"
               onClick={() => setSelectedScenario(null)}
-              className="rounded-xl bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-500"
+              className="rounded-xl bg-emerald-500 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-emerald-400"
             >
               {lang === 'bn' ? 'সব সিনারিও' : 'All Scenarios'}
             </button>
@@ -315,7 +315,7 @@ export const CommunicationChatCoach: React.FC<{ lang: Lang }> = ({ lang }) => {
             <ul className="mt-2 space-y-1.5 text-sm text-slate-700 dark:text-slate-300">
               {selectedScenario.questions.slice(0, 5).map((q) => (
                 <li key={q.id} className="flex items-start gap-2">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-500" />
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
                   <span>{q.sampleNaturalAnswer}</span>
                 </li>
               ))}
@@ -380,7 +380,7 @@ export const CommunicationChatCoach: React.FC<{ lang: Lang }> = ({ lang }) => {
               onClick={() => setDifficulty('easy')}
               className={`rounded-lg px-2.5 py-1 text-xs font-medium ${
                 difficulty === 'easy'
-                  ? 'bg-emerald-600 text-white'
+                  ? 'bg-emerald-500 text-slate-950'
                   : 'border border-slate-200 text-slate-600 dark:border-slate-700 dark:text-slate-300'
               }`}
             >
@@ -391,7 +391,7 @@ export const CommunicationChatCoach: React.FC<{ lang: Lang }> = ({ lang }) => {
               onClick={() => setDifficulty('hard')}
               className={`rounded-lg px-2.5 py-1 text-xs font-medium ${
                 difficulty === 'hard'
-                  ? 'bg-indigo-600 text-white'
+                  ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-950'
                   : 'border border-slate-200 text-slate-600 dark:border-slate-700 dark:text-slate-300'
               }`}
             >
@@ -481,7 +481,7 @@ export const CommunicationChatCoach: React.FC<{ lang: Lang }> = ({ lang }) => {
 
           <button
             type="submit"
-            className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-500"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-emerald-400"
           >
             <Send className="h-4 w-4" />
             {lang === 'bn' ? 'ফিডব্যাক দেখুন' : 'Check Feedback'}
@@ -554,7 +554,7 @@ export const CommunicationChatCoach: React.FC<{ lang: Lang }> = ({ lang }) => {
             <button
               type="button"
               onClick={handleNextQuestion}
-              className="rounded-xl bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-500"
+              className="rounded-xl bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-slate-950 hover:bg-emerald-400"
             >
               {questionIndex + 1 >= selectedScenario.questions.length
                 ? lang === 'bn'

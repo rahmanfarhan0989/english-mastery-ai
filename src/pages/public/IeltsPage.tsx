@@ -15,13 +15,13 @@ export const IeltsPage: React.FC = () => {
   ];
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-12 space-y-8">
+    <div className="mx-auto max-w-5xl px-4 py-16 space-y-8">
       <SeoHead
         title="IELTS Preparation Bangladesh — Academic & General Training | English Mastery AI"
         description="8-week IELTS preparation roadmap for Bangladeshi candidates with original questions and estimated band feedback."
       />
       <div>
-        <span className="rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-500">
+        <span className="rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-600">
           Academic &amp; General Training · 8-Week Plan
         </span>
         <h1 className="mt-3 text-3xl font-extrabold text-slate-900 dark:text-white">
@@ -41,7 +41,7 @@ export const IeltsPage: React.FC = () => {
             className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5"
           >
             <h2 className="text-lg font-bold text-slate-900 dark:text-white">{m.name}</h2>
-            <p className="mt-1 text-xs font-semibold text-emerald-500">{m.format}</p>
+            <p className="mt-1 text-xs font-semibold text-emerald-600">{m.format}</p>
             <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{m.practice}</p>
           </div>
         ))}

@@ -74,7 +74,7 @@ export const AppShell: React.FC = () => {
               onClick={toggleLang}
               className="inline-flex items-center gap-1 rounded-xl border border-slate-200 dark:border-slate-800 px-2.5 py-1 text-xs font-semibold"
             >
-              <Globe className="h-3.5 w-3.5 text-emerald-500" />
+              <Globe className="h-3.5 w-3.5 text-emerald-600" />
               {profile.lang.toUpperCase()}
             </button>
             <button
@@ -104,7 +104,7 @@ export const AppShell: React.FC = () => {
               end={tab.end}
               className={({ isActive }) =>
                 `flex flex-col items-center justify-center py-2.5 text-[11px] font-semibold ${
-                  isActive ? 'text-emerald-500' : 'text-slate-500 dark:text-slate-400'
+                  isActive ? 'text-emerald-600' : 'text-slate-500 dark:text-slate-400'
                 }`
               }
             >

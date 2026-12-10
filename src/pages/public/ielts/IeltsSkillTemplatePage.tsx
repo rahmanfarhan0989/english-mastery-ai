@@ -61,22 +61,22 @@ export const IeltsSkillTemplatePage: React.FC<{ pageKey: IeltsPageKey }> = ({ pa
   };
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10 space-y-8 pb-24">
+    <div className="mx-auto max-w-5xl px-4 py-14 space-y-8 pb-24">
       <SeoHead title={page.titleTag} description={page.metaDescription} jsonLd={jsonLd} />
 
       {/* Breadcrumbs */}
       <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs text-slate-500">
-        <Link to="/" className="hover:text-emerald-500">Home</Link>
+        <Link to="/" className="hover:text-emerald-600">Home</Link>
         {page.key !== 'overview' && (
           <>
             <ChevronRight className="h-3.5 w-3.5" />
-            <Link to="/ielts/" className="hover:text-emerald-500">IELTS</Link>
+            <Link to="/ielts/" className="hover:text-emerald-600">IELTS</Link>
           </>
         )}
         {page.parentBreadcrumb && (
           <>
             <ChevronRight className="h-3.5 w-3.5" />
-            <Link to={page.parentBreadcrumb.to} className="hover:text-emerald-500">
+            <Link to={page.parentBreadcrumb.to} className="hover:text-emerald-600">
               {page.parentBreadcrumb.label}
             </Link>
           </>
@@ -87,7 +87,7 @@ export const IeltsSkillTemplatePage: React.FC<{ pageKey: IeltsPageKey }> = ({ pa
 
       {/* Hero H1 + Answer-first Intro */}
       <header className="space-y-4">
-        <span className="inline-block rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-500">
+        <span className="inline-block rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-600">
           Updated for 2026 • Practice Material Created for Learning (Not Official IELTS)
         </span>
         <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">
@@ -157,7 +157,7 @@ export const IeltsSkillTemplatePage: React.FC<{ pageKey: IeltsPageKey }> = ({ pa
           <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-300">
             {page.rules.map((r) => (
               <li key={r} className="flex items-start gap-2">
-                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-500" />
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
                 <span>{r}</span>
               </li>
             ))}
@@ -199,7 +199,7 @@ export const IeltsSkillTemplatePage: React.FC<{ pageKey: IeltsPageKey }> = ({ pa
           <h2 className="text-xl font-bold text-slate-900 dark:text-white">
             Top {page.breadcrumbLabel} FAQs
           </h2>
-          <Link to="/ielts/faq/" className="inline-flex items-center gap-1 text-sm font-bold text-emerald-500 hover:underline">
+          <Link to="/ielts/faq/" className="inline-flex items-center gap-1 text-sm font-bold text-emerald-600 hover:underline">
             See all IELTS FAQs <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
@@ -231,7 +231,7 @@ export const IeltsSkillTemplatePage: React.FC<{ pageKey: IeltsPageKey }> = ({ pa
       {/* Internal Cross-Links */}
       <section className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-3">
         <div className="flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-white">
-          <BookOpen className="h-4 w-4 text-emerald-500" />
+          <BookOpen className="h-4 w-4 text-emerald-600" />
           Explore Other IELTS Modules
         </div>
         <div className="flex flex-wrap gap-2">

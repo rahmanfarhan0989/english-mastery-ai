@@ -56,7 +56,7 @@ export const GamificationHubCards: React.FC<{ xp: number; streak: number }> = ({
             <Trophy className={`h-5 w-5 ${tier.color}`} />
             <h3 className="font-bold text-slate-900 dark:text-white">{tier.name}</h3>
           </div>
-          <span className="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-bold text-emerald-500">
+          <span className="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-bold text-emerald-600">
             Top 5 Promote
           </span>
         </div>
@@ -85,13 +85,13 @@ export const GamificationHubCards: React.FC<{ xp: number; streak: number }> = ({
         <div>
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <Shield className="h-5 w-5 text-sky-500" />
+              <Shield className="h-5 w-5 text-sky-600" />
               <h3 className="font-bold text-slate-900 dark:text-white">Streak Freeze Shield</h3>
             </div>
             <span
               className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
                 freezeActive
-                  ? 'bg-sky-500/15 text-sky-500'
+                  ? 'bg-sky-500/15 text-sky-600'
                   : 'bg-slate-200 dark:bg-slate-800 text-slate-500'
               }`}
             >
@@ -117,13 +117,13 @@ export const GamificationHubCards: React.FC<{ xp: number; streak: number }> = ({
       {/* Daily Idiom Card */}
       <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-3">
         <div className="flex items-center justify-between">
-          <span className="inline-flex items-center gap-1 text-xs font-bold uppercase text-indigo-500">
+          <span className="inline-flex items-center gap-1 text-xs font-bold uppercase text-indigo-600">
             <Sparkles className="h-3.5 w-3.5" /> Daily Idiom
           </span>
           <button
             type="button"
             onClick={() => speakText(`${currentIdiom.idiom}. ${currentIdiom.example}`)}
-            className="rounded-lg bg-indigo-500/15 p-1.5 text-indigo-500"
+            className="rounded-lg bg-indigo-500/15 p-1.5 text-indigo-600"
             aria-label="Listen to idiom"
           >
             <Volume2 className="h-3.5 w-3.5" />
@@ -153,7 +153,7 @@ export const GamificationHubCards: React.FC<{ xp: number; streak: number }> = ({
               setQuizResult(null);
               setIdiomIdx((i) => (i + 1) % DAILY_IDIOMS.length);
             }}
-            className="text-xs font-semibold text-indigo-500 hover:underline"
+            className="text-xs font-semibold text-indigo-600 hover:underline"
           >
             Next Idiom →
           </button>

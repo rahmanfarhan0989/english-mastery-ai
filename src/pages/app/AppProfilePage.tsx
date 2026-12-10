@@ -15,7 +15,7 @@ export const AppProfilePage: React.FC = () => {
             <h1 className="text-xl font-extrabold text-slate-900 dark:text-white">{profile.name}</h1>
             <p className="text-xs text-slate-500">{profile.email}</p>
           </div>
-          <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold uppercase text-emerald-500">
+          <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold uppercase text-emerald-600">
             <Award className="h-3.5 w-3.5" />
             {profile.plan}
           </span>
@@ -42,7 +42,7 @@ export const AppProfilePage: React.FC = () => {
             <button
               type="button"
               onClick={toggleLang}
-              className="rounded-xl bg-emerald-500/15 px-3.5 py-1.5 text-xs font-bold text-emerald-500"
+              className="rounded-xl bg-emerald-500/15 px-3.5 py-1.5 text-xs font-bold text-emerald-600"
             >
               {profile.lang === 'bn' ? 'বাংলা (BN)' : 'English (EN)'}
             </button>
@@ -80,7 +80,7 @@ export const AppProfilePage: React.FC = () => {
       </div>
 
       <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex items-center gap-3 text-xs text-slate-500">
-        <ShieldCheck className="h-5 w-5 text-emerald-500 shrink-0" />
+        <ShieldCheck className="h-5 w-5 text-emerald-600 shrink-0" />
         <span>
           Backend Mode:{' '}
           <strong>

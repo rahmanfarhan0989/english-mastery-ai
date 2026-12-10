@@ -2,9 +2,242 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/*
+ * Merged design tokens: Farhan's premium visual system
+ * (near-black #111111 + gold #F2B705 on warm off-white #FAF9F6,
+ *  Playfair Display serif headings + Inter body)
+ * applied to the English-learning layout. The site's existing
+ * Tailwind colour names are remapped below so the whole UI picks
+ * up the new palette without touching lesson content or routes.
+ */
+@theme {
+  --font-sans: "Inter", "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Playfair Display", "Hind Siliguri", Georgia, "Times New Roman", serif;
+
+  /* Farhan brand tokens */
+  --color-ink: #111111;
+  --color-ink-deep: #0b0b0b;
+  --color-ink-mid: #1f1f1f;
+  --color-gold: #f2b705;
+  --color-gold-bright: #f7c948;
+  --color-gold-dark: #9a7400;
+  --color-gold-soft: #fdf6d8;
+  --color-cream: #faf9f6;
+  --color-cream-grey: #f3f1ea;
+  --color-line: #e8e6e1;
+  --color-body: #3d3d3d;
+  --color-muted: #6b6b6b;
+
+  /* Success green (kept for correct-answer feedback, not branding) */
+  --color-success-300: #6fcf97;
+  --color-success-400: #34c77b;
+  --color-success-500: #1e9e6a;
+  --color-success-600: #17855a;
+  --color-success-700: #126a48;
+
+  /* Warm neutral remap (was cool slate) */
+  --color-slate-50: #faf9f6;
+  --color-slate-100: #f3f1ea;
+  --color-slate-200: #e8e6e1;
+  --color-slate-300: #d9d6cf;
+  --color-slate-400: #a8a49a;
+  --color-slate-500: #6b6b6b;
+  --color-slate-600: #3d3d3d;
+  --color-slate-700: #262626;
+  --color-slate-800: #1f1f1f;
+  --color-slate-900: #111111;
+  --color-slate-950: #0b0b0b;
+
+  /* Accent remap: emerald / indigo / amber / sky all become gold */
+  --color-emerald-300: #f7c948;
+  --color-emerald-400: #f7c948;
+  --color-emerald-500: #f2b705;
+  --color-emerald-600: #9a7400;
+  --color-emerald-700: #7a5c00;
+  --color-indigo-300: #f7c948;
+  --color-indigo-400: #f7c948;
+  --color-indigo-500: #f2b705;
+  --color-indigo-600: #9a7400;
+  --color-amber-300: #f7c948;
+  --color-amber-400: #f7c948;
+  --color-amber-500: #f2b705;
+  --color-amber-600: #9a7400;
+  --color-amber-700: #7a5c00;
+  --color-sky-400: #f7c948;
+  --color-sky-500: #f2b705;
+  --color-sky-600: #9a7400;
+  --color-cyan-400: #f7c948;
+
+  /* Farhan radii: sm 14, md 20, lg 24, xl 28 */
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-3xl: 1.5rem;
+
+  /* Farhan shadows */
+  --shadow-sm: 0 2px 10px rgba(17, 17, 17, 0.04);
+  --shadow-md: 0 12px 32px rgba(17, 17, 17, 0.08);
+  --shadow-lg: 0 24px 60px rgba(17, 17, 17, 0.12);
+  --shadow-xl: 0 24px 60px rgba(17, 17, 17, 0.12);
+  --shadow-gold: 0 12px 32px rgba(242, 183, 5, 0.3);
+}
+
 @layer base {
   body {
-    font-family: 'Plus Jakarta Sans', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+    font-family: var(--font-sans);
+    background-color: #faf9f6;
+    color: #111111;
+  }
+  .dark body {
+    background-color: #0b0b0b;
+    color: #f3f1ea;
+  }
+
+  /* Serif display headings (Farhan: Playfair Display) */
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  :focus-visible {
+    outline: 3px solid #111111;
+    outline-offset: 2px;
+  }
+  .dark :focus-visible {
+    outline-color: #f2b705;
+  }
+}
+
+@layer components {
+  /* Farhan eyebrow: small-caps gold label with gold dots either side */
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: #9a7400;
+  }
+  .dark .eyebrow {
+    color: #f7c948;
+  }
+  .eyebrow::before,
+  .eyebrow::after {
+    content: "";
+    width: 6px;
+    height: 6px;
+    flex: none;
+    border-radius: 9999px;
+    background-color: #f2b705;
+  }
+
+  /* Farhan pill buttons: gold primary, ink secondary, outline */
+  .btn-gold {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 52px;
+    padding: 0.875rem 1.5rem;
+    border-radius: 999px;
+    background-color: #f2b705;
+    color: #111111;
+    font-size: 0.875rem;
+    font-weight: 800;
+    box-shadow: 0 12px 32px rgba(242, 183, 5, 0.3);
+    transition:
+      background-color 0.2s,
+      transform 0.2s;
+  }
+  .btn-gold:hover {
+    background-color: #f7c948;
+  }
+  .btn-ink {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 52px;
+    padding: 0.875rem 1.5rem;
+    border-radius: 999px;
+    background-color: #111111;
+    color: #ffffff;
+    font-size: 0.875rem;
+    font-weight: 800;
+    transition: background-color 0.2s;
+  }
+  .btn-ink:hover {
+    background-color: #1f1f1f;
+  }
+  .dark .btn-ink {
+    background-color: #ffffff;
+    color: #111111;
+  }
+  .dark .btn-ink:hover {
+    background-color: #f3f1ea;
+  }
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 52px;
+    padding: 0.875rem 1.5rem;
+    border-radius: 999px;
+    border: 1px solid #e8e6e1;
+    background-color: transparent;
+    font-size: 0.875rem;
+    font-weight: 700;
+    transition: border-color 0.2s;
+  }
+  .btn-outline:hover {
+    border-color: #f2b705;
+  }
+
+  /* Farhan hero texture: faint 44px grid */
+  .hero-grid {
+    background-image:
+      linear-gradient(to right, rgba(17, 17, 17, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(17, 17, 17, 0.04) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+  .dark .hero-grid {
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  }
+
+  /* Farhan boxed table: radius 18, ink header row, gold underline */
+  .table-box {
+    overflow: hidden;
+    border: 1px solid #e8e6e1;
+    border-radius: 18px;
+  }
+  .dark .table-box {
+    border-color: #1f1f1f;
+  }
+  .table-box table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+  }
+  .table-box thead th {
+    background-color: #111111;
+    color: #ffffff;
+    padding: 0.75rem 1rem;
+    text-align: left;
+    font-weight: 700;
+    border-bottom: 2px solid #f2b705;
+  }
+  .table-box tbody td {
+    padding: 0.75rem 1rem;
+    border-top: 1px solid #e8e6e1;
+  }
+  .dark .table-box tbody td {
+    border-top-color: #1f1f1f;
   }
 }
 
@@ -17,6 +250,6 @@
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(148, 163, 184, 0.3);
+  background: rgba(242, 183, 5, 0.35);
   border-radius: 9999px;
 }

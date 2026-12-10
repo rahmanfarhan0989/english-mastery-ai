@@ -157,7 +157,7 @@ export const StoryLessonPlayer: React.FC = () => {
               <div
                 className={`rounded-xl p-3 text-xs space-y-1 ${
                   isCorrect
-                    ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+                    ? 'bg-success-500/15 text-success-700 dark:text-success-300'
                     : 'bg-rose-500/15 text-rose-700 dark:text-rose-300'
                 }`}
               >
@@ -244,18 +244,18 @@ export const StoryLessonPlayer: React.FC = () => {
     <div className="space-y-6 pb-24">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <Link to="/stories" className="text-xs font-bold text-emerald-500 hover:underline">
+          <Link to="/stories" className="text-xs font-bold text-emerald-600 hover:underline">
             ← Back to 40 Stories Roadmap
           </Link>
           <div className="mt-1 flex flex-wrap items-center gap-2">
-            <span className="rounded-full bg-indigo-500/15 px-2.5 py-0.5 text-xs font-bold text-indigo-400">
+            <span className="rounded-full bg-indigo-500/15 px-2.5 py-0.5 text-xs font-bold text-indigo-600">
               Story #{story.id} • {story.difficulty}
             </span>
             <span
               className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${
                 storyDone
-                  ? 'bg-emerald-500/15 text-emerald-500'
-                  : 'bg-amber-500/15 text-amber-500'
+                  ? 'bg-emerald-500/15 text-emerald-600'
+                  : 'bg-amber-500/15 text-amber-600'
               }`}
             >
               {completedSections}/7 Sections Complete {storyDone ? '✓' : ''}
@@ -277,7 +277,7 @@ export const StoryLessonPlayer: React.FC = () => {
           {story.id < 40 && (
             <Link
               to={`/stories/${story.id + 1}`}
-              className="rounded-xl bg-emerald-500 px-3.5 py-2 text-xs font-bold text-slate-950"
+              className="rounded-full bg-emerald-500 px-3.5 py-2 text-xs font-bold text-slate-950"
             >
               Next Story →
             </Link>
@@ -324,7 +324,7 @@ export const StoryLessonPlayer: React.FC = () => {
               <button
                 type="button"
                 onClick={() => speakText(story.paragraphs.join(' '), 0.92)}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 px-3.5 py-2 text-xs font-bold text-slate-950"
+                className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500 px-3.5 py-2 text-xs font-bold text-slate-950"
               >
                 <Volume2 className="h-4 w-4" /> Listen Full Story
               </button>
@@ -345,7 +345,7 @@ export const StoryLessonPlayer: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => speakText(p, 0.92)}
-                  className="shrink-0 rounded-lg p-1.5 text-emerald-500 hover:bg-emerald-500/10"
+                  className="shrink-0 rounded-lg p-1.5 text-emerald-600 hover:bg-emerald-500/10"
                   aria-label="Listen paragraph"
                 >
                   <Volume2 className="h-4 w-4" />
@@ -368,7 +368,7 @@ export const StoryLessonPlayer: React.FC = () => {
               markSection('reading');
               setTab('grammar');
             }}
-            className="rounded-xl bg-emerald-500 px-5 py-2.5 text-sm font-bold text-slate-950"
+            className="rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-bold text-slate-950"
           >
             Complete Reading &amp; Go to Grammar →
           </button>
@@ -398,7 +398,7 @@ export const StoryLessonPlayer: React.FC = () => {
                 setGrammarSubmitted(true);
                 markSection('grammar');
               }}
-              className="rounded-xl bg-emerald-500 px-5 py-2.5 text-sm font-bold text-slate-950"
+              className="rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-bold text-slate-950"
             >
               Submit Grammar Quiz (Reveal Answers &amp; Bangla Explanations)
             </button>
@@ -406,7 +406,7 @@ export const StoryLessonPlayer: React.FC = () => {
             <button
               type="button"
               onClick={() => setTab('vocabulary')}
-              className="rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white"
+              className="rounded-full bg-slate-900 dark:bg-white px-5 py-2.5 text-sm font-bold text-white dark:text-slate-950"
             >
               Continue to Vocabulary →
             </button>
@@ -424,10 +424,10 @@ export const StoryLessonPlayer: React.FC = () => {
             {unit.vocabularyWords.map((w) => (
               <div key={w.word} className="rounded-2xl bg-slate-50 dark:bg-slate-950/60 p-3.5 space-y-1">
                 <div className="flex items-center justify-between">
-                  <span className="font-bold text-emerald-500">
+                  <span className="font-bold text-emerald-600">
                     {w.word} <span className="text-xs text-slate-500 font-normal">({w.pos}) {w.ipa}</span>
                   </span>
-                  <button type="button" onClick={() => speakText(w.word)} className="text-emerald-500">
+                  <button type="button" onClick={() => speakText(w.word)} className="text-emerald-600">
                     <Volume2 className="h-4 w-4" />
                   </button>
                 </div>
@@ -455,7 +455,7 @@ export const StoryLessonPlayer: React.FC = () => {
                 setVocabSubmitted(true);
                 markSection('vocabulary');
               }}
-              className="rounded-xl bg-emerald-500 px-5 py-2.5 text-sm font-bold text-slate-950"
+              className="rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-bold text-slate-950"
             >
               Submit Vocabulary Practice
             </button>
@@ -463,7 +463,7 @@ export const StoryLessonPlayer: React.FC = () => {
             <button
               type="button"
               onClick={() => setTab('comprehension')}
-              className="rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white"
+              className="rounded-full bg-slate-900 dark:bg-white px-5 py-2.5 text-sm font-bold text-white dark:text-slate-950"
             >
               Continue to Comprehension →
             </button>
@@ -479,7 +479,7 @@ export const StoryLessonPlayer: React.FC = () => {
           </h2>
           {renderQuizList(unit.comprehensionQuestions, compAnswers, setCompAnswers, compSubmitted)}
           <div className="rounded-2xl bg-indigo-500/10 p-4 space-y-2 text-sm">
-            <div className="font-bold text-indigo-500">Critical Thinking Questions</div>
+            <div className="font-bold text-indigo-600">Critical Thinking Questions</div>
             {unit.criticalThinking.map((ct) => (
               <p key={ct} className="text-slate-700 dark:text-slate-200">• {ct}</p>
             ))}
@@ -492,7 +492,7 @@ export const StoryLessonPlayer: React.FC = () => {
                 setCompSubmitted(true);
                 markSection('comprehension');
               }}
-              className="rounded-xl bg-emerald-500 px-5 py-2.5 text-sm font-bold text-slate-950"
+              className="rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-bold text-slate-950"
             >
               Submit Comprehension Answers
             </button>
@@ -500,7 +500,7 @@ export const StoryLessonPlayer: React.FC = () => {
             <button
               type="button"
               onClick={() => setTab('speaking')}
-              className="rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white"
+              className="rounded-full bg-slate-900 dark:bg-white px-5 py-2.5 text-sm font-bold text-white dark:text-slate-950"
             >
               Continue to Speaking →
             </button>
@@ -527,7 +527,7 @@ export const StoryLessonPlayer: React.FC = () => {
                     speakText(item.q);
                     setSpeakingDoneCount((c) => c + 1);
                   }}
-                  className="shrink-0 rounded-xl bg-emerald-500/15 px-3 py-1.5 text-xs font-bold text-emerald-500"
+                  className="shrink-0 rounded-full bg-emerald-500/15 px-3 py-1.5 text-xs font-bold text-emerald-600"
                 >
                   Listen
                 </button>
@@ -562,7 +562,7 @@ export const StoryLessonPlayer: React.FC = () => {
                   }}
                   className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 dark:border-slate-700 px-3.5 py-2 text-xs font-bold"
                 >
-                  <Mic className="h-4 w-4 text-emerald-500" />
+                  <Mic className="h-4 w-4 text-emerald-600" />
                   {listeningMic ? 'Listening...' : 'Speak with Mic'}
                 </button>
               )}
@@ -574,7 +574,7 @@ export const StoryLessonPlayer: React.FC = () => {
                   setTab('writing');
                 }}
                 disabled={speakingDoneCount === 0 && speakingText.trim().length < 5}
-                className="rounded-xl bg-emerald-500 px-5 py-2 text-sm font-bold text-slate-950 disabled:opacity-50"
+                className="rounded-full bg-emerald-500 px-5 py-2 text-sm font-bold text-slate-950 disabled:opacity-50"
               >
                 Save Speaking &amp; Go to Writing →
               </button>
@@ -590,10 +590,10 @@ export const StoryLessonPlayer: React.FC = () => {
             Section 6: Writing &amp; Translation Practice
           </h2>
           <div className="space-y-3">
-            <h3 className="text-sm font-bold text-indigo-500">1. Make Sentences (5 Words)</h3>
+            <h3 className="text-sm font-bold text-indigo-600">1. Make Sentences (5 Words)</h3>
             {unit.writingSentenceWords.map((w) => (
               <div key={w} className="flex flex-col sm:flex-row sm:items-center gap-2">
-                <span className="w-32 text-xs font-bold text-emerald-500">{w}:</span>
+                <span className="w-32 text-xs font-bold text-emerald-600">{w}:</span>
                 <input
                   type="text"
                   value={writingInputs[`sent-${w}`] ?? ''}
@@ -608,7 +608,7 @@ export const StoryLessonPlayer: React.FC = () => {
           </div>
 
           <div className="space-y-3">
-            <h3 className="text-sm font-bold text-indigo-500">2. Translate Bangla → English</h3>
+            <h3 className="text-sm font-bold text-indigo-600">2. Translate Bangla → English</h3>
             {unit.writingTranslations.map((tr, i) => (
               <div key={i} className="space-y-1">
                 <p className="text-xs font-semibold text-slate-700 dark:text-slate-300">{tr.bn}</p>
@@ -620,14 +620,14 @@ export const StoryLessonPlayer: React.FC = () => {
                   className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs"
                 />
                 {writingSubmitted && (
-                  <p className="text-xs font-semibold text-emerald-500">Sample: {tr.sampleEn}</p>
+                  <p className="text-xs font-semibold text-emerald-600">Sample: {tr.sampleEn}</p>
                 )}
               </div>
             ))}
           </div>
 
           <div className="space-y-2">
-            <label className="text-xs font-bold text-indigo-500">{unit.writingSummaryPrompt}</label>
+            <label className="text-xs font-bold text-indigo-600">{unit.writingSummaryPrompt}</label>
             <textarea
               rows={3}
               value={writingInputs.summary ?? ''}
@@ -644,7 +644,7 @@ export const StoryLessonPlayer: React.FC = () => {
                 setWritingSubmitted(true);
                 markSection('writing');
               }}
-              className="rounded-xl bg-emerald-500 px-5 py-2.5 text-sm font-bold text-slate-950"
+              className="rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-bold text-slate-950"
             >
               Submit Writing &amp; View Sample Translations
             </button>
@@ -652,7 +652,7 @@ export const StoryLessonPlayer: React.FC = () => {
             <button
               type="button"
               onClick={() => setTab('mockTest')}
-              className="rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white"
+              className="rounded-full bg-slate-900 dark:bg-white px-5 py-2.5 text-sm font-bold text-white dark:text-slate-950"
             >
               Proceed to 60-Mark Final Mock Test →
             </button>
@@ -672,7 +672,7 @@ export const StoryLessonPlayer: React.FC = () => {
                 Answers stay hidden until you submit. Complete all parts within 45 minutes.
               </p>
             </div>
-            <div className="inline-flex items-center gap-2 rounded-xl bg-amber-500/15 px-3.5 py-2 text-sm font-bold text-amber-500">
+            <div className="inline-flex items-center gap-2 rounded-xl bg-amber-500/15 px-3.5 py-2 text-sm font-bold text-amber-600">
               <Clock className="h-4 w-4" />
               {Math.floor(mockSeconds / 60)}:{String(mockSeconds % 60).padStart(2, '0')}
             </div>
@@ -682,22 +682,22 @@ export const StoryLessonPlayer: React.FC = () => {
             <button
               type="button"
               onClick={() => setMockStarted(true)}
-              className="rounded-xl bg-emerald-500 px-6 py-3 text-sm font-bold text-slate-950"
+              className="rounded-full bg-emerald-500 px-6 py-3 text-sm font-bold text-slate-950"
             >
               Start 45-Minute Mock Test
             </button>
           ) : (
             <div className="space-y-6">
-              <h3 className="font-bold text-indigo-500">A. Grammar (10 Marks)</h3>
+              <h3 className="font-bold text-indigo-600">A. Grammar (10 Marks)</h3>
               {renderQuizList(unit.mockQuestions.grammar, mockAnswers, setMockAnswers, mockSubmitted)}
 
-              <h3 className="font-bold text-indigo-500">B. Vocabulary (10 Marks)</h3>
+              <h3 className="font-bold text-indigo-600">B. Vocabulary (10 Marks)</h3>
               {renderQuizList(unit.mockQuestions.vocabulary, mockAnswers, setMockAnswers, mockSubmitted)}
 
-              <h3 className="font-bold text-indigo-500">C. Comprehension (10 Marks)</h3>
+              <h3 className="font-bold text-indigo-600">C. Comprehension (10 Marks)</h3>
               {renderQuizList(unit.mockQuestions.comprehension, mockAnswers, setMockAnswers, mockSubmitted)}
 
-              <h3 className="font-bold text-indigo-500">D. Sentence Formation (5 Marks)</h3>
+              <h3 className="font-bold text-indigo-600">D. Sentence Formation (5 Marks)</h3>
               {unit.mockQuestions.sentenceFormation.map((w) => (
                 <input
                   key={w}
@@ -710,7 +710,7 @@ export const StoryLessonPlayer: React.FC = () => {
                 />
               ))}
 
-              <h3 className="font-bold text-indigo-500">E. Translation (5 Marks)</h3>
+              <h3 className="font-bold text-indigo-600">E. Translation (5 Marks)</h3>
               {unit.mockQuestions.translation.map((t, i) => (
                 <div key={i} className="space-y-1">
                   <p className="text-xs font-semibold">{t.bn}</p>
@@ -725,7 +725,7 @@ export const StoryLessonPlayer: React.FC = () => {
                 </div>
               ))}
 
-              <h3 className="font-bold text-indigo-500">F. Writing Practice (10 Marks)</h3>
+              <h3 className="font-bold text-indigo-600">F. Writing Practice (10 Marks)</h3>
               <p className="text-xs text-slate-600 dark:text-slate-300">{unit.mockQuestions.writingPrompt}</p>
               <textarea
                 rows={3}
@@ -735,7 +735,7 @@ export const StoryLessonPlayer: React.FC = () => {
                 className="w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-3 text-sm"
               />
 
-              <h3 className="font-bold text-indigo-500">G. Speaking Test (10 Marks)</h3>
+              <h3 className="font-bold text-indigo-600">G. Speaking Test (10 Marks)</h3>
               <p className="text-xs text-slate-600 dark:text-slate-300">{unit.mockQuestions.speakingPrompt}</p>
               <textarea
                 rows={2}
@@ -750,7 +750,7 @@ export const StoryLessonPlayer: React.FC = () => {
                 <button
                   type="button"
                   onClick={handleSubmitMock}
-                  className="rounded-xl bg-emerald-500 px-6 py-3 text-sm font-bold text-slate-950"
+                  className="rounded-full bg-emerald-500 px-6 py-3 text-sm font-bold text-slate-950"
                 >
                   Submit Final Mock Test (60 Marks)
                 </button>
@@ -758,7 +758,7 @@ export const StoryLessonPlayer: React.FC = () => {
 
               {mockSubmitted && mockResult && (
                 <div className="rounded-2xl border border-emerald-500/40 bg-emerald-500/10 p-5 space-y-3">
-                  <div className="text-xl font-extrabold text-emerald-500">
+                  <div className="text-xl font-extrabold text-emerald-600">
                     Final Score: {mockResult.total} / 60
                   </div>
                   <p className="text-xs font-semibold">

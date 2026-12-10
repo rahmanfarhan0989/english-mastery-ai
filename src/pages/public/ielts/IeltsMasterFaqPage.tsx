@@ -71,7 +71,7 @@ export const IeltsMasterFaqPage: React.FC = () => {
   );
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10 space-y-6 pb-24">
+    <div className="mx-auto max-w-5xl px-4 py-14 space-y-6 pb-24">
       <SeoHead
         title="IELTS FAQ 2026: 150+ Questions & Answers | English Mastery AI"
         description="Search 155+ verified answers on IELTS Listening, Reading, Writing Task 1 & 2, Speaking, scoring, and 2026 exam rules."
@@ -80,16 +80,16 @@ export const IeltsMasterFaqPage: React.FC = () => {
 
       {/* Breadcrumbs */}
       <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs text-slate-500">
-        <Link to="/" className="hover:text-emerald-500">Home</Link>
+        <Link to="/" className="hover:text-emerald-600">Home</Link>
         <ChevronRight className="h-3.5 w-3.5" />
-        <Link to="/ielts/" className="hover:text-emerald-500">IELTS</Link>
+        <Link to="/ielts/" className="hover:text-emerald-600">IELTS</Link>
         <ChevronRight className="h-3.5 w-3.5" />
         <span className="font-semibold text-slate-900 dark:text-white">Master FAQ</span>
       </nav>
 
       <header className="space-y-3">
         <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500">
-          <span className="rounded-full bg-emerald-500/15 px-3 py-1 font-bold text-emerald-500">
+          <span className="rounded-full bg-emerald-500/15 px-3 py-1 font-bold text-emerald-600">
             {IELTS_FAQS.length} Verified Questions
           </span>
           <span>Last updated: December 8, 2026 • Reviewed by IELTS Curriculum Team</span>
@@ -174,7 +174,7 @@ export const IeltsMasterFaqPage: React.FC = () => {
                   className="flex flex-1 items-center justify-between gap-3 text-left"
                 >
                   <div>
-                    <span className="text-[11px] font-bold uppercase text-indigo-500">
+                    <span className="text-[11px] font-bold uppercase text-indigo-600">
                       {faq.category}
                     </span>
                     <h2 className="text-sm font-bold text-slate-900 dark:text-white">
@@ -191,10 +191,10 @@ export const IeltsMasterFaqPage: React.FC = () => {
                   type="button"
                   onClick={() => copyAnchor(faq.id)}
                   aria-label="Copy question link"
-                  className="rounded-lg p-2 text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-emerald-500"
+                  className="rounded-lg p-2 text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-emerald-600"
                 >
                   {copiedId === faq.id ? (
-                    <Check className="h-3.5 w-3.5 text-emerald-500" />
+                    <Check className="h-3.5 w-3.5 text-emerald-600" />
                   ) : (
                     <Copy className="h-3.5 w-3.5" />
                   )}

@@ -99,7 +99,7 @@ export const AppMyLearningPage: React.FC = () => {
   return (
     <div className="space-y-6">
       <header className={cardClass}>
-        <p className="text-xs font-bold uppercase tracking-wider text-emerald-500">
+        <p className="eyebrow">
           My Learning • Basic to expert, step by step
         </p>
         <div className="mt-2 flex flex-wrap items-end justify-between gap-4">
@@ -114,17 +114,17 @@ export const AppMyLearningPage: React.FC = () => {
           </div>
           <div className="flex gap-3 text-center">
             <div className="rounded-2xl bg-emerald-500/10 px-4 py-3">
-              <p className="text-lg font-extrabold text-emerald-500">{profile.level}</p>
+              <p className="text-lg font-extrabold text-emerald-600">{profile.level}</p>
               <p className="text-[11px] text-slate-500">Current level</p>
             </div>
             <div className="rounded-2xl bg-amber-500/10 px-4 py-3">
-              <p className="flex items-center gap-1 text-lg font-extrabold text-amber-500">
+              <p className="flex items-center gap-1 text-lg font-extrabold text-amber-600">
                 <Flame className="h-5 w-5" /> {profile.streak}
               </p>
               <p className="text-[11px] text-slate-500">Day streak</p>
             </div>
             <div className="rounded-2xl bg-indigo-500/10 px-4 py-3">
-              <p className="flex items-center gap-1 text-lg font-extrabold text-indigo-500">
+              <p className="flex items-center gap-1 text-lg font-extrabold text-indigo-600">
                 <Zap className="h-5 w-5" /> {profile.xp}
               </p>
               <p className="text-[11px] text-slate-500">XP</p>
@@ -134,7 +134,7 @@ export const AppMyLearningPage: React.FC = () => {
 
         <div className="mt-5 flex flex-wrap items-center gap-2">
           <span className="inline-flex items-center gap-1 text-xs font-bold text-slate-500">
-            <Target className="h-4 w-4 text-emerald-500" /> Daily goal
+            <Target className="h-4 w-4 text-emerald-600" /> Daily goal
           </span>
           {DAILY_GOALS.map((minutes) => (
             <button
@@ -154,7 +154,7 @@ export const AppMyLearningPage: React.FC = () => {
 
       <section className="grid gap-6 md:grid-cols-2">
         <div className={cardClass}>
-          <p className="inline-flex items-center gap-2 text-xs font-bold uppercase text-emerald-500">
+          <p className="inline-flex items-center gap-2 text-xs font-bold uppercase text-emerald-600">
             <PlayCircle className="h-4 w-4" /> Continue where you left off
           </p>
           {nextLesson ? (
@@ -172,7 +172,7 @@ export const AppMyLearningPage: React.FC = () => {
               <Link
                 to={`/lesson/${nextLesson.id}`}
                 onClick={() => openLesson(nextLesson.id)}
-                className="mt-5 inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-5 py-3 text-sm font-bold text-slate-950 hover:bg-emerald-400"
+                className="mt-5 inline-flex items-center gap-2 rounded-full bg-emerald-500 px-5 py-3 text-sm font-bold text-slate-950 shadow-gold hover:bg-emerald-400"
               >
                 Continue lesson <ArrowRight className="h-4 w-4" />
               </Link>
@@ -183,7 +183,7 @@ export const AppMyLearningPage: React.FC = () => {
         </div>
 
         <div className={cardClass}>
-          <p className="inline-flex items-center gap-2 text-xs font-bold uppercase text-amber-500">
+          <p className="inline-flex items-center gap-2 text-xs font-bold uppercase text-amber-600">
             <RefreshCw className="h-4 w-4" /> Review due
           </p>
           <h2 className="mt-2 text-xl font-extrabold text-slate-900 dark:text-white">
@@ -196,13 +196,13 @@ export const AppMyLearningPage: React.FC = () => {
           <div className="mt-5 flex flex-wrap gap-3">
             <Link
               to="/practice"
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 px-5 py-3 text-sm font-bold hover:border-emerald-500"
+              className="inline-flex items-center gap-2 rounded-full border border-slate-300 dark:border-slate-700 px-5 py-3 text-sm font-bold hover:border-emerald-500"
             >
               Open practice <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               to="/#dashboard"
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 px-5 py-3 text-sm font-bold hover:border-emerald-500"
+              className="inline-flex items-center gap-2 rounded-full border border-slate-300 dark:border-slate-700 px-5 py-3 text-sm font-bold hover:border-emerald-500"
             >
               Today’s mission
             </Link>
@@ -218,7 +218,7 @@ export const AppMyLearningPage: React.FC = () => {
               Finish one level step by step, then move to the next. IELTS is a separate specialist path.
             </p>
           </div>
-          <Link to="/ielts-drills" className="text-sm font-bold text-emerald-500 hover:underline">
+          <Link to="/ielts-drills" className="text-sm font-bold text-emerald-600 hover:underline">
             Open IELTS drills
           </Link>
         </div>
@@ -228,7 +228,7 @@ export const AppMyLearningPage: React.FC = () => {
               key={path.stageId}
               className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/60 p-4"
             >
-              <p className="text-xs font-bold uppercase text-emerald-500">{path.level}</p>
+              <p className="text-xs font-bold uppercase text-emerald-600">{path.level}</p>
               <h3 className="mt-1 font-extrabold text-slate-900 dark:text-white">{path.title}</h3>
               <p className="mt-1 min-h-10 text-xs text-slate-500">{path.goal}</p>
               <div className="mt-3 h-2 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
@@ -241,7 +241,7 @@ export const AppMyLearningPage: React.FC = () => {
                 <Link
                   to={`/lesson/${path.nextLesson.id}`}
                   onClick={() => openLesson(path.nextLesson!.id)}
-                  className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-emerald-500 hover:underline"
+                  className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-emerald-600 hover:underline"
                 >
                   Next: {path.nextLesson.titleEn} <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
@@ -325,14 +325,14 @@ export const AppMyLearningPage: React.FC = () => {
                   className="flex flex-col rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/60 p-4"
                 >
                   <div className="flex items-start justify-between gap-3">
-                    <p className="text-[11px] font-bold uppercase text-emerald-500">
+                    <p className="text-[11px] font-bold uppercase text-emerald-600">
                       {levelForStage(lesson.courseId)} • {skillForLesson(lesson)}
                     </p>
                     <button
                       type="button"
                       aria-label={saved ? `Remove ${lesson.titleEn} from saved lessons` : `Save ${lesson.titleEn}`}
                       onClick={() => setState((current) => toggleSavedLesson(current, lesson.id))}
-                      className={`rounded-lg p-1.5 ${saved ? 'bg-emerald-500 text-slate-950' : 'text-slate-400 hover:text-emerald-500'}`}
+                      className={`rounded-lg p-1.5 ${saved ? 'bg-emerald-500 text-slate-950' : 'text-slate-400 hover:text-emerald-600'}`}
                     >
                       <Bookmark className="h-4 w-4" />
                     </button>
@@ -351,7 +351,7 @@ export const AppMyLearningPage: React.FC = () => {
                       <Link
                         to={`/lesson/${lesson.id}`}
                         onClick={() => openLesson(lesson.id)}
-                        className="inline-flex items-center gap-1 rounded-lg bg-emerald-500 px-3 py-2 text-xs font-bold text-slate-950"
+                        className="inline-flex items-center gap-1 rounded-full bg-emerald-500 px-3 py-2 text-xs font-bold text-slate-950"
                       >
                         {completed ? <CheckCircle2 className="h-3.5 w-3.5" /> : <PlayCircle className="h-3.5 w-3.5" />}
                         {completed ? 'Review' : 'Study'}
@@ -404,7 +404,7 @@ export const AppMyLearningPage: React.FC = () => {
             />
             <button
               type="submit"
-              className="inline-flex items-center justify-center gap-1 rounded-xl bg-emerald-500 px-4 py-2 text-sm font-bold text-slate-950"
+              className="inline-flex items-center justify-center gap-1 rounded-full bg-emerald-500 px-4 py-2 text-sm font-bold text-slate-950"
             >
               <Plus className="h-4 w-4" /> Add
             </button>
@@ -462,7 +462,7 @@ export const AppMyLearningPage: React.FC = () => {
 
         <div className={cardClass}>
           <h2 className="flex items-center gap-2 text-xl font-extrabold text-slate-900 dark:text-white">
-            <BookOpen className="h-5 w-5 text-emerald-500" /> Study tools
+            <BookOpen className="h-5 w-5 text-emerald-600" /> Study tools
           </h2>
           <p className="mt-1 text-sm text-slate-500">
             Use one tool at a time: learn, practise, review, then check your level again.

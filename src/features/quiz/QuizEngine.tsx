@@ -90,7 +90,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
               submitted
                 ? isWrong
                   ? 'border-rose-500/40 bg-rose-500/5'
-                  : 'border-emerald-500/40 bg-emerald-500/5'
+                  : 'border-success-500/40 bg-success-500/5'
                 : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70'
             }`}
           >
@@ -108,7 +108,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
                 (isWrong ? (
                   <XCircle className="h-5 w-5 shrink-0 text-rose-500" />
                 ) : (
-                  <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-500" />
+                  <CheckCircle2 className="h-5 w-5 shrink-0 text-success-500" />
                 ))}
             </div>
 
@@ -290,7 +290,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
               <div className="mt-3 rounded-xl bg-slate-100 dark:bg-slate-800/80 p-3 text-xs text-slate-700 dark:text-slate-300">
                 <p className="font-semibold">
                   {lang === 'bn' ? 'সঠিক উত্তর:' : 'Correct answer:'}{' '}
-                  <span className="text-emerald-600 dark:text-emerald-400">
+                  <span className="text-success-600 dark:text-success-400">
                     {Array.isArray(q.answer) ? q.answer.join(' ') : q.answer}
                   </span>
                 </p>
@@ -304,7 +304,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
       {!submitted ? (
         <button
           type="submit"
-          className="w-full rounded-xl bg-emerald-500 px-6 py-3 font-semibold text-slate-950 hover:bg-emerald-400 transition"
+          className="w-full rounded-full bg-emerald-500 px-6 py-3 font-semibold text-slate-950 shadow-gold hover:bg-emerald-400 transition"
         >
           {lang === 'bn' ? 'কুইজ সাবমিট করুন' : 'Submit Quiz'}
         </button>
@@ -313,7 +313,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
           <div
             className={`rounded-2xl border p-5 text-center ${
               result.passed
-                ? 'border-emerald-500/40 bg-emerald-500/10'
+                ? 'border-success-500/40 bg-success-500/10'
                 : 'border-amber-500/40 bg-amber-500/10'
             }`}
           >

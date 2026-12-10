@@ -64,7 +64,7 @@ export const AppIeltsPage: React.FC = () => {
   return (
     <div className="space-y-6">
       <div>
-        <span className="rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-500">
+        <span className="rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-600">
           Academic &amp; General Training • Estimated Band Practice
         </span>
         <h1 className="mt-2 text-2xl font-extrabold text-slate-900 dark:text-white">
@@ -110,7 +110,7 @@ export const AppIeltsPage: React.FC = () => {
             >
               <div className="flex items-center justify-between">
                 <h2 className="text-lg font-bold text-slate-900 dark:text-white">{m.title}</h2>
-                <span className="rounded-lg bg-emerald-500/15 px-2.5 py-1 text-xs font-semibold text-emerald-500">
+                <span className="rounded-lg bg-emerald-500/15 px-2.5 py-1 text-xs font-semibold text-emerald-600">
                   {m.duration}
                 </span>
               </div>
@@ -181,7 +181,7 @@ export const AppIeltsPage: React.FC = () => {
               <div className="rounded-2xl bg-slate-50 dark:bg-slate-950/70 p-4 space-y-2 text-sm">
                 {IELTS_LISTENING_SET.transcript.map((line, i) => (
                   <p key={i} className="text-slate-700 dark:text-slate-300">
-                    <span className="font-bold text-emerald-500">{line.speaker}: </span>
+                    <span className="font-bold text-emerald-600">{line.speaker}: </span>
                     {line.text}
                   </p>
                 ))}
@@ -219,7 +219,7 @@ export const AppIeltsPage: React.FC = () => {
       {tab === 'reading' && (
         <div className="grid gap-6 lg:grid-cols-2">
           <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-4">
-            <span className="text-xs font-bold uppercase text-emerald-500">
+            <span className="text-xs font-bold uppercase text-emerald-600">
               {IELTS_READING_SET.topicTag}
             </span>
             <h2 className="text-xl font-bold text-slate-900 dark:text-white">
@@ -228,7 +228,7 @@ export const AppIeltsPage: React.FC = () => {
             <div className="space-y-4 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
               {IELTS_READING_SET.paragraphs.map((p) => (
                 <p key={p.label}>
-                  <span className="mr-2 inline-flex h-6 w-6 items-center justify-center rounded-md bg-emerald-500/15 text-xs font-bold text-emerald-500">
+                  <span className="mr-2 inline-flex h-6 w-6 items-center justify-center rounded-md bg-emerald-500/15 text-xs font-bold text-emerald-600">
                     {p.label}
                   </span>
                   {p.text}
@@ -253,13 +253,13 @@ export const AppIeltsPage: React.FC = () => {
           <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2">
-                <Mic className="h-5 w-5 text-emerald-500" />
+                <Mic className="h-5 w-5 text-emerald-600" />
                 <h2 className="text-lg font-bold text-slate-900 dark:text-white">
                   Speaking Part 2 &amp; Part 3 Models
                 </h2>
               </div>
               <div className="flex items-center gap-2 rounded-xl bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-sm font-bold">
-                <Clock className="h-4 w-4 text-emerald-500" />
+                <Clock className="h-4 w-4 text-emerald-600" />
                 <span>
                   {Math.floor(cueSeconds / 60)}:{String(cueSeconds % 60).padStart(2, '0')}
                 </span>
@@ -291,13 +291,13 @@ export const AppIeltsPage: React.FC = () => {
                   className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/60 p-4 space-y-3"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="rounded-full bg-indigo-500/15 px-2.5 py-0.5 text-xs font-bold text-indigo-400">
+                    <span className="rounded-full bg-indigo-500/15 px-2.5 py-0.5 text-xs font-bold text-indigo-600">
                       {card.part}
                     </span>
                     <button
                       type="button"
                       onClick={() => speakText(card.modelAnswer, 0.94)}
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-500"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-600"
                     >
                       <Volume2 className="h-3.5 w-3.5" />
                       Listen Model
@@ -332,10 +332,10 @@ export const AppIeltsPage: React.FC = () => {
                 className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-3"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-500">
+                  <span className="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-600">
                     {w.taskType} • {w.topic}
                   </span>
-                  <span className="text-xs font-bold text-amber-500">{w.estimatedBand}</span>
+                  <span className="text-xs font-bold text-amber-600">{w.estimatedBand}</span>
                 </div>
                 <p className="font-bold text-slate-900 dark:text-white">{w.prompt}</p>
                 {bn && (
@@ -365,7 +365,7 @@ export const AppIeltsPage: React.FC = () => {
               key={phase.phase}
               className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-3"
             >
-              <span className="text-xs font-bold uppercase text-emerald-500">{phase.days}</span>
+              <span className="text-xs font-bold uppercase text-emerald-600">{phase.days}</span>
               <h2 className="text-lg font-bold text-slate-900 dark:text-white">{phase.phase}</h2>
               {bn && <p className="text-xs text-slate-600 dark:text-slate-300">{phase.focusBn}</p>}
               <ul className="list-disc space-y-1.5 pl-4 text-xs text-slate-700 dark:text-slate-300">
