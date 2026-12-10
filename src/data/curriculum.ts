@@ -4501,6 +4501,147 @@ const problemSolvingDialogueLesson: LessonContent = {
   },
 };
 
+const workplaceCollocationsLesson: LessonContent = {
+  id: 'advanced-5',
+  courseId: 'advanced',
+  order: 5,
+  titleEn: 'Vocabulary: Workplace Collocations — Speak Naturally at Work',
+  titleBn: 'Vocabulary: Workplace Collocations — Speak Naturally at Work',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: which sentence sounds natural at work? "We must meet the deadline on Friday." or "We must finish the deadline on Friday."?',
+      promptBn: 'Warm-up: which sentence sounds natural at work? "We must meet the deadline on Friday." or "We must finish the deadline on Friday."?',
+      quickQuestion: 'Choose the natural sentence:',
+      quickOptions: ['We must meet the deadline on Friday.', 'We must finish the deadline on Friday.', 'We must do the deadline on Friday.'],
+      quickAnswer: 'We must meet the deadline on Friday.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use workplace collocations when you talk or write about jobs, offices and careers: in a job interview, a work email, a meeting or a B2 exam. A collocation is a group of words that often go together. Learn the whole group, not one word alone.',
+      whenToUseEn: 'Use workplace collocations when you talk or write about jobs, offices and careers: in a job interview, a work email, a meeting or a B2 exam. A collocation is a group of words that often go together. Learn the whole group, not one word alone.',
+      structure: 'Verb + noun: apply for a job / meet a deadline / get a pay rise / run a business / take time off. Verb + hours/home: work long hours / work from home. Verb + noun phrase: maintain a work-life balance.',
+      rulesBn: [
+        'Learn the whole group: say meet a deadline, not finish a deadline; apply for a job, not ask for a job.',
+        'Work is uncountable: I have a lot of work. A job is countable: She has a new job. Never say a work.',
+        'Meet a deadline means finish by the required time. Miss a deadline means you were too late.',
+        'Get a pay rise means your pay goes up. Ask for a pay rise when you want more money for the same job.',
+        'Take time off means stay away from work for a short time, for a holiday or to rest.',
+        'Work from home means do your job at home, not in the office. Maintain a work-life balance means keep work time and free time in a healthy balance.',
+      ],
+      commonMistake: {
+        wrong: 'I want to ask for a job at your company. We must do the deadline on Friday.',
+        right: 'I want to apply for a job at your company. We must meet the deadline on Friday.',
+        noteBn: 'Apply for a job and meet a deadline are fixed groups. Do and ask do not go with these nouns.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Rina wants to apply for a job at a travel company in Chattogram.', bn: 'apply for a job — ask officially for a job, usually by sending a CV.' },
+        { en: 'Our team must meet the deadline on Friday, so we start early every morning.', bn: 'meet a deadline — finish the work by the required time.' },
+        { en: 'Tanvir works long hours this week because the new shop opens on Sunday.', bn: 'work long hours — work for many hours, more than usual.' },
+        { en: 'After two years of good work, Sara hopes to get a pay rise in January.', bn: 'get a pay rise — your pay goes up because of good work.' },
+        { en: 'I will take time off next week to visit my family in the village.', bn: 'take time off — stay away from work for a short time.' },
+        { en: 'My uncle runs a small business that sells books and school bags.', bn: 'run a business — manage a company or a shop.' },
+        { en: 'On Mondays, Nusrat works from home and joins meetings on video.', bn: 'work from home — do your job at home, not in the office.' },
+        { en: 'Good managers help their team maintain a work-life balance.', bn: 'maintain a work-life balance — keep work time and free time in a healthy balance.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-5-p1', lessonId: 'advanced-5', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Our team must meet the deadline on Friday.',
+          answer: 'Our team must meet the deadline on Friday.',
+          explanationBn: 'Meet a deadline means finish by the required time.',
+          explanationEn: 'Meet a deadline means finish by the required time.',
+        },
+        {
+          id: 'advanced-5-p2', lessonId: 'advanced-5', type: 'fill_blank',
+          prompt: 'Fill in: Rina wants to ___ for a job at a travel company.',
+          promptBn: 'Fill in: Rina wants to ___ for a job at a travel company.',
+          answer: 'apply',
+          explanationBn: 'Apply for a job is the fixed group.',
+          explanationEn: 'Apply for a job is the fixed group.',
+        },
+        {
+          id: 'advanced-5-p3', lessonId: 'advanced-5', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Good managers help their team maintain a work-life balance."',
+          promptBn: 'Speaking: say aloud, "Good managers help their team maintain a work-life balance."',
+          answer: 'Good managers help their team maintain a work-life balance.',
+          explanationBn: 'Maintain a work-life balance is one fixed group.',
+          explanationEn: 'Maintain a work-life balance is one fixed group.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write 4 sentences about your job now, or a dream job. Use at least 4 of the 8 collocations from this lesson. Check each group: apply for a job, meet a deadline, work long hours, get a pay rise, take time off, run a business, work from home, maintain a work-life balance.',
+      promptEn: 'Writing task: write 4 sentences about your job now, or a dream job. Use at least 4 of the 8 collocations from this lesson. Check each group: apply for a job, meet a deadline, work long hours, get a pay rise, take time off, run a business, work from home, maintain a work-life balance.',
+      sampleAnswer:
+        'I work at a small shop in Chattogram. I sometimes work long hours on festival days, but my manager helps us maintain a work-life balance. Next year I want to apply for a job at a bigger company, and one day I hope to run a small business of my own.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-5-q1', lessonId: 'advanced-5', type: 'mcq',
+          prompt: 'Which sentence uses the right collocation?',
+          options: ['We must meet the deadline on Friday.', 'We must finish the deadline on Friday.', 'We must do the deadline on Friday.'],
+          answer: 'We must meet the deadline on Friday.',
+          explanationBn: 'Meet a deadline is the fixed group; finish and do do not go with deadline.',
+          explanationEn: 'Meet a deadline is the fixed group; finish and do do not go with deadline.',
+        },
+        {
+          id: 'advanced-5-q2', lessonId: 'advanced-5', type: 'fill_blank',
+          prompt: 'Fill in: Rina wants to ___ for a job at a travel company.',
+          answer: 'apply',
+          explanationBn: 'Apply for a job is the fixed group.',
+          explanationEn: 'Apply for a job is the fixed group.',
+        },
+        {
+          id: 'advanced-5-q3', lessonId: 'advanced-5', type: 'mcq',
+          prompt: 'Which sentence is correct?',
+          options: ['I have a lot of work today.', 'I have a lot of works today.', 'I have a work today.'],
+          answer: 'I have a lot of work today.',
+          explanationBn: 'Work is uncountable: a lot of work, never a work or works.',
+          explanationEn: 'Work is uncountable: a lot of work, never a work or works.',
+        },
+        {
+          id: 'advanced-5-q4', lessonId: 'advanced-5', type: 'mcq',
+          prompt: 'Sara hopes to get a pay rise in January. What does that mean?',
+          options: ['Her pay will go up.', 'Her pay will go down.', 'She will change jobs.'],
+          answer: 'Her pay will go up.',
+          explanationBn: 'Get a pay rise means your pay increases.',
+          explanationEn: 'Get a pay rise means your pay increases.',
+        },
+        {
+          id: 'advanced-5-q5', lessonId: 'advanced-5', type: 'matching',
+          prompt: 'Match each collocation with its meaning:',
+          promptBn: 'Match each collocation with its meaning:',
+          pairs: [
+            ['Get a pay rise', 'your pay goes up'],
+            ['Work long hours', 'work for many hours'],
+            ['Run a business', 'manage a company or a shop'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Get a pay rise means your pay goes up, work long hours means work for many hours, run a business means manage a company or a shop.',
+          explanationEn: 'Get a pay rise means your pay goes up, work long hours means work for many hours, run a business means manage a company or a shop.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -4512,7 +4653,6 @@ const upperSyllabus: Array<{
   { id: 'advanced-2', courseId: 'advanced', order: 2, titleEn: 'Reported Speech', titleBn: 'Reported Speech' },
   { id: 'advanced-3', courseId: 'advanced', order: 3, titleEn: 'Mixed Conditionals', titleBn: 'Mixed Conditionals' },
   { id: 'advanced-4', courseId: 'advanced', order: 4, titleEn: 'Linking Words', titleBn: 'Linking Words' },
-  { id: 'advanced-5', courseId: 'advanced', order: 5, titleEn: 'Collocations', titleBn: 'Collocation' },
   { id: 'advanced-6', courseId: 'advanced', order: 6, titleEn: 'Presentation English', titleBn: 'প্রেজেন্টেশন ইংরেজি' },
   { id: 'advanced-7', courseId: 'advanced', order: 7, titleEn: 'Formal Writing', titleBn: 'ফরমাল রাইটিং' },
   { id: 'advanced-8', courseId: 'advanced', order: 8, titleEn: 'Debate & Argument', titleBn: 'বিতর্ক ও যুক্তি' },
@@ -4526,7 +4666,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,

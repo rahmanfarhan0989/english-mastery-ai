@@ -11,7 +11,7 @@ describe('B2 problem-solving dialogue pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-9')).toHaveLength(1);
     expect(getNextLessonId('advanced-1')).toBe('advanced-9');
-    expect(getNextLessonId('advanced-9')).toBe('advanced-2');
+    expect(getNextLessonId('advanced-9')).toBe('advanced-5');
   });
 
   it('contains dialogue examples, practice, speaking task and answerable quiz questions', () => {
