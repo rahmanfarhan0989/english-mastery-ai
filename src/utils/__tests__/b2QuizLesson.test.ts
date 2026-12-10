@@ -11,7 +11,7 @@ describe('B2 everyday English quiz pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-11')).toHaveLength(1);
     expect(getNextLessonId('advanced-8')).toBe('advanced-11');
-    expect(getNextLessonId('advanced-11')).toBe('advanced-2');
+    expect(getNextLessonId('advanced-11')).toBe('advanced-12');
   });
 
   it('contains examples, practice, a task and answerable quiz questions', () => {

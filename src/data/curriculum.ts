@@ -5215,6 +5215,154 @@ const b2QuizLesson: LessonContent = {
   },
 };
 
+// IELTS rotation pack. Research basis: British Council / IELTS official format
+// (Academic Writing Task 1: describe a graph, table, chart or diagram in at
+// least 150 words, about 20 minutes; report, do not give opinions) and the
+// standard Task 1 method (introduction, overview, two detail groups). The
+// practice chart numbers below are invented for this lesson only. All
+// sentences, answers and quiz items are original; no model answers copied.
+const ieltsWritingTask1Lesson: LessonContent = {
+  id: 'advanced-12',
+  courseId: 'advanced',
+  order: 12,
+  titleEn: 'IELTS Writing Task 1: Describe a Chart — Overview, Trends & Data',
+  titleBn: 'IELTS Writing Task 1: Describe a Chart — Overview, Trends & Data',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: in IELTS Academic Writing Task 1, how many words must you write at least?',
+      promptBn: 'Warm-up: in IELTS Academic Writing Task 1, how many words must you write at least?',
+      quickQuestion: 'In IELTS Academic Writing Task 1, how many words must you write at least?',
+      quickOptions: ['100 words', '150 words', '250 words'],
+      quickAnswer: '150 words',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this starter drill before full IELTS Writing practice: describe a chart with an introduction, an overview with no numbers, and two detail groups with comparisons.',
+      whenToUseEn: 'Use this starter drill before full IELTS Writing practice: describe a chart with an introduction, an overview with no numbers, and two detail groups with comparisons.',
+      structure: 'Introduction, overview, details 1, details 2: 1. Introduction — one sentence that paraphrases what the chart shows (what, where, when). 2. Overview — two sentences on the main trends and the biggest differences, with no numbers. 3. Details 1 — the first group of data, with numbers and comparisons. 4. Details 2 — the second group, compared with the first where useful. Report only: no opinion, no reason why the numbers changed, no conclusion paragraph.',
+      rulesBn: [
+        'Academic Task 1: describe a graph, table, chart or diagram in at least 150 words, in about 20 minutes. Task 2 needs the other 40 minutes.',
+        'Introduction: paraphrase the question in your own words — say what the chart shows, where, and when. Never copy the question word for word.',
+        'Overview: name the two or three most important features — the main trend, the biggest change, a clear contrast. Leave all numbers out of the overview.',
+        'Details: group the data into two groups instead of listing every number left to right. Support each point with a figure and a time or a category.',
+        'Trend verbs: rose / increased / grew for up, fell / decreased / dropped for down, stayed the same / remained stable for no change, peaked at for the highest point.',
+        'Add size words: rose sharply, fell slightly, a gradual increase, a dramatic drop. Do not use strong words for small changes.',
+        'Past simple for past years (rose in 2025); present simple only for a chart with no time. Report what the chart shows — opinions and reasons belong in Task 2.',
+      ],
+      commonMistake: {
+        wrong: 'I think more students should take the bus because it is better for the environment.',
+        right: 'Overall, the bus became the most popular way to travel, while walking changed very little.',
+        noteBn: 'Task 1 reports what the chart shows. Opinions and reasons do not belong here.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'The bar chart compares how students travelled to college in 2015 and in 2025.', bn: 'Introduction: paraphrase what the chart shows — what, where, when.' },
+        { en: 'Overall, the bus became the most popular way to travel, while walking changed very little. Cycling grew the fastest.', bn: 'Overview: main trends, no numbers.' },
+        { en: 'The number of students who cycled rose sharply, from 80 in 2015 to 240 in 2025.', bn: 'Trend up: rose sharply + start and end figures.' },
+        { en: 'Travelling by car fell from 260 students in 2015 to 150 in 2025.', bn: 'Trend down: fell + start and end figures.' },
+        { en: 'Walking stayed almost the same, at about 120 students in both years.', bn: 'No change: stayed almost the same.' },
+        { en: 'In 2025, the bus carried twice as many students as the car.', bn: 'Comparison: twice as many as.' },
+        { en: 'The bus had the highest figure in 2025, at 300 students.', bn: 'Highest point: had the highest figure.' },
+        { en: 'In the first group, bus and cycling both grew; in the second group, car fell and walking stayed the same.', bn: 'Grouping: two groups, not a list of every number.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-12-p1', lessonId: 'advanced-12', type: 'listen_type',
+          prompt: 'Listening: listen and type the overview sentence.',
+          promptBn: 'Listening: listen and type the overview sentence.',
+          audioText: 'Overall, the bus became the most popular way to travel, while walking changed very little.',
+          answer: 'Overall, the bus became the most popular way to travel, while walking changed very little.',
+          explanationBn: 'An overview names the main trends and has no numbers.',
+          explanationEn: 'An overview names the main trends and has no numbers.',
+        },
+        {
+          id: 'advanced-12-p2', lessonId: 'advanced-12', type: 'fill_blank',
+          prompt: 'Fill in: The number of students who cycled ___ sharply, from 80 in 2015 to 240 in 2025. (rise)',
+          promptBn: 'Fill in: The number of students who cycled ___ sharply, from 80 in 2015 to 240 in 2025. (rise)',
+          answer: 'rose',
+          explanationBn: 'Past simple for a past year: the number rose sharply.',
+          explanationEn: 'Past simple for a past year: the number rose sharply.',
+        },
+        {
+          id: 'advanced-12-p3', lessonId: 'advanced-12', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "In 2025, the bus carried twice as many students as the car."',
+          promptBn: 'Speaking: say aloud, "In 2025, the bus carried twice as many students as the car."',
+          answer: 'In 2025, the bus carried twice as many students as the car.',
+          explanationBn: 'Compare with "twice as many as" — bus 300, car 150.',
+          explanationEn: 'Compare with "twice as many as" — bus 300, car 150.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write a Task 1 answer of 150–170 words about the practice chart. The bar chart shows how students travelled to college in 2015 and in 2025. 2015: bus 200, bicycle 80, car 260, walking 120. 2025: bus 300, bicycle 240, car 150, walking 130. Use an introduction, an overview with no numbers, and two detail groups. Report only — no opinion, no reasons.',
+      promptEn: 'Writing task: write a Task 1 answer of 150–170 words about the practice chart. The bar chart shows how students travelled to college in 2015 and in 2025. 2015: bus 200, bicycle 80, car 260, walking 120. 2025: bus 300, bicycle 240, car 150, walking 130. Use an introduction, an overview with no numbers, and two detail groups. Report only — no opinion, no reasons.',
+      sampleAnswer:
+        'The bar chart compares how students travelled to college in 2015 and in 2025. Overall, the bus became the most popular way to travel, while walking changed very little. Cycling grew the fastest of the four ways to travel. In 2015, travelling by car was the most common choice, at 260 students. The bus came second with 200 students, followed by walking at 120. Only 80 students cycled, which was less than a third of the number who travelled by car. By 2025, the picture had changed. The bus had the highest figure, at 300 students, and cycling had risen sharply to 240. Cycling had almost caught up with the bus, at 240 students against 300. The rise in cycling was the biggest change in the chart, from the smallest group to the second largest. In contrast, travelling by car fell to 150 students, so the bus carried twice as many students as the car. Walking stayed almost the same, at about 130 students.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-12-q1', lessonId: 'advanced-12', type: 'mcq',
+          prompt: 'In IELTS Academic Writing Task 1, how many words must you write at least?',
+          options: ['100 words', '150 words', '250 words'],
+          answer: '150 words',
+          explanationBn: 'Task 1 needs at least 150 words; Task 2 needs at least 250 words.',
+          explanationEn: 'Task 1 needs at least 150 words; Task 2 needs at least 250 words.',
+        },
+        {
+          id: 'advanced-12-q2', lessonId: 'advanced-12', type: 'mcq',
+          prompt: 'What goes in the overview of a Task 1 answer?',
+          options: ['Every number from the chart', 'The main trends and biggest differences, with no numbers', 'Your opinion about the chart'],
+          answer: 'The main trends and biggest differences, with no numbers',
+          explanationBn: 'The overview is the big picture: main trends and biggest differences, with no numbers.',
+          explanationEn: 'The overview is the big picture: main trends and biggest differences, with no numbers.',
+        },
+        {
+          id: 'advanced-12-q3', lessonId: 'advanced-12', type: 'fill_blank',
+          prompt: 'Fill in: The number of students who travelled by car ___ from 260 in 2015 to 150 in 2025. (fall)',
+          answer: 'fell',
+          explanationBn: 'Past simple for a past change: the number fell.',
+          explanationEn: 'Past simple for a past change: the number fell.',
+        },
+        {
+          id: 'advanced-12-q4', lessonId: 'advanced-12', type: 'mcq',
+          prompt: 'Which sentence belongs in a Task 1 answer?',
+          options: ['I think more students should take the bus.', 'Overall, the bus became the most popular way to travel.', 'The bus is better because it is cheaper.'],
+          answer: 'Overall, the bus became the most popular way to travel.',
+          explanationBn: 'Task 1 reports what the chart shows; opinions and reasons belong in Task 2.',
+          explanationEn: 'Task 1 reports what the chart shows; opinions and reasons belong in Task 2.',
+        },
+        {
+          id: 'advanced-12-q5', lessonId: 'advanced-12', type: 'matching',
+          prompt: 'Match each trend phrase with its meaning:',
+          promptBn: 'Match each trend phrase with its meaning:',
+          pairs: [
+            ['rose sharply', 'went up a lot'],
+            ['fell slightly', 'went down a little'],
+            ['stayed the same', 'did not change'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Rose sharply means up a lot, fell slightly means down a little, and stayed the same means no change.',
+          explanationEn: 'Rose sharply means up a lot, fell slightly means down a little, and stayed the same means no change.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -5237,7 +5385,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, formalWritingLesson, debateArgumentLesson, b2QuizLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, formalWritingLesson, debateArgumentLesson, b2QuizLesson, ieltsWritingTask1Lesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
