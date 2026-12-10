@@ -5363,6 +5363,148 @@ const ieltsWritingTask1Lesson: LessonContent = {
   },
 };
 
+const reportedSpeechLesson: LessonContent = {
+  id: 'advanced-2',
+  courseId: 'advanced',
+  order: 2,
+  titleEn: 'Grammar: Reported Speech — Say It Again in Your Own Words',
+  titleBn: 'Grammar: Reported Speech — Say It Again in Your Own Words',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: "I am busy today," Rafi said. How do you report it later to a friend?',
+      promptBn: 'Warm-up: "I am busy today," Rafi said. How do you report it later to a friend?',
+      quickQuestion: '"I am busy today," Rafi said. How do you report it later?',
+      quickOptions: ['Rafi said he is busy today.', 'Rafi said he was busy that day.', 'Rafi said that I am busy today.'],
+      quickAnswer: 'Rafi said he was busy that day.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this lesson when you need to tell someone what another person said — in a story, a message, a report or an IELTS answer — without using their exact words.',
+      whenToUseEn: 'Use this lesson when you need to tell someone what another person said — in a story, a message, a report or an IELTS answer — without using their exact words.',
+      structure: 'Say it again in your own words: 1. Use said (that) or told + person (that). 2. Move the verb one step back — backshift: present simple to past simple, present continuous to past continuous, present perfect to past perfect, past simple to past perfect, will to would, can to could. 3. Change pronouns and time words: I to he/she, my to his/her, now to then, today to that day, yesterday to the day before, tomorrow to the next day, here to there, this to that. 4. Reported questions: ask + if/whether for yes/no questions, ask + question word for wh-questions, then normal word order and no question mark. 5. No backshift when the fact is still true or always true.',
+      rulesBn: [
+        'Reported speech tells what someone said in your own words — no quotation marks, and that after said or told is optional.',
+        'say + (that) + clause: Rafi said (that) he was busy. tell + person + (that) + clause: Rafi told me (that) he was busy. Never say "told that" with no person after tell.',
+        'Backshift: when said or told is in the past, move the verb one step back — present simple to past simple, present continuous to past continuous, present perfect to past perfect, past simple to past perfect, will to would, can to could.',
+        'The past perfect never moves again, and would, could, might, should and ought to stay the same.',
+        'Change pronouns and time words when you report later: I to he/she, my to his/her, now to then, today to that day, yesterday to the day before, tomorrow to the next day, here to there, this to that.',
+        'Reported questions: ask + if/whether for yes/no questions, ask + question word for wh-questions, then normal word order and no question mark: She asked if I was ready. He asked me where I lived.',
+        'No backshift when the fact is still true or always true: "The Earth moves around the Sun," the teacher said. -> The teacher said the Earth moves around the Sun. Also skip time changes when you report on the same day.',
+      ],
+      commonMistake: {
+        wrong: 'Rafi told that he was busy today.',
+        right: 'Rafi told me that he was busy that day.',
+        noteBn: 'tell needs a person after it, and today becomes that day when you report later.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: '"I am reading a new book," Nadia said. → Nadia said (that) she was reading a new book.', bn: 'Present continuous → past continuous.' },
+        { en: '"I have finished the report," Rafi said. → Rafi said (that) he had finished the report.', bn: 'Present perfect → past perfect.' },
+        { en: '"I will call you tomorrow," Nadia said. → Nadia said (that) she would call me the next day.', bn: 'will → would; tomorrow → the next day.' },
+        { en: '"I can help you now," Rafi said. → Rafi said (that) he could help me then.', bn: 'can → could; now → then.' },
+        { en: '"I saw the film yesterday," Nadia said. → Nadia said (that) she had seen the film the day before.', bn: 'Past simple → past perfect; yesterday → the day before.' },
+        { en: '"Are you free on Friday?" Rafi asked. → Rafi asked if I was free on Friday.', bn: 'Yes/no question: ask + if + normal word order.' },
+        { en: '"Where do you live?" Nadia asked. → Nadia asked me where I lived.', bn: 'Wh-question: ask + question word + normal word order.' },
+        { en: '"Please close the door," the teacher said. → The teacher told us to close the door.', bn: 'Imperative: tell + person + to + verb.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-2-p1', lessonId: 'advanced-2', type: 'listen_type',
+          prompt: 'Listening: listen and type the reported sentence.',
+          promptBn: 'Listening: listen and type the reported sentence.',
+          audioText: 'Nadia said that she was reading a new book.',
+          answer: 'Nadia said that she was reading a new book.',
+          explanationBn: 'Present continuous moves one step back: was reading.',
+          explanationEn: 'Present continuous moves one step back: was reading.',
+        },
+        {
+          id: 'advanced-2-p2', lessonId: 'advanced-2', type: 'fill_blank',
+          prompt: 'Fill in: "I will call you tomorrow," Nadia said. → Nadia said that she ___ call me the next day. (will)',
+          promptBn: 'Fill in: "I will call you tomorrow," Nadia said. → Nadia said that she ___ call me the next day. (will)',
+          answer: 'would',
+          explanationBn: 'will moves one step back to would, and tomorrow becomes the next day.',
+          explanationEn: 'will moves one step back to would, and tomorrow becomes the next day.',
+        },
+        {
+          id: 'advanced-2-p3', lessonId: 'advanced-2', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Rafi asked if I was free on Friday."',
+          promptBn: 'Speaking: say aloud, "Rafi asked if I was free on Friday."',
+          answer: 'Rafi asked if I was free on Friday.',
+          explanationBn: 'Reported yes/no question: ask + if + normal word order, no question mark.',
+          explanationEn: 'Reported yes/no question: ask + if + normal word order, no question mark.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write 4 reported sentences. Your friend Rafi said four things to you yesterday: 1. "I am learning to cook." 2. "I will visit my village next week." 3. "Have you seen my blue bag?" 4. "Please bring your notebook tomorrow." Report all four sentences with the right backshift, pronouns and time words.',
+      promptEn: 'Writing task: write 4 reported sentences. Your friend Rafi said four things to you yesterday: 1. "I am learning to cook." 2. "I will visit my village next week." 3. "Have you seen my blue bag?" 4. "Please bring your notebook tomorrow." Report all four sentences with the right backshift, pronouns and time words.',
+      sampleAnswer:
+        'Rafi said that he was learning to cook. He said that he would visit his village the following week. He asked me if I had seen his blue bag. He asked me to bring my notebook the next day.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-2-q1', lessonId: 'advanced-2', type: 'mcq',
+          prompt: '"I am tired," Rafi said. How do you report it?',
+          options: ['Rafi said he is tired.', 'Rafi said he was tired.', 'Rafi said I was tired.'],
+          answer: 'Rafi said he was tired.',
+          explanationBn: 'Backshift: present simple becomes past simple, and I becomes he.',
+          explanationEn: 'Backshift: present simple becomes past simple, and I becomes he.',
+        },
+        {
+          id: 'advanced-2-q2', lessonId: 'advanced-2', type: 'mcq',
+          prompt: 'Which sentence is correct?',
+          options: ['Nadia told that she was busy.', 'Nadia told me that she was busy.', 'Nadia said me that she was busy.'],
+          answer: 'Nadia told me that she was busy.',
+          explanationBn: 'tell needs a person after it; say takes no person.',
+          explanationEn: 'tell needs a person after it; say takes no person.',
+        },
+        {
+          id: 'advanced-2-q3', lessonId: 'advanced-2', type: 'fill_blank',
+          prompt: 'Fill in: "I can swim," Nadia said. → Nadia said that she ___ swim. (can)',
+          answer: 'could',
+          explanationBn: 'can moves one step back to could.',
+          explanationEn: 'can moves one step back to could.',
+        },
+        {
+          id: 'advanced-2-q4', lessonId: 'advanced-2', type: 'mcq',
+          prompt: '"Do you like tea?" Rafi asked. How do you report it?',
+          options: ['Rafi asked do I like tea?', 'Rafi asked if I liked tea.', 'Rafi asked that I like tea?'],
+          answer: 'Rafi asked if I liked tea.',
+          explanationBn: 'Reported yes/no question: ask + if + normal word order, no question mark.',
+          explanationEn: 'Reported yes/no question: ask + if + normal word order, no question mark.',
+        },
+        {
+          id: 'advanced-2-q5', lessonId: 'advanced-2', type: 'matching',
+          prompt: 'Match each direct-speech word with its reported form:',
+          promptBn: 'Match each direct-speech word with its reported form:',
+          pairs: [
+            ['will', 'would'],
+            ['today', 'that day'],
+            ['yesterday', 'the day before'],
+          ],
+          answer: 'matched',
+          explanationBn: 'will becomes would, today becomes that day, and yesterday becomes the day before.',
+          explanationEn: 'will becomes would, today becomes that day, and yesterday becomes the day before.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -5371,7 +5513,6 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'advanced-2', courseId: 'advanced', order: 2, titleEn: 'Reported Speech', titleBn: 'Reported Speech' },
   { id: 'advanced-3', courseId: 'advanced', order: 3, titleEn: 'Mixed Conditionals', titleBn: 'Mixed Conditionals' },
   { id: 'advanced-4', courseId: 'advanced', order: 4, titleEn: 'Linking Words', titleBn: 'Linking Words' },
   { id: 'advanced-6', courseId: 'advanced', order: 6, titleEn: 'Presentation English', titleBn: 'প্রেজেন্টেশন ইংরেজি' },
@@ -5385,7 +5526,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, formalWritingLesson, debateArgumentLesson, b2QuizLesson, ieltsWritingTask1Lesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, formalWritingLesson, debateArgumentLesson, b2QuizLesson, ieltsWritingTask1Lesson, reportedSpeechLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
