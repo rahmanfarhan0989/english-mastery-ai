@@ -1,4 +1,12 @@
-import React, { createContext, useContext, useEffect, useState } from 'react';
+import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
+import { onAuthStateChanged, type User } from 'firebase/auth';
+import { auth, isFirebaseConfigured } from '../services/firebase';
+import {
+  authUserInfo,
+  mergeMigratedProfile,
+  signOutUser,
+  type AuthUserInfo,
+} from '../services/auth';
 import type {
   CefrLevel,
   Lang,
@@ -8,20 +16,25 @@ import type {
   Theme,
   UserProfile,
 } from '../types/domain';
+import { getTranslation, type TranslationKey } from '../i18n/translations';
 import {
   createDefaultProfile,
   loadLessonProgress,
+  loadLocalDemoState,
   loadSrsQueue,
   loadUserProfile,
+  mergeProgressMaps,
+  mergeSrsQueues,
   saveLessonProgress,
   saveSrsQueue,
   saveUserProfile,
 } from '../services/dataService';
-import { getTranslation, type TranslationKey } from '../i18n/translations';
-import { isFirebaseConfigured } from '../services/firebase';
 
 interface AppContextValue {
   profile: UserProfile;
+  /** Signed-in Firebase user, or null in local demo mode / signed out. */
+  authUser: AuthUserInfo | null;
+  signOut: () => Promise<void>;
   progress: Record<string, LessonProgress>;
   srsQueue: SrsItem[];
   theme: Theme;
@@ -58,6 +71,60 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [srsQueue, setSrsQueue] = useState<SrsItem[]>([]);
   const [theme, setTheme] = useState<Theme>('dark');
   const [isReady, setIsReady] = useState(false);
+  const [authUser, setAuthUser] = useState<AuthUserInfo | null>(null);
+  const authUserRef = useRef<AuthUserInfo | null>(null);
+  const authUnsubscribeRef = useRef<(() => void) | null>(null);
+  // UID whose local progress was already migrated into Firebase this session.
+  const migratedForRef = useRef<string | null>(null);
+  // Demo (signed-out) state captured at startup, used to restore after sign-out.
+  const demoStateRef = useRef<{
+    profile: UserProfile;
+    progress: Record<string, LessonProgress>;
+    srs: SrsItem[];
+  } | null>(null);
+
+  /** Load a signed-in user's data, migrating on-device progress once. */
+  const loadSignedInUser = async (
+    firebaseUser: User,
+    demoProfile: UserProfile,
+    demoProgress: Record<string, LessonProgress>,
+    demoSrs: SrsItem[]
+  ) => {
+    const uid = firebaseUser.uid;
+    const [fbProfile, fbProgress, fbSrs] = await Promise.all([
+      loadUserProfile(uid),
+      loadLessonProgress(uid),
+      loadSrsQueue(uid),
+    ]);
+    const mergedProfile = mergeMigratedProfile(fbProfile, demoProfile, firebaseUser);
+    const mergedProgress = mergeProgressMaps(fbProgress, demoProgress);
+    mergedProgress['foundation-1'] = {
+      ...(mergedProgress['foundation-1'] ?? {
+        lessonId: 'foundation-1',
+        completed: false,
+        bestScore: 0,
+        attempts: 0,
+      }),
+      lessonId: 'foundation-1',
+      unlocked: true,
+    };
+    const mergedSrs = mergeSrsQueues(fbSrs, demoSrs);
+    if (migratedForRef.current !== uid) {
+      migratedForRef.current = uid;
+      await Promise.all([
+        saveUserProfile(mergedProfile),
+        saveLessonProgress(uid, mergedProgress),
+        saveSrsQueue(uid, mergedSrs),
+      ]);
+    }
+    return { mergedProfile, mergedProgress, mergedSrs };
+  };
+
+  const signOut = async () => {
+    if (!isFirebaseConfigured || !auth) return;
+    await signOutUser();
+    // onAuthStateChanged below restores the demo state.
+  };
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', theme === 'dark');
@@ -246,10 +313,58 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       setProgress(mergedProgress);
       setSrsQueue(loadedSrs);
       setIsReady(true);
+      demoStateRef.current = {
+        profile: loadedProfile,
+        progress: mergedProgress,
+        srs: loadedSrs,
+      };
+
+      // Firebase account: swap the demo profile for the signed-in user and
+      // migrate on-device progress into their account once. Signing out
+      // restores the demo state captured above.
+      if (isFirebaseConfigured && auth) {
+        const unsubscribe = onAuthStateChanged(auth, (firebaseUser) => {
+          void (async () => {
+            if (!active) return;
+            if (!firebaseUser) {
+              if (authUserRef.current) {
+                const demo = demoStateRef.current ?? loadLocalDemoState();
+                authUserRef.current = null;
+                setAuthUser(null);
+                migratedForRef.current = null;
+                setProfile(demo.profile ?? createDefaultProfile());
+                setProgress(demo.progress);
+                setSrsQueue(demo.srs);
+              }
+              return;
+            }
+            const demo = demoStateRef.current ?? {
+              profile: loadedProfile,
+              progress: mergedProgress,
+              srs: loadedSrs,
+            };
+            const { mergedProfile, mergedProgress: nextProgress, mergedSrs } =
+              await loadSignedInUser(
+                firebaseUser,
+                demo.profile,
+                demo.progress,
+                demo.srs
+              );
+            if (!active) return;
+            authUserRef.current = authUserInfo(firebaseUser);
+            setAuthUser(authUserRef.current);
+            setProfile(mergedProfile);
+            setProgress(nextProgress);
+            setSrsQueue(mergedSrs);
+          })();
+        });
+        authUnsubscribeRef.current = unsubscribe;
+      }
     }
     void init();
     return () => {
       active = false;
+      authUnsubscribeRef.current?.();
     };
   }, []);
 
@@ -381,6 +496,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     <AppContext.Provider
       value={{
         profile,
+        authUser,
+        signOut,
         progress,
         srsQueue,
         theme,

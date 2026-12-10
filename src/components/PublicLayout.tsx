@@ -48,7 +48,7 @@ const IELTS_SUBMENU = [
 ];
 
 export const PublicLayout: React.FC = () => {
-  const { profile, theme, toggleLang, toggleTheme } = useApp();
+  const { profile, authUser, theme, toggleLang, toggleTheme } = useApp();
   const location = useLocation();
   const LEARNING_ROUTE_PREFIXES = [
     '/learn',
@@ -62,6 +62,7 @@ export const PublicLayout: React.FC = () => {
     '/ielts-drills',
     '/live',
     '/profile',
+    '/account',
   ];
   const isLearningRoute = LEARNING_ROUTE_PREFIXES.some(
     (prefix) => location.pathname === prefix || location.pathname.startsWith(prefix.endsWith('/') ? prefix : `${prefix}/`),
@@ -267,6 +268,12 @@ export const PublicLayout: React.FC = () => {
               {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
             </button>
             <Link
+              to="/account"
+              className="hidden sm:inline-flex rounded-full border border-slate-200 dark:border-slate-800 px-4 py-2.5 text-xs font-bold hover:border-amber-500"
+            >
+              {authUser ? authUser.name.split(' ')[0] : 'Sign in'}
+            </Link>
+            <Link
               to="/get-started"
               className="hidden sm:inline-flex rounded-full bg-slate-900 px-4 py-2.5 text-xs font-bold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-100"
             >
@@ -327,6 +334,13 @@ export const PublicLayout: React.FC = () => {
             ))}
 
             <div className="flex gap-2 pt-1">
+              <Link
+                to="/account"
+                onClick={() => setMobileOpen(false)}
+                className="flex-1 rounded-full border border-slate-200 dark:border-slate-800 py-2 text-center text-xs font-semibold"
+              >
+                {authUser ? 'My Account' : 'Sign in / Create account'}
+              </Link>
               <Link
                 to="/pricing"
                 onClick={() => setMobileOpen(false)}

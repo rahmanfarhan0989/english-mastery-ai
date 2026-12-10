@@ -4,7 +4,7 @@ import { Award, ShieldCheck } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 
 export const AppProfilePage: React.FC = () => {
-  const { profile, isFirebaseLive, toggleLang, updateProfile, t } = useApp();
+  const { profile, authUser, signOut, isFirebaseLive, toggleLang, updateProfile, t } = useApp();
   const bn = profile.lang === 'bn';
 
   return (
@@ -81,14 +81,39 @@ export const AppProfilePage: React.FC = () => {
 
       <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex items-center gap-3 text-xs text-slate-500">
         <ShieldCheck className="h-5 w-5 text-emerald-600 shrink-0" />
-        <span>
-          Backend Mode:{' '}
-          <strong>
-            {isFirebaseLive
-              ? 'Live Firebase Auth + Firestore'
-              : 'Local Demo Mode (add VITE_FIREBASE_* in .env to connect live Firebase)'}
-          </strong>
+        <span className="flex-1">
+          {authUser ? (
+            <>
+              Signed in as <strong>{authUser.email}</strong> — your progress is
+              saved to your account.
+            </>
+          ) : (
+            <>
+              Backend Mode:{' '}
+              <strong>
+                {isFirebaseLive
+                  ? 'Live Firebase Auth + Firestore'
+                  : 'Local Demo Mode (add VITE_FIREBASE_* in .env to connect live Firebase)'}
+              </strong>
+            </>
+          )}
         </span>
+        {authUser ? (
+          <button
+            type="button"
+            onClick={() => void signOut()}
+            className="shrink-0 rounded-full border border-slate-300 dark:border-slate-700 px-3 py-1.5 text-xs font-bold hover:bg-slate-100 dark:hover:bg-slate-800"
+          >
+            Sign out
+          </button>
+        ) : (
+          <Link
+            to="/account"
+            className="shrink-0 rounded-full bg-slate-900 px-3 py-1.5 text-xs font-bold text-white dark:bg-white dark:text-slate-950"
+          >
+            Sign in
+          </Link>
+        )}
       </div>
     </div>
   );

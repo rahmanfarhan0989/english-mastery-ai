@@ -136,3 +136,65 @@ export async function saveSrsQueue(uid: string, items: SrsItem[]): Promise<void>
   }
   localStorage.setItem(STORAGE_KEYS.srs, JSON.stringify(items));
 }
+
+/**
+ * Read the local demo (signed-out) state straight from localStorage, even
+ * when Firebase is configured. Used once, on first sign-in, to migrate a
+ * learner's on-device progress into their Firebase account. The local copy
+ * is never deleted, so signing out brings the demo state back.
+ */
+export function loadLocalDemoState(): {
+  profile: UserProfile | null;
+  progress: Record<string, LessonProgress>;
+  srs: SrsItem[];
+} {
+  const read = <T,>(key: string): T | null => {
+    try {
+      const raw = localStorage.getItem(key);
+      return raw ? (JSON.parse(raw) as T) : null;
+    } catch {
+      return null;
+    }
+  };
+  return {
+    profile: read<UserProfile>(STORAGE_KEYS.profile),
+    progress: read<Record<string, LessonProgress>>(STORAGE_KEYS.progress) ?? {},
+    srs: read<SrsItem[]>(STORAGE_KEYS.srs) ?? [],
+  };
+}
+
+/** Merge two lesson-progress maps, keeping the best result per lesson. */
+export function mergeProgressMaps(
+  base: Record<string, LessonProgress>,
+  incoming: Record<string, LessonProgress>
+): Record<string, LessonProgress> {
+  const merged: Record<string, LessonProgress> = { ...base };
+  for (const [id, item] of Object.entries(incoming)) {
+    const existing = merged[id];
+    if (!existing) {
+      merged[id] = item;
+      continue;
+    }
+    merged[id] = {
+      ...existing,
+      unlocked: existing.unlocked || item.unlocked,
+      completed: existing.completed || item.completed,
+      bestScore: Math.max(existing.bestScore, item.bestScore),
+      attempts: Math.max(existing.attempts, item.attempts),
+      completedAt: existing.completedAt ?? item.completedAt,
+    };
+  }
+  return merged;
+}
+
+/** Merge two SRS queues, keeping one entry per question (the later review wins). */
+export function mergeSrsQueues(base: SrsItem[], incoming: SrsItem[]): SrsItem[] {
+  const map = new Map<string, SrsItem>();
+  for (const item of [...base, ...incoming]) {
+    const existing = map.get(item.questionId);
+    if (!existing || item.nextReviewAt >= existing.nextReviewAt) {
+      map.set(item.questionId, item);
+    }
+  }
+  return Array.from(map.values());
+}

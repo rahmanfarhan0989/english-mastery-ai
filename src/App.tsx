@@ -16,6 +16,7 @@ import { AppLearnPage } from './pages/app/AppLearnPage';
 import { AppPracticePage } from './pages/app/AppPracticePage';
 import { AppLivePage } from './pages/app/AppLivePage';
 import { AppProfilePage } from './pages/app/AppProfilePage';
+import { AppAccountPage } from './pages/app/AppAccountPage';
 import { AppIeltsPage } from './pages/app/AppIeltsPage';
 import { AppSkillsPage } from './pages/app/AppSkillsPage';
 import { AppReadListenPage } from './pages/app/AppReadListenPage';
@@ -103,6 +104,7 @@ export const App: React.FC = () => {
             <Route path="/my-learning" element={<AppMyLearningPage />} />
             <Route path="/live" element={<AppLivePage />} />
             <Route path="/profile" element={<AppProfilePage />} />
+            <Route path="/account" element={<AppAccountPage />} />
 
             {/* Old bookmarks only: silently redirect to the root equivalent */}
             <Route path="/app" element={<LegacyAppRedirect />} />
