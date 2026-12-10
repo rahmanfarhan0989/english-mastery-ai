@@ -11,7 +11,7 @@ describe('B2 presentation speaking pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-6')).toHaveLength(1);
     expect(getNextLessonId('advanced-4')).toBe('advanced-6');
-    expect(getNextLessonId('advanced-6')).toBeUndefined();
+    expect(getNextLessonId('advanced-6')).toBe('advanced-13');
   });
 
   it('contains examples, practice, a task and answerable quiz questions', () => {

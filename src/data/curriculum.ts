@@ -5073,6 +5073,156 @@ const debateArgumentLesson: LessonContent = {
   },
 };
 
+// Vocabulary rotation pack. Research basis: British Council
+// LearnEnglish, Adjectives: gradable and non-gradable (gradable
+// adjectives take a bit / fairly / very / really / extremely; extreme
+// adjectives already mean "very + ..." and take absolutely / really,
+// never very; absolute adjectives take absolutely / completely /
+// totally; really works with both; quite means fairly before a
+// gradable adjective and completely before a non-gradable one).
+// All lines, examples, drills and questions below are original —
+// a fictional day out in Chattogram with Rafi and Nadia.
+const strongAdjectivesLesson: LessonContent = {
+  id: 'advanced-13',
+  courseId: 'advanced',
+  order: 13,
+  titleEn: 'Vocabulary: Strong Adjectives & Intensifiers — Say More Than "Very"',
+  titleBn: 'Vocabulary: Strong Adjectives & Intensifiers — Say More Than "Very"',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: which sentence sounds stronger? "I am very tired." or "I am absolutely exhausted."?',
+      promptBn: 'Warm-up: which sentence sounds stronger? "I am very tired." or "I am absolutely exhausted."?',
+      quickQuestion: 'Choose the stronger sentence:',
+      quickOptions: ['I am very tired.', 'I am absolutely exhausted.', 'I am a bit tired.'],
+      quickAnswer: 'I am absolutely exhausted.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use strong adjectives and the right intensifier when you describe people, weather, food, films, trips and work in speaking and writing: in a presentation, an IELTS answer, a formal email or a B2 exam. Saying very before every adjective sounds flat. A strong adjective says the same thing in one word.',
+      whenToUseEn: 'Use strong adjectives and the right intensifier when you describe people, weather, food, films, trips and work in speaking and writing: in a presentation, an IELTS answer, a formal email or a B2 exam. Saying very before every adjective sounds flat. A strong adjective says the same thing in one word.',
+      structure: 'Gradable adjective + very / really / extremely: very tired / really cold / extremely important. Extreme adjective + absolutely / really: absolutely exhausted / absolutely freezing / really brilliant. Absolute adjective + absolutely / completely / totally: absolutely perfect / completely impossible.',
+      rulesBn: [
+        'Gradable adjectives have levels: a bit tired, tired, very tired, extremely tired. Use a bit, fairly, quite, very, really and extremely with them.',
+        'Extreme adjectives already mean very + adjective: exhausted means very tired, freezing means very cold, enormous means very big. Never put very before them.',
+        'Boost an extreme adjective with absolutely or really: absolutely exhausted, really brilliant, absolutely terrible.',
+        'Absolute adjectives name an all-or-nothing state: perfect, impossible, finished, dead. Boost them with absolutely, completely or totally: completely impossible, totally perfect.',
+        'Really is the safe all-rounder: it works with gradable and extreme adjectives — really tired, really exhausted.',
+        'Quite changes meaning: quite good means fairly good (gradable), but quite impossible means totally impossible (non-gradable).',
+      ],
+      commonMistake: {
+        wrong: 'After the long journey, I am very exhausted. The water is very freezing.',
+        right: 'After the long journey, I am absolutely exhausted. The water is absolutely freezing.',
+        noteBn: 'Exhausted and freezing already mean very tired and very cold, so very cannot go before them. Use absolutely instead.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'After the long bus journey, Rafi was absolutely exhausted, so he went straight to bed.', bn: 'exhausted — very tired, at the limit.' },
+        { en: 'The water at the beach was absolutely freezing in the morning, so we did not swim.', bn: 'freezing — very cold, at the limit.' },
+        { en: 'In May the sun is absolutely boiling by noon, so we stay in the shade.', bn: 'boiling — very hot, at the limit.' },
+        { en: 'The new library hall is absolutely enormous — it holds two thousand books.', bn: 'enormous — very big, at the limit.' },
+        { en: 'Nadia found a tiny shop near the station that sells the best tea in town.', bn: 'tiny — very small.' },
+        { en: 'The film was absolutely brilliant. I want to watch it again with my family.', bn: 'brilliant — very good, excellent.' },
+        { en: 'The news was absolutely terrible: the match was cancelled because of the storm.', bn: 'terrible — very bad.' },
+        { en: 'Sara was absolutely delighted when she heard she had passed the exam.', bn: 'delighted — very happy, very pleased.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-13-p1', lessonId: 'advanced-13', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'After the long journey, I was absolutely exhausted.',
+          answer: 'After the long journey, I was absolutely exhausted.',
+          explanationBn: 'Exhausted already means very tired, so absolutely goes before it, never very.',
+          explanationEn: 'Exhausted already means very tired, so absolutely goes before it, never very.',
+        },
+        {
+          id: 'advanced-13-p2', lessonId: 'advanced-13', type: 'fill_blank',
+          prompt: 'Fill in: The water was ___ freezing, so we did not swim.',
+          promptBn: 'Fill in: The water was ___ freezing, so we did not swim.',
+          answer: 'absolutely',
+          explanationBn: 'Freezing is an extreme adjective, so it takes absolutely, not very.',
+          explanationEn: 'Freezing is an extreme adjective, so it takes absolutely, not very.',
+        },
+        {
+          id: 'advanced-13-p3', lessonId: 'advanced-13', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "The film was absolutely brilliant. I want to watch it again."',
+          promptBn: 'Speaking: say aloud, "The film was absolutely brilliant. I want to watch it again."',
+          answer: 'The film was absolutely brilliant. I want to watch it again.',
+          explanationBn: 'Brilliant means very good, so absolutely is the right intensifier.',
+          explanationEn: 'Brilliant means very good, so absolutely is the right intensifier.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write 4 sentences about a day out — the weather, the food, a film or a trip. Use at least 4 strong adjectives from this lesson with the right intensifier: exhausted, freezing, boiling, enormous, tiny, brilliant, terrible, delighted. Check each one: very goes only before gradable adjectives.',
+      promptEn: 'Writing task: write 4 sentences about a day out — the weather, the food, a film or a trip. Use at least 4 strong adjectives from this lesson with the right intensifier: exhausted, freezing, boiling, enormous, tiny, brilliant, terrible, delighted. Check each one: very goes only before gradable adjectives.',
+      sampleAnswer:
+        'Yesterday was absolutely boiling by noon, so we stayed in the shade of a tiny tea shop. The tea was absolutely brilliant, and the shopkeeper was delighted to meet us. After the long walk home I was absolutely exhausted, but it was a really good day.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-13-q1', lessonId: 'advanced-13', type: 'mcq',
+          prompt: 'Which sentence is correct?',
+          options: ['After the journey, I was very exhausted.', 'After the journey, I was absolutely exhausted.', 'After the journey, I was a bit exhausted.'],
+          answer: 'After the journey, I was absolutely exhausted.',
+          explanationBn: 'Exhausted already means very tired, so it takes absolutely, never very or a bit.',
+          explanationEn: 'Exhausted already means very tired, so it takes absolutely, never very or a bit.',
+        },
+        {
+          id: 'advanced-13-q2', lessonId: 'advanced-13', type: 'fill_blank',
+          prompt: 'Fill in: It is completely ___ to finish this in one minute.',
+          answer: 'impossible',
+          explanationBn: 'Impossible is an absolute adjective, so it takes completely (or absolutely / totally).',
+          explanationEn: 'Impossible is an absolute adjective, so it takes completely (or absolutely / totally).',
+        },
+        {
+          id: 'advanced-13-q3', lessonId: 'advanced-13', type: 'mcq',
+          prompt: 'Which sentence is correct?',
+          options: ['I am very tired after the long day.', 'I am absolutely tired after the long day.', 'I am completely tired after the long day.'],
+          answer: 'I am very tired after the long day.',
+          explanationBn: 'Tired is gradable, so it takes very, really or extremely — not absolutely or completely.',
+          explanationEn: 'Tired is gradable, so it takes very, really or extremely — not absolutely or completely.',
+        },
+        {
+          id: 'advanced-13-q4', lessonId: 'advanced-13', type: 'mcq',
+          prompt: '"The food was quite good." What does quite mean here?',
+          options: ['Fairly good.', 'Totally good.', 'Very bad.'],
+          answer: 'Fairly good.',
+          explanationBn: 'Good is gradable, so quite means fairly. Before a non-gradable adjective, quite means completely.',
+          explanationEn: 'Good is gradable, so quite means fairly. Before a non-gradable adjective, quite means completely.',
+        },
+        {
+          id: 'advanced-13-q5', lessonId: 'advanced-13', type: 'matching',
+          prompt: 'Match each plain adjective with its strong form:',
+          promptBn: 'Match each plain adjective with its strong form:',
+          pairs: [
+            ['tired', 'exhausted'],
+            ['cold', 'freezing'],
+            ['good', 'excellent'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Tired becomes exhausted, cold becomes freezing, and good becomes excellent (or brilliant).',
+          explanationEn: 'Tired becomes exhausted, cold becomes freezing, and good becomes excellent (or brilliant).',
+        },
+      ],
+    },
+  },
+};
+
 // Speaking: Give a Short Presentation — Open, Explain & Close.
 // A short talk has five parts: opening, overview, main points, summary, questions.
 const presentationSpeakingLesson: LessonContent = {
@@ -5698,7 +5848,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
