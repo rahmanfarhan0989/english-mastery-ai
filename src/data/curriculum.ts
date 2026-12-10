@@ -5073,6 +5073,151 @@ const debateArgumentLesson: LessonContent = {
   },
 };
 
+// Speaking: Give a Short Presentation — Open, Explain & Close.
+// A short talk has five parts: opening, overview, main points, summary, questions.
+const presentationSpeakingLesson: LessonContent = {
+  id: 'advanced-6',
+  courseId: 'advanced',
+  order: 6,
+  titleEn: 'Speaking: Give a Short Presentation — Open, Explain & Close',
+  titleBn: 'Speaking: Give a Short Presentation — Open, Explain & Close',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: have you ever given a short talk in front of your class? What was the hardest part — starting, explaining, or finishing? Say one short sentence.',
+      promptBn: 'Warm-up: have you ever given a short talk in front of your class? What was the hardest part — starting, explaining, or finishing? Say one short sentence.',
+      quickQuestion: 'Which sentence opens a presentation clearly?',
+      quickOptions: ['Good morning. Today I would like to talk about why every student should learn first aid.', 'First aid is good.', 'I do not know.'],
+      quickAnswer: 'Good morning. Today I would like to talk about why every student should learn first aid.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this when you must give a short talk in class, at work or in a speaking exam — a class presentation, a team update or an IELTS Speaking Part 2 long turn.',
+      whenToUseEn: 'Use this when you must give a short talk in class, at work or in a speaking exam — a class presentation, a team update or an IELTS Speaking Part 2 long turn.',
+      structure: 'A short presentation has five parts: 1. Opening — greet the audience and name your topic: Good morning. Today I would like to talk about ... 2. Overview — tell the plan: I have divided my talk into three parts. First, ... Then, ... Finally, ... 3. Main points — one point at a time, each with one example, marked with a signpost: Let us start with ... / Moving on to ... / That brings me to my final point. 4. Summary — repeat the main points in one or two sentences: To sum up, ... 5. Close — thank the audience and invite questions: Thank you for listening. I am happy to take any questions.',
+      rulesBn: [
+        'Say your plan in the first 20 seconds: "I have divided my talk into three parts." The audience relaxes when it knows the route.',
+        'Give one point per part, with one example: "First, accidents can happen anywhere. For example, a student can fall on the stairs." One point, one example.',
+        'Signpost every move: "Let us start with ...", "Moving on to ...", "That brings me to my final point." The listener cannot read back — say where you are.',
+        'Use short spoken sentences and contractions: "It is easy to learn" sounds like a talk; long written sentences read aloud sound like an essay. Keep sentences short so the listener can follow.',
+        'Refer to a slide or chart, do not read it: "As you can see on this slide, most accidents happen at home." Then look at the audience.',
+        'Practise aloud three times: first slowly for the words, then for time, then with your eyes up. A talk you only read in your head is not ready.',
+      ],
+      commonMistake: {
+        wrong: 'Thank you for your listening. Today I will talk about of first aid. Let us start with to the first point.',
+        right: 'Thank you for listening. Today I would like to talk about first aid. Let us start with the first point: accidents can happen anywhere.',
+        noteBn: '"Thank you for listening" — no "your" before listening; "talk about" takes the topic directly, no "of"; "start with" takes the point directly, no "to".',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Nadia: Good morning, everyone. Today I would like to talk about why every student should learn first aid.', bn: 'Opening: greet the audience and name the topic.' },
+        { en: 'Nadia: I have divided my talk into three parts. First, accidents can happen anywhere. Then, first aid is easy to learn. Finally, it can save a life.', bn: 'Overview: the three-part plan before the detail.' },
+        { en: 'Nadia: Let us start with the first point. Accidents can happen anywhere — at home, at school, or on the road.', bn: 'Signpost: start the first point.' },
+        { en: 'Nadia: For example, last year a student in our school cut his hand in the classroom, and nobody knew what to do.', bn: 'Example: one short example makes the point real.' },
+        { en: 'Nadia: Moving on to my second point, first aid is easy to learn. A short course of two hours teaches the basics.', bn: 'Signpost: move to point two.' },
+        { en: 'Nadia: As you can see on this slide, the three basics are: stay calm, stop the bleeding, and call for help.', bn: 'Refer to a slide — do not read it word for word.' },
+        { en: 'Nadia: That brings me to my final point. Quick first aid can save a life before a doctor arrives.', bn: 'Signpost: the final point.' },
+        { en: 'Nadia: To sum up, accidents happen anywhere, first aid is easy to learn, and it can save a life. Thank you for listening. I am happy to take any questions.', bn: 'Summary, thank you, and invite questions.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-6-p1', lessonId: 'advanced-6', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Moving on to my second point, first aid is easy to learn.',
+          answer: 'Moving on to my second point, first aid is easy to learn.',
+          explanationBn: '"Moving on to ..." is a signpost: it moves the talk to the next point.',
+          explanationEn: '"Moving on to ..." is a signpost: it moves the talk to the next point.',
+        },
+        {
+          id: 'advanced-6-p2', lessonId: 'advanced-6', type: 'fill_blank',
+          prompt: 'Fill in: I have divided my talk into three parts. ___, accidents can happen anywhere.',
+          promptBn: 'Fill in: I have divided my talk into three parts. ___, accidents can happen anywhere.',
+          answer: 'First',
+          explanationBn: '"First, ..." opens the first point after the plan.',
+          explanationEn: '"First, ..." opens the first point after the plan.',
+        },
+        {
+          id: 'advanced-6-p3', lessonId: 'advanced-6', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "To sum up, accidents happen anywhere, and first aid can save a life."',
+          promptBn: 'Speaking: say aloud, "To sum up, accidents happen anywhere, and first aid can save a life."',
+          answer: 'To sum up, accidents happen anywhere, and first aid can save a life.',
+          explanationBn: 'Sum up in one short sentence before you close the talk.',
+          explanationEn: 'Sum up in one short sentence before you close the talk.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: give a two-minute presentation — "Why every school should have a first-aid club." Open with a greeting and your topic, give your three-part plan, explain each point with one example, sum up, thank the audience and invite questions. Writing: write your talk first (about 120 words), then say it aloud three times.',
+      promptEn: 'Speaking task: give a two-minute presentation — "Why every school should have a first-aid club." Open with a greeting and your topic, give your three-part plan, explain each point with one example, sum up, thank the audience and invite questions. Writing: write your talk first (about 120 words), then say it aloud three times.',
+      sampleAnswer:
+        'Good morning, everyone. Today I would like to talk about why every school should have a first-aid club. I have divided my talk into three parts. First, accidents can happen anywhere. For example, a student can fall on the stairs or cut a finger in class. Second, a first-aid club teaches simple skills. In one short meeting a week, students learn how to clean a cut, stop bleeding, and call for help. Finally, a club helps the whole school. When more students know first aid, help arrives in seconds, not minutes. To sum up, accidents happen anywhere, the skills are simple, and a club makes our school safer. Thank you for listening. I am happy to take any questions.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-6-q1', lessonId: 'advanced-6', type: 'mcq',
+          prompt: 'Which sentence opens a presentation and gives the plan?',
+          options: ['I have divided my talk into three parts. First, accidents can happen anywhere.', 'First aid is good.', 'I do not know about first aid.'],
+          answer: 'I have divided my talk into three parts. First, accidents can happen anywhere.',
+          explanationBn: 'The plan sentence tells the audience the route before the detail.',
+          explanationEn: 'The plan sentence tells the audience the route before the detail.',
+        },
+        {
+          id: 'advanced-6-q2', lessonId: 'advanced-6', type: 'mcq',
+          prompt: 'Which phrase moves the talk to the next point?',
+          options: ['Moving on to my second point, first aid is easy to learn.', 'Thank you for listening.', 'I do not know.'],
+          answer: 'Moving on to my second point, first aid is easy to learn.',
+          explanationBn: '"Moving on to ..." is a signpost that marks the move to the next point.',
+          explanationEn: '"Moving on to ..." is a signpost that marks the move to the next point.',
+        },
+        {
+          id: 'advanced-6-q3', lessonId: 'advanced-6', type: 'fill_blank',
+          prompt: 'Fill in: ___ sum up, accidents happen anywhere, and first aid can save a life.',
+          answer: 'To',
+          explanationBn: '"To sum up, ..." closes the talk with the main points.',
+          explanationEn: '"To sum up, ..." closes the talk with the main points.',
+        },
+        {
+          id: 'advanced-6-q4', lessonId: 'advanced-6', type: 'mcq',
+          prompt: 'How should you use a slide in a talk?',
+          options: ['As you can see on this slide, most accidents happen at home.', 'Read every word on the slide aloud.', 'Do not look at the audience.'],
+          answer: 'As you can see on this slide, most accidents happen at home.',
+          explanationBn: 'Refer to the slide, then look at the audience — never read it word for word.',
+          explanationEn: 'Refer to the slide, then look at the audience — never read it word for word.',
+        },
+        {
+          id: 'advanced-6-q5', lessonId: 'advanced-6', type: 'matching',
+          prompt: 'Match each signpost with its job:',
+          promptBn: 'Match each signpost with its job:',
+          pairs: [
+            ['Good morning. Today I would like to talk about ...', 'open the talk'],
+            ['Let us start with ...', 'begin the first point'],
+            ['Moving on to ...', 'move to the next point'],
+            ['To sum up, ...', 'close with the main points'],
+            ['I am happy to take any questions.', 'invite questions'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Each signpost has one job — open, begin, move, close, invite questions.',
+          explanationEn: 'Each signpost has one job — open, begin, move, close, invite questions.',
+        },
+      ],
+    },
+  },
+};
+
 // Quiz: B2 Everyday English Check — review the first six B2 topics in one place.
 const b2QuizLesson: LessonContent = {
   id: 'advanced-11',
@@ -5515,7 +5660,6 @@ const upperSyllabus: Array<{
 }> = [
   { id: 'advanced-3', courseId: 'advanced', order: 3, titleEn: 'Mixed Conditionals', titleBn: 'Mixed Conditionals' },
   { id: 'advanced-4', courseId: 'advanced', order: 4, titleEn: 'Linking Words', titleBn: 'Linking Words' },
-  { id: 'advanced-6', courseId: 'advanced', order: 6, titleEn: 'Presentation English', titleBn: 'প্রেজেন্টেশন ইংরেজি' },
 ];
 
 const foundationBuilt = [
@@ -5554,7 +5698,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  }))];
+  })), presentationSpeakingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
