@@ -5073,6 +5073,148 @@ const debateArgumentLesson: LessonContent = {
   },
 };
 
+// Quiz: B2 Everyday English Check — review the first six B2 topics in one place.
+const b2QuizLesson: LessonContent = {
+  id: 'advanced-11',
+  courseId: 'advanced',
+  order: 11,
+  titleEn: 'Quiz: B2 Everyday English Check',
+  titleBn: 'Quiz: B2 Everyday English Check',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you have finished six B2 lessons — relative clauses, problem-solving, workplace collocations, talk listening, formal email and debate. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      promptBn: 'Warm-up: you have finished six B2 lessons — relative clauses, problem-solving, workplace collocations, talk listening, formal email and debate. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      quickQuestion: 'Which sentence uses a relative clause correctly?',
+      quickOptions: ['Ms Karim, who teaches English, will give a talk on Friday.', 'Ms Karim who teaches English will give a talk on Friday.', 'Ms Karim, that teaches English, will give a talk on Friday.'],
+      quickAnswer: 'Ms Karim, who teaches English, will give a talk on Friday.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this check after you finish the first six B2 lessons, before you move on to Reported Speech. It shows which topics are strong and which ones need one more round of practice.',
+      whenToUseEn: 'Use this check after you finish the first six B2 lessons, before you move on to Reported Speech. It shows which topics are strong and which ones need one more round of practice.',
+      structure: 'Check one topic at a time: 1. Relative clauses — who/which/that/whose/where/when, commas for extra information. 2. Problem-solving — It keeps + -ing, suggest two options, agree on one step. 3. Collocations — meet a deadline, apply for a job, take time off. 4. Talk listening — signposts (First of all / Moving on to / Finally), main point versus example. 5. Formal email — subject, Dear + surname, I am writing to ..., Yours sincerely. 6. Debate — state, reason, example, answer back, sum up. Mark each topic: strong or review.',
+      rulesBn: [
+        'Read each example line and say the rule behind it before you look at the quiz — a quiz checks what you can use, not what you can remember.',
+        'Relative clauses: use who for people, which for things, that for both in defining clauses; use commas when the clause only adds extra information.',
+        'Collocations are fixed pairs: meet a deadline (not do a deadline), apply for a job, take time off, get a pay rise.',
+        'In a talk, signposts tell you where you are: First of all ... / Moving on to ... / Finally ... — the main point comes right after the signpost.',
+        'A formal email needs a matched pair: Dear Ms Karim ... Yours sincerely, / Dear Sir or Madam ... Yours faithfully,',
+        'In a debate, answer the other side before you sum up: I see your point. However, ... — then To sum up, ...',
+      ],
+      commonMistake: {
+        wrong: 'The printer, that keeps stopping, is old. We must do a deadline on Friday.',
+        right: 'The printer, which keeps stopping, is old. We must meet the deadline on Friday.',
+        noteBn: '"that" never follows a comma in a non-defining clause, and a deadline is met, not done.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Ms Karim, who teaches English, will give a talk on Friday.', bn: 'Relative clause: who for a person, commas for extra information.' },
+        { en: 'The library, which opened in 1990, has 2,000 new books.', bn: 'Relative clause: which for a thing, commas for extra information.' },
+        { en: 'The printer keeps stopping on big jobs, so we need a new plan.', bn: 'Problem-solving: It keeps + -ing names a repeated problem.' },
+        { en: 'Sara applied for a job at the library and hopes to get a pay rise next year.', bn: 'Collocations: apply for a job, get a pay rise.' },
+        { en: 'We must meet the deadline on Friday, so please send your part today.', bn: 'Collocation: meet a deadline.' },
+        { en: 'First of all, trees make our streets cooler. Moving on to air, they also clean the air we breathe.', bn: 'Talk listening: signposts show the main points.' },
+        { en: 'Dear Ms Karim, I am writing to request a new library card. Yours sincerely, Rafi', bn: 'Formal email: matched greeting and sign-off.' },
+        { en: 'I see your point. However, one hour of sport would help every student. To sum up, it is worth the time.', bn: 'Debate: answer back, then sum up.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-11-p1', lessonId: 'advanced-11', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'The printer keeps stopping on big jobs.',
+          answer: 'The printer keeps stopping on big jobs.',
+          explanationBn: 'It keeps + -ing names a problem that happens again and again.',
+          explanationEn: 'It keeps + -ing names a problem that happens again and again.',
+        },
+        {
+          id: 'advanced-11-p2', lessonId: 'advanced-11', type: 'fill_blank',
+          prompt: 'Fill in: The town hall, ___ was built in 1990, will open on Saturday.',
+          promptBn: 'Fill in: The town hall, ___ was built in 1990, will open on Saturday.',
+          answer: 'which',
+          explanationBn: '"which" is for a thing, and the commas show the clause only adds extra information.',
+          explanationEn: '"which" is for a thing, and the commas show the clause only adds extra information.',
+        },
+        {
+          id: 'advanced-11-p3', lessonId: 'advanced-11', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "To sum up, more trees would make our town cooler and cleaner."',
+          promptBn: 'Speaking: say aloud, "To sum up, more trees would make our town cooler and cleaner."',
+          answer: 'To sum up, more trees would make our town cooler and cleaner.',
+          explanationBn: 'Sum up at the end so the listener remembers your main point.',
+          explanationEn: 'Sum up at the end so the listener remembers your main point.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing check: write 4 sentences, one for each weak topic you found: one relative-clause sentence, one collocation sentence, one formal-email sentence (Dear ... / I am writing to ...), and one debate sentence (I see your point. However, ...). Then read your sentences aloud.',
+      promptEn: 'Writing check: write 4 sentences, one for each weak topic you found: one relative-clause sentence, one collocation sentence, one formal-email sentence (Dear ... / I am writing to ...), and one debate sentence (I see your point. However, ...). Then read your sentences aloud.',
+      sampleAnswer:
+        'The teacher, who helps me every week, gave me a new book. I must meet the deadline on Friday, so I will work from home tomorrow. Dear Ms Karim, I am writing to request one more day for my homework. I see your point, but I believe a short break helps students focus. To sum up, I will finish on time.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-11-q1', lessonId: 'advanced-11', type: 'mcq',
+          prompt: 'Which sentence uses a non-defining relative clause correctly?',
+          options: ['Ms Karim, who teaches English, will give a talk on Friday.', 'Ms Karim who teaches English will give a talk on Friday.', 'Ms Karim, that teaches English, will give a talk on Friday.'],
+          answer: 'Ms Karim, who teaches English, will give a talk on Friday.',
+          explanationBn: '"who" is for a person, and the commas show the clause only adds extra information; "that" never follows a comma.',
+          explanationEn: '"who" is for a person, and the commas show the clause only adds extra information; "that" never follows a comma.',
+        },
+        {
+          id: 'advanced-11-q2', lessonId: 'advanced-11', type: 'mcq',
+          prompt: 'We must ___ the deadline on Friday. Which verb goes with "a deadline"?',
+          options: ['meet', 'do', 'make'],
+          answer: 'meet',
+          explanationBn: 'The fixed collocation is "meet a deadline" — do and make do not go with a deadline.',
+          explanationEn: 'The fixed collocation is "meet a deadline" — do and make do not go with a deadline.',
+        },
+        {
+          id: 'advanced-11-q3', lessonId: 'advanced-11', type: 'fill_blank',
+          prompt: 'Fill in: Dear Ms Karim, I am writing to ___ a new library card.',
+          answer: 'request',
+          explanationBn: '"I am writing to request ..." is the polite formal way to ask for something in an email.',
+          explanationEn: '"I am writing to request ..." is the polite formal way to ask for something in an email.',
+        },
+        {
+          id: 'advanced-11-q4', lessonId: 'advanced-11', type: 'mcq',
+          prompt: 'Which is the best way to answer a counter-argument in a debate?',
+          options: ['I see your point. However, one hour of sport would help every student.', 'You are wrong.', 'I do not care.'],
+          answer: 'I see your point. However, one hour of sport would help every student.',
+          explanationBn: 'Concede the true part first, then push back politely with However — never attack the person.',
+          explanationEn: 'Concede the true part first, then push back politely with However — never attack the person.',
+        },
+        {
+          id: 'advanced-11-q5', lessonId: 'advanced-11', type: 'matching',
+          prompt: 'Match each line with its job:',
+          promptBn: 'Match each line with its job:',
+          pairs: [
+            ['The printer keeps stopping.', 'a repeated problem — It keeps + -ing'],
+            ['First of all, ...', 'start a talk with a signpost'],
+            ['To sum up, ...', 'close a debate'],
+          ],
+          answer: 'matched',
+          explanationBn: 'A repeated problem uses It keeps + -ing, a talk starts with a signpost, and a debate closes with To sum up.',
+          explanationEn: 'A repeated problem uses It keeps + -ing, a talk starts with a signpost, and a debate closes with To sum up.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -5095,7 +5237,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, formalWritingLesson, debateArgumentLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, formalWritingLesson, debateArgumentLesson, b2QuizLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,

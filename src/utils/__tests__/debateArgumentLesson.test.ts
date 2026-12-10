@@ -11,7 +11,7 @@ describe('B2 debate and argument pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-8')).toHaveLength(1);
     expect(getNextLessonId('advanced-7')).toBe('advanced-8');
-    expect(getNextLessonId('advanced-8')).toBe('advanced-2');
+    expect(getNextLessonId('advanced-8')).toBe('advanced-11');
   });
 
   it('contains examples, practice, a speaking task and answerable quiz questions', () => {
