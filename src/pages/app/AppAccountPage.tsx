@@ -8,12 +8,13 @@ import {
   signInWithEmail,
   signInWithGoogle,
   signUpWithEmail,
+  withAuthTimeout,
 } from '../../services/auth';
 
 type Mode = 'login' | 'signup';
 
 export const AppAccountPage: React.FC = () => {
-  const { authUser, isFirebaseLive, signOut, profile } = useApp();
+  const { authUser, authNotice, isFirebaseLive, signOut, profile } = useApp();
   const [mode, setMode] = useState<Mode>('login');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -27,7 +28,10 @@ export const AppAccountPage: React.FC = () => {
     setError('');
     setSignedOut(false);
     try {
-      await fn();
+      // Safety net: a stuck sign-in can never leave the buttons disabled.
+      // Closing the Google popup rejects at once; a slow network hits the
+      // 20-second timeout and shows a plain-English message instead.
+      await withAuthTimeout(fn());
     } catch (err) {
       setError(friendlyAuthError(err));
     } finally {
@@ -76,6 +80,15 @@ export const AppAccountPage: React.FC = () => {
       {signedOut && (
         <div className="rounded-2xl border border-emerald-500/40 bg-emerald-500/10 p-4 text-sm text-emerald-700 dark:text-emerald-300">
           You signed out. Your demo progress on this device is kept.
+        </div>
+      )}
+
+      {authNotice && (
+        <div
+          role="alert"
+          className="rounded-2xl border border-amber-500/40 bg-amber-500/10 p-4 text-sm leading-6 text-amber-700 dark:text-amber-300"
+        >
+          {authNotice}
         </div>
       )}
 

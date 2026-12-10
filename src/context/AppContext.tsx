@@ -4,6 +4,7 @@ import { auth, isFirebaseConfigured } from '../services/firebase';
 import {
   authUserInfo,
   mergeMigratedProfile,
+  profileFromFirebaseUser,
   signOutUser,
   type AuthUserInfo,
 } from '../services/auth';
@@ -34,6 +35,8 @@ interface AppContextValue {
   profile: UserProfile;
   /** Signed-in Firebase user, or null in local demo mode / signed out. */
   authUser: AuthUserInfo | null;
+  /** Plain-English note when sign-in worked but the cloud copy failed. */
+  authNotice: string | null;
   signOut: () => Promise<void>;
   progress: Record<string, LessonProgress>;
   srsQueue: SrsItem[];
@@ -72,6 +75,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [theme, setTheme] = useState<Theme>('dark');
   const [isReady, setIsReady] = useState(false);
   const [authUser, setAuthUser] = useState<AuthUserInfo | null>(null);
+  const [authNotice, setAuthNotice] = useState<string | null>(null);
   const authUserRef = useRef<AuthUserInfo | null>(null);
   const authUnsubscribeRef = useRef<(() => void) | null>(null);
   // UID whose local progress was already migrated into Firebase this session.
@@ -132,13 +136,89 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   useEffect(() => {
     let active = true;
+
+    // Register the auth listener FIRST, before any data load: a slow or
+    // failing demo-data load must never stop sign-in from being observed.
+    // (Before this fix, init() awaited owner-only Firestore reads for the
+    // anonymous demo user, which the rules deny — so init() died and the
+    // listener was never registered, and sign-in stayed invisible.)
+    if (isFirebaseConfigured && auth) {
+      const unsubscribe = onAuthStateChanged(auth, (firebaseUser) => {
+        void (async () => {
+          if (!active) return;
+          if (!firebaseUser) {
+            if (authUserRef.current) {
+              const demo = demoStateRef.current ?? loadLocalDemoState();
+              authUserRef.current = null;
+              setAuthUser(null);
+              setAuthNotice(null);
+              migratedForRef.current = null;
+              setProfile(demo.profile ?? createDefaultProfile());
+              setProgress(demo.progress);
+              setSrsQueue(demo.srs);
+            }
+            return;
+          }
+          // Show the signed-in user immediately, even if the cloud data
+          // load below is slow or fails — auth already succeeded.
+          const info = authUserInfo(firebaseUser);
+          authUserRef.current = info;
+          setAuthUser(info);
+          const local = loadLocalDemoState();
+          const demo = demoStateRef.current ?? {
+            profile: local.profile ?? createDefaultProfile(),
+            progress: local.progress,
+            srs: local.srs,
+          };
+          try {
+            const { mergedProfile, mergedProgress: nextProgress, mergedSrs } =
+              await loadSignedInUser(
+                firebaseUser,
+                demo.profile,
+                demo.progress,
+                demo.srs
+              );
+            if (!active) return;
+            setAuthNotice(null);
+            setProfile(mergedProfile);
+            setProgress(nextProgress);
+            setSrsQueue(mergedSrs);
+          } catch (err) {
+            // Signed in, but the cloud copy could not be read: keep the
+            // on-device progress and say so instead of dying silently.
+            console.warn('Could not load saved progress from the cloud.', err);
+            if (!active) return;
+            setAuthNotice(
+              'Signed in, but your cloud progress could not be loaded. Your progress is saved on this device for now.'
+            );
+            setProfile(profileFromFirebaseUser(firebaseUser, demo.profile));
+            setProgress(demo.progress);
+            setSrsQueue(demo.srs);
+          }
+        })();
+      });
+      authUnsubscribeRef.current = unsubscribe;
+    }
+
     async function init() {
       const uid = 'demo-user';
-      const [loadedProfile, loadedProgress, loadedSrs] = await Promise.all([
-        loadUserProfile(uid),
-        loadLessonProgress(uid),
-        loadSrsQueue(uid),
-      ]);
+      let loadedProfile: UserProfile;
+      let loadedProgress: Record<string, LessonProgress>;
+      let loadedSrs: SrsItem[];
+      try {
+        [loadedProfile, loadedProgress, loadedSrs] = await Promise.all([
+          loadUserProfile(uid),
+          loadLessonProgress(uid),
+          loadSrsQueue(uid),
+        ]);
+      } catch {
+        // Demo load failed (e.g. Firestore denied the anonymous read):
+        // fall back to the on-device copy and keep the app usable.
+        const demo = loadLocalDemoState();
+        loadedProfile = demo.profile ?? createDefaultProfile();
+        loadedProgress = demo.progress;
+        loadedSrs = demo.srs;
+      }
       if (!active) return;
 
       // Ensure Lesson 1 is always unlocked
@@ -319,47 +399,6 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         srs: loadedSrs,
       };
 
-      // Firebase account: swap the demo profile for the signed-in user and
-      // migrate on-device progress into their account once. Signing out
-      // restores the demo state captured above.
-      if (isFirebaseConfigured && auth) {
-        const unsubscribe = onAuthStateChanged(auth, (firebaseUser) => {
-          void (async () => {
-            if (!active) return;
-            if (!firebaseUser) {
-              if (authUserRef.current) {
-                const demo = demoStateRef.current ?? loadLocalDemoState();
-                authUserRef.current = null;
-                setAuthUser(null);
-                migratedForRef.current = null;
-                setProfile(demo.profile ?? createDefaultProfile());
-                setProgress(demo.progress);
-                setSrsQueue(demo.srs);
-              }
-              return;
-            }
-            const demo = demoStateRef.current ?? {
-              profile: loadedProfile,
-              progress: mergedProgress,
-              srs: loadedSrs,
-            };
-            const { mergedProfile, mergedProgress: nextProgress, mergedSrs } =
-              await loadSignedInUser(
-                firebaseUser,
-                demo.profile,
-                demo.progress,
-                demo.srs
-              );
-            if (!active) return;
-            authUserRef.current = authUserInfo(firebaseUser);
-            setAuthUser(authUserRef.current);
-            setProfile(mergedProfile);
-            setProgress(nextProgress);
-            setSrsQueue(mergedSrs);
-          })();
-        });
-        authUnsubscribeRef.current = unsubscribe;
-      }
     }
     void init();
     return () => {
@@ -497,6 +536,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       value={{
         profile,
         authUser,
+        authNotice,
         signOut,
         progress,
         srsQueue,
