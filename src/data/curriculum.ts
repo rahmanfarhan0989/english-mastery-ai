@@ -4642,6 +4642,155 @@ const workplaceCollocationsLesson: LessonContent = {
   },
 };
 
+// Listening/Reading rotation pack. Research basis: British Council
+// LearnEnglish B2 listening (extended standard speech on familiar topics;
+// situations include broadcasts, reviews, presentations and lectures) and
+// the CEFR B2 descriptor (follow extended speech and lectures, even complex
+// lines of argument on a familiar topic). Method: roadmap, signposts
+// (First of all / Moving on to / Finally / To sum up), main point vs
+// example, opinion markers (In my view / The key point is). All talk
+// lines, examples, drills and questions below are original — a fictional
+// community talk by Ms. Karim, "Why our town needs more trees".
+const talkListeningLesson: LessonContent = {
+  id: 'advanced-10',
+  courseId: 'advanced',
+  order: 10,
+  titleEn: 'Listening: Follow a Talk for Main Points — Signposts, Examples & Opinion',
+  titleBn: 'Listening: Follow a Talk for Main Points — Signposts, Examples & Opinion',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a speaker says, "Good evening. Today I will give three reasons why our town needs more trees." How many main points will she give?',
+      promptBn: 'Warm-up: a speaker says, "Good evening. Today I will give three reasons why our town needs more trees." How many main points will she give?',
+      quickQuestion: 'Choose the number of main points:',
+      quickOptions: ['Three main points.', 'One main point.', 'Forty main points.'],
+      quickAnswer: 'Three main points.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this listening method for a short talk: listen for the roadmap first, then catch each main point at its signpost, and keep the examples and the opinion apart.',
+      whenToUseEn: 'Use this listening method for a short talk: listen for the roadmap first, then catch each main point at its signpost, and keep the examples and the opinion apart.',
+      structure: 'Roadmap first: "Today I will give three reasons..." tells you how many main points to expect. Signposts mark a new point: First of all ... Moving on to ... Finally ... Recap: To sum up ... repeats all the main points. Opinion markers: In my view ... The key point is ...',
+      rulesBn: [
+        'Listen for the roadmap first: "Today I will give three reasons..." tells you how many main points to expect, so you can count them as you listen.',
+        'Signposts mark a new main point: First of all, Moving on to, Finally. When you hear a new signpost, write down a new short point.',
+        'A main point is one short sentence. An example is longer and starts with For example or Take — write the point, not the whole example.',
+        'Opinion markers show what the speaker thinks, not a fact: In my view, The key point is, What matters most is. Keep the opinion apart from the facts.',
+        'If you miss a word, keep listening. The recap ("To sum up") repeats all the main points at the end.',
+      ],
+      commonMistake: {
+        wrong: 'The street was 3 degrees cooler, one tree takes in 20 kilos, and 40 trees were planted.',
+        right: 'Trees cool our streets, clean our air, and bring people together.',
+        noteBn: 'Those are three examples, not three main points — write the point, not the example.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Speaker: Good evening. Today I will give three reasons why our town needs more trees.', bn: 'The roadmap: three reasons, so three main points to catch.' },
+        { en: 'Speaker: First of all, trees cool our streets in the summer.', bn: 'Point 1, signpost "First of all": trees cool our streets.' },
+        { en: 'Speaker: For example, the tree-lined road near the market was three degrees cooler than the road with no trees.', bn: 'Point 1, example: the cooler road — an example, not a new point.' },
+        { en: 'Speaker: Moving on to my second point, trees clean the air we breathe.', bn: 'Point 2, signpost "Moving on to": trees clean the air.' },
+        { en: 'Speaker: One big tree takes in about twenty kilos of carbon dioxide in a year.', bn: 'Point 2, example: the number the speaker gives.' },
+        { en: 'Speaker: Finally, trees bring people together.', bn: 'Point 3, signpost "Finally": trees bring people together.' },
+        { en: 'Speaker: Take the new park group. Last month they planted forty trees together.', bn: 'Point 3, example: the park group — "Take" starts an example.' },
+        { en: 'Speaker: In my view, the third reason matters most. To sum up, trees cool our streets, clean our air, and bring us together.', bn: 'The opinion ("In my view") and the recap ("To sum up") repeat the three points.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-10-p1', lessonId: 'advanced-10', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'First of all, trees cool our streets in the summer.',
+          answer: 'First of all, trees cool our streets in the summer.',
+          explanationBn: 'Signpost "First of all" marks main point 1.',
+          explanationEn: 'Signpost "First of all" marks main point 1.',
+        },
+        {
+          id: 'advanced-10-p2', lessonId: 'advanced-10', type: 'fill_blank',
+          prompt: 'Fill in: Moving on to my ___ point, trees clean the air we breathe.',
+          promptBn: 'Fill in: Moving on to my ___ point, trees clean the air we breathe.',
+          answer: 'second',
+          explanationBn: '"Moving on to" starts the second main point.',
+          explanationEn: '"Moving on to" starts the second main point.',
+        },
+        {
+          id: 'advanced-10-p3', lessonId: 'advanced-10', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "To sum up, trees cool our streets, clean our air, and bring us together."',
+          promptBn: 'Speaking: say aloud, "To sum up, trees cool our streets, clean our air, and bring us together."',
+          answer: 'To sum up, trees cool our streets, clean our air, and bring us together.',
+          explanationBn: 'The recap repeats all three main points.',
+          explanationEn: 'The recap repeats all three main points.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write 3 sentences, one for each main point of the talk, and add the speaker\'s opinion in one more sentence. Speaking: read your summary aloud.',
+      promptEn: 'Writing task: write 3 sentences, one for each main point of the talk, and add the speaker\'s opinion in one more sentence. Speaking: read your summary aloud.',
+      sampleAnswer:
+        'Trees cool our streets in the summer. Trees clean the air we breathe. Trees bring people together. In the speaker\'s view, the third reason matters most.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-10-q1', lessonId: 'advanced-10', type: 'mcq',
+          prompt: 'How many main points does the speaker give?',
+          options: ['Three main points.', 'One main point.', 'Forty main points.'],
+          answer: 'Three main points.',
+          explanationBn: 'The roadmap says three reasons, so three main points.',
+          explanationEn: 'The roadmap says three reasons, so three main points.',
+        },
+        {
+          id: 'advanced-10-q2', lessonId: 'advanced-10', type: 'mcq',
+          prompt: 'Which signpost starts the second main point?',
+          options: ['Moving on to my second point', 'First of all', 'To sum up'],
+          answer: 'Moving on to my second point',
+          explanationBn: '"Moving on to" moves the talk to the next point.',
+          explanationEn: '"Moving on to" moves the talk to the next point.',
+        },
+        {
+          id: 'advanced-10-q3', lessonId: 'advanced-10', type: 'fill_blank',
+          prompt: 'Fill in: One big tree takes in about twenty kilos of ___ in a year.',
+          answer: 'carbon dioxide',
+          explanationBn: 'The speaker says one big tree takes in about twenty kilos of carbon dioxide in a year.',
+          explanationEn: 'The speaker says one big tree takes in about twenty kilos of carbon dioxide in a year.',
+        },
+        {
+          id: 'advanced-10-q4', lessonId: 'advanced-10', type: 'mcq',
+          prompt: 'What is the speaker\'s opinion?',
+          options: ['The third reason matters most.', 'Trees are too expensive.', 'The market road is too hot.'],
+          answer: 'The third reason matters most.',
+          explanationBn: '"In my view, the third reason matters most" is the opinion marker.',
+          explanationEn: '"In my view, the third reason matters most" is the opinion marker.',
+        },
+        {
+          id: 'advanced-10-q5', lessonId: 'advanced-10', type: 'matching',
+          prompt: 'Match each signpost with its job:',
+          promptBn: 'Match each signpost with its job:',
+          pairs: [
+            ['Today I will give three reasons', 'the roadmap'],
+            ['Moving on to', 'a new main point'],
+            ['To sum up', 'the recap'],
+          ],
+          answer: 'matched',
+          explanationBn: 'The roadmap opens the talk, "Moving on to" starts a new point, and "To sum up" recaps.',
+          explanationEn: 'The roadmap opens the talk, "Moving on to" starts a new point, and "To sum up" recaps.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -4666,7 +4815,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,

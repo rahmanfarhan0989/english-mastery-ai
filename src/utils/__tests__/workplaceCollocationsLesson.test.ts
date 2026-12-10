@@ -11,7 +11,7 @@ describe('B2 workplace collocations pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-5')).toHaveLength(1);
     expect(getNextLessonId('advanced-9')).toBe('advanced-5');
-    expect(getNextLessonId('advanced-5')).toBe('advanced-2');
+    expect(getNextLessonId('advanced-5')).toBe('advanced-10');
   });
 
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
