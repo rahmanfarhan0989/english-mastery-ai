@@ -11,7 +11,7 @@ describe('B1 opinion vocabulary pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'communicator-11')).toHaveLength(1);
     expect(getNextLessonId('communicator-10')).toBe('communicator-11');
-    expect(getNextLessonId('communicator-11')).toBe('communicator-12');
+    expect(getNextLessonId('communicator-11')).toBe('communicator-13');
     // The paragraph writing topic displaced from order 11 stays in the B1 syllabus.
     expect(getLessonById('communicator-12')?.titleEn).toContain('Paragraph Writing');
   });

@@ -2487,6 +2487,152 @@ const opinionVocabularyLesson: LessonContent = {
   },
 };
 
+// Listening/Reading rotation pack. Research basis: British Council
+// LearnEnglish B1 listening (first listen for the main point, second listen
+// for details/numbers; news gives the main point first) and the B1 CEFR
+// descriptor (understand the main points of clear standard input on
+// familiar matters). All bulletin lines, examples, drills and questions
+// below are original — a fictional Riverside Radio bulletin.
+const newsBulletinLesson: LessonContent = {
+  id: 'communicator-13',
+  courseId: 'communicator',
+  order: 13,
+  titleEn: 'Listening: Follow a Radio News Bulletin for Main Points & Numbers',
+  titleBn: 'Listening: Follow a Radio News Bulletin for Main Points & Numbers',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: the presenter says, "Good morning. A new library opens in our town on Saturday, and bus route seven changes on Monday." Which news comes first?',
+      promptBn: 'Warm-up: the presenter says, "Good morning. A new library opens in our town on Saturday, and bus route seven changes on Monday." Which news comes first?',
+      quickQuestion: 'Choose the first news item:',
+      quickOptions: ['The library opens.', 'The bus route changes.', 'A football match.'],
+      quickAnswer: 'The library opens.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this listening method for a short radio news bulletin: listen once for the main point of each item, then listen again for the numbers and names.',
+      whenToUseEn: 'Use this listening method for a short radio news bulletin: listen once for the main point of each item, then listen again for the numbers and names.',
+      structure: 'First listen: one main point per item. Second listen: numbers, names and times. News gives the main point first, then the details. Signal words: first, next, finally.',
+      rulesBn: [
+        'News items give the main point in the first sentence. Listen for who did what, not for every word.',
+        'Listen twice: first time, ask "What is this item about?" Second time, catch the numbers: dates, times, prices and amounts.',
+        'Signal words show the order: First ... Next ... Finally ... They tell you a new item is starting.',
+        'Numbers often change the meaning: 2,000 books is not 200 books. Write the number down as you hear it.',
+        'If you miss a word, keep listening. The next sentence often repeats the main point in other words.',
+      ],
+      commonMistake: {
+        wrong: 'The library opens on Monday with 200 books.',
+        right: 'The library opens on Saturday with 2,000 books.',
+        noteBn: 'Catch the day and the number together — a wrong number changes the news.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Presenter: Good morning. Here is the news from Riverside Radio.', bn: 'The bulletin starts: one station, three short items.' },
+        { en: 'Presenter: First, a new library opens in our town on Saturday at ten in the morning.', bn: 'Item 1, main point first: a new library opens.' },
+        { en: 'Presenter: The library has two thousand books, and the first fifty visitors get a free bookmark.', bn: 'Item 1, details: the numbers 2,000 and 50.' },
+        { en: 'Presenter: Next, bus route seven changes on Monday. Buses will come every twenty minutes.', bn: 'Item 2, signal word next: a bus change.' },
+        { en: 'Presenter: The new bus stop is in front of the market, not in front of the school.', bn: 'Item 2, detail: where the stop is now.' },
+        { en: 'Presenter: Finally, in sport, our town team won two-one yesterday, and the next match is on Sunday at four.', bn: 'Item 3, signal word finally: the match result.' },
+        { en: 'Presenter: More than three hundred people watched the match at the town ground.', bn: 'Item 3, detail: the number 300.' },
+        { en: 'Presenter: That is the news. Have a good day, and stay with Riverside Radio.', bn: 'The bulletin ends: three items, three main points.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-13-p1', lessonId: 'communicator-13', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'First, a new library opens in our town on Saturday at ten in the morning.',
+          answer: 'First, a new library opens in our town on Saturday at ten in the morning.',
+          explanationBn: 'Main point first: a new library opens.',
+          explanationEn: 'Main point first: a new library opens.',
+        },
+        {
+          id: 'communicator-13-p2', lessonId: 'communicator-13', type: 'fill_blank',
+          prompt: 'Fill in: The first ___ visitors get a free bookmark.',
+          promptBn: 'Fill in: The first ___ visitors get a free bookmark.',
+          answer: 'fifty',
+          explanationBn: 'The bulletin says the first fifty visitors get a free bookmark.',
+          explanationEn: 'The bulletin says the first fifty visitors get a free bookmark.',
+        },
+        {
+          id: 'communicator-13-p3', lessonId: 'communicator-13', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "The bus route changes on Monday, and buses come every twenty minutes."',
+          promptBn: 'Speaking: say aloud, "The bus route changes on Monday, and buses come every twenty minutes."',
+          answer: 'The bus route changes on Monday, and buses come every twenty minutes.',
+          explanationBn: 'Say the main point and the number together.',
+          explanationEn: 'Say the main point and the number together.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write 3 sentences, one for each news item. Each sentence must give the main point and one number or time: the library, the bus, the football match. Speaking: read your summary aloud.',
+      promptEn: 'Writing task: write 3 sentences, one for each news item. Each sentence must give the main point and one number or time: the library, the bus, the football match. Speaking: read your summary aloud.',
+      sampleAnswer:
+        'A new library opens in our town on Saturday at ten in the morning, with two thousand books. Bus route seven changes on Monday, and buses will come every twenty minutes. Our town team won two-one yesterday, and the next match is on Sunday at four.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-13-q1', lessonId: 'communicator-13', type: 'mcq',
+          prompt: 'What is the first news item about?',
+          options: ['A new library opens in the town.', 'A bus route changes on Monday.', 'A football match ends two-one.'],
+          answer: 'A new library opens in the town.',
+          explanationBn: 'First is the signal word for item 1: the library.',
+          explanationEn: 'First is the signal word for item 1: the library.',
+        },
+        {
+          id: 'communicator-13-q2', lessonId: 'communicator-13', type: 'mcq',
+          prompt: 'How many books does the new library have?',
+          options: ['Two hundred books.', 'Two thousand books.', 'Fifty books.'],
+          answer: 'Two thousand books.',
+          explanationBn: 'The bulletin says two thousand books; fifty is the number of free bookmarks.',
+          explanationEn: 'The bulletin says two thousand books; fifty is the number of free bookmarks.',
+        },
+        {
+          id: 'communicator-13-q3', lessonId: 'communicator-13', type: 'fill_blank',
+          prompt: 'Fill in: Buses will come every ___ minutes.',
+          answer: 'twenty',
+          explanationBn: 'The bulletin says every twenty minutes.',
+          explanationEn: 'The bulletin says every twenty minutes.',
+        },
+        {
+          id: 'communicator-13-q4', lessonId: 'communicator-13', type: 'mcq',
+          prompt: 'Which item comes last in the bulletin?',
+          options: ['The football match.', 'The new library.', 'The bus route change.'],
+          answer: 'The football match.',
+          explanationBn: 'Finally is the signal word for the last item: sport.',
+          explanationEn: 'Finally is the signal word for the last item: sport.',
+        },
+        {
+          id: 'communicator-13-q5', lessonId: 'communicator-13', type: 'matching',
+          prompt: 'Match each signal word with its news item:',
+          promptBn: 'Match each signal word with its news item:',
+          pairs: [
+            ['first', 'the library opens'],
+            ['next', 'the bus route changes'],
+            ['finally', 'the football match'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Signal words show the order of the items.',
+          explanationEn: 'Signal words show the order of the items.',
+        },
+      ],
+    },
+  },
+};
+
 // Vocabulary rotation pack. Research basis: British Council LearnEnglish
 // B1-B2 phrasal verbs (verb + particle can change meaning; separable and
 // inseparable word order). All sentences and questions below are original.
@@ -3513,7 +3659,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
