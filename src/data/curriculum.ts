@@ -4360,6 +4360,147 @@ const relativeClausesLesson: LessonContent = {
   },
 };
 
+const problemSolvingDialogueLesson: LessonContent = {
+  id: 'advanced-9',
+  courseId: 'advanced',
+  order: 9,
+  titleEn: 'Communication: Discuss a Problem and Suggest a Solution',
+  titleBn: 'Communication: Discuss a Problem and Suggest a Solution',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: the office printer stops in the middle of every big job. Your colleague asks, "What should we do?" Which answer starts a real discussion? "The main problem is that it keeps stopping. What seems to be the cause?" or "That will not work."?',
+      promptBn: 'Warm-up: the office printer stops in the middle of every big job. Your colleague asks, "What should we do?" Which answer starts a real discussion? "The main problem is that it keeps stopping. What seems to be the cause?" or "That will not work."?',
+      quickQuestion: 'Choose the answer that starts a discussion:',
+      quickOptions: ['The main problem is that it keeps stopping. What seems to be the cause?', 'That will not work.', 'I do not know.'],
+      quickAnswer: 'The main problem is that it keeps stopping. What seems to be the cause?',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this discussion pattern when something goes wrong at work or at home and you need to decide what to do together: describe the problem clearly, ask about the cause, suggest two or more solutions, compare them, and agree on one next step. It is the B2 step from giving one opinion to solving a problem together.',
+      whenToUseEn: 'Use this discussion pattern when something goes wrong at work or at home and you need to decide what to do together: describe the problem clearly, ask about the cause, suggest two or more solutions, compare them, and agree on one next step. It is the B2 step from giving one opinion to solving a problem together.',
+      structure: '1. Say the problem clearly: "The main problem is that the printer stops in the middle of big jobs." or "There seems to be a problem with the printer." 2. Ask about the cause: "What seems to be the cause?" — "It could be because the paper is old." 3. Suggest solutions, softly: "One option would be to call the technician." / "How about moving the big jobs to the morning?" / "Have we considered buying a new printer?" 4. Compare the options: "On the plus side, calling the technician is cheap. The main drawback is that he takes two days to come." 5. Agree on one next step: "On balance, I think we should try new paper first. So, we have agreed to try the paper first."',
+      rulesBn: [
+        'Agree on the problem before you suggest a solution: if you jump to a fix too fast, you may fix the wrong thing.',
+        'Describe a repeated problem with It keeps + -ing: The printer keeps stopping. The internet keeps dropping.',
+        'Make suggestions soft and open so others can answer: One option would be to... / How about + -ing? / Have we considered...? / We could always...',
+        'Compare options with a plus side and a drawback: On the plus side... / The main drawback is... / On the other hand...',
+        'Use the second conditional to test an idea without promising it: If we bought a new printer, we would save time, but it would cost a lot.',
+        'Close the discussion with a clear decision and a next step: On balance... / So, we have agreed to... / Let us try that first and check again tomorrow.',
+      ],
+      commonMistake: {
+        wrong: 'A: "The printer is broken." B: "That will not work. We need a new one."',
+        right: 'A: "The main problem is that the printer keeps stopping. What seems to be the cause?" B: "It could be because the paper is old. One option would be to try new paper first."',
+        noteBn: '"That will not work" closes the discussion. First agree on the problem, then suggest and compare options.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Rahim: "Sara, the printer stopped again in the middle of the report. The main problem is that it keeps stopping on big jobs."', bn: 'Line 1, say the problem clearly, with keeps + -ing for a repeated problem.' },
+        { en: 'Sara: "That is the third time this week. What seems to be the cause?"', bn: 'Line 2, ask about the cause before you suggest a fix.' },
+        { en: 'Rahim: "It could be because the paper is old. Or the printer is just too old for big jobs."', bn: 'Line 3, give a possible cause with It could be because.' },
+        { en: 'Sara: "One option would be to call the technician. He fixed it last month."', bn: 'Line 4, suggest a solution, softly, with One option would be to.' },
+        { en: 'Rahim: "That is true. On the plus side, it is cheap. The main drawback is that he takes two days to come."', bn: 'Line 5, compare the option: a plus side and a drawback.' },
+        { en: 'Sara: "Have we considered moving the big print jobs to the morning, when the printer is cool?"', bn: 'Line 6, suggest a second option with Have we considered.' },
+        { en: 'Rahim: "That might work, but the morning is our busiest time. What if we try new paper first? It is quick and cheap."', bn: 'Line 7, test an idea with That might work and What if we.' },
+        { en: 'Sara: "On balance, I think we should try new paper today and call the technician if it stops again. So, we have agreed to try the paper first."', bn: 'Line 8, agree on one next step and say the decision clearly.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-9-p1', lessonId: 'advanced-9', type: 'listen_type',
+          prompt: 'Listening: listen and type the suggestion sentence.',
+          promptBn: 'Listening: listen and type the suggestion sentence.',
+          audioText: 'One option would be to call the technician.',
+          answer: 'One option would be to call the technician.',
+          explanationBn: 'One option would be to + base verb suggests a solution softly.',
+          explanationEn: 'One option would be to + base verb suggests a solution softly.',
+        },
+        {
+          id: 'advanced-9-p2', lessonId: 'advanced-9', type: 'fill_blank',
+          prompt: 'Fill in: Have we considered ___ the big print jobs to the morning?',
+          promptBn: 'Fill in: Have we considered ___ the big print jobs to the morning?',
+          answer: 'moving',
+          explanationBn: 'Have we considered + -ing suggests an idea to think about.',
+          explanationEn: 'Have we considered + -ing suggests an idea to think about.',
+        },
+        {
+          id: 'advanced-9-p3', lessonId: 'advanced-9', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "On balance, I think we should try new paper today."',
+          promptBn: 'Speaking: say aloud, "On balance, I think we should try new paper today."',
+          answer: 'On balance, I think we should try new paper today.',
+          explanationBn: 'On balance starts your final decision after comparing options.',
+          explanationEn: 'On balance starts your final decision after comparing options.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: role-play a discussion about a problem with a partner (or alone, both parts). Choose a problem: the office internet keeps dropping, the bus is always late, or the water pump is noisy. Describe the problem clearly, ask about a possible cause, suggest two solutions, compare them with a plus side and a drawback, and agree on one next step. Say 6 to 8 short lines. Speaking: say your lines aloud.',
+      promptEn: 'Speaking task: role-play a discussion about a problem with a partner (or alone, both parts). Choose a problem: the office internet keeps dropping, the bus is always late, or the water pump is noisy. Describe the problem clearly, ask about a possible cause, suggest two solutions, compare them with a plus side and a drawback, and agree on one next step. Say 6 to 8 short lines. Speaking: say your lines aloud.',
+      sampleAnswer:
+        'You: "The main problem is that the office internet keeps dropping during our video calls." Partner: "What seems to be the cause?" You: "It could be because too many people use it at the same time." Partner: "One option would be to move our calls to the morning." You: "That might work. On the plus side, the internet is faster in the morning. The main drawback is that the morning is busy." Partner: "Have we considered asking for a second router?" You: "On balance, I think we should ask for a second router first. So, we have agreed to ask the manager today."',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-9-q1', lessonId: 'advanced-9', type: 'mcq',
+          prompt: 'Which sentence describes a repeated problem best?',
+          options: ['The printer keeps stopping on big jobs.', 'The printer stopped once.', 'The printer is a machine.'],
+          answer: 'The printer keeps stopping on big jobs.',
+          explanationBn: 'It keeps + -ing shows the problem happens again and again.',
+          explanationEn: 'It keeps + -ing shows the problem happens again and again.',
+        },
+        {
+          id: 'advanced-9-q2', lessonId: 'advanced-9', type: 'mcq',
+          prompt: 'Which suggestion is the softest and most open?',
+          options: ['One option would be to call the technician.', 'Call the technician now!', 'That will not work.'],
+          answer: 'One option would be to call the technician.',
+          explanationBn: 'One option would be to... invites discussion; an order does not.',
+          explanationEn: 'One option would be to... invites discussion; an order does not.',
+        },
+        {
+          id: 'advanced-9-q3', lessonId: 'advanced-9', type: 'fill_blank',
+          prompt: 'Fill in: Have we considered ___ new paper first?',
+          answer: 'trying',
+          explanationBn: 'Have we considered + -ing: trying.',
+          explanationEn: 'Have we considered + -ing: trying.',
+        },
+        {
+          id: 'advanced-9-q4', lessonId: 'advanced-9', type: 'mcq',
+          prompt: 'Sara says, "On the plus side, it is cheap. The main drawback is that he takes two days." What is she doing?',
+          options: ['Comparing one option with a plus side and a drawback', 'Closing the discussion', 'Asking about the cause'],
+          answer: 'Comparing one option with a plus side and a drawback',
+          explanationBn: 'On the plus side and The main drawback compare one option fairly.',
+          explanationEn: 'On the plus side and The main drawback compare one option fairly.',
+        },
+        {
+          id: 'advanced-9-q5', lessonId: 'advanced-9', type: 'matching',
+          prompt: 'Match each phrase with its job in a problem discussion:',
+          promptBn: 'Match each phrase with its job in a problem discussion:',
+          pairs: [
+            ['It keeps stopping.', 'a repeated problem'],
+            ['Have we considered...?', 'suggest an idea politely'],
+            ['On balance, I think...', 'give a final decision'],
+          ],
+          answer: 'matched',
+          explanationBn: 'It keeps stopping describes a repeated problem, Have we considered suggests politely, On balance gives the final decision.',
+          explanationEn: 'It keeps stopping describes a repeated problem, Have we considered suggests politely, On balance gives the final decision.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -4385,7 +4526,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,

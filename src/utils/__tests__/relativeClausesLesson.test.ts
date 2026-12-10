@@ -11,8 +11,8 @@ describe('B2 relative clauses pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-1')).toHaveLength(1);
     expect(getNextLessonId('communicator-16')).toBe('advanced-1');
-    // Reported speech follows relative clauses; the Advanced path now starts with a real lesson.
-    expect(getNextLessonId('advanced-1')).toBe('advanced-2');
+    // A B2 problem-solving dialogue follows relative clauses; reported speech comes after it.
+    expect(getNextLessonId('advanced-1')).toBe('advanced-9');
   });
 
   it('contains examples, practice, a task and answerable quiz questions', () => {
