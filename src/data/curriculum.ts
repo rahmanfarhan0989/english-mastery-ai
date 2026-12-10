@@ -4791,6 +4791,147 @@ const talkListeningLesson: LessonContent = {
   },
 };
 
+const formalWritingLesson: LessonContent = {
+  id: 'advanced-7',
+  courseId: 'advanced',
+  order: 7,
+  titleEn: 'Writing: Write a Formal Email — Request, Reason & Polite Close',
+  titleBn: 'Writing: Write a Formal Email — Request, Reason & Polite Close',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: which opening is formal? "Hi Ms Karim, I want a new class time." or "Dear Ms Karim, I am writing to request a change of class time."',
+      promptBn: 'Warm-up: which opening is formal? "Hi Ms Karim, I want a new class time." or "Dear Ms Karim, I am writing to request a change of class time."',
+      quickQuestion: 'Choose the formal opening:',
+      quickOptions: ['Dear Ms Karim, I am writing to request a change of class time.', 'Hi Ms Karim, I want a new class time.', 'Hey! Change my class, please.'],
+      quickAnswer: 'Dear Ms Karim, I am writing to request a change of class time.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use a formal email when you write to a teacher, an office, a company or someone you do not know well: a request, an enquiry, a complaint or an application.',
+      whenToUseEn: 'Use a formal email when you write to a teacher, an office, a company or someone you do not know well: a request, an enquiry, a complaint or an application.',
+      structure: 'A formal email has six parts: 1. Subject — one short line, e.g. "Request to change class time". 2. Greeting — Dear Ms Karim, (you know the name) or Dear Sir/Madam, (you do not). 3. Purpose — I am writing to request ... 4. Reason — one short paragraph: Because ... / Due to ... 5. Request — I would be grateful if you could ... 6. Polite close and sign-off — I look forward to hearing from you. + Yours sincerely, (named person) or Yours faithfully, (unnamed person).',
+      rulesBn: [
+        'Start with the purpose in the first sentence: I am writing to request / enquire about / apply for ... The reader should know why you write at once.',
+        'No contractions in a formal email: write I am, do not, I will — not I\'m, don\'t, I\'ll. Use full, polite sentences.',
+        'Make requests soft, not direct: I would be grateful if you could ... / Could you please ... / I would appreciate it if you could ... Never write "I want you to ..." in a formal email.',
+        'Keep one idea in each short paragraph: purpose, then reason, then request. Do not mix them in one long paragraph.',
+        'Match the greeting and the sign-off: Dear Ms Karim, goes with Yours sincerely, — Dear Sir/Madam, goes with Yours faithfully,',
+        'End with a polite close before the sign-off: I look forward to hearing from you. / Thank you for your time and consideration.',
+      ],
+      commonMistake: {
+        wrong: 'Hi Ms Karim, I want you to change my class. Thanks a lot!',
+        right: 'Dear Ms Karim, I am writing to request a change of class time. I would be grateful if you could move my Saturday class to the evening. I look forward to hearing from you. Yours sincerely, Rafi',
+        noteBn: '"Hi" and "I want you to" are too direct and casual for a formal email — use Dear + I am writing to + a soft request.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Subject: Request to change class time', bn: 'The subject: one short line that says the purpose of the email.' },
+        { en: 'Dear Ms Karim,', bn: 'The greeting: Dear + title + surname, because Rafi knows her name.' },
+        { en: 'I am writing to request a change of class time for the Saturday morning English course.', bn: 'The purpose, in the first sentence: I am writing to request ...' },
+        { en: 'Due to a change in my work hours, I am now on the morning shift every Saturday.', bn: 'The reason: Due to ... gives the reason in a formal way.' },
+        { en: 'I would be grateful if you could move me to the Saturday evening class, if a place is available.', bn: 'The polite request: I would be grateful if you could ...' },
+        { en: 'I apologise for any inconvenience caused and I would be happy to provide any further information.', bn: 'A polite extra line: an apology and an offer of more information.' },
+        { en: 'I look forward to hearing from you.', bn: 'The polite close: it asks for a reply without sounding pushy.' },
+        { en: 'Yours sincerely, Rafi Hasan', bn: 'The sign-off: Yours sincerely, matches Dear Ms Karim, (a named person).' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-7-p1', lessonId: 'advanced-7', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I would be grateful if you could change my class time.',
+          answer: 'I would be grateful if you could change my class time.',
+          explanationBn: 'A soft formal request: I would be grateful if you could ...',
+          explanationEn: 'A soft formal request: I would be grateful if you could ...',
+        },
+        {
+          id: 'advanced-7-p2', lessonId: 'advanced-7', type: 'fill_blank',
+          prompt: 'Fill in: I am writing to ___ a change of class time.',
+          promptBn: 'Fill in: I am writing to ___ a change of class time.',
+          answer: 'request',
+          explanationBn: '"I am writing to request ..." states the purpose in the first sentence.',
+          explanationEn: '"I am writing to request ..." states the purpose in the first sentence.',
+        },
+        {
+          id: 'advanced-7-p3', lessonId: 'advanced-7', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I look forward to hearing from you."',
+          promptBn: 'Speaking: say aloud, "I look forward to hearing from you."',
+          answer: 'I look forward to hearing from you.',
+          explanationBn: 'The polite close before the sign-off.',
+          explanationEn: 'The polite close before the sign-off.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write a formal email of about 100 words to a library. Ask to extend your library card for two more months. Include a subject, a greeting, a purpose, a reason, a polite request and a matched sign-off. Speaking: read your email aloud.',
+      promptEn: 'Writing task: write a formal email of about 100 words to a library. Ask to extend your library card for two more months. Include a subject, a greeting, a purpose, a reason, a polite request and a matched sign-off. Speaking: read your email aloud.',
+      sampleAnswer:
+        'Subject: Request to extend my library card. Dear Sir/Madam, I am writing to request an extension of my library card for two more months. Due to my final exams, I still need the library books for my studies. I would be grateful if you could extend my card until the end of February. I apologise for any inconvenience caused. I look forward to hearing from you. Yours faithfully, Rafi Hasan',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-7-q1', lessonId: 'advanced-7', type: 'mcq',
+          prompt: 'Which greeting matches the sign-off "Yours sincerely,"?',
+          options: ['Dear Ms Karim,', 'Dear Sir/Madam,', 'Hi Karim,'],
+          answer: 'Dear Ms Karim,',
+          explanationBn: 'Yours sincerely goes with a named person: Dear Ms Karim,',
+          explanationEn: 'Yours sincerely goes with a named person: Dear Ms Karim,',
+        },
+        {
+          id: 'advanced-7-q2', lessonId: 'advanced-7', type: 'mcq',
+          prompt: 'Which is the best polite request?',
+          options: ['I would be grateful if you could change my class time.', 'I want you to change my class time.', 'Change my class time now.'],
+          answer: 'I would be grateful if you could change my class time.',
+          explanationBn: '"I would be grateful if you could ..." is soft and formal.',
+          explanationEn: '"I would be grateful if you could ..." is soft and formal.',
+        },
+        {
+          id: 'advanced-7-q3', lessonId: 'advanced-7', type: 'fill_blank',
+          prompt: 'Fill in: I am writing to ___ about the Saturday evening class.',
+          answer: 'enquire',
+          explanationBn: '"I am writing to enquire about ..." states the purpose in the first sentence.',
+          explanationEn: '"I am writing to enquire about ..." states the purpose in the first sentence.',
+        },
+        {
+          id: 'advanced-7-q4', lessonId: 'advanced-7', type: 'mcq',
+          prompt: 'Which sentence is formal?',
+          options: ['I am writing to request a change of class time.', "I'm writing to ask for a new class time.", 'Hey, I need a new class!'],
+          answer: 'I am writing to request a change of class time.',
+          explanationBn: 'No contractions in a formal email: I am, not I\'m.',
+          explanationEn: 'No contractions in a formal email: I am, not I\'m.',
+        },
+        {
+          id: 'advanced-7-q5', lessonId: 'advanced-7', type: 'matching',
+          prompt: 'Match each part of the email with its job:',
+          promptBn: 'Match each part of the email with its job:',
+          pairs: [
+            ['Subject', 'one short line about the purpose'],
+            ['I am writing to request ...', 'the purpose'],
+            ['Yours faithfully,', 'the sign-off for Dear Sir/Madam,'],
+          ],
+          answer: 'matched',
+          explanationBn: 'The subject states the purpose, "I am writing to ..." gives the purpose, and Yours faithfully, matches Dear Sir/Madam,',
+          explanationEn: 'The subject states the purpose, "I am writing to ..." gives the purpose, and Yours faithfully, matches Dear Sir/Madam,',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -4803,7 +4944,6 @@ const upperSyllabus: Array<{
   { id: 'advanced-3', courseId: 'advanced', order: 3, titleEn: 'Mixed Conditionals', titleBn: 'Mixed Conditionals' },
   { id: 'advanced-4', courseId: 'advanced', order: 4, titleEn: 'Linking Words', titleBn: 'Linking Words' },
   { id: 'advanced-6', courseId: 'advanced', order: 6, titleEn: 'Presentation English', titleBn: 'প্রেজেন্টেশন ইংরেজি' },
-  { id: 'advanced-7', courseId: 'advanced', order: 7, titleEn: 'Formal Writing', titleBn: 'ফরমাল রাইটিং' },
   { id: 'advanced-8', courseId: 'advanced', order: 8, titleEn: 'Debate & Argument', titleBn: 'বিতর্ক ও যুক্তি' },
 ];
 
@@ -4815,7 +4955,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, formalWritingLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,

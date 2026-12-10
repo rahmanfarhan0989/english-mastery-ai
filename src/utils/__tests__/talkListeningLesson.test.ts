@@ -11,7 +11,7 @@ describe('B2 talk listening pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-10')).toHaveLength(1);
     expect(getNextLessonId('advanced-5')).toBe('advanced-10');
-    expect(getNextLessonId('advanced-10')).toBe('advanced-2');
+    expect(getNextLessonId('advanced-10')).toBe('advanced-7');
   });
 
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
