@@ -4071,6 +4071,153 @@ const b1Quiz2Lesson: LessonContent = {
   },
 };
 
+// IELTS rotation pack. Research basis: British Council Take IELTS Speaking
+// exam preparation (Part 1: 4-5 minutes, familiar topics, answer with 2-3 full
+// sentences) and British Council Speaking Week (answer with a reason and an
+// example; copy the tense of the question). All questions, answers and quiz
+// items below are original; no model answers were copied.
+const ieltsSpeakingPart1Lesson: LessonContent = {
+  id: 'communicator-16',
+  courseId: 'communicator',
+  order: 16,
+  titleEn: 'IELTS Speaking Part 1: Answer in 2–4 Sentences',
+  titleBn: 'IELTS Speaking Part 1: Answer in 2–4 Sentences',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: in IELTS Speaking Part 1, how long should one answer usually be?',
+      promptBn: 'Warm-up: in IELTS Speaking Part 1, how long should one answer usually be?',
+      quickQuestion: 'Choose the best answer length for Part 1:',
+      quickOptions: ['One word', '2–4 sentences with a reason', 'One minute'],
+      quickAnswer: '2–4 sentences with a reason',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this starter drill before full IELTS Speaking practice: answer familiar Part 1 questions in 2–4 sentences with a reason or an example, in the same tense as the question.',
+      whenToUseEn: 'Use this starter drill before full IELTS Speaking practice: answer familiar Part 1 questions in 2–4 sentences with a reason or an example, in the same tense as the question.',
+      structure: 'Answer, reason, example: answer the question first, add why with because, then add one small detail. Stop after 2–4 sentences.',
+      rulesBn: [
+        'Part 1 lasts 4–5 minutes and starts with home, hometown, work or studies, then two more familiar topics.',
+        'Answer in 2–4 sentences: answer first, then a reason with because, then one example or detail.',
+        'One-word answers are too short: Yes is not enough — add a reason or an example.',
+        'Do not memorise a long speech: examiners notice rehearsed answers, and they do not fit the exact question.',
+        'Copy the tense of the question: Do you...? needs present simple; Did you...? needs past simple; Would you like...? needs would.',
+        'Use small phrases to gain time: Well, I suppose... / To be honest... / It depends, really.',
+        'If you have nothing to say, say so, then answer anyway: I am not sure, but I think...',
+      ],
+      commonMistake: {
+        wrong: 'Do you like cooking? Yes.',
+        right: 'Yes, I do. I like cooking at home because it helps me relax after work. I usually cook rice and vegetables on weekdays.',
+        noteBn: 'One word gives the examiner nothing to mark; add a reason and a detail.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Do you live in a house or a flat? — I live in a flat in Chattogram. It is small, but it is close to my office, which I love.', bn: 'Answer + detail: where you live and why it suits you.' },
+        { en: 'What do you do? — I work as a sales executive. I help local businesses get found on Google, and I enjoy talking to new clients every day.', bn: 'Work answer: your job + what you do + why you like it.' },
+        { en: 'Do you like reading? — Yes, I do. I like reading short stories because they teach me new words. I read for twenty minutes before bed.', bn: 'Reason with because + a small habit detail.' },
+        { en: 'Did you enjoy your last holiday? — Yes, I did. I visited Cox\'s Bazar with my family. We walked on the beach every morning, and the sea air felt fresh.', bn: 'Past question, past answer: did + visited + walked.' },
+        { en: 'Would you like to learn another language? — Yes, I would. I would like to learn Arabic because it would help me at work. I plan to start with a short course online.', bn: 'Would question, would answer.' },
+        { en: 'Well, I suppose I prefer quiet mornings. I usually have tea and plan my day.', bn: 'Gain-time phrase: Well, I suppose...' },
+        { en: 'To be honest, I am not a morning person. It takes me about an hour before I can think properly.', bn: 'Honest opener + reason.' },
+        { en: 'It depends, really. In summer I walk outside, but in winter I stay inside and read.', bn: 'It depends gives two short answers, not one long one.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-16-p1', lessonId: 'communicator-16', type: 'listen_type',
+          prompt: 'Listening: listen and type the Part 1 answer about reading.',
+          promptBn: 'Listening: listen and type the Part 1 answer about reading.',
+          audioText: 'Yes, I do. I like reading short stories because they teach me new words. I read for twenty minutes before bed.',
+          answer: 'Yes, I do. I like reading short stories because they teach me new words. I read for twenty minutes before bed.',
+          explanationBn: 'Answer, reason with because, detail: twenty minutes before bed.',
+          explanationEn: 'Answer, reason with because, detail: twenty minutes before bed.',
+        },
+        {
+          id: 'communicator-16-p2', lessonId: 'communicator-16', type: 'fill_blank',
+          prompt: 'Fill in: Do you like mornings? — Not really. It ___ me about an hour before I can think properly. (take)',
+          promptBn: 'Fill in: Do you like mornings? — Not really. It ___ me about an hour before I can think properly. (take)',
+          answer: 'takes',
+          explanationBn: 'Present simple: it takes me about an hour.',
+          explanationEn: 'Present simple: it takes me about an hour.',
+        },
+        {
+          id: 'communicator-16-p3', lessonId: 'communicator-16', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Yes, I do. I like cooking at home because it helps me relax after work. I usually cook rice and vegetables on weekdays."',
+          promptBn: 'Speaking: say aloud, "Yes, I do. I like cooking at home because it helps me relax after work. I usually cook rice and vegetables on weekdays."',
+          answer: 'Yes, I do. I like cooking at home because it helps me relax after work. I usually cook rice and vegetables on weekdays.',
+          explanationBn: 'Answer, reason, detail — 3 sentences, about 15 seconds.',
+          explanationEn: 'Answer, reason, detail — 3 sentences, about 15 seconds.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: answer three Part 1 questions aloud and record yourself on your phone: 1) Do you like your hometown? 2) Did you enjoy school? 3) Would you like to travel abroad? Give 2–4 sentences for each, with a reason or an example. Then listen and check: did you use the right tense?',
+      promptEn: 'Speaking task: answer three Part 1 questions aloud and record yourself on your phone: 1) Do you like your hometown? 2) Did you enjoy school? 3) Would you like to travel abroad? Give 2–4 sentences for each, with a reason or an example. Then listen and check: did you use the right tense?',
+      sampleAnswer:
+        'Yes, I like Chattogram because it is calm and the food is good. I often walk near the hills in the evening. — Yes, I did. I enjoyed school because my teachers were kind. I still remember my English teacher\'s stories. — Yes, I would. I would like to visit Malaysia because I want to see a new culture. I plan to save money for the trip next year.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-16-q1', lessonId: 'communicator-16', type: 'mcq',
+          prompt: 'In IELTS Speaking Part 1, how long should one answer usually be?',
+          options: ['One word', '2–4 sentences with a reason or an example', 'A one-minute speech'],
+          answer: '2–4 sentences with a reason or an example',
+          explanationBn: 'Part 1 answers are short: 2–4 sentences, about 10–30 seconds.',
+          explanationEn: 'Part 1 answers are short: 2–4 sentences, about 10–30 seconds.',
+        },
+        {
+          id: 'communicator-16-q2', lessonId: 'communicator-16', type: 'mcq',
+          prompt: 'Which answer is best for "Do you like cooking?"',
+          options: ['Yes.', 'Yes, I do. I like cooking at home because it helps me relax after work. I usually cook rice and vegetables on weekdays.', 'I like cooking, swimming, reading, travelling, and many other things in my life, and I will now tell you a long story about my childhood.'],
+          answer: 'Yes, I do. I like cooking at home because it helps me relax after work. I usually cook rice and vegetables on weekdays.',
+          explanationBn: 'Answer, reason, detail — 3 sentences is the right length; a long story is too much for Part 1.',
+          explanationEn: 'Answer, reason, detail — 3 sentences is the right length; a long story is too much for Part 1.',
+        },
+        {
+          id: 'communicator-16-q3', lessonId: 'communicator-16', type: 'fill_blank',
+          prompt: 'Fill in: Did you enjoy your last holiday? — Yes, I ___. I visited Cox\'s Bazar with my family.',
+          answer: 'did',
+          explanationBn: 'Did you...? needs did in the short answer and past simple after it.',
+          explanationEn: 'Did you...? needs did in the short answer and past simple after it.',
+        },
+        {
+          id: 'communicator-16-q4', lessonId: 'communicator-16', type: 'mcq',
+          prompt: 'Which phrase helps you gain time to think?',
+          options: ['Well, I suppose...', 'I do not know.', 'Next question, please.'],
+          answer: 'Well, I suppose...',
+          explanationBn: 'Well, I suppose... sounds natural and gives you a moment to think.',
+          explanationEn: 'Well, I suppose... sounds natural and gives you a moment to think.',
+        },
+        {
+          id: 'communicator-16-q5', lessonId: 'communicator-16', type: 'matching',
+          prompt: 'Match each question with the tense it needs:',
+          promptBn: 'Match each question with the tense it needs:',
+          pairs: [
+            ['Do you...?', 'present simple'],
+            ['Did you...?', 'past simple'],
+            ['Would you like...?', 'would + base verb'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Copy the tense of the question: Do you needs present, Did you needs past, Would you like needs would.',
+          explanationEn: 'Copy the tense of the question: Do you needs present, Did you needs past, Would you like needs would.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -4097,7 +4244,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
