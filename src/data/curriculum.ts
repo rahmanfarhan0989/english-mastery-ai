@@ -2487,6 +2487,152 @@ const opinionVocabularyLesson: LessonContent = {
   },
 };
 
+// Writing rotation pack. Research basis: British Council LearnEnglish B1
+// writing (clear structure, one main idea per paragraph, link ideas with
+// simple words) and Cambridge B1 Preliminary writing (about 100 words,
+// organisation is assessed: one clear job per paragraph). All sentences,
+// examples, drills and questions below are original — a model paragraph
+// about a morning market in a small town.
+const paragraphWritingLesson: LessonContent = {
+  id: 'communicator-12',
+  courseId: 'communicator',
+  order: 12,
+  titleEn: 'Writing: Paragraph Writing with a Topic Sentence',
+  titleBn: 'Writing: Paragraph Writing with a Topic Sentence',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: which first sentence tells the reader the main idea of the paragraph? "My town has a morning market." or "The morning market in my town is the best place to start the day."?',
+      promptBn: 'Warm-up: which first sentence tells the reader the main idea of the paragraph? "My town has a morning market." or "The morning market in my town is the best place to start the day."?',
+      quickQuestion: 'Choose the sentence that works as a topic sentence:',
+      quickOptions: ['My town has a morning market.', 'The morning market in my town is the best place to start the day.', 'I go to the market on Friday.'],
+      quickAnswer: 'The morning market in my town is the best place to start the day.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this paragraph plan for one short B1 text: one main idea, two or three supporting sentences, and a short ending.',
+      whenToUseEn: 'Use this paragraph plan for one short B1 text: one main idea, two or three supporting sentences, and a short ending.',
+      structure: 'Topic sentence (first): topic + your point. Supporting sentences: reasons, details and examples — First ... For example ... Second ... Concluding sentence (last): the main idea again, in new words — Overall ...',
+      rulesBn: [
+        'One paragraph = one main idea. Every sentence must support the topic sentence.',
+        'A topic sentence has two parts: the topic (what you write about) and your point (what you say about it).',
+        'Support the point with reasons and examples: First, ... because ... For example, ... Second, ...',
+        'End with a concluding sentence: repeat the main idea in new words. Overall, ... In short, ...',
+        'Start a new paragraph when the main idea changes. Do not put two main ideas in one paragraph.',
+      ],
+      commonMistake: {
+        wrong: 'I will write about my town market. The market is big. My friend likes football.',
+        right: 'The morning market in my town is the best place to start the day. First, it opens early, so you can buy fresh fish and vegetables before work.',
+        noteBn: 'Do not announce your topic and do not add a sentence about a different idea — football does not support the market.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Topic sentence: The morning market in my town is the best place to start the day.', bn: 'Sentence 1, the topic sentence: topic (the morning market) + point (the best place to start the day).' },
+        { en: 'Support 1: First, it opens early, so you can buy fresh fish and vegetables before work.', bn: 'Sentence 2, support: a reason with First and so.' },
+        { en: 'Support 2: For example, my mother buys river fish there every Friday morning.', bn: 'Sentence 3, support: a real example with For example.' },
+        { en: 'Support 3: Second, the prices are low because farmers sell their own food.', bn: 'Sentence 4, support: a second reason with Second and because.' },
+        { en: 'Concluding sentence: Overall, a visit to the morning market saves money and starts the day well.', bn: 'Sentence 5, the ending: the main idea again, in new words, with Overall.' },
+        { en: 'Linking words: First (order), For example (example), Second (order), because (reason), Overall (ending).', bn: 'Five linking words, each with one clear job.' },
+        { en: 'Check: every sentence is about the morning market. No sentence is about a different idea.', bn: 'The one-main-idea check before you finish.' },
+        { en: 'A B1 paragraph is about 100 words: 5 or 6 clear sentences are enough.', bn: 'Short and clear beats long and mixed.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-12-p1', lessonId: 'communicator-12', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'The morning market in my town is the best place to start the day.',
+          answer: 'The morning market in my town is the best place to start the day.',
+          explanationBn: 'This is the topic sentence: topic + point.',
+          explanationEn: 'This is the topic sentence: topic + point.',
+        },
+        {
+          id: 'communicator-12-p2', lessonId: 'communicator-12', type: 'fill_blank',
+          prompt: 'Fill in: ___ example, my mother buys river fish there every Friday morning.',
+          promptBn: 'Fill in: ___ example, my mother buys river fish there every Friday morning.',
+          answer: 'For',
+          explanationBn: 'For example introduces a real example.',
+          explanationEn: 'For example introduces a real example.',
+        },
+        {
+          id: 'communicator-12-p3', lessonId: 'communicator-12', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Overall, a visit to the morning market saves money and starts the day well."',
+          promptBn: 'Speaking: say aloud, "Overall, a visit to the morning market saves money and starts the day well."',
+          answer: 'Overall, a visit to the morning market saves money and starts the day well.',
+          explanationBn: 'Say the concluding sentence: the main idea in new words.',
+          explanationEn: 'Say the concluding sentence: the main idea in new words.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write one paragraph of 5 or 6 sentences (about 100 words) about "The best place in my town". Start with a topic sentence, give two reasons and one example, and end with a concluding sentence. Speaking: read your paragraph aloud.',
+      promptEn: 'Writing task: write one paragraph of 5 or 6 sentences (about 100 words) about "The best place in my town". Start with a topic sentence, give two reasons and one example, and end with a concluding sentence. Speaking: read your paragraph aloud.',
+      sampleAnswer:
+        'The old park in my town is the best place to spend a free afternoon. First, it is quiet and green, so you can read or rest under the trees. For example, my sister reads her storybooks there every Saturday. Second, there is a small lake where children feed the ducks. Overall, the old park is a calm and friendly place for everyone.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-12-q1', lessonId: 'communicator-12', type: 'mcq',
+          prompt: 'Which sentence is a good topic sentence?',
+          options: ['The morning market in my town is the best place to start the day.', 'I will write about my town market.', 'My friend likes football.'],
+          answer: 'The morning market in my town is the best place to start the day.',
+          explanationBn: 'A topic sentence gives the topic and a point, not just an announcement.',
+          explanationEn: 'A topic sentence gives the topic and a point, not just an announcement.',
+        },
+        {
+          id: 'communicator-12-q2', lessonId: 'communicator-12', type: 'mcq',
+          prompt: 'What does a supporting sentence do?',
+          options: ['It gives a reason, detail or example for the topic sentence.', 'It starts a new main idea.', 'It repeats the title of the text.'],
+          answer: 'It gives a reason, detail or example for the topic sentence.',
+          explanationBn: 'Support proves or explains the topic sentence.',
+          explanationEn: 'Support proves or explains the topic sentence.',
+        },
+        {
+          id: 'communicator-12-q3', lessonId: 'communicator-12', type: 'fill_blank',
+          prompt: 'Fill in: ___, a visit to the morning market saves money and starts the day well.',
+          answer: 'Overall',
+          explanationBn: 'Overall starts a concluding sentence.',
+          explanationEn: 'Overall starts a concluding sentence.',
+        },
+        {
+          id: 'communicator-12-q4', lessonId: 'communicator-12', type: 'mcq',
+          prompt: 'Which sentence does NOT belong in the market paragraph?',
+          options: ['My friend likes football.', 'First, it opens early, so you can buy fresh fish.', 'Second, the prices are low because farmers sell their own food.'],
+          answer: 'My friend likes football.',
+          explanationBn: 'Football is a different idea — it does not support the market.',
+          explanationEn: 'Football is a different idea — it does not support the market.',
+        },
+        {
+          id: 'communicator-12-q5', lessonId: 'communicator-12', type: 'matching',
+          prompt: 'Match each linking word with its job:',
+          promptBn: 'Match each linking word with its job:',
+          pairs: [
+            ['First', 'order'],
+            ['For example', 'example'],
+            ['Overall', 'ending'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Each linking word has one clear job.',
+          explanationEn: 'Each linking word has one clear job.',
+        },
+      ],
+    },
+  },
+};
+
 // Listening/Reading rotation pack. Research basis: British Council
 // LearnEnglish B1 listening (first listen for the main point, second listen
 // for details/numbers; news gives the main point first) and the B1 CEFR
@@ -3640,7 +3786,6 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'communicator-12', courseId: 'communicator', order: 12, titleEn: 'Paragraph Writing', titleBn: 'প্যারাগ্রাফ লেখা' },
   { id: 'advanced-1', courseId: 'advanced', order: 1, titleEn: 'Relative Clauses', titleBn: 'Relative Clause' },
   { id: 'advanced-2', courseId: 'advanced', order: 2, titleEn: 'Reported Speech', titleBn: 'Reported Speech' },
   { id: 'advanced-3', courseId: 'advanced', order: 3, titleEn: 'Mixed Conditionals', titleBn: 'Mixed Conditionals' },
@@ -3659,7 +3804,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
