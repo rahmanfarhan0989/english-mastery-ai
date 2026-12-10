@@ -11,7 +11,7 @@ describe('B2 formal writing pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-7')).toHaveLength(1);
     expect(getNextLessonId('advanced-10')).toBe('advanced-7');
-    expect(getNextLessonId('advanced-7')).toBe('advanced-2');
+    expect(getNextLessonId('advanced-7')).toBe('advanced-8');
   });
 
   it('contains examples, practice, a writing task and answerable quiz questions', () => {

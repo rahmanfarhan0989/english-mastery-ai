@@ -4932,6 +4932,147 @@ const formalWritingLesson: LessonContent = {
   },
 };
 
+const debateArgumentLesson: LessonContent = {
+  id: 'advanced-8',
+  courseId: 'advanced',
+  order: 8,
+  titleEn: 'Communication: Debate and Argue Your Point — State, Support & Answer Back',
+  titleBn: 'Communication: Debate and Argue Your Point — State, Support & Answer Back',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: the motion is "Every student should learn to cook before leaving school." Do you agree or disagree? Say one short reason.',
+      promptBn: 'Warm-up: the motion is "Every student should learn to cook before leaving school." Do you agree or disagree? Say one short reason.',
+      quickQuestion: 'Which sentence states a clear position in a debate?',
+      quickOptions: ['I believe every student should learn to cook, because cooking is a life skill.', 'Cooking is nice.', 'I do not know.'],
+      quickAnswer: 'I believe every student should learn to cook, because cooking is a life skill.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this in a debate, a class discussion, a group decision or a speaking exam when you must take a side, defend it with reasons and answer the other side politely.',
+      whenToUseEn: 'Use this in a debate, a class discussion, a group decision or a speaking exam when you must take a side, defend it with reasons and answer the other side politely.',
+      structure: 'A strong argument has five steps: 1. State your position — I believe that ... / In my view, ... 2. Give a reason — because ... / One reason is that ... 3. Add an example — For example, ... 4. Answer the other side — I see your point. However, ... / That is true, but ... 5. Sum up — To sum up, ... / On balance, I believe ...',
+      rulesBn: [
+        'State your position first, then give the reason: I believe that ... because ... A reason without a position is only a fact.',
+        'Support every reason with an example: For example, ... / For instance, ... An example makes your argument real and hard to ignore.',
+        'Answer a counter-argument before it beats you: I see your point. However, ... Concede the small true part, then hold your ground.',
+        'Disagree with the idea, never the person: That is one way of looking at it, but ... — never "You are wrong."',
+        'Use linking words to show your thinking: On the one hand ... On the other hand ... / On balance, ... They show you have weighed both sides.',
+        'Sum up at the end: To sum up, ... Repeat your position in one short sentence so the listener remembers it.',
+      ],
+      commonMistake: {
+        wrong: 'You are wrong. Cooking is easy. I think students should learn to cook.',
+        right: 'I see your point, but I believe every student should learn to cook. One reason is that cooking is a life skill: for example, a student who can cook can eat well on a small budget. On balance, a short cooking course at school would help every student.',
+        noteBn: '"You are wrong" attacks the person and gives no reason — state your position, add a reason and an example, then sum up.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Rafi: I believe every student should learn to cook before leaving school.', bn: 'Step 1 — state the position clearly.' },
+        { en: 'Rafi: One reason is that cooking is a life skill. For example, a student who can cook can eat well on a small budget.', bn: 'Steps 2 and 3 — a reason plus an example.' },
+        { en: 'Nadia: I see your point. However, school time is short, and cooking takes time away from maths and English.', bn: 'The counter-argument: concede the point, then push back with However.' },
+        { en: 'Rafi: That is true, but a short cooking lesson once a week would not hurt other subjects.', bn: 'Answer the counter-argument: concede the true part, then hold your ground.' },
+        { en: 'Nadia: On the other hand, many families already teach cooking at home.', bn: 'Show the other side with On the other hand.' },
+        { en: 'Rafi: Not every family has time to teach it, though. That is why school is the fair place to learn it.', bn: 'Answer with a new reason: fairness.' },
+        { en: 'Nadia: OK, maybe you have got a point there. A basic course could work.', bn: 'Concede a point: "maybe you have got a point there" moves the debate forward.' },
+        { en: 'Rafi: To sum up, cooking helps students for life, so a short course at school is worth the time.', bn: 'Step 5 — sum up in one short sentence.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-8-p1', lessonId: 'advanced-8', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I see your point. However, school time is short.',
+          answer: 'I see your point. However, school time is short.',
+          explanationBn: 'Concede the point first, then push back with However.',
+          explanationEn: 'Concede the point first, then push back with However.',
+        },
+        {
+          id: 'advanced-8-p2', lessonId: 'advanced-8', type: 'fill_blank',
+          prompt: 'Fill in: One reason is that cooking is a life skill. ___ example, a student who can cook can eat well on a small budget.',
+          promptBn: 'Fill in: One reason is that cooking is a life skill. ___ example, a student who can cook can eat well on a small budget.',
+          answer: 'For',
+          explanationBn: '"For example, ..." introduces the example that supports your reason.',
+          explanationEn: '"For example, ..." introduces the example that supports your reason.',
+        },
+        {
+          id: 'advanced-8-p3', lessonId: 'advanced-8', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "To sum up, a short cooking course at school is worth the time."',
+          promptBn: 'Speaking: say aloud, "To sum up, a short cooking course at school is worth the time."',
+          answer: 'To sum up, a short cooking course at school is worth the time.',
+          explanationBn: 'Sum up at the end so the listener remembers your position.',
+          explanationEn: 'Sum up at the end so the listener remembers your position.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: debate this motion for one minute — "Every school should start the day with one hour of sport." Take a side, state your position, give one reason with an example, answer one counter-argument, and sum up. Writing: write your five sentences first, then say them aloud.',
+      promptEn: 'Speaking task: debate this motion for one minute — "Every school should start the day with one hour of sport." Take a side, state your position, give one reason with an example, answer one counter-argument, and sum up. Writing: write your five sentences first, then say them aloud.',
+      sampleAnswer:
+        'I believe every school should start the day with one hour of sport. One reason is that sport wakes up the body and the mind: for example, students feel fresh and focus better in the first lesson. I see your point that one hour is a lot of time, but a short game still leaves time for all subjects. On balance, one hour of sport each morning would help every student learn better.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-8-q1', lessonId: 'advanced-8', type: 'mcq',
+          prompt: 'Which sentence states a position AND gives a reason?',
+          options: ['I believe every student should learn to cook, because cooking is a life skill.', 'Cooking is nice.', 'I do not know about cooking.'],
+          answer: 'I believe every student should learn to cook, because cooking is a life skill.',
+          explanationBn: 'A position (I believe ...) plus a reason (because ...) is step 1 and step 2 of an argument.',
+          explanationEn: 'A position (I believe ...) plus a reason (because ...) is step 1 and step 2 of an argument.',
+        },
+        {
+          id: 'advanced-8-q2', lessonId: 'advanced-8', type: 'mcq',
+          prompt: 'Which is the best way to answer a counter-argument?',
+          options: ['I see your point. However, a short lesson would not hurt other subjects.', 'You are wrong.', 'I do not care.'],
+          answer: 'I see your point. However, a short lesson would not hurt other subjects.',
+          explanationBn: 'Concede the true part first, then push back politely with However.',
+          explanationEn: 'Concede the true part first, then push back politely with However.',
+        },
+        {
+          id: 'advanced-8-q3', lessonId: 'advanced-8', type: 'fill_blank',
+          prompt: 'Fill in: ___ sum up, cooking helps students for life.',
+          answer: 'To',
+          explanationBn: '"To sum up, ..." closes the argument with one short sentence.',
+          explanationEn: '"To sum up, ..." closes the argument with one short sentence.',
+        },
+        {
+          id: 'advanced-8-q4', lessonId: 'advanced-8', type: 'mcq',
+          prompt: 'Which phrase shows you have weighed both sides?',
+          options: ['On balance, I believe a short course is worth the time.', 'Cooking is easy.', 'I agree with everything.'],
+          answer: 'On balance, I believe a short course is worth the time.',
+          explanationBn: '"On balance" shows you weighed both sides before deciding.',
+          explanationEn: '"On balance" shows you weighed both sides before deciding.',
+        },
+        {
+          id: 'advanced-8-q5', lessonId: 'advanced-8', type: 'matching',
+          prompt: 'Match each debate step with its job:',
+          promptBn: 'Match each debate step with its job:',
+          pairs: [
+            ['I believe that ...', 'state your position'],
+            ['For example, ...', 'support with an example'],
+            ['To sum up, ...', 'close the argument'],
+          ],
+          answer: 'matched',
+          explanationBn: 'State the position first, support it with an example, then sum up at the end.',
+          explanationEn: 'State the position first, support it with an example, then sum up at the end.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -4944,7 +5085,6 @@ const upperSyllabus: Array<{
   { id: 'advanced-3', courseId: 'advanced', order: 3, titleEn: 'Mixed Conditionals', titleBn: 'Mixed Conditionals' },
   { id: 'advanced-4', courseId: 'advanced', order: 4, titleEn: 'Linking Words', titleBn: 'Linking Words' },
   { id: 'advanced-6', courseId: 'advanced', order: 6, titleEn: 'Presentation English', titleBn: 'প্রেজেন্টেশন ইংরেজি' },
-  { id: 'advanced-8', courseId: 'advanced', order: 8, titleEn: 'Debate & Argument', titleBn: 'বিতর্ক ও যুক্তি' },
 ];
 
 const foundationBuilt = [
@@ -4955,7 +5095,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, formalWritingLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, formalWritingLesson, debateArgumentLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
