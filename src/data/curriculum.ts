@@ -2344,6 +2344,150 @@ const conditionalDialogueLesson: LessonContent = {
 
 
 // Vocabulary rotation pack. Research basis: British Council LearnEnglish
+// Teens Opinions page (give your opinion / ask for an opinion frames) and
+// British Council B1 Agreeing and disagreeing (opinion + reason + example).
+// All words, sentences, drills and questions below are original.
+const opinionVocabularyLesson: LessonContent = {
+  id: 'communicator-11',
+  courseId: 'communicator',
+  order: 11,
+  titleEn: 'Vocabulary: Words for Opinions, Reasons & Examples',
+  titleBn: 'Vocabulary: Words for Opinions, Reasons & Examples',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: your friend says, "In my opinion, cycling is better than driving." Which word shows this is an opinion, not a fact?',
+      promptBn: 'Warm-up: your friend says, "In my opinion, cycling is better than driving." Which word shows this is an opinion, not a fact?',
+      quickQuestion: 'Choose the opinion word:',
+      quickOptions: ['In my opinion', 'because', 'for example'],
+      quickAnswer: 'In my opinion',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use these words to give your opinion clearly in a discussion: open with an opinion frame, add a reason, give an example, and finish with a short result.',
+      whenToUseEn: 'Use these words to give your opinion clearly in a discussion: open with an opinion frame, add a reason, give an example, and finish with a short result.',
+      structure: 'Opinion frame + idea. Reason: because / the main reason is that... Example: for example / for instance... Result: that is why... / in short...',
+      rulesBn: [
+        'Open an opinion with a frame: In my opinion, ... / I think ... / From my point of view, ... Use only one frame per sentence.',
+        'Add a reason with because or the main reason is that...: The main reason is that buses are slow.',
+        'Give an example with for example or for instance: For example, my street is never quiet in the morning.',
+        'Show the other side with on the other hand: Cars are fast. On the other hand, they make the air dirty.',
+        'Finish with a result: That is why I walk to school. Or sum up with In short, ...',
+      ],
+      commonMistake: {
+        wrong: 'In my opinion, I think cycling is better because it is healthy. That is why because we need cycle lanes.',
+        right: 'In my opinion, cycling is better because it is healthy. That is why we need cycle lanes.',
+        noteBn: 'Use one opinion frame per sentence, and never put because after that is why.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'In my opinion, our town needs more parks.', bn: 'opinion — a word that opens your view.' },
+        { en: 'From my point of view, cycling is the best way to travel.', bn: 'viewpoint — another way to say your opinion.' },
+        { en: 'The main reason is that buses are slow in the morning.', bn: 'reason — why you think something.' },
+        { en: 'There is no evidence that more cars make a town better.', bn: 'evidence — facts that show something is true.' },
+        { en: 'For example, ten bikes fit in the space of one car.', bn: 'example — one clear case that proves your point.' },
+        { en: 'For instance, my street is quiet when cars stay away.', bn: 'for instance — the same as for example.' },
+        { en: 'Cars are fast. On the other hand, they make the air dirty.', bn: 'on the other hand — the other side of the idea.' },
+        { en: 'In short, fewer cars and more parks make a better town.', bn: 'in short — a short summary at the end.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-11-p1', lessonId: 'communicator-11', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'In my opinion, our town needs more parks.',
+          answer: 'In my opinion, our town needs more parks.',
+          explanationBn: 'In my opinion opens an opinion.',
+          explanationEn: 'In my opinion opens an opinion.',
+        },
+        {
+          id: 'communicator-11-p2', lessonId: 'communicator-11', type: 'fill_blank',
+          prompt: 'Fill in: The main ___ is that buses are slow in the morning.',
+          promptBn: 'Fill in: The main ___ is that buses are slow in the morning.',
+          answer: 'reason',
+          explanationBn: 'The main reason is that... gives your reason.',
+          explanationEn: 'The main reason is that... gives your reason.',
+        },
+        {
+          id: 'communicator-11-p3', lessonId: 'communicator-11', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "For example, ten bikes fit in the space of one car."',
+          promptBn: 'Speaking: say aloud, "For example, ten bikes fit in the space of one car."',
+          answer: 'For example, ten bikes fit in the space of one car.',
+          explanationBn: 'For example introduces one clear case.',
+          explanationEn: 'For example introduces one clear case.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write 4 sentences about one change you want in your town. Use an opinion frame, a reason, an example, and a short result with in short.',
+      promptEn: 'Writing task: write 4 sentences about one change you want in your town. Use an opinion frame, a reason, an example, and a short result with in short.',
+      sampleAnswer:
+        'In my opinion, our town needs a public library. The main reason is that students have no quiet place to study. For example, my friend reads on the bus because there is no reading room. In short, a library would help every student.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-11-q1', lessonId: 'communicator-11', type: 'mcq',
+          prompt: 'Which sentence opens with an opinion frame?',
+          options: ['In my opinion, our town needs more parks.', 'Because buses are slow, I walk.', 'For example, ten bikes fit in one car space.'],
+          answer: 'In my opinion, our town needs more parks.',
+          explanationBn: 'In my opinion opens an opinion.',
+          explanationEn: 'In my opinion opens an opinion.',
+        },
+        {
+          id: 'communicator-11-q2', lessonId: 'communicator-11', type: 'mcq',
+          prompt: 'Which word means "facts that show something is true"?',
+          options: ['evidence', 'reason', 'viewpoint'],
+          answer: 'evidence',
+          explanationBn: 'Evidence is facts that show something is true.',
+          explanationEn: 'Evidence is facts that show something is true.',
+        },
+        {
+          id: 'communicator-11-q3', lessonId: 'communicator-11', type: 'fill_blank',
+          prompt: 'Fill in: Cars are fast. On the ___ hand, they make the air dirty.',
+          answer: 'other',
+          explanationBn: 'On the other hand shows the other side.',
+          explanationEn: 'On the other hand shows the other side.',
+        },
+        {
+          id: 'communicator-11-q4', lessonId: 'communicator-11', type: 'mcq',
+          prompt: 'What is wrong here: In my opinion, I think cycling is better?',
+          options: ['Two opinion frames in one sentence — use only one.', 'Nothing is wrong.', 'Use because, not in my opinion.'],
+          answer: 'Two opinion frames in one sentence — use only one.',
+          explanationBn: 'One frame per opinion is enough.',
+          explanationEn: 'One frame per opinion is enough.',
+        },
+        {
+          id: 'communicator-11-q5', lessonId: 'communicator-11', type: 'matching',
+          prompt: 'Match each word with its job:',
+          promptBn: 'Match each word with its job:',
+          pairs: [
+            ['the main reason is that', 'gives a reason'],
+            ['for example', 'gives an example'],
+            ['in short', 'sums up at the end'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Reason, example and result build a clear opinion.',
+          explanationEn: 'Reason, example and result build a clear opinion.',
+        },
+      ],
+    },
+  },
+};
+
+// Vocabulary rotation pack. Research basis: British Council LearnEnglish
 // B1-B2 phrasal verbs (verb + particle can change meaning; separable and
 // inseparable word order). All sentences and questions below are original.
 const phrasalVerbsLesson: LessonContent = {
@@ -3350,7 +3494,7 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'communicator-11', courseId: 'communicator', order: 11, titleEn: 'Paragraph Writing', titleBn: 'প্যারাগ্রাফ লেখা' },
+  { id: 'communicator-12', courseId: 'communicator', order: 12, titleEn: 'Paragraph Writing', titleBn: 'প্যারাগ্রাফ লেখা' },
   { id: 'advanced-1', courseId: 'advanced', order: 1, titleEn: 'Relative Clauses', titleBn: 'Relative Clause' },
   { id: 'advanced-2', courseId: 'advanced', order: 2, titleEn: 'Reported Speech', titleBn: 'Reported Speech' },
   { id: 'advanced-3', courseId: 'advanced', order: 3, titleEn: 'Mixed Conditionals', titleBn: 'Mixed Conditionals' },
@@ -3369,7 +3513,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,

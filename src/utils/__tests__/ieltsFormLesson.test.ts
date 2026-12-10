@@ -12,7 +12,7 @@ describe('IELTS listening form completion pack', () => {
     expect(ALL_LESSONS.filter((item) => item.id === 'communicator-8')).toHaveLength(1);
     expect(getNextLessonId('communicator-7')).toBe('communicator-8');
     expect(getNextLessonId('communicator-8')).toBe('communicator-9');
-    expect(getLessonById('communicator-11')?.titleEn).toContain('Paragraph Writing');
+    expect(getLessonById('communicator-12')?.titleEn).toContain('Paragraph Writing');
   });
 
   it('contains examples, practice, a task and answerable quiz questions', () => {
