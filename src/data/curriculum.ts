@@ -4218,6 +4218,148 @@ const ieltsSpeakingPart1Lesson: LessonContent = {
   },
 };
 
+const relativeClausesLesson: LessonContent = {
+  id: 'advanced-1',
+  courseId: 'advanced',
+  order: 1,
+  titleEn: 'Grammar: Relative Clauses — Who, Which, That, Whose, Where, When',
+  titleBn: 'Grammar: Relative Clauses — Who, Which, That, Whose, Where, When',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: two sentences — I met a teacher. The teacher speaks five languages. How can you join them into one sentence?',
+      promptBn: 'Warm-up: two sentences — I met a teacher. The teacher speaks five languages. How can you join them into one sentence?',
+      quickQuestion: 'Choose the best joined sentence:',
+      quickOptions: ['I met a teacher who speaks five languages.', 'I met a teacher which speaks five languages.', 'I met a teacher whose speaks five languages.'],
+      quickAnswer: 'I met a teacher who speaks five languages.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use a relative clause to join two sentences and say which person, thing, place or time you mean, without repeating the noun. It is the B2 step from single sentences to connected, precise English.',
+      whenToUseEn: 'Use a relative clause to join two sentences and say which person, thing, place or time you mean, without repeating the noun. It is the B2 step from single sentences to connected, precise English.',
+      structure: 'Noun + who/which/that/whose/where/when + clause. Defining (no commas): The book that I bought is heavy. Non-defining (commas, extra information): My brother, who lives in Dhaka, is a doctor.',
+      rulesBn: [
+        'who is for people, which is for things, that is for people or things — in defining clauses only.',
+        'whose shows possession: the student whose laptop broke. It can refer to people, companies and things in formal writing.',
+        'where is for places and when is for times: the town where I grew up; the day when we met.',
+        'Defining clauses identify which one you mean — no commas. Non-defining clauses add extra information — use commas and never use that.',
+        'You can omit who/which/that when it is the object: The film (that) I watched was long. You cannot omit it when it is the subject: The film that won the award is on tonight.',
+        'Do not use what as a relative pronoun: The book what I read is wrong — use that or which.',
+        'In formal writing, a preposition can come before whom or which: the person to whom I spoke. In everyday English, end with the preposition: the person I spoke to.',
+      ],
+      commonMistake: {
+        wrong: 'This is the house that I was born in it.',
+        right: 'This is the house where I was born.',
+        noteBn: 'The relative clause already stands for the place — do not add it again inside the clause.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'The teacher who explained the task was very clear.', bn: 'who = a person, and it is the subject of the clause.' },
+        { en: 'The report which explains the change is online.', bn: 'which = a thing.' },
+        { en: 'The book that you gave me is really interesting.', bn: 'that = a thing, and it is the object, so it can be omitted.' },
+        { en: 'The student whose laptop broke borrowed mine.', bn: 'whose = possession: the laptop belongs to the student.' },
+        { en: 'Chattogram, where I grew up, is a busy port city.', bn: 'Non-defining: commas, extra information, where = a place.' },
+        { en: 'December, when we have our winter break, is my favourite month.', bn: 'Non-defining: commas, when = a time.' },
+        { en: 'The man I met yesterday works at the bank.', bn: 'Object relative omitted: (that) I met yesterday.' },
+        { en: 'The train was cancelled, which caused a long delay.', bn: 'which refers to the whole event, not one noun.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-1-p1', lessonId: 'advanced-1', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence with a relative clause.',
+          promptBn: 'Listening: listen and type the sentence with a relative clause.',
+          audioText: 'The teacher who explained the task was very clear.',
+          answer: 'The teacher who explained the task was very clear.',
+          explanationBn: 'who = a person, and it is the subject of explained.',
+          explanationEn: 'who = a person, and it is the subject of explained.',
+        },
+        {
+          id: 'advanced-1-p2', lessonId: 'advanced-1', type: 'fill_blank',
+          prompt: 'Fill in: This is the town ___ I grew up.',
+          promptBn: 'Fill in: This is the town ___ I grew up.',
+          answer: 'where',
+          explanationBn: 'A town is a place, so use where.',
+          explanationEn: 'A town is a place, so use where.',
+        },
+        {
+          id: 'advanced-1-p3', lessonId: 'advanced-1', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "My brother, who lives in Dhaka, is a doctor."',
+          promptBn: 'Speaking: say aloud, "My brother, who lives in Dhaka, is a doctor."',
+          answer: 'My brother, who lives in Dhaka, is a doctor.',
+          explanationBn: 'Non-defining clause: commas around who lives in Dhaka, and it is extra information.',
+          explanationEn: 'Non-defining clause: commas around who lives in Dhaka, and it is extra information.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write 6 sentences about people, places and things in your life — one with each word: who, which, that, whose, where, when. Make two of them non-defining, with commas. Read them aloud.',
+      promptEn: 'Writing task: write 6 sentences about people, places and things in your life — one with each word: who, which, that, whose, where, when. Make two of them non-defining, with commas. Read them aloud.',
+      sampleAnswer:
+        'My friend Rahim, who works in a bank, loves cricket. The phone that I bought last year still works well. The shop where I buy my books is near my office. The day when I finished my first course was a happy day. The teacher whose class I enjoy explains everything clearly. The film which I watched last night made me think.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-1-q1', lessonId: 'advanced-1', type: 'mcq',
+          prompt: 'Choose the correct sentence: The woman ___ lives next door is a nurse.',
+          options: ['who', 'which', 'where'],
+          answer: 'who',
+          explanationBn: 'A woman is a person, so use who; which is for things and where is for places.',
+          explanationEn: 'A woman is a person, so use who; which is for things and where is for places.',
+        },
+        {
+          id: 'advanced-1-q2', lessonId: 'advanced-1', type: 'mcq',
+          prompt: 'Which sentence is a correct non-defining relative clause?',
+          options: ['My brother who lives in Dhaka is a doctor.', 'My brother, who lives in Dhaka, is a doctor.', 'My brother that lives in Dhaka is a doctor.'],
+          answer: 'My brother, who lives in Dhaka, is a doctor.',
+          explanationBn: 'Non-defining clauses need commas and never use that.',
+          explanationEn: 'Non-defining clauses need commas and never use that.',
+        },
+        {
+          id: 'advanced-1-q3', lessonId: 'advanced-1', type: 'fill_blank',
+          prompt: 'Fill in: The student ___ laptop broke borrowed mine.',
+          answer: 'whose',
+          explanationBn: 'whose shows possession: the laptop belongs to the student.',
+          explanationEn: 'whose shows possession: the laptop belongs to the student.',
+        },
+        {
+          id: 'advanced-1-q4', lessonId: 'advanced-1', type: 'mcq',
+          prompt: 'In "The book that I bought is heavy", which word can you omit?',
+          options: ['that', 'book', 'heavy'],
+          answer: 'that',
+          explanationBn: 'that is the object of bought, so it can be omitted: The book I bought is heavy.',
+          explanationEn: 'that is the object of bought, so it can be omitted: The book I bought is heavy.',
+        },
+        {
+          id: 'advanced-1-q5', lessonId: 'advanced-1', type: 'matching',
+          prompt: 'Match each relative word with what it is used for:',
+          promptBn: 'Match each relative word with what it is used for:',
+          pairs: [
+            ['who', 'people'],
+            ['which', 'things'],
+            ['where', 'places'],
+          ],
+          answer: 'matched',
+          explanationBn: 'who is for people, which is for things, where is for places.',
+          explanationEn: 'who is for people, which is for things, where is for places.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -4226,7 +4368,6 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'advanced-1', courseId: 'advanced', order: 1, titleEn: 'Relative Clauses', titleBn: 'Relative Clause' },
   { id: 'advanced-2', courseId: 'advanced', order: 2, titleEn: 'Reported Speech', titleBn: 'Reported Speech' },
   { id: 'advanced-3', courseId: 'advanced', order: 3, titleEn: 'Mixed Conditionals', titleBn: 'Mixed Conditionals' },
   { id: 'advanced-4', courseId: 'advanced', order: 4, titleEn: 'Linking Words', titleBn: 'Linking Words' },
@@ -4244,7 +4385,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
