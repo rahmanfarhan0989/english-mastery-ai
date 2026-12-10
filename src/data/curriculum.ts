@@ -3923,6 +3923,154 @@ const smallTalkLesson: LessonContent = {
   },
 };
 
+// Quiz rotation pack. Research basis: Cambridge B1 Preliminary exam format
+// (Reading, Writing, Listening, Speaking each 25%; about 100-word writing
+// tasks) and British Council B1 level descriptors (understand main points of
+// clear standard input, produce simple connected texts, give reasons for
+// opinions and plans). All sentences and questions below are original; this
+// mixed check reviews the second half of the B1 Communicator path.
+const b1Quiz2Lesson: LessonContent = {
+  id: 'communicator-15',
+  courseId: 'communicator',
+  order: 15,
+  titleEn: 'Quiz: B1 Everyday English Check 2',
+  titleBn: 'Quiz: B1 Everyday English Check 2',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a form says "Write ONE WORD ONLY." Which answer fits the question "Which day does the club meet?"',
+      promptBn: 'Warm-up: a form says "Write ONE WORD ONLY." Which answer fits the question "Which day does the club meet?"',
+      quickQuestion: 'Choose the answer that fits the word limit:',
+      quickOptions: ['Saturday', 'Saturday morning', 'on Saturday morning'],
+      quickAnswer: 'Saturday',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this mixed check after the second half of the B1 lessons to find which topic needs more practice: IELTS form completion, passive voice, first conditional, opinion words, paragraph writing, news numbers, and small talk.',
+      whenToUseEn: 'Use this mixed check after the second half of the B1 lessons to find which topic needs more practice: IELTS form completion, passive voice, first conditional, opinion words, paragraph writing, news numbers, and small talk.',
+      structure: 'Check one topic at a time: word limit, passive form, if-clause, opinion frame, topic sentence, key number, safe small-talk line.',
+      rulesBn: [
+        'Form completion: read the word limit first, write only the words asked for, and listen for the final corrected detail.',
+        'Passive voice is be + past participle: The library was opened last month. Use it when the result matters more than the doer.',
+        'First conditional: If + present simple, will + base verb. Never put will after if: If it rains, we will stay inside.',
+        'Opinion frame: In my opinion + reason with because; add an example with for example or for instance.',
+        'Paragraph: one topic sentence, two reasons, one example, one concluding sentence; every sentence stays on the same idea.',
+        'News bulletin: listen twice, first for the main point of each item, then for its key number or name.',
+        'Small talk: safe topic, one detail, ask back; end politely with Catch you later!',
+      ],
+      commonMistake: {
+        wrong: 'The library was open last month by the mayor, and if it will rain, we will stay inside.',
+        right: 'The library was opened last month, and if it rains, we will stay inside.',
+        noteBn: 'Passive needs was opened, not was open; no will after if in the first conditional.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Form: The club meets on Saturday. Write one word: Saturday.', bn: 'Form completion: keep inside the word limit.' },
+        { en: 'The new library was opened last month.', bn: 'Passive voice: the result matters, not the doer.' },
+        { en: 'If we finish early, we will watch a film together.', bn: 'First conditional: real plan for the future.' },
+        { en: 'In my opinion, morning classes work better because students are fresh.', bn: 'Opinion with a reason.' },
+        { en: 'I like morning walks because they are quiet, healthy, and free.', bn: 'Paragraph topic sentence: one clear idea.' },
+        { en: 'The town team won 2-1, and the next match is on Sunday at 4 p.m.', bn: 'News bulletin: main point plus key numbers.' },
+        { en: 'Morning! I am Tanvir. I just joined the design team.', bn: 'Small talk: friendly opener with a new colleague.' },
+        { en: 'In short, a short morning walk is a simple way to start the day well.', bn: 'Paragraph concluding sentence: same idea, finished.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'communicator-15-p1', lessonId: 'communicator-15', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence with a passive and a news number.',
+          promptBn: 'Listening: listen and type the sentence with a passive and a news number.',
+          audioText: 'The new library was opened last month, and the town team won 2-1.',
+          answer: 'The new library was opened last month, and the town team won 2-1.',
+          explanationBn: 'Was opened is passive; 2-1 is the key number.',
+          explanationEn: 'Was opened is passive; 2-1 is the key number.',
+        },
+        {
+          id: 'communicator-15-p2', lessonId: 'communicator-15', type: 'fill_blank',
+          prompt: 'Fill in: If it rains tomorrow, we ___ the picnic inside. (will + have)',
+          promptBn: 'Fill in: If it rains tomorrow, we ___ the picnic inside. (will + have)',
+          answer: 'will have',
+          explanationBn: 'First conditional: If + present simple, will + base verb.',
+          explanationEn: 'First conditional: If + present simple, will + base verb.',
+        },
+        {
+          id: 'communicator-15-p3', lessonId: 'communicator-15', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "In my opinion, morning classes work better because students are fresh."',
+          promptBn: 'Speaking: say aloud, "In my opinion, morning classes work better because students are fresh."',
+          answer: 'In my opinion, morning classes work better because students are fresh.',
+          explanationBn: 'In my opinion gives the view; because gives the reason.',
+          explanationEn: 'In my opinion gives the view; because gives the reason.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing and speaking check: write four sentences about your week. Use one passive sentence, one first-conditional sentence, one opinion with because, and one small-talk ending line. Then read them aloud.',
+      promptEn: 'Writing and speaking check: write four sentences about your week. Use one passive sentence, one first-conditional sentence, one opinion with because, and one small-talk ending line. Then read them aloud.',
+      sampleAnswer:
+        'Our new reading room was opened on Monday. If I finish my homework early, I will visit it after class. In my opinion, it is a good place to study because it is quiet. Well, I should get back to my desk. Catch you later!',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'communicator-15-q1', lessonId: 'communicator-15', type: 'mcq',
+          prompt: 'Choose the correct passive sentence:',
+          options: ['The new library was open last month.', 'The new library was opened last month.', 'The new library opened by the mayor last month.'],
+          answer: 'The new library was opened last month.',
+          explanationBn: 'Passive past needs was + past participle: was opened.',
+          explanationEn: 'Passive past needs was + past participle: was opened.',
+        },
+        {
+          id: 'communicator-15-q2', lessonId: 'communicator-15', type: 'mcq',
+          prompt: 'A form says "Write ONE WORD ONLY." The club meets on Saturday. What do you write?',
+          options: ['Saturday', 'Saturday morning', 'on Saturday morning'],
+          answer: 'Saturday',
+          explanationBn: 'One word only: Saturday fits the limit; the other answers use more words.',
+          explanationEn: 'One word only: Saturday fits the limit; the other answers use more words.',
+        },
+        {
+          id: 'communicator-15-q3', lessonId: 'communicator-15', type: 'fill_blank',
+          prompt: 'Fill in: If it rains tomorrow, we ___ the picnic inside. (will + have)',
+          answer: 'will have',
+          explanationBn: 'First conditional: If + present simple, will + base verb; no will after if.',
+          explanationEn: 'First conditional: If + present simple, will + base verb; no will after if.',
+        },
+        {
+          id: 'communicator-15-q4', lessonId: 'communicator-15', type: 'mcq',
+          prompt: 'Which sentence gives an opinion with a reason?',
+          options: ['In my opinion, morning classes work better because students are fresh.', 'Morning classes are at 8 a.m.', 'I went to class this morning.'],
+          answer: 'In my opinion, morning classes work better because students are fresh.',
+          explanationBn: 'In my opinion gives the view and because gives the reason.',
+          explanationEn: 'In my opinion gives the view and because gives the reason.',
+        },
+        {
+          id: 'communicator-15-q5', lessonId: 'communicator-15', type: 'matching',
+          prompt: 'Match each line with its job:',
+          promptBn: 'Match each line with its job:',
+          pairs: [
+            ['In short, morning walks are good for everyone.', 'concluding sentence'],
+            ['Catch you later!', 'end small talk politely'],
+            ['The bus leaves every 20 minutes.', 'news bulletin number'],
+          ],
+          answer: 'matched',
+          explanationBn: 'A concluding sentence finishes the paragraph; Catch you later ends small talk; every 20 minutes is the key bulletin number.',
+          explanationEn: 'A concluding sentence finishes the paragraph; Catch you later ends small talk; every 20 minutes is the key bulletin number.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -3949,7 +4097,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,

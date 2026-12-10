@@ -11,7 +11,7 @@ describe('B1 small talk communication pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'communicator-14')).toHaveLength(1);
     expect(getNextLessonId('communicator-12')).toBe('communicator-14');
-    expect(getNextLessonId('communicator-14')).toBe('advanced-1');
+    expect(getNextLessonId('communicator-14')).toBe('communicator-15');
   });
 
   it('contains dialogue examples, practice, speaking task and answerable quiz questions', () => {
