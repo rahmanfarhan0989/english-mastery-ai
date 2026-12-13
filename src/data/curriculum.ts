@@ -8656,6 +8656,148 @@ const b2Quiz4Lesson: LessonContent = {
   },
 };
 
+const ieltsTrueFalseNotGivenLesson: LessonContent = {
+  id: 'advanced-32',
+  courseId: 'advanced',
+  order: 32,
+  titleEn: 'IELTS Reading: True, False or Not Given — Judge Only the Text',
+  titleBn: 'IELTS Reading: True, False or Not Given — Judge Only the Text',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a text says a workshop opened in 2019. A statement says it opened in 2020. Another statement says it is the most popular workshop in the town, but the text says nothing about popularity. Which statement is False, and which is Not Given? Say your answer in one short sentence.',
+      promptBn: 'Warm-up: a text says a workshop opened in 2019. A statement says it opened in 2020. Another statement says it is the most popular workshop in the town, but the text says nothing about popularity. Which statement is False, and which is Not Given? Say your answer in one short sentence.',
+      quickQuestion: 'In True, False or Not Given, when do you choose Not Given?',
+      quickOptions: ['When the text neither agrees with nor contradicts the statement', 'When the statement sounds unlikely in real life', 'When the statement uses different words from the text'],
+      quickAnswer: 'When the text neither agrees with nor contradicts the statement',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this method for IELTS Reading statements that ask if they agree with the information in the text. Judge each statement only against the passage, never against what you know or what seems likely.',
+      whenToUseEn: 'Use this method for IELTS Reading statements that ask if they agree with the information in the text. Judge each statement only against the passage, never against what you know or what seems likely.',
+      structure: 'Four steps: 1. Read the statement and mark the key claim: who or what, the action, and limiting words such as only, all, most, first or a number. 2. Find the matching part of the text using names, numbers and synonyms, not exact words. 3. Read that sentence and the ones around it. 4. Decide: every part agrees = True; the text says the opposite of any part = False; the text does not say enough = Not Given.',
+      rulesBn: [
+        'True means the text gives the same information, usually in different words — paraphrase is normal, so compare meaning, not matching words.',
+        'False needs evidence: you must be able to point to words in the text that make the statement impossible.',
+        'Not Given means the point is missing or only partly covered; a sensible statement is still Not Given if the text does not say it.',
+        'Check small limiting words — only, all, always, never, most, mainly — one small word can change the answer.',
+        'Check numbers, dates and comparisons exactly; a different year or a reversed comparison is a contradiction.',
+        'The statements usually follow the order of the text, so start searching after the place where you found the previous answer.',
+        'Write the full answer — True, False or Not Given — and never leave a blank; a blank cannot score.',
+      ],
+      commonMistake: {
+        wrong: 'The text does not mention the price, so the statement about the price must be False.',
+        right: 'The text does not mention the price, so the statement about the price is Not Given. False is only for statements the text contradicts.',
+        noteBn: 'Missing information is Not Given, not False. Choose False only when the text says the opposite.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Text: The Riverside Bike Workshop opened in 2019 in a former bus depot.', bn: 'Passage fact: place, year and building.' },
+        { en: 'Statement: The workshop began in 2019. Answer: True — same information, different words.', bn: 'True: opened and began say the same thing here.' },
+        { en: 'Statement: The workshop opened in 2020. Answer: False — the text gives a different year.', bn: 'False: the text contradicts the date.' },
+        { en: 'Statement: The workshop is the most popular in the town. Answer: Not Given — the text says nothing about popularity.', bn: 'Not Given: no information either way.' },
+        { en: 'Text: Volunteers repair about forty bicycles every week, and visitors can borrow tools for free.', bn: 'Passage fact: number and free tools.' },
+        { en: 'Statement: Visitors must pay to borrow tools. Answer: False — the text says borrowing is free.', bn: 'False: free contradicts must pay.' },
+        { en: 'Statement: Only volunteers are allowed to repair bicycles. Answer: Not Given — the text does not say who else may repair.', bn: 'Not Given: the word only adds a limit the text does not give.' },
+        { en: 'Statement: Around forty bicycles are repaired weekly. Answer: True — about and around mean the same here.', bn: 'True: paraphrase with the same number.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-32-p1', lessonId: 'advanced-32', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'False needs evidence from the text, but Not Given means the text does not say.',
+          answer: 'False needs evidence from the text, but Not Given means the text does not say.',
+          explanationBn: 'This one line separates the two answers students mix up most.',
+          explanationEn: 'This one line separates the two answers students mix up most.',
+        },
+        {
+          id: 'advanced-32-p2', lessonId: 'advanced-32', type: 'fill_blank',
+          prompt: 'Text: The library lends laptops to members. Statement: The library sells laptops to members. Answer: ___',
+          promptBn: 'Text: The library lends laptops to members. Statement: The library sells laptops to members. Answer: ___',
+          answer: 'False',
+          explanationBn: 'Lending contradicts selling, so the text gives evidence against the statement.',
+          explanationEn: 'Lending contradicts selling, so the text gives evidence against the statement.',
+        },
+        {
+          id: 'advanced-32-p3', lessonId: 'advanced-32', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I judge the statement only against the text, not against what I know."',
+          promptBn: 'Speaking: say aloud, "I judge the statement only against the text, not against what I know."',
+          answer: 'I judge the statement only against the text, not against what I know.',
+          explanationBn: 'Your own knowledge never decides this question type; only the passage does.',
+          explanationEn: 'Your own knowledge never decides this question type; only the passage does.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: read this short text — "The Hilltop Community Garden started in 2018 with twelve plots. Members grow vegetables, and the garden sells extra seeds at the gate on Saturdays." Write three statements about it: one True, one False and one Not Given, and write the answer beside each.',
+      promptEn: 'Writing task: read this short text — "The Hilltop Community Garden started in 2018 with twelve plots. Members grow vegetables, and the garden sells extra seeds at the gate on Saturdays." Write three statements about it: one True, one False and one Not Given, and write the answer beside each.',
+      sampleAnswer:
+        'The garden began with twelve plots. True. The garden sells vegetables at the gate. False — it sells extra seeds, not vegetables. The garden is open every day. Not Given — the text only mentions Saturdays.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-32-q1', lessonId: 'advanced-32', type: 'mcq',
+          prompt: 'Text: "The night market moved to the harbour in 2021." Statement: "The night market has always been at the harbour." What is the answer?',
+          options: ['False', 'True', 'Not Given'],
+          answer: 'False',
+          explanationBn: 'Moved in 2021 contradicts always, so the text gives evidence against the statement.',
+          explanationEn: 'Moved in 2021 contradicts always, so the text gives evidence against the statement.',
+        },
+        {
+          id: 'advanced-32-q2', lessonId: 'advanced-32', type: 'mcq',
+          prompt: 'Text: "The night market moved to the harbour in 2021." Statement: "The night market is the largest in the country." What is the answer?',
+          options: ['Not Given', 'False', 'True'],
+          answer: 'Not Given',
+          explanationBn: 'The text says nothing about size, so there is no evidence either way.',
+          explanationEn: 'The text says nothing about size, so there is no evidence either way.',
+        },
+        {
+          id: 'advanced-32-q3', lessonId: 'advanced-32', type: 'fill_blank',
+          prompt: 'Text: "Most students cycle to the college." Statement: "All students cycle to the college." Answer: ___',
+          answer: 'False',
+          explanationBn: 'Most and all are different limits; most means not all, so the statement is contradicted.',
+          explanationEn: 'Most and all are different limits; most means not all, so the statement is contradicted.',
+        },
+        {
+          id: 'advanced-32-q4', lessonId: 'advanced-32', type: 'mcq',
+          prompt: 'A statement sounds true in real life, but the passage never mentions it. What should you choose?',
+          options: ['Not Given', 'True', 'False'],
+          answer: 'Not Given',
+          explanationBn: 'Judge only the text; your own knowledge cannot make a statement True.',
+          explanationEn: 'Judge only the text; your own knowledge cannot make a statement True.',
+        },
+        {
+          id: 'advanced-32-q5', lessonId: 'advanced-32', type: 'matching',
+          prompt: 'Match each situation with its answer:',
+          promptBn: 'Match each situation with its answer:',
+          pairs: [
+            ['The text says the same thing in different words.', 'True'],
+            ['The text says the opposite of the statement.', 'False'],
+            ['The text does not mention the point at all.', 'Not Given'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Same meaning is True, opposite meaning is False, and silence is Not Given.',
+          explanationEn: 'Same meaning is True, opposite meaning is False, and silence is Not Given.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -8702,7 +8844,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

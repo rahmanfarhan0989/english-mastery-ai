@@ -11,7 +11,7 @@ describe('B2 fourth check quiz pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-31')).toHaveLength(1);
     expect(getNextLessonId('advanced-30')).toBe('advanced-31');
-    expect(getNextLessonId('advanced-31')).toBeUndefined();
+    expect(getNextLessonId('advanced-31')).toBe('advanced-32');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-31');
