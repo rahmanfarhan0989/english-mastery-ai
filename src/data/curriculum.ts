@@ -6377,6 +6377,150 @@ const b2Quiz2Lesson: LessonContent = {
   },
 };
 
+// IELTS rotation pack. Research basis: British Council completion questions
+// and IELTS official Reading format (summary completion). Original passage.
+const ieltsSummaryCompletionLesson: LessonContent = {
+  id: 'advanced-18',
+  courseId: 'advanced',
+  order: 18,
+  titleEn: 'IELTS Reading: Summary Completion — Find, Predict & Copy Exact Words',
+  titleBn: 'IELTS Reading: Summary Completion — Find, Predict & Copy Exact Words',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a summary says, "Volunteers lend seeds in ___." The passage says, "Members borrow seed packets in spring." Which word fits the gap, and what kind of word is it?',
+      promptBn: 'Warm-up: a summary says, "Volunteers lend seeds in ___." The passage says, "Members borrow seed packets in spring." Which word fits the gap, and what kind of word is it?',
+      quickQuestion: 'In IELTS summary completion, where do your answers usually come from?',
+      quickOptions: ['Exact words from the passage, or a given word list', 'Your own synonyms', 'Your general knowledge'],
+      quickAnswer: 'Exact words from the passage, or a given word list',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this when an IELTS Reading summary has gaps. The summary usually covers one part of the passage, not the whole text, and the words around each gap tell you what kind of word you need.',
+      whenToUseEn: 'Use this when an IELTS Reading summary has gaps. The summary usually covers one part of the passage, not the whole text, and the words around each gap tell you what kind of word you need.',
+      structure: 'Four steps: 1. Read the instructions and word limit first, for example NO MORE THAN TWO WORDS. 2. Read the whole summary and find which part of the passage it covers, using names, dates and key nouns. 3. Predict the word type for each gap: noun, verb, adjective or number. 4. Find the paraphrase in the passage, copy the exact word or words, then check grammar, meaning, spelling and the word limit.',
+      rulesBn: [
+        'Read the word limit before you start: writing more words than the limit loses the mark, even if the idea is right.',
+        'The summary usually covers one part of the passage, so find that part first instead of searching the whole text.',
+        'Predict the word type from the words around the gap: "a ___ garden" needs an adjective, "lend ___" needs a noun.',
+        'The summary paraphrases the passage, so look for synonyms, then copy the exact word from the passage — do not write your own synonym.',
+        'Answers may not come in passage order, so check each gap against its own sentence.',
+        'Read the finished summary once: every gap must fit the grammar and keep the passage meaning.',
+      ],
+      commonMistake: {
+        wrong: 'Summary: "Members borrow seed packets in the spring season." (limit: ONE WORD)',
+        right: 'Summary: "Members borrow seed packets in spring." (one word, copied exactly)',
+        noteBn: 'Extra words break the word limit. Copy only the exact words you need, with correct spelling.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Passage: A small seed library opened inside the town hall in 2019.', bn: 'Find the part: a name, place or date anchors the summary in one section.' },
+        { en: 'Summary: The seed library began in the town ___ in 2019. Answer: hall (noun).', bn: 'Predict first: after "town" you need a noun; copy "hall" exactly.' },
+        { en: 'Passage: Members borrow seed packets in spring and return fresh seeds in autumn.', bn: 'Paraphrase clue: borrow and return mark the two seasons.' },
+        { en: 'Summary: Members take packets in ___ and bring seeds back in autumn. Answer: spring.', bn: 'The summary uses "take" for "borrow", but the answer word is still copied: spring.' },
+        { en: 'Passage: Each packet holds enough seeds for a small family garden.', bn: 'Detail sentence: size and user are both given.' },
+        { en: 'Summary: One packet can plant a small ___ garden. Answer: family (adjective before garden).', bn: 'Grammar check: an adjective fits between "small" and "garden".' },
+        { en: 'Passage: Volunteers check every returned packet for dry, healthy seeds.', bn: 'Process detail: who checks, and what they look for.' },
+        { en: 'Summary: Returned packets are checked by ___. Answer: volunteers (plural noun).', bn: 'Passive summary, same meaning: the doer is still "volunteers".' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-18-p1', lessonId: 'advanced-18', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Members borrow seed packets in spring.',
+          answer: 'Members borrow seed packets in spring.',
+          explanationBn: 'Hear the key nouns and the season: they anchor the summary gap.',
+          explanationEn: 'Hear the key nouns and the season: they anchor the summary gap.',
+        },
+        {
+          id: 'advanced-18-p2', lessonId: 'advanced-18', type: 'fill_blank',
+          prompt: 'Passage: "Volunteers check every returned packet." Summary (ONE WORD): Returned packets are checked by ___.',
+          promptBn: 'Passage: "Volunteers check every returned packet." Summary (ONE WORD): Returned packets are checked by ___.',
+          answer: 'volunteers',
+          explanationBn: 'Copy the exact plural noun from the passage: volunteers.',
+          explanationEn: 'Copy the exact plural noun from the passage: volunteers.',
+        },
+        {
+          id: 'advanced-18-p3', lessonId: 'advanced-18', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "First I predict the word type, then I copy the exact word."',
+          promptBn: 'Speaking: say aloud, "First I predict the word type, then I copy the exact word."',
+          answer: 'First I predict the word type, then I copy the exact word.',
+          explanationBn: 'Say the method aloud so you use it under time pressure.',
+          explanationEn: 'Say the method aloud so you use it under time pressure.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: read this passage: "A repair cafe opened in a school hall in 2021. Local people bring broken lamps, bikes and clothes. Volunteers fix simple problems for free, and visitors learn basic repair skills." Now complete the summary with ONE WORD from the passage for each gap: "The repair cafe started in a school ___ in 2021. People bring broken items, and ___ fix simple problems without charge." Write both answers and name the word type of each.',
+      promptEn: 'Writing task: read this passage: "A repair cafe opened in a school hall in 2021. Local people bring broken lamps, bikes and clothes. Volunteers fix simple problems for free, and visitors learn basic repair skills." Now complete the summary with ONE WORD from the passage for each gap: "The repair cafe started in a school ___ in 2021. People bring broken items, and ___ fix simple problems without charge." Write both answers and name the word type of each.',
+      sampleAnswer:
+        'Gap 1: hall (noun, after "school"). Gap 2: volunteers (plural noun, the people who fix). Both words are copied exactly from the passage and stay inside the one-word limit.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-18-q1', lessonId: 'advanced-18', type: 'mcq',
+          prompt: 'What should you read first in summary completion?',
+          options: ['The instructions and word limit', 'The last paragraph', 'Your own notes'],
+          answer: 'The instructions and word limit',
+          explanationBn: 'The word limit decides how many words you may write for each gap.',
+          explanationEn: 'The word limit decides how many words you may write for each gap.',
+        },
+        {
+          id: 'advanced-18-q2', lessonId: 'advanced-18', type: 'mcq',
+          prompt: 'Passage: "Members borrow packets in spring." Summary (ONE WORD): Members take packets in ___.',
+          options: ['spring', 'the spring season', 'warm weather'],
+          answer: 'spring',
+          explanationBn: 'One exact word from the passage fits the limit and the meaning.',
+          explanationEn: 'One exact word from the passage fits the limit and the meaning.',
+        },
+        {
+          id: 'advanced-18-q3', lessonId: 'advanced-18', type: 'fill_blank',
+          prompt: 'Fill in the word type: "a small ___ garden" needs an ___ before the noun garden.',
+          answer: 'adjective',
+          explanationBn: 'Predicting the word type stops you copying a verb or noun that cannot fit.',
+          explanationEn: 'Predicting the word type stops you copying a verb or noun that cannot fit.',
+        },
+        {
+          id: 'advanced-18-q4', lessonId: 'advanced-18', type: 'mcq',
+          prompt: 'The summary usually covers…',
+          options: ['one part of the passage', 'every paragraph equally', 'information outside the passage'],
+          answer: 'one part of the passage',
+          explanationBn: 'Find that part first, then work gap by gap inside it.',
+          explanationEn: 'Find that part first, then work gap by gap inside it.',
+        },
+        {
+          id: 'advanced-18-q5', lessonId: 'advanced-18', type: 'matching',
+          prompt: 'Match each step with its job:',
+          promptBn: 'Match each step with its job:',
+          pairs: [
+            ['Read the word limit', 'know how many words each gap allows'],
+            ['Predict the word type', 'know if you need a noun, verb or adjective'],
+            ['Copy the exact word', 'use passage wording, not your own synonym'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Limit first, predict the type, then copy exact passage words.',
+          explanationEn: 'Limit first, predict the type, then copy exact passage words.',
+        },
+      ],
+    },
+  },
+};
+
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -6425,7 +6569,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

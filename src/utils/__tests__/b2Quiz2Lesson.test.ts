@@ -11,7 +11,7 @@ describe('B2 second check quiz pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-17')).toHaveLength(1);
     expect(getNextLessonId('advanced-16')).toBe('advanced-17');
-    expect(getNextLessonId('advanced-17')).toBeUndefined();
+    expect(getNextLessonId('advanced-17')).toBe('advanced-18');
   });
 
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
