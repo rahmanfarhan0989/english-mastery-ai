@@ -8512,6 +8512,150 @@ const constructiveFeedbackLesson: LessonContent = {
   },
 };
 
+// Quiz rotation pack. Research basis: Cambridge B2 First candidate
+// information and British Council B2 First overview. Original wording.
+const b2Quiz4Lesson: LessonContent = {
+  id: 'advanced-31',
+  courseId: 'advanced',
+  order: 31,
+  titleEn: 'Quiz: B2 Fourth Check — Maps, Inversion, Word Formation & Feedback',
+  titleBn: 'Quiz: B2 Fourth Check — Maps, Inversion, Word Formation & Feedback',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you have finished seven more B2 lessons — IELTS map labelling, inversion, negotiating a deadline, word formation, skim and scan reading, review writing and constructive feedback. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      promptBn: 'Warm-up: you have finished seven more B2 lessons — IELTS map labelling, inversion, negotiating a deadline, word formation, skim and scan reading, review writing and constructive feedback. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      quickQuestion: 'In IELTS map labelling, what should you find first before the recording starts?',
+      quickOptions: ['The starting point and the compass directions', 'The longest place name on the plan', 'A word you do not know'],
+      quickAnswer: 'The starting point and the compass directions',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this check after the seven B2 lessons from map labelling to constructive feedback. It shows which topics are strong and which ones need one more round of practice.',
+      whenToUseEn: 'Use this check after the seven B2 lessons from map labelling to constructive feedback. It shows which topics are strong and which ones need one more round of practice.',
+      structure: 'Check one topic at a time: 1. Map labelling — starting point, compass, landmarks, final position. 2. Inversion — negative expression, auxiliary, subject, main verb. 3. Negotiating — constraint, priority, trade, condition, confirm. 4. Word formation — check the gap, then build the form. 5. Skim and scan — gist first, then one specific detail. 6. Reviews — describe, evaluate with evidence, recommend to a reader. 7. Feedback — strength, observation, effect, next step. Mark each topic: strong or review.',
+      rulesBn: [
+        'Read each example line and say the rule behind it before you look at the quiz — a quiz checks what you can use, not what you can remember.',
+        'On a map, follow the speaker from the starting point and listen for the final position, not a place that used to be there.',
+        'After Never, Rarely or Not only at the start, put the auxiliary before the subject: Never have I seen such a queue.',
+        'Negotiate with a trade, not only a request: offer part of the work early and confirm the new date.',
+        'For word formation, decide if the gap needs a noun, adjective, adverb or negative form before you change the word.',
+        'Skim for the main idea first, then scan for one detail and check it inside its sentence.',
+        'A review evaluates with evidence, and feedback describes the work, its effect and one next step — never the person.',
+      ],
+      commonMistake: {
+        wrong: 'Never I have seen it. The cafe is nice and good. You always make mistakes, fix everything.',
+        right: 'Never have I seen such a queue. The cafe is quiet, the soup was fresh, and I recommend it for students who study. Your summary was clear; the last paragraph needs a date, so add one example next time.',
+        noteBn: 'Invert after a negative opener, prove a review opinion with evidence, and give feedback about the work with one next step.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'The library is opposite the entrance, between the cafe and the stairs.', bn: 'Map labelling: position words from a starting point.' },
+        { en: 'Never have I seen such a long queue at this office.', bn: 'Inversion: negative expression, auxiliary, subject, main verb.' },
+        { en: 'I can send the summary on Thursday if the full report can wait until Monday.', bn: 'Negotiating: offer a trade with a condition.' },
+        { en: 'Her decision was surprising, so we asked for an explanation.', bn: 'Word formation: decide, decision, surprising, explanation.' },
+        { en: 'Skim the notice for the main idea, then scan for the closing time.', bn: 'Reading: gist first, then one specific detail.' },
+        { en: 'The soup was fresh and the room was quiet, so I recommend this cafe for students.', bn: 'Review: evaluate with evidence, recommend to a reader.' },
+        { en: 'Your opening was clear; add one date in the last paragraph next time.', bn: 'Feedback: specific strength, observation and next step.' },
+        { en: 'Not only did she finish early, but she also checked every answer.', bn: 'Inversion: only the first clause inverts after not only.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-31-p1', lessonId: 'advanced-31', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Never have I seen such a long queue at this office.',
+          answer: 'Never have I seen such a long queue at this office.',
+          explanationBn: 'After Never at the start, the auxiliary have comes before the subject I.',
+          explanationEn: 'After Never at the start, the auxiliary have comes before the subject I.',
+        },
+        {
+          id: 'advanced-31-p2', lessonId: 'advanced-31', type: 'fill_blank',
+          prompt: 'Fill in: Her ___ was surprising, so we asked her to explain. (decide)',
+          promptBn: 'Fill in: Her ___ was surprising, so we asked her to explain. (decide)',
+          answer: 'decision',
+          explanationBn: 'After her the gap needs a noun, so decide becomes decision.',
+          explanationEn: 'After her the gap needs a noun, so decide becomes decision.',
+        },
+        {
+          id: 'advanced-31-p3', lessonId: 'advanced-31', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I can send the summary on Thursday if the full report can wait until Monday."',
+          promptBn: 'Speaking: say aloud, "I can send the summary on Thursday if the full report can wait until Monday."',
+          answer: 'I can send the summary on Thursday if the full report can wait until Monday.',
+          explanationBn: 'A good negotiation offers a trade with a clear condition.',
+          explanationEn: 'A good negotiation offers a trade with a clear condition.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing check: write 4 sentences, one for each weak topic you found: one inversion sentence, one word-formation sentence, one review sentence with evidence, and one feedback sentence with a next step. Then read your sentences aloud.',
+      promptEn: 'Writing check: write 4 sentences, one for each weak topic you found: one inversion sentence, one word-formation sentence, one review sentence with evidence, and one feedback sentence with a next step. Then read your sentences aloud.',
+      sampleAnswer:
+        'Never have I seen such a long queue at this office. Her decision was surprising, so we asked for an explanation. The soup was fresh and the room was quiet, so I recommend this cafe for students. Your opening was clear; add one date in the last paragraph next time.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-31-q1', lessonId: 'advanced-31', type: 'mcq',
+          prompt: 'A speaker says: "The bookshop used to be next to the cafe, but now it is opposite the entrance." Where is the bookshop now?',
+          options: ['Opposite the entrance', 'Next to the cafe', 'Behind the stairs'],
+          answer: 'Opposite the entrance',
+          explanationBn: 'Listen for the final position; used to be describes the old place.',
+          explanationEn: 'Listen for the final position; used to be describes the old place.',
+        },
+        {
+          id: 'advanced-31-q2', lessonId: 'advanced-31', type: 'mcq',
+          prompt: 'Which sentence uses inversion correctly?',
+          options: ['Rarely does he arrive late for class.', 'Rarely he does arrive late for class.', 'Rarely does he arrives late for class.'],
+          answer: 'Rarely does he arrive late for class.',
+          explanationBn: 'Negative expression, auxiliary does, subject he, then the base verb arrive.',
+          explanationEn: 'Negative expression, auxiliary does, subject he, then the base verb arrive.',
+        },
+        {
+          id: 'advanced-31-q3', lessonId: 'advanced-31', type: 'fill_blank',
+          prompt: 'Fill in: The instructions were ___ , so nobody understood them. (clear, negative form)',
+          answer: 'unclear',
+          explanationBn: 'The result shows a negative meaning, so clear takes the prefix un-.',
+          explanationEn: 'The result shows a negative meaning, so clear takes the prefix un-.',
+        },
+        {
+          id: 'advanced-31-q4', lessonId: 'advanced-31', type: 'mcq',
+          prompt: 'You need the closing time from a long notice. What is the best method?',
+          options: ['Skim for the main idea, then scan for the time and check its sentence', 'Read every word slowly from the start', 'Guess the time from the title'],
+          answer: 'Skim for the main idea, then scan for the time and check its sentence',
+          explanationBn: 'Skimming gives the gist; scanning finds one detail, which you confirm in context.',
+          explanationEn: 'Skimming gives the gist; scanning finds one detail, which you confirm in context.',
+        },
+        {
+          id: 'advanced-31-q5', lessonId: 'advanced-31', type: 'matching',
+          prompt: 'Match each line with its job:',
+          promptBn: 'Match each line with its job:',
+          pairs: [
+            ['I recommend this cafe for students.', 'review recommendation'],
+            ['Add one date in the last paragraph next time.', 'feedback next step'],
+            ['I can send the summary on Thursday if the report can wait.', 'negotiating a trade'],
+          ],
+          answer: 'matched',
+          explanationBn: 'A review recommends to a reader, feedback ends with one action, and negotiation offers a trade with a condition.',
+          explanationEn: 'A review recommends to a reader, feedback ends with one action, and negotiation offers a trade with a condition.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -8558,7 +8702,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
