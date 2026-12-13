@@ -11,7 +11,7 @@ describe('IELTS summary completion pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-18')).toHaveLength(1);
     expect(getNextLessonId('advanced-17')).toBe('advanced-18');
-    expect(getNextLessonId('advanced-18')).toBeUndefined();
+    expect(getNextLessonId('advanced-18')).toBe('advanced-19');
   });
 
   it('contains examples, practice, a writing task and answerable quiz questions', () => {

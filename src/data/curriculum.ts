@@ -6663,6 +6663,147 @@ const mixedConditionalsLesson: LessonContent = {
 };
 
 
+const jobInterviewLesson: LessonContent = {
+  id: 'advanced-19',
+  courseId: 'advanced',
+  order: 19,
+  titleEn: 'Speaking Dialogue: Answer Job Interview Questions with Evidence',
+  titleBn: 'Speaking Dialogue: Answer Job Interview Questions with Evidence',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: an interviewer asks, "What is your main strength?" Which answer sounds stronger: a list of adjectives, or one strength with a real example?',
+      promptBn: 'Warm-up: an interviewer asks, "What is your main strength?" Which answer sounds stronger: a list of adjectives, or one strength with a real example?',
+      quickQuestion: 'Which answer to "What is your main strength?" is stronger?',
+      quickOptions: ['I am hard-working, honest, creative and punctual.', 'I am organised. For example, I made a weekly task list for our club, and we stopped missing deadlines.', 'I am good in everything.'],
+      quickAnswer: 'I am organised. For example, I made a weekly task list for our club, and we stopped missing deadlines.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this lesson in a job interview in English: introduce yourself in about one minute, prove a strength with evidence, tell a short past example, talk about a weakness honestly, and ask one good question at the end.',
+      whenToUseEn: 'Use this lesson in a job interview in English: introduce yourself in about one minute, prove a strength with evidence, tell a short past example, talk about a weakness honestly, and ask one good question at the end.',
+      structure: 'Four moves: 1. Tell me about yourself = present (who you are now) + past (one relevant experience) + future (why this job). 2. Strength = quality + For example + real evidence. 3. Tell me about a time... = situation + your action + result, in past simple. 4. Weakness = one real weakness + what you are doing to improve. Finish by asking about the team or the first months of the job.',
+      rulesBn: [
+        'Keep "Tell me about yourself" work-focused and short: now, relevant experience, why this job. It is not your life story.',
+        'Prove every strength: I am organised. For example, ... A list of adjectives proves nothing.',
+        'For a past example, say what YOU did, not only what the team did: I checked, I called, I made.',
+        'Use present perfect for experience that connects to now (I have worked with customers for two years) and past simple for finished events (Last year, I trained three new volunteers).',
+        'Name a real weakness and your action: I used to speak too fast in meetings, so now I prepare notes and pause between points.',
+        'Prepare ideas and examples, not memorised sentences, so you can answer when the question changes a little.',
+      ],
+      commonMistake: {
+        wrong: 'I am good in communication and I have experience of two years.',
+        right: 'I am good at communication, and I have two years of experience helping customers.',
+        noteBn: 'Use good at + noun or -ing, and years of experience. Then add one example as evidence.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Interviewer: Tell me about yourself. Nadia: I help customers at a small online shop, and I have done this work for two years.', bn: 'Present first: who you are now and your experience.' },
+        { en: 'Nadia: Last year I trained three new team members, and I wrote simple guides for common customer questions.', bn: 'Past: one relevant achievement, with your own actions.' },
+        { en: 'Nadia: Now I would like to work with a bigger team, and that is why I applied for this job.', bn: 'Future: why this job, in one sentence.' },
+        { en: 'Interviewer: What is your main strength? Nadia: I stay calm when customers are angry. For example, a customer waited a week for a parcel, so I checked the delivery, called her with a new date, and she thanked me.', bn: 'Strength + evidence: quality, action and result.' },
+        { en: 'Interviewer: Tell me about a problem you solved. Nadia: Our order list had many mistakes, so I made a checking sheet, and errors fell in the next month.', bn: 'Situation + your action + result, in past simple.' },
+        { en: 'Interviewer: What is one weakness? Nadia: I used to speak too fast on calls. Now I slow down, check names carefully, and take short notes.', bn: 'A real weakness plus the action you take now.' },
+        { en: 'Interviewer: Do you have any questions for us? Nadia: Yes. What would my first month in this job look like?', bn: 'Ask about the real work, not only about holidays or salary.' },
+        { en: 'Nadia: Thank you for your time. I enjoyed learning more about the team.', bn: 'Close politely and briefly.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-19-p1', lessonId: 'advanced-19', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I am organised, and I have two years of experience helping customers.',
+          answer: 'I am organised, and I have two years of experience helping customers.',
+          explanationBn: 'Good at, years of experience, and a clear present result.',
+          explanationEn: 'Good at, years of experience, and a clear present result.',
+        },
+        {
+          id: 'advanced-19-p2', lessonId: 'advanced-19', type: 'fill_blank',
+          prompt: 'Fill in: I am good ___ solving problems calmly.',
+          promptBn: 'Fill in: I am good ___ solving problems calmly.',
+          answer: 'at',
+          explanationBn: 'Use good at + noun or -ing: good at solving problems.',
+          explanationEn: 'Use good at + noun or -ing: good at solving problems.',
+        },
+        {
+          id: 'advanced-19-p3', lessonId: 'advanced-19', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "One of my strengths is staying calm. For example, I helped an angry customer and solved her problem."',
+          promptBn: 'Speaking: say aloud, "One of my strengths is staying calm. For example, I helped an angry customer and solved her problem."',
+          answer: 'One of my strengths is staying calm. For example, I helped an angry customer and solved her problem.',
+          explanationBn: 'Say the strength first, then prove it with one short example.',
+          explanationEn: 'Say the strength first, then prove it with one short example.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: record or say a one-minute interview answer. Part 1: introduce yourself in three sentences (now, experience, why this job). Part 2: give one strength with a real example (situation, your action, result). Part 3: ask one question about the job. Use your own true experience; do not invent numbers.',
+      promptEn: 'Speaking task: record or say a one-minute interview answer. Part 1: introduce yourself in three sentences (now, experience, why this job). Part 2: give one strength with a real example (situation, your action, result). Part 3: ask one question about the job. Use your own true experience; do not invent numbers.',
+      sampleAnswer:
+        'I help customers at a small online shop, and I have done this work for two years. Last year I trained three new team members and wrote simple guides for common questions. Now I would like to work with a bigger team, and that is why I applied for this job. One of my strengths is staying calm. For example, a customer waited a week for a parcel, so I checked the delivery, called her with a new date, and she thanked me. What would my first month in this job look like?',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-19-q1', lessonId: 'advanced-19', type: 'mcq',
+          prompt: 'What is the best order for "Tell me about yourself"?',
+          options: ['Childhood, family, hobbies, salary', 'Who you are now, relevant experience, why this job', 'Weakness, holidays, questions, goodbye'],
+          answer: 'Who you are now, relevant experience, why this job',
+          explanationBn: 'Present, past experience, then future reason: short and work-focused.',
+          explanationEn: 'Present, past experience, then future reason: short and work-focused.',
+        },
+        {
+          id: 'advanced-19-q2', lessonId: 'advanced-19', type: 'mcq',
+          prompt: 'Which sentence proves a strength?',
+          options: ['I am creative, honest and hard-working.', 'I am organised. For example, I made a task list and we stopped missing deadlines.', 'I am good in all work.'],
+          answer: 'I am organised. For example, I made a task list and we stopped missing deadlines.',
+          explanationBn: 'A quality plus real evidence is stronger than a list of adjectives.',
+          explanationEn: 'A quality plus real evidence is stronger than a list of adjectives.',
+        },
+        {
+          id: 'advanced-19-q3', lessonId: 'advanced-19', type: 'fill_blank',
+          prompt: 'Fill in one word: I have three years ___ experience in sales.',
+          answer: 'of',
+          explanationBn: 'Say years of experience: three years of experience in sales.',
+          explanationEn: 'Say years of experience: three years of experience in sales.',
+        },
+        {
+          id: 'advanced-19-q4', lessonId: 'advanced-19', type: 'mcq',
+          prompt: 'Which weakness answer is best?',
+          options: ['I have no weaknesses.', 'I work too hard and I am perfect.', 'I used to speak too fast, so now I prepare notes and pause between points.'],
+          answer: 'I used to speak too fast, so now I prepare notes and pause between points.',
+          explanationBn: 'Name one real weakness and show the action you take to improve.',
+          explanationEn: 'Name one real weakness and show the action you take to improve.',
+        },
+        {
+          id: 'advanced-19-q5', lessonId: 'advanced-19', type: 'matching',
+          prompt: 'Match each interview move with its job:',
+          promptBn: 'Match each interview move with its job:',
+          pairs: [
+            ['For example, I made a checking sheet', 'evidence for a strength'],
+            ['That is why I applied for this job', 'your reason for this job'],
+            ['What would my first month look like?', 'your question for them'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Evidence, reason and a question make the interview a two-way conversation.',
+          explanationEn: 'Evidence, reason and a question make the interview a two-way conversation.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -6710,7 +6851,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
