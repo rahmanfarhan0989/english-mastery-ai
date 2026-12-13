@@ -11,7 +11,7 @@ describe('B2 opinion essay writing pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-15')).toHaveLength(1);
     expect(getNextLessonId('advanced-14')).toBe('advanced-15');
-    expect(getNextLessonId('advanced-15')).toBeUndefined();
+    expect(getNextLessonId('advanced-15')).toBe('advanced-16');
   });
 
   it('contains examples, practice, a writing task and answerable quiz questions', () => {

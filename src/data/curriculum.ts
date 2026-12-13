@@ -5514,6 +5514,149 @@ const opinionEssayWritingLesson: LessonContent = {
   },
 };
 
+// Communication: Run a Short Meeting — Agree Action Points & Deadlines.
+// A useful meeting ends with who does what, by when, and how it is checked.
+const meetingActionPointsLesson: LessonContent = {
+  id: 'advanced-16',
+  courseId: 'advanced',
+  order: 16,
+  titleEn: 'Communication: Run a Short Meeting — Agree Action Points & Deadlines',
+  titleBn: 'Communication: Run a Short Meeting — Agree Action Points & Deadlines',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a meeting ends with "Someone should email the client soon." What is missing? Say what you need to know.',
+      promptBn: 'Warm-up: a meeting ends with "Someone should email the client soon." What is missing? Say what you need to know.',
+      quickQuestion: 'Which ending makes the task clear?',
+      quickOptions: ['Someone will do it soon.', 'Nadia will email the client by Thursday, and Rafi will check the reply on Friday.', 'We talked about the email for a long time.'],
+      quickAnswer: 'Nadia will email the client by Thursday, and Rafi will check the reply on Friday.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this language at work, in a study group or in a community project when a discussion must turn into action. At B2 you can do more than share ideas: you can open with a clear aim, invite each person in, check that everyone understands the same thing, and close with named action points and deadlines.',
+      whenToUseEn: 'Use this language at work, in a study group or in a community project when a discussion must turn into action. At B2 you can do more than share ideas: you can open with a clear aim, invite each person in, check that everyone understands the same thing, and close with named action points and deadlines.',
+      structure: 'Open: "The aim of this meeting is to agree..." Move on: "Let us move on to..." Invite: "Sara, what is your view?" Check: "Just to check, are we saying...?" Assign: "Could you take that on and report back by Friday?" Close: "To sum up, we have agreed three action points." Every action point needs a task, an owner, a deadline and a check.',
+      rulesBn: [
+        'State the aim in the first minute: "The aim of this meeting is to agree the launch date and the first tasks." A clear aim stops the talk from wandering.',
+        'Invite people by name and give them a real question: "Karim, what do you think about the budget?" is stronger than "Any ideas?"',
+        'Check understanding before you decide: "Just to check, are we saying the poster must be ready on Monday?" One short check prevents a week of wrong work.',
+        'Give every action point an owner: "Nadia will email the client" is clear; "the client will be emailed" hides who must act.',
+        'Add a deadline with by + day or date: "by Thursday", "by 5 pm on Monday". Soon and later are not deadlines.',
+        'Close by reading the list back: task, owner, deadline, check. If nobody can repeat the list, the meeting has not finished its job.',
+      ],
+      commonMistake: {
+        wrong: 'We discussed many things. Someone will do the poster soon, and the client email is also important.',
+        right: 'To sum up: Karim will design the poster by Wednesday. Nadia will email the client by Thursday, and I will check both on Friday morning.',
+        noteBn: 'Someone and soon leave the task ownerless and timeless. Name the person, use by + deadline, and say how the work will be checked.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Rafi: Thanks, everyone. The aim of this meeting is to agree the launch plan for the reading club.', bn: 'open — the aim in one sentence.' },
+        { en: 'Rafi: We have three items today: the poster, the client email and the room booking.', bn: 'agenda — the items, in order.' },
+        { en: 'Nadia: The poster is nearly ready, but the date is still wrong.', bn: 'update — progress plus the problem.' },
+        { en: 'Rafi: Karim, what is your view? Can the date be fixed this week?', bn: 'invite — a named person and a real question.' },
+        { en: 'Karim: Yes. I will correct the date and send the final poster by Wednesday.', bn: 'action point — owner, task and deadline.' },
+        { en: 'Rafi: Just to check, are we saying Nadia emails the client, not the whole group?', bn: 'check — one shared understanding before deciding.' },
+        { en: 'Nadia: That is right. I will email the client by Thursday and share the reply with everyone.', bn: 'confirm — the owner accepts the task and deadline.' },
+        { en: 'Rafi: To sum up, Karim sends the poster by Wednesday, Nadia emails the client by Thursday, and I check both on Friday.', bn: 'close — the full list read back.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-16-p1', lessonId: 'advanced-16', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Nadia will email the client by Thursday.',
+          answer: 'Nadia will email the client by Thursday.',
+          explanationBn: 'Owner, task and by + deadline make the action point clear.',
+          explanationEn: 'Owner, task and by + deadline make the action point clear.',
+        },
+        {
+          id: 'advanced-16-p2', lessonId: 'advanced-16', type: 'fill_blank',
+          prompt: 'Fill in: Just to ___, are we saying the poster must be ready on Monday?',
+          promptBn: 'Fill in: Just to ___, are we saying the poster must be ready on Monday?',
+          answer: 'check',
+          explanationBn: 'Just to check introduces a quick understanding check before a decision.',
+          explanationEn: 'Just to check introduces a quick understanding check before a decision.',
+        },
+        {
+          id: 'advanced-16-p3', lessonId: 'advanced-16', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "To sum up, we have agreed three action points."',
+          promptBn: 'Speaking: say aloud, "To sum up, we have agreed three action points."',
+          answer: 'To sum up, we have agreed three action points.',
+          explanationBn: 'To sum up closes the meeting and introduces the agreed list.',
+          explanationEn: 'To sum up closes the meeting and introduces the agreed list.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: run a two-minute meeting about planning a free English speaking club. Open with the aim, invite two people by name, check one decision with "Just to check...", give three action points with owners and by + deadlines, and close with "To sum up...". Record yourself or speak to a partner.',
+      promptEn: 'Speaking task: run a two-minute meeting about planning a free English speaking club. Open with the aim, invite two people by name, check one decision with "Just to check...", give three action points with owners and by + deadlines, and close with "To sum up...". Record yourself or speak to a partner.',
+      sampleAnswer:
+        'Thanks, everyone. The aim of this meeting is to agree the first plan for our free speaking club. We have three items: the room, the poster and the first topic. Sara, what is your view on the room? Just to check, are we saying we meet on Saturday morning, not Friday evening? Good. Sara will book the room by Tuesday. Karim will design the poster by Wednesday. I will choose the first topic and message the group by Thursday. To sum up, Sara books the room by Tuesday, Karim sends the poster by Wednesday, and I message the group by Thursday. I will check all three on Friday.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-16-q1', lessonId: 'advanced-16', type: 'mcq',
+          prompt: 'Which sentence is a complete action point?',
+          options: ['Someone should do the poster soon.', 'Karim will send the final poster by Wednesday.', 'The poster is very important for everyone.'],
+          answer: 'Karim will send the final poster by Wednesday.',
+          explanationBn: 'A complete action point names the owner and task and gives a deadline with by.',
+          explanationEn: 'A complete action point names the owner and task and gives a deadline with by.',
+        },
+        {
+          id: 'advanced-16-q2', lessonId: 'advanced-16', type: 'mcq',
+          prompt: 'What is the best way to open a short meeting?',
+          options: ['State the aim and the items you will cover.', 'Talk about the first problem that comes to mind.', 'Ask everyone to speak at the same time.'],
+          answer: 'State the aim and the items you will cover.',
+          explanationBn: 'A clear aim and agenda keep the discussion focused and in order.',
+          explanationEn: 'A clear aim and agenda keep the discussion focused and in order.',
+        },
+        {
+          id: 'advanced-16-q3', lessonId: 'advanced-16', type: 'fill_blank',
+          prompt: 'Fill in: Nadia will email the client ___ Thursday.',
+          answer: 'by',
+          explanationBn: 'By + day or date gives the latest time for finishing a task.',
+          explanationEn: 'By + day or date gives the latest time for finishing a task.',
+        },
+        {
+          id: 'advanced-16-q4', lessonId: 'advanced-16', type: 'mcq',
+          prompt: 'Why do you say "Just to check, are we saying...?" in a meeting?',
+          options: ['To end the meeting early.', 'To make sure everyone understands the same decision.', 'To change the topic without telling anyone.'],
+          answer: 'To make sure everyone understands the same decision.',
+          explanationBn: 'A short check prevents people from leaving with different understandings.',
+          explanationEn: 'A short check prevents people from leaving with different understandings.',
+        },
+        {
+          id: 'advanced-16-q5', lessonId: 'advanced-16', type: 'matching',
+          prompt: 'Match each phrase with its job:',
+          promptBn: 'Match each phrase with its job:',
+          pairs: [
+            ['The aim of this meeting is to...', 'open'],
+            ['Just to check...', 'confirm understanding'],
+            ['To sum up...', 'close with the agreed list'],
+          ],
+          answer: 'matched',
+          explanationBn: 'The aim opens, Just to check confirms understanding, and To sum up closes with the agreed action points.',
+          explanationEn: 'The aim opens, Just to check confirms understanding, and To sum up closes with the agreed action points.',
+        },
+      ],
+    },
+  },
+};
+
 // Speaking: Give a Short Presentation — Open, Explain & Close.
 // A short talk has five parts: opening, overview, main points, summary, questions.
 const presentationSpeakingLesson: LessonContent = {
@@ -6139,7 +6282,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
