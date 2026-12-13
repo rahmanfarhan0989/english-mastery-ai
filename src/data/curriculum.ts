@@ -5223,6 +5223,154 @@ const strongAdjectivesLesson: LessonContent = {
   },
 };
 
+// Listening/Reading rotation pack. Research basis: British Council B2 Upper
+// intermediate (understand the main ideas of complex texts, explain a
+// viewpoint giving advantages and disadvantages) and standard B2 reading
+// method (inference from word choice, fact vs opinion, hedging and attitude
+// words, paragraph jobs). The article below is original and fictional; the
+// Greenfield example and the 20,000-bags number are invented practice data
+// for this lesson only, not real-world facts.
+const opinionArticleReadingLesson: LessonContent = {
+  id: 'advanced-14',
+  courseId: 'advanced',
+  order: 14,
+  titleEn: 'Reading: Read an Opinion Article for the Writer\u2019s View & Evidence',
+  titleBn: 'Reading: Read an Opinion Article for the Writer\u2019s View & Evidence',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a writer says, "Our town should charge for every plastic bag." Is that a fact or an opinion?',
+      promptBn: 'Warm-up: a writer says, "Our town should charge for every plastic bag." Is that a fact or an opinion?',
+      quickQuestion: 'Is the sentence a fact or an opinion?',
+      quickOptions: ['A fact \u2014 it can be checked.', 'An opinion \u2014 it says what should happen.', 'A question \u2014 it asks for information.'],
+      quickAnswer: 'An opinion \u2014 it says what should happen.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this reading method when you read opinion articles, editorials, reviews and comment pieces in a newspaper, a magazine or online: first find the writer\u2019s view, then check the evidence, then notice the counter-point the writer answers. At B2 you must read past the facts and see what the writer thinks \u2014 the answer is often not stated in one sentence, it is built from word choice, examples and what the writer chooses to answer.',
+      whenToUseEn: 'Use this reading method when you read opinion articles, editorials, reviews and comment pieces in a newspaper, a magazine or online: first find the writer\u2019s view, then check the evidence, then notice the counter-point the writer answers. At B2 you must read past the facts and see what the writer thinks \u2014 the answer is often not stated in one sentence, it is built from word choice, examples and what the writer chooses to answer.',
+      structure: 'Issue -> writer\u2019s view -> evidence -> counter-point -> writer\u2019s answer -> conclusion. The view often uses should / must / ought to. Evidence is a fact, a number or an example. A counter-point often starts with Some people say... or Admittedly.... The answer often starts with However... or But.... The conclusion often starts with On balance... or Overall....',
+      rulesBn: [
+        'Find the writer\u2019s view first: look for the sentence that says what should happen \u2014 should, must or ought to. The view is the answer to "What does the writer want?"',
+        'Evidence is a fact, a number or an example that supports the view. A number alone is not the view \u2014 ask what the number is used to prove.',
+        'A fact can be checked; an opinion is what the writer thinks. "Shops give out 20,000 bags a week" is a fact. "The charge is long overdue" is an opinion.',
+        'A counter-point is an opposite view the writer mentions \u2014 often only to answer it, not to agree with it. Watch for "Some people say..." and "Admittedly...".',
+        'Attitude words show the view: "a modest step", "long overdue", "a waste of money". One adjective can change the meaning of a whole paragraph.',
+        'Hedging words soften a claim: may, might, could, largely, in part. "The charge may cut bag use" is weaker than "The charge will cut bag use".',
+      ],
+      commonMistake: {
+        wrong: 'The writer agrees that a bag charge is unfair to poor shoppers.',
+        right: 'The writer mentions that view only to answer it \u2014 the writer supports the charge.',
+        noteBn: 'When a writer reports an opposite view, do not take it as the writer\u2019s own view. Read the next sentence: However or But usually shows the writer\u2019s real view.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Our town should charge five taka for every plastic bag at the till.', bn: 'the writer\u2019s view \u2014 should = what must happen.' },
+        { en: 'Shops in our town give out about 20,000 plastic bags every week.', bn: 'evidence \u2014 a number the writer uses to support the view.' },
+        { en: 'In the town of Greenfield, a small bag charge cut bag use by half in one year.', bn: 'evidence \u2014 an example from another town.' },
+        { en: 'Some people say a charge is unfair to shoppers with little money.', bn: 'a counter-point \u2014 an opposite view the writer reports.' },
+        { en: 'Admittedly, a charge is one more small cost for every family.', bn: 'a concession \u2014 the writer accepts one point (admittedly = yes, but...).' },
+        { en: 'However, five taka is less than the price of one cup of tea, and most shoppers can bring a cloth bag.', bn: 'the writer\u2019s answer \u2014 however = the turn back to the view.' },
+        { en: 'A charge is long overdue in a town where plastic bags fill the drains after every rain.', bn: 'attitude words \u2014 long overdue = the writer strongly supports the charge.' },
+        { en: 'On balance, a small charge may cost a little now, but it will save clean streets, clear drains and a healthier town later.', bn: 'the conclusion \u2014 may = softer, will = the writer\u2019s confidence.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-14-p1', lessonId: 'advanced-14', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'On balance, a small charge may cost a little now, but it will save clean streets later.',
+          answer: 'On balance, a small charge may cost a little now, but it will save clean streets later.',
+          explanationBn: 'On balance introduces the conclusion; may softens the cost, will shows the writer\u2019s confidence in the result.',
+          explanationEn: 'On balance introduces the conclusion; may softens the cost, will shows the writer\u2019s confidence in the result.',
+        },
+        {
+          id: 'advanced-14-p2', lessonId: 'advanced-14', type: 'fill_blank',
+          prompt: 'Fill in: Admittedly, a charge is one more small ___ for every family.',
+          promptBn: 'Fill in: Admittedly, a charge is one more small ___ for every family.',
+          answer: 'cost',
+          explanationBn: 'Admittedly concedes one point before the writer answers it with However.',
+          explanationEn: 'Admittedly concedes one point before the writer answers it with However.',
+        },
+        {
+          id: 'advanced-14-p3', lessonId: 'advanced-14', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "The writer supports the charge because shops give out 20,000 bags a week."',
+          promptBn: 'Speaking: say aloud, "The writer supports the charge because shops give out 20,000 bags a week."',
+          answer: 'The writer supports the charge because shops give out 20,000 bags a week.',
+          explanationBn: 'The view is the charge; the number is the evidence that supports it.',
+          explanationEn: 'The view is the charge; the number is the evidence that supports it.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Reading + writing task: read the eight article lines in the examples again and write 4 sentences: (1) the writer\u2019s view in your own words, (2) one piece of evidence, (3) the counter-point and how the writer answers it, (4) the writer\u2019s conclusion. Use should, admittedly, however and on balance once each.',
+      promptEn: 'Reading + writing task: read the eight article lines in the examples again and write 4 sentences: (1) the writer\u2019s view in your own words, (2) one piece of evidence, (3) the counter-point and how the writer answers it, (4) the writer\u2019s conclusion. Use should, admittedly, however and on balance once each.',
+      sampleAnswer:
+        'The writer thinks our town should charge five taka for every plastic bag. The evidence is that shops give out about 20,000 bags every week. Some people say a charge is unfair to shoppers with little money; admittedly, it is one more small cost, however five taka is less than one cup of tea. On balance, the charge will save clean streets and clear drains.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-14-q1', lessonId: 'advanced-14', type: 'mcq',
+          prompt: 'What is the writer\u2019s view?',
+          options: ['Shops should give out more plastic bags.', 'Our town should charge for every plastic bag.', 'Plastic bags should cost the same as tea.'],
+          answer: 'Our town should charge for every plastic bag.',
+          explanationBn: 'The view is the sentence with should: the town should charge for every bag. The tea price is only a comparison.',
+          explanationEn: 'The view is the sentence with should: the town should charge for every bag. The tea price is only a comparison.',
+        },
+        {
+          id: 'advanced-14-q2', lessonId: 'advanced-14', type: 'mcq',
+          prompt: 'Which sentence is evidence for the charge?',
+          options: ['A charge is long overdue.', 'Shops give out about 20,000 bags every week.', 'On balance, the charge will save clean streets.'],
+          answer: 'Shops give out about 20,000 bags every week.',
+          explanationBn: 'Evidence is a checkable fact or number. "Long overdue" is an opinion, and the last sentence is the conclusion.',
+          explanationEn: 'Evidence is a checkable fact or number. "Long overdue" is an opinion, and the last sentence is the conclusion.',
+        },
+        {
+          id: 'advanced-14-q3', lessonId: 'advanced-14', type: 'fill_blank',
+          prompt: 'Fill in: ___ , a charge is one more small cost for every family.',
+          answer: 'Admittedly',
+          explanationBn: 'Admittedly concedes one point before the writer answers it.',
+          explanationEn: 'Admittedly concedes one point before the writer answers it.',
+        },
+        {
+          id: 'advanced-14-q4', lessonId: 'advanced-14', type: 'mcq',
+          prompt: '"Some people say a charge is unfair to shoppers with little money." What does the writer think of this view?',
+          options: ['The writer agrees with it and opposes the charge.', 'The writer reports it only to answer it and still supports the charge.', 'The writer does not mention this view at all.'],
+          answer: 'The writer reports it only to answer it and still supports the charge.',
+          explanationBn: 'A counter-point is reported to be answered. However in the next sentence shows the writer\u2019s real view.',
+          explanationEn: 'A counter-point is reported to be answered. However in the next sentence shows the writer\u2019s real view.',
+        },
+        {
+          id: 'advanced-14-q5', lessonId: 'advanced-14', type: 'matching',
+          prompt: 'Match each part of the article with its job:',
+          promptBn: 'Match each part of the article with its job:',
+          pairs: [
+            ['Our town should charge...', 'the writer\u2019s view'],
+            ['20,000 bags every week', 'evidence'],
+            ['On balance...', 'the conclusion'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Should shows the view, the number is evidence, and On balance introduces the conclusion.',
+          explanationEn: 'Should shows the view, the number is evidence, and On balance introduces the conclusion.',
+        },
+      ],
+    },
+  },
+};
+
 // Speaking: Give a Short Presentation — Open, Explain & Close.
 // A short talk has five parts: opening, overview, main points, summary, questions.
 const presentationSpeakingLesson: LessonContent = {
@@ -5848,7 +5996,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

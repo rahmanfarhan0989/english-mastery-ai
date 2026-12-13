@@ -11,7 +11,7 @@ describe('B2 strong adjectives and intensifiers pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-13')).toHaveLength(1);
     expect(getNextLessonId('advanced-6')).toBe('advanced-13');
-    expect(getNextLessonId('advanced-13')).toBeUndefined();
+    expect(getNextLessonId('advanced-13')).toBe('advanced-14');
   });
 
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
