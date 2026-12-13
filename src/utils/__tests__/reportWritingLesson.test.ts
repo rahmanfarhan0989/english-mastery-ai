@@ -11,7 +11,7 @@ describe('short report writing pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-21')).toHaveLength(1);
     expect(getNextLessonId('advanced-20')).toBe('advanced-21');
-    expect(getNextLessonId('advanced-21')).toBeUndefined();
+    expect(getNextLessonId('advanced-21')).toBe('advanced-22');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-21');

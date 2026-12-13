@@ -7231,6 +7231,147 @@ const reportWritingLesson: LessonContent = {
 };
 
 
+const politeComplaintLesson: LessonContent = {
+  id: 'advanced-22',
+  courseId: 'advanced',
+  order: 22,
+  titleEn: 'Communication: Make a Polite Complaint — Facts, Impact & Solution',
+  titleBn: 'Communication: Make a Polite Complaint — Facts, Impact & Solution',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a headphones box arrived yesterday, but one side has no sound. Which opening is most likely to get help?',
+      promptBn: 'Warm-up: a headphones box arrived yesterday, but one side has no sound. Which opening is most likely to get help?',
+      quickQuestion: 'Which opening is polite, clear and firm?',
+      quickOptions: ['Your shop is useless. Fix this now!', 'Excuse me, I bought these headphones yesterday, but the left side has no sound. Could you check them, please?', 'Sorry, sorry, it is probably my fault, forget it.'],
+      quickAnswer: 'Excuse me, I bought these headphones yesterday, but the left side has no sound. Could you check them, please?',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this lesson when a product, service or bill is wrong and you need a repair, replacement, correction or refund. A calm complaint gives the other person facts they can check and a clear next step.',
+      whenToUseEn: 'Use this lesson when a product, service or bill is wrong and you need a repair, replacement, correction or refund. A calm complaint gives the other person facts they can check and a clear next step.',
+      structure: 'Four steps: 1. Open politely and identify the item or service: "Excuse me, I am calling about the headphones I bought on Monday." 2. Give checkable facts: what you expected, what happened, and any date, receipt or order detail. 3. Explain the impact briefly: "I need them for my online classes tomorrow." 4. Ask for a specific solution and confirm the next step: "Would it be possible to exchange them today, or refund the price?" Then repeat the agreed action, name and time before you finish.',
+      rulesBn: [
+        'Start with a softener such as Excuse me, I am afraid there seems to be a problem, or I was hoping you could help.',
+        'Describe facts, not character: "The left side has no sound" works better than "You sold me rubbish."',
+        'Use passives to sound less accusing: "I was charged twice" or "The wrong size was sent."',
+        'Name the impact in one sentence so the urgency is clear without shouting.',
+        'Ask for one clear outcome — a check, repair, exchange, corrected bill or refund — and offer a fair alternative if needed.',
+        'If the first answer does not solve it, stay calm: "I understand. Who could authorise an exchange?" Confirm who will do what, and by when.',
+      ],
+      commonMistake: {
+        wrong: 'Attacking the person and demanding everything at once: "You cheated me! Give my money back and apologise to everyone!"',
+        right: 'Giving facts, impact and a specific request: "I was charged twice for one ticket, so my account is short this week. Could you reverse the second charge today, please?"',
+        noteBn: 'Polite does not mean weak. Clear facts plus a specific solution is firm and easier to act on.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Customer: Excuse me, I bought these headphones here yesterday, but the left side has no sound.', bn: 'Open + identify the item + state the checkable problem.' },
+        { en: 'Assistant: I am sorry about that. Do you have the receipt with you?', bn: 'A good response apologises and asks for the detail needed to check.' },
+        { en: 'Customer: Yes, here it is. I need them for an online class tomorrow morning.', bn: 'Evidence plus one sentence of impact.' },
+        { en: 'Customer: Would it be possible to exchange them for a working pair today?', bn: 'Would it be possible to...? asks for a specific solution politely.' },
+        { en: 'Assistant: We have the same model in black, but not in blue. Would black be acceptable?', bn: 'An alternative can still solve the problem.' },
+        { en: 'Customer: Black is fine, thank you. Could you test the new pair before I leave?', bn: 'Accept the solution and add one sensible check.' },
+        { en: 'Assistant: Of course. I will exchange them now and give you a new receipt.', bn: 'The assistant confirms the action clearly.' },
+        { en: 'Customer: So, to confirm, I am taking the black pair today, and the warranty starts again from today. Is that right?', bn: 'Close by repeating the agreed result and checking it.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-22-p1', lessonId: 'advanced-22', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I was charged twice for one ticket, so could you reverse the second charge, please?',
+          answer: 'I was charged twice for one ticket, so could you reverse the second charge, please?',
+          explanationBn: 'The passive "I was charged" states the fact without accusing the listener.',
+          explanationEn: 'The passive "I was charged" states the fact without accusing the listener.',
+        },
+        {
+          id: 'advanced-22-p2', lessonId: 'advanced-22', type: 'fill_blank',
+          prompt: 'Fill in the missing word: "Would it be ___ to exchange these shoes for a larger size?"',
+          promptBn: 'Fill in the missing word: "Would it be ___ to exchange these shoes for a larger size?"',
+          answer: 'possible',
+          explanationBn: 'Would it be possible to + verb is a polite way to request a solution.',
+          explanationEn: 'Would it be possible to + verb is a polite way to request a solution.',
+        },
+        {
+          id: 'advanced-22-p3', lessonId: 'advanced-22', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Excuse me, there seems to be a problem with my bill. Could you check it, please?"',
+          promptBn: 'Speaking: say aloud, "Excuse me, there seems to be a problem with my bill. Could you check it, please?"',
+          answer: 'Excuse me, there seems to be a problem with my bill. Could you check it, please?',
+          explanationBn: 'There seems to be a problem softens the opening while staying clear.',
+          explanationEn: 'There seems to be a problem softens the opening while staying clear.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: role-play a complaint at a phone repair shop. You paid to replace a cracked screen last week, but the touch screen now stops working several times a day and you need the phone for work. Speak for about one minute: open politely, give the facts and date, explain the impact, ask for a free repair or another fair solution, and confirm the next step and time.',
+      promptEn: 'Speaking task: role-play a complaint at a phone repair shop. You paid to replace a cracked screen last week, but the touch screen now stops working several times a day and you need the phone for work. Speak for about one minute: open politely, give the facts and date, explain the impact, ask for a free repair or another fair solution, and confirm the next step and time.',
+      sampleAnswer:
+        'Excuse me, I am hoping you can help. I had my phone screen replaced here last Tuesday, and I have the receipt. Since yesterday, the touch screen has stopped working several times a day, so I keep missing work calls. Would it be possible to check the repair today and fix it without another charge, since the problem started so soon? If you need to keep the phone, could you tell me exactly when it will be ready? So, to confirm, you will test it this afternoon and call me by five o\'clock. Is that right?',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-22-q1', lessonId: 'advanced-22', type: 'mcq',
+          prompt: 'What is the best order for a polite spoken complaint?',
+          options: ['Open politely, give facts, explain impact, ask for a specific solution', 'Demand a refund, insult the staff, then explain the problem', 'Apologise for existing, hide the facts, then leave quietly'],
+          answer: 'Open politely, give facts, explain impact, ask for a specific solution',
+          explanationBn: 'Facts and impact help the listener understand, and a specific request tells them what to do next.',
+          explanationEn: 'Facts and impact help the listener understand, and a specific request tells them what to do next.',
+        },
+        {
+          id: 'advanced-22-q2', lessonId: 'advanced-22', type: 'mcq',
+          prompt: 'Which sentence states a problem without accusing the listener?',
+          options: ['You deliberately sent me the wrong size.', 'I was sent the wrong size, so the shoes do not fit.', 'Your staff cannot do anything properly.'],
+          answer: 'I was sent the wrong size, so the shoes do not fit.',
+          explanationBn: 'The passive "I was sent" focuses on what happened, not on blaming a person.',
+          explanationEn: 'The passive "I was sent" focuses on what happened, not on blaming a person.',
+        },
+        {
+          id: 'advanced-22-q3', lessonId: 'advanced-22', type: 'fill_blank',
+          prompt: 'Fill in the missing word: "Would it be possible to ___ these headphones for a working pair?"',
+          answer: 'exchange',
+          explanationBn: 'Exchange means give back the faulty item and take another one.',
+          explanationEn: 'Exchange means give back the faulty item and take another one.',
+        },
+        {
+          id: 'advanced-22-q4', lessonId: 'advanced-22', type: 'mcq',
+          prompt: 'The assistant says only a manager can approve a refund. What is the best next line?',
+          options: ['Then you are completely useless to me.', 'Fine, I will never mention it again.', 'I understand. Could I speak to the manager, or could you ask them to call me today?'],
+          answer: 'I understand. Could I speak to the manager, or could you ask them to call me today?',
+          explanationBn: 'Stay calm, accept the limit, and ask for the person or next step that can solve it.',
+          explanationEn: 'Stay calm, accept the limit, and ask for the person or next step that can solve it.',
+        },
+        {
+          id: 'advanced-22-q5', lessonId: 'advanced-22', type: 'matching',
+          prompt: 'Match each complaint step with its example:',
+          promptBn: 'Match each complaint step with its example:',
+          pairs: [
+            ['Fact', 'I was charged twice for one ticket.'],
+            ['Impact', 'I need the headphones for class tomorrow.'],
+            ['Solution', 'Could you exchange them today, please?'],
+          ],
+          answer: 'matched',
+          explanationBn: 'A strong complaint moves from a checkable fact to its impact and then to a clear solution.',
+          explanationEn: 'A strong complaint moves from a checkable fact to its impact and then to a clear solution.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -7277,7 +7418,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
