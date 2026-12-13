@@ -11,7 +11,7 @@ describe('inversion grammar lesson pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-25')).toHaveLength(1);
     expect(getNextLessonId('advanced-24')).toBe('advanced-25');
-    expect(getNextLessonId('advanced-25')).toBeUndefined();
+    expect(getNextLessonId('advanced-25')).toBe('advanced-26');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-25');

@@ -7800,6 +7800,147 @@ const inversionLesson: LessonContent = {
   },
 };
 
+const negotiateDeadlineLesson: LessonContent = {
+  id: 'advanced-26',
+  courseId: 'advanced',
+  order: 26,
+  titleEn: 'Speaking Dialogue: Negotiate a Deadline — Ask, Offer & Agree a Compromise',
+  titleBn: 'Speaking Dialogue: Negotiate a Deadline — Ask, Offer & Agree a Compromise',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: your report is due on Thursday, but the sales figures arrive on Wednesday evening. You need until Monday. Say one polite sentence to your manager that asks for more time and gives a reason.',
+      promptBn: 'Warm-up: your report is due on Thursday, but the sales figures arrive on Wednesday evening. You need until Monday. Say one polite sentence to your manager that asks for more time and gives a reason.',
+      quickQuestion: 'Which opening is most likely to start a helpful negotiation?',
+      quickOptions: ['Could we talk about the deadline? The figures arrive late, so Thursday will be difficult.', 'I cannot do it on Thursday. Change the date.', 'The deadline is impossible, as usual.'],
+      quickAnswer: 'Could we talk about the deadline? The figures arrive late, so Thursday will be difficult.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this pattern when a date, price or workload does not work for you but you still want a good relationship. Negotiation is not only asking: you explain a real constraint, learn what the other person needs most, offer something useful in return, and confirm the final agreement clearly.',
+      whenToUseEn: 'Use this pattern when a date, price or workload does not work for you but you still want a good relationship. Negotiation is not only asking: you explain a real constraint, learn what the other person needs most, offer something useful in return, and confirm the final agreement clearly.',
+      structure: 'Four steps. 1) Open and give a checkable reason: "Could we talk about the deadline? The figures only arrive on Wednesday evening." 2) Ask about their priority: "Which part do you need first?" 3) Offer a trade, not only a request: "If I send the summary on Friday, could I send the full report on Monday?" or "What if we met halfway and I delivered the main tables on Thursday?" 4) Confirm who does what and when: "So, summary on Friday, full report on Monday morning. I will email you if anything changes."',
+      rulesBn: [
+        'Ask about flexibility instead of demanding: Is there any flexibility on the date? Would Monday work for you?',
+        'Give one clear reason the other person can check, not a long list of complaints.',
+        'Find their real priority before you offer: the whole report, or only the summary for a meeting?',
+        'Trade, do not only take: offer a partial delivery, an earlier draft, or extra detail in return for time.',
+        'Use soft conditionals for offers: If you could give me until Monday, I could check every figure.',
+        'End by repeating the agreement with dates, so both sides leave with the same plan.',
+      ],
+      commonMistake: {
+        wrong: 'Please extend me three more days for the report.',
+        right: 'Could we extend the deadline by three days, until Monday?',
+        noteBn: 'Extend the deadline by + a period of time, or move the deadline to + a day. A person is not extended.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Employee: Could we talk about Thursday\'s deadline? The sales figures only arrive on Wednesday evening.', bn: 'Open politely and give one checkable reason.' },
+        { en: 'Manager: I see. The problem is that the directors meet on Friday morning.', bn: 'The other side explains their real constraint too.' },
+        { en: 'Employee: Which part do the directors need for that meeting?', bn: 'Ask about the priority before you offer a solution.' },
+        { en: 'Manager: Mainly the summary and the three key tables.', bn: 'Now the real need is smaller than the whole report.' },
+        { en: 'Employee: What if I sent you the summary and tables on Thursday, and the full report on Monday?', bn: 'Offer a trade: the urgent part on time, the rest later.' },
+        { en: 'Manager: That could work, as long as the figures in the summary do not change later.', bn: 'As long as adds a clear condition to the agreement.' },
+        { en: 'Employee: They will not change. If anything unexpected happens, I will tell you the same day.', bn: 'Reassure the other person and promise early warning.' },
+        { en: 'Manager: Agreed. Summary on Thursday, full report on Monday morning.', bn: 'Confirm the final agreement with both dates.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-26-p1', lessonId: 'advanced-26', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'What if I sent you the summary on Thursday, and the full report on Monday?',
+          answer: 'What if I sent you the summary on Thursday, and the full report on Monday?',
+          explanationBn: 'What if + past simple makes a soft suggestion in a negotiation.',
+          explanationEn: 'What if + past simple makes a soft suggestion in a negotiation.',
+        },
+        {
+          id: 'advanced-26-p2', lessonId: 'advanced-26', type: 'fill_blank',
+          prompt: 'Fill in: Could we extend the deadline ___ three days, until Monday?',
+          promptBn: 'Fill in: Could we extend the deadline ___ three days, until Monday?',
+          answer: 'by',
+          explanationBn: 'Extend a deadline by a period of time; move it to a day.',
+          explanationEn: 'Extend a deadline by a period of time; move it to a day.',
+        },
+        {
+          id: 'advanced-26-p3', lessonId: 'advanced-26', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Is there any flexibility on the date? I could send a first draft tomorrow."',
+          promptBn: 'Speaking: say aloud, "Is there any flexibility on the date? I could send a first draft tomorrow."',
+          answer: 'Is there any flexibility on the date? I could send a first draft tomorrow.',
+          explanationBn: 'Ask about flexibility, then offer something useful in return.',
+          explanationEn: 'Ask about flexibility, then offer something useful in return.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: role-play a one-minute negotiation. A client wants a website design on Friday, but you need the client\'s photos, which arrive on Thursday. Ask about their priority, offer the homepage design on Friday and the remaining pages on Tuesday, add one condition, and confirm the agreement. Speak both parts or record your part.',
+      promptEn: 'Speaking task: role-play a one-minute negotiation. A client wants a website design on Friday, but you need the client\'s photos, which arrive on Thursday. Ask about their priority, offer the homepage design on Friday and the remaining pages on Tuesday, add one condition, and confirm the agreement. Speak both parts or record your part.',
+      sampleAnswer:
+        'Could we talk about Friday\'s deadline? Your photos only arrive on Thursday, so finishing every page by Friday will be difficult. Which pages do you need first? What if I sent the homepage design on Friday and the remaining pages on Tuesday? That works as long as the photos arrive on Thursday morning. Agreed: homepage on Friday, the rest on Tuesday, and I will message you if anything changes.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-26-q1', lessonId: 'advanced-26', type: 'mcq',
+          prompt: 'What is the best first move when a deadline is impossible?',
+          options: ['Explain one checkable reason and ask to talk about the date', 'Say nothing and deliver late', 'Blame a colleague in front of the manager'],
+          answer: 'Explain one checkable reason and ask to talk about the date',
+          explanationBn: 'A clear reason plus a polite opening starts a negotiation instead of a conflict.',
+          explanationEn: 'A clear reason plus a polite opening starts a negotiation instead of a conflict.',
+        },
+        {
+          id: 'advanced-26-q2', lessonId: 'advanced-26', type: 'mcq',
+          prompt: 'Choose the correct sentence:',
+          options: ['Could we extend the deadline by two days?', 'Could we extend me two days?', 'Could we extend the deadline until two days?'],
+          answer: 'Could we extend the deadline by two days?',
+          explanationBn: 'Extend the deadline by + period of time; move it to + a day.',
+          explanationEn: 'Extend the deadline by + period of time; move it to + a day.',
+        },
+        {
+          id: 'advanced-26-q3', lessonId: 'advanced-26', type: 'fill_blank',
+          prompt: 'Fill in: That works, as ___ as the photos arrive on Thursday morning.',
+          answer: 'long',
+          explanationBn: 'As long as introduces the condition that makes the agreement work.',
+          explanationEn: 'As long as introduces the condition that makes the agreement work.',
+        },
+        {
+          id: 'advanced-26-q4', lessonId: 'advanced-26', type: 'mcq',
+          prompt: 'Why ask "Which part do you need first?"',
+          options: ['To find the real priority so you can offer a useful trade', 'To avoid doing any work', 'To change the subject'],
+          answer: 'To find the real priority so you can offer a useful trade',
+          explanationBn: 'The urgent part may be smaller than the whole job, which makes a compromise possible.',
+          explanationEn: 'The urgent part may be smaller than the whole job, which makes a compromise possible.',
+        },
+        {
+          id: 'advanced-26-q5', lessonId: 'advanced-26', type: 'matching',
+          prompt: 'Match each phrase with its job in the negotiation:',
+          promptBn: 'Match each phrase with its job in the negotiation:',
+          pairs: [
+            ['Is there any flexibility on the date?', 'ask if movement is possible'],
+            ['What if I sent a draft tomorrow?', 'offer something in return'],
+            ['So, summary on Thursday, full report on Monday.', 'confirm the agreement'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Ask, offer, then confirm: the three moves that close a negotiation clearly.',
+          explanationEn: 'Ask, offer, then confirm: the three moves that close a negotiation clearly.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -7846,7 +7987,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
