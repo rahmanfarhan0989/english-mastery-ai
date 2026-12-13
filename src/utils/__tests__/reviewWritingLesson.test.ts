@@ -11,7 +11,7 @@ describe('review writing pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-29')).toHaveLength(1);
     expect(getNextLessonId('advanced-28')).toBe('advanced-29');
-    expect(getNextLessonId('advanced-29')).toBeUndefined();
+    expect(getNextLessonId('advanced-29')).toBe('advanced-30');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-29');

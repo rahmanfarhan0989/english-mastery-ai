@@ -8370,6 +8370,148 @@ const reviewWritingLesson: LessonContent = {
   },
 };
 
+const constructiveFeedbackLesson: LessonContent = {
+  id: 'advanced-30',
+  courseId: 'advanced',
+  order: 30,
+  titleEn: 'Communication: Give & Receive Constructive Feedback',
+  titleBn: 'Communication: Give & Receive Constructive Feedback',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: think of a time someone commented on your work, study or presentation. Was the comment specific and helpful, or vague and personal? Say one sentence about what made it easy or hard to hear.',
+      promptBn: 'Warm-up: think of a time someone commented on your work, study or presentation. Was the comment specific and helpful, or vague and personal? Say one sentence about what made it easy or hard to hear.',
+      quickQuestion: 'Which comment is constructive feedback?',
+      quickOptions: ['Two figures were missing, so the table was hard to check. Could you do a final check next time?', 'You are careless.', 'Great job!'],
+      quickAnswer: 'Two figures were missing, so the table was hard to check. Could you do a final check next time?',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Give feedback after a presentation, report, lesson, design or piece of teamwork, and receive feedback whenever someone comments on your work. Constructive feedback is useful and intended to help: it says what happened, why it mattered, and what to try next. It talks about the work, not the person, so the listener can act on it without feeling attacked.',
+      whenToUseEn: 'Give feedback after a presentation, report, lesson, design or piece of teamwork, and receive feedback whenever someone comments on your work. Constructive feedback is useful and intended to help: it says what happened, why it mattered, and what to try next. It talks about the work, not the person, so the listener can act on it without feeling attacked.',
+      structure: 'Give in four steps: 1. Specific strength — name what worked and its effect. 2. Observation — one specific thing you noticed, with a fact or example. 3. Effect — why it mattered. 4. Next step — one clear suggestion, then invite their view. Receive in three steps: listen, ask for an example if it is vague, then summarise what you heard and agree one action.',
+      rulesBn: [
+        'Talk about the work, not the person: "the last two reports arrived late", not "you are lazy".',
+        'Make praise specific too: name the action and its effect, so the person knows what to repeat.',
+        'Choose one main point to improve. A long list of problems gives the listener nothing clear to do first.',
+        'Use softeners for the suggestion: "One thing to work on is...", "It might help to...", "Next time, could you...?"',
+        'Avoid always and never. They turn one event into a judgement of character and start an argument.',
+        'When you receive vague feedback, ask for one example before you explain or defend yourself.',
+        'Finish by agreeing the next step and a time to check it, so feedback becomes action.',
+      ],
+      commonMistake: {
+        wrong: 'Your presentation was bad. You are always too slow and nobody understood you.',
+        right: 'Your examples were clear and the audience followed them well. One thing to work on is timing: the introduction took ten minutes, so there was no time for questions. Next time, could you keep the introduction to five minutes?',
+        noteBn: 'The wrong version attacks the person with always and gives no usable next step. The right version names a strength, one observed problem, its effect, and one clear action.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Manager: "Do you have five minutes to talk about yesterday\'s client meeting?" Opening politely, in private.', bn: 'Open: ask for a moment, choose a private place.' },
+        { en: '"I really liked the way you answered the client\'s questions. You stayed calm and gave short, clear answers." Specific praise with its effect.', bn: 'Strength: name the action, not only "great job".' },
+        { en: '"One thing I noticed was that the price list still had last month\'s figures." An observation with a fact.', bn: 'Observation: one specific, checkable detail.' },
+        { en: '"That meant the client compared the wrong prices, and we had to correct them later." The effect explains why it matters.', bn: 'Effect: why the detail mattered.' },
+        { en: '"Next time, could you check the figures against the latest sheet before the meeting?" One clear next step.', bn: 'Next step: one action the listener can do.' },
+        { en: '"How do you see it? Was there a problem getting the new sheet?" Invite their view before deciding.', bn: 'Invite: ask, do not only tell.' },
+        { en: 'Receiving: "Thanks for telling me. Could you give me one example of where my explanation was unclear?" Ask before defending.', bn: 'Receive: thank, then ask for an example.' },
+        { en: 'Receiving: "So the main change is earlier updates when I see a risk. I can start that this week." Summarise and agree an action.', bn: 'Receive: summarise what you heard, agree one action.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-30-p1', lessonId: 'advanced-30', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'One thing to work on is timing, so there is time for questions.',
+          answer: 'One thing to work on is timing, so there is time for questions.',
+          explanationBn: 'One thing to work on is... names a single improvement point politely.',
+          explanationEn: 'One thing to work on is... names a single improvement point politely.',
+        },
+        {
+          id: 'advanced-30-p2', lessonId: 'advanced-30', type: 'fill_blank',
+          prompt: 'Fill in: Thanks for the feedback. Could you give me an ___ of where it was unclear? (example / always / person)',
+          promptBn: 'Fill in: Thanks for the feedback. Could you give me an ___ of where it was unclear? (example / always / person)',
+          answer: 'example',
+          explanationBn: 'Asking for one example turns vague feedback into something you can act on.',
+          explanationEn: 'Asking for one example turns vague feedback into something you can act on.',
+        },
+        {
+          id: 'advanced-30-p3', lessonId: 'advanced-30', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Your summary was clear. Next time, could you send it a day earlier?"',
+          promptBn: 'Speaking: say aloud, "Your summary was clear. Next time, could you send it a day earlier?"',
+          answer: 'Your summary was clear. Next time, could you send it a day earlier?',
+          explanationBn: 'Specific praise plus one clear next step: constructive and kind.',
+          explanationEn: 'Specific praise plus one clear next step: constructive and kind.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: imagine a colleague gave a good presentation but read every slide word for word, so the audience stopped listening. Give feedback in about one minute using the four steps: specific strength, observation, effect, next step, then invite their view. Then say two sentences receiving feedback: thank the person, ask for an example, and summarise the action you agree to take.',
+      promptEn: 'Speaking task: imagine a colleague gave a good presentation but read every slide word for word, so the audience stopped listening. Give feedback in about one minute using the four steps: specific strength, observation, effect, next step, then invite their view. Then say two sentences receiving feedback: thank the person, ask for an example, and summarise the action you agree to take.',
+      sampleAnswer:
+        'Do you have five minutes to talk about your presentation? I really liked your examples, especially the story about the small shop, because it made the idea easy to remember. One thing I noticed was that you read every slide word for word, so after a few minutes the audience stopped listening and started checking their phones. Next time, could you put only key words on each slide and speak from your notes instead? How do you see it — would that feel comfortable? Receiving: Thanks for telling me. Could you give me one example of a slide that felt crowded? So the main change is fewer words on each slide, and I can try that in Friday\'s presentation.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-30-q1', lessonId: 'advanced-30', type: 'mcq',
+          prompt: 'Which sentence gives constructive feedback?',
+          options: ['The report arrived two hours late, so the team had to rush. Could you send a draft the day before?', 'You are always late and careless.', 'The report was bad.'],
+          answer: 'The report arrived two hours late, so the team had to rush. Could you send a draft the day before?',
+          explanationBn: 'Observation, effect and next step, about the work not the person.',
+          explanationEn: 'Observation, effect and next step, about the work not the person.',
+        },
+        {
+          id: 'advanced-30-q2', lessonId: 'advanced-30', type: 'mcq',
+          prompt: 'Why is specific praise better than "Great job!"?',
+          options: ['It tells the person exactly what to repeat', 'It is longer', 'It hides the criticism'],
+          answer: 'It tells the person exactly what to repeat',
+          explanationBn: 'Naming the action and its effect shows what worked and why.',
+          explanationEn: 'Naming the action and its effect shows what worked and why.',
+        },
+        {
+          id: 'advanced-30-q3', lessonId: 'advanced-30', type: 'fill_blank',
+          prompt: 'Fill in: One thing to ___ on is checking the figures before you send the report. (work / always / attack)',
+          answer: 'work',
+          explanationBn: 'One thing to work on is... introduces a single improvement point.',
+          explanationEn: 'One thing to work on is... introduces a single improvement point.',
+        },
+        {
+          id: 'advanced-30-q4', lessonId: 'advanced-30', type: 'mcq',
+          prompt: 'Someone says, "Your emails are confusing." What is the best first reply?',
+          options: ['Thanks. Could you give me one example?', 'No, they are not. You never read them properly.', 'Sorry, I am a terrible writer.'],
+          answer: 'Thanks. Could you give me one example?',
+          explanationBn: 'Thank them and ask for an example before explaining or defending.',
+          explanationEn: 'Thank them and ask for an example before explaining or defending.',
+        },
+        {
+          id: 'advanced-30-q5', lessonId: 'advanced-30', type: 'matching',
+          prompt: 'Match each feedback step with its job:',
+          promptBn: 'Match each feedback step with its job:',
+          pairs: [
+            ['Specific strength', 'name what worked and its effect'],
+            ['Observation', 'one specific fact or example'],
+            ['Next step', 'one clear action to try'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Strength, observation, effect, next step, then invite their view.',
+          explanationEn: 'Strength, observation, effect, next step, then invite their view.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -8416,7 +8558,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
