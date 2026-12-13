@@ -7372,6 +7372,149 @@ const politeComplaintLesson: LessonContent = {
   },
 };
 
+// Quiz rotation pack. Research basis: Cambridge B2 First information for
+// candidates and British Council B2 descriptor. Original review material.
+const b2Quiz3Lesson: LessonContent = {
+  id: 'advanced-23',
+  courseId: 'advanced',
+  order: 23,
+  titleEn: 'Quiz: B2 Third Check — Summary, Interviews, Reports & Complaints',
+  titleBn: 'Quiz: B2 Third Check — Summary, Interviews, Reports & Complaints',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you have finished five more B2 lessons — IELTS summary completion, job interview answers, guessing words from context, short report writing and polite complaints. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      promptBn: 'Warm-up: you have finished five more B2 lessons — IELTS summary completion, job interview answers, guessing words from context, short report writing and polite complaints. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      quickQuestion: 'In IELTS summary completion, what must you check before you write an answer?',
+      quickOptions: ['The word limit and the word type the gap needs', 'Your own synonym for the passage word', 'The longest word in the paragraph'],
+      quickAnswer: 'The word limit and the word type the gap needs',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this check after the five B2 lessons from summary completion to polite complaints. It shows which topics are strong and which ones need one more round of practice.',
+      whenToUseEn: 'Use this check after the five B2 lessons from summary completion to polite complaints. It shows which topics are strong and which ones need one more round of practice.',
+      structure: 'Check one topic at a time: 1. Summary completion — predict the word type, copy exact passage words, stay inside the word limit. 2. Job interviews — present, past, future introduction, then strength plus evidence. 3. Context clues — definition, example, opposite, result or word-part clues before the dictionary. 4. Short reports — headings, neutral findings, recommendations linked to problems. 5. Polite complaints — checkable fact, impact, specific solution, confirm the next step. Mark each topic: strong or review.',
+      rulesBn: [
+        'Read each example line and say the rule behind it before you look at the quiz — a quiz checks what you can use, not what you can remember.',
+        'Summary completion: predict whether the gap needs a noun, verb or adjective, then copy exact words from the passage inside the word limit.',
+        'In a job interview, prove a strength with evidence: I am organised, and last year I planned a club timetable for thirty students.',
+        'Guess an unknown word from the clues around it first; stop for the dictionary only when the clues fail.',
+        'A report stays neutral in the findings and links each recommendation to a problem you found.',
+        'A polite complaint gives a fact the other person can check, the impact on you, and one clear solution.',
+      ],
+      commonMistake: {
+        wrong: 'The summary answer is my own synonym. I am hardworking and good. Your shop is terrible, fix it now.',
+        right: 'The summary answer copies exact passage words inside the limit. I am organised, and I planned the club timetable last year. I bought these headphones on Monday and the left side stopped working, so could I exchange them, please?',
+        noteBn: 'Exact words for the summary, evidence for a strength, and fact plus impact plus solution for a complaint.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'The gap needs a season, so the answer is the exact passage word: spring.', bn: 'Summary completion: predict the word type, copy exact words.' },
+        { en: 'No more than two words means two words is fine, but three words loses the mark.', bn: 'Summary completion: respect the word limit.' },
+        { en: 'I teach English now, I trained as a teacher in 2022, and I want to lead a reading club.', bn: 'Job interview: present, past, future introduction.' },
+        { en: 'I am organised: last year I planned a timetable for thirty students.', bn: 'Job interview: strength plus evidence.' },
+        { en: 'The word frugal means careful with money, so she never wastes food.', bn: 'Context clues: a definition clue after the unknown word.' },
+        { en: 'Unlike his talkative brother, Karim is reserved and speaks very little.', bn: 'Context clues: an opposite clue shows the meaning.' },
+        { en: 'Findings: most students use the study room after 6 pm, but only two lights work.', bn: 'Short report: neutral finding under a heading.' },
+        { en: 'I bought these headphones on Monday and the left side stopped working, so could I exchange them, please?', bn: 'Polite complaint: fact, impact and a specific solution.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-23-p1', lessonId: 'advanced-23', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I am organised, and last year I planned a timetable for thirty students.',
+          answer: 'I am organised, and last year I planned a timetable for thirty students.',
+          explanationBn: 'A strong interview answer gives a strength and then evidence for it.',
+          explanationEn: 'A strong interview answer gives a strength and then evidence for it.',
+        },
+        {
+          id: 'advanced-23-p2', lessonId: 'advanced-23', type: 'fill_blank',
+          prompt: 'Fill in: Unlike his talkative brother, Karim is ___ and speaks very little.',
+          promptBn: 'Fill in: Unlike his talkative brother, Karim is ___ and speaks very little.',
+          answer: 'reserved',
+          explanationBn: 'Unlike signals an opposite clue, so reserved is the opposite of talkative here.',
+          explanationEn: 'Unlike signals an opposite clue, so reserved is the opposite of talkative here.',
+        },
+        {
+          id: 'advanced-23-p3', lessonId: 'advanced-23', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I bought these headphones on Monday and the left side stopped working, so could I exchange them, please?"',
+          promptBn: 'Speaking: say aloud, "I bought these headphones on Monday and the left side stopped working, so could I exchange them, please?"',
+          answer: 'I bought these headphones on Monday and the left side stopped working, so could I exchange them, please?',
+          explanationBn: 'A polite complaint moves from a checkable fact to the impact and then to a clear solution.',
+          explanationEn: 'A polite complaint moves from a checkable fact to the impact and then to a clear solution.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing check: write 4 sentences, one for each weak topic you found: one interview strength sentence with evidence, one sentence that guesses a word from an opposite clue, one neutral report finding, and one polite complaint sentence with a fact and a solution. Then read your sentences aloud.',
+      promptEn: 'Writing check: write 4 sentences, one for each weak topic you found: one interview strength sentence with evidence, one sentence that guesses a word from an opposite clue, one neutral report finding, and one polite complaint sentence with a fact and a solution. Then read your sentences aloud.',
+      sampleAnswer:
+        'I am organised, and last year I planned a timetable for thirty students. Unlike his talkative brother, Karim is reserved and speaks very little. Most students use the study room after 6 pm, but only two lights work. I bought these headphones on Monday and the left side stopped working, so could I exchange them, please?',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-23-q1', lessonId: 'advanced-23', type: 'mcq',
+          prompt: 'A summary gap says: "Volunteers lend seeds in ___." The passage says: "Members borrow seed packets in spring." What is the best answer?',
+          options: ['spring', 'the spring season time', 'warm weather'],
+          answer: 'spring',
+          explanationBn: 'Copy the exact passage word and stay inside the word limit; do not invent a synonym.',
+          explanationEn: 'Copy the exact passage word and stay inside the word limit; do not invent a synonym.',
+        },
+        {
+          id: 'advanced-23-q2', lessonId: 'advanced-23', type: 'mcq',
+          prompt: 'Which is the strongest job interview answer?',
+          options: ['I am organised: last year I planned a timetable for thirty students.', 'I am organised and hardworking and good.', 'I have many years of experiences.'],
+          answer: 'I am organised: last year I planned a timetable for thirty students.',
+          explanationBn: 'A strength plus real evidence is stronger than a list of adjectives.',
+          explanationEn: 'A strength plus real evidence is stronger than a list of adjectives.',
+        },
+        {
+          id: 'advanced-23-q3', lessonId: 'advanced-23', type: 'fill_blank',
+          prompt: 'Fill in: The word frugal means careful with ___, so she never wastes food.',
+          answer: 'money',
+          explanationBn: 'The definition clue after means tells you frugal is about being careful with money.',
+          explanationEn: 'The definition clue after means tells you frugal is about being careful with money.',
+        },
+        {
+          id: 'advanced-23-q4', lessonId: 'advanced-23', type: 'mcq',
+          prompt: 'Which sentence belongs in the findings section of a short report?',
+          options: ['Most students use the study room after 6 pm, but only two lights work.', 'The study room is lovely and I love it.', 'You must fix the lights tomorrow or else.'],
+          answer: 'Most students use the study room after 6 pm, but only two lights work.',
+          explanationBn: 'Findings stay neutral and factual; recommendations come later and link to the problem.',
+          explanationEn: 'Findings stay neutral and factual; recommendations come later and link to the problem.',
+        },
+        {
+          id: 'advanced-23-q5', lessonId: 'advanced-23', type: 'matching',
+          prompt: 'Match each line with its job:',
+          promptBn: 'Match each line with its job:',
+          pairs: [
+            ['No more than two words.', 'summary completion word limit'],
+            ['I teach now, I trained in 2022, and I want to lead a club.', 'job interview introduction'],
+            ['Could I exchange them, please?', 'polite complaint solution'],
+          ],
+          answer: 'matched',
+          explanationBn: 'A word limit controls summary answers, present-past-future opens an interview answer, and a polite request closes a complaint.',
+          explanationEn: 'A word limit controls summary answers, present-past-future opens an interview answer, and a polite request closes a complaint.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -7418,7 +7561,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

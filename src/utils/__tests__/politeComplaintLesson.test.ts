@@ -11,7 +11,7 @@ describe('polite complaint communication pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-22')).toHaveLength(1);
     expect(getNextLessonId('advanced-21')).toBe('advanced-22');
-    expect(getNextLessonId('advanced-22')).toBeUndefined();
+    expect(getNextLessonId('advanced-22')).toBe('advanced-23');
   });
   it('contains examples, practice, a speaking task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-22');
