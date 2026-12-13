@@ -8226,6 +8226,150 @@ const skimScanReadingLesson: LessonContent = {
   },
 };
 
+
+// Writing: Write a Review — Describe, Evaluate & Recommend.
+const reviewWritingLesson: LessonContent = {
+  id: 'advanced-29',
+  courseId: 'advanced',
+  order: 29,
+  titleEn: 'Writing: Write a Review — Describe, Evaluate & Recommend',
+  titleBn: 'Writing: Write a Review — Describe, Evaluate & Recommend',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: think of a film, book, cafe or app you used recently. Say one sentence describing it, one sentence judging it, and one sentence saying who should try it. Those three jobs make a review.',
+      promptBn: 'Warm-up: think of a film, book, cafe or app you used recently. Say one sentence describing it, one sentence judging it, and one sentence saying who should try it. Those three jobs make a review.',
+      quickQuestion: 'What must a good review do besides describe?',
+      quickOptions: ['Evaluate it and give a recommendation', 'Retell every detail in order', 'List only the price and address'],
+      quickAnswer: 'Evaluate it and give a recommendation',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Write a review when readers are deciding whether to try something you have experienced: a film, book, restaurant, course, product or place. A review is not a summary and not an advertisement. Describe briefly so readers know what it is, evaluate with reasons and examples so they can trust your judgement, then recommend it clearly to a named kind of reader, or warn them away.',
+      whenToUseEn: 'Write a review when readers are deciding whether to try something you have experienced: a film, book, restaurant, course, product or place. A review is not a summary and not an advertisement. Describe briefly so readers know what it is, evaluate with reasons and examples so they can trust your judgement, then recommend it clearly to a named kind of reader, or warn them away.',
+      structure: 'Four-paragraph plan (about 140-190 words at B2). Title: name plus a hint of your verdict. Paragraph 1: what it is, where or what kind, and your overall impression. Paragraph 2: description with the details a reader needs. Paragraph 3: evaluation — strengths, one honest weakness, each backed by an example. Paragraph 4: recommendation — who it suits, who should avoid it, and a final verdict.',
+      rulesBn: [
+        'Describe, evaluate, recommend: all three jobs must appear, or the text is only a description.',
+        'Support every judgement with a reason or example: not "the food was great" but "the soup was rich and full of fresh herbs".',
+        'Include one honest weakness. A review with only praise sounds like an advertisement and readers stop trusting it.',
+        'Do not spoil the ending of a film or book; describe the setup, not the final surprise.',
+        'Write for a named reader: "ideal for beginners", "not for anyone in a hurry". A recommendation for everyone helps no one.',
+        'Use present simple for what it is generally like, past simple for your own visit or experience.',
+        'End with a clear verdict. Do not introduce a new strength or weakness in the final paragraph.',
+      ],
+      commonMistake: {
+        wrong: 'The film is about a sailor. He goes to sea. Then a storm comes. Then he finds an island. Then he goes home. The end.',
+        right: 'This quiet sea film follows a lone sailor, and its slow, beautiful scenes make the final rescue genuinely moving. I recommend it to patient viewers.',
+        noteBn: 'The wrong version retells the plot and spoils it, but never judges the film or helps the reader decide. Describe briefly, then evaluate and recommend.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Title: "A Small Cafe with a Big Welcome". The title names the place and hints at the verdict.', bn: 'Title: name plus a hint of your opinion.' },
+        { en: '"Tucked behind the station, this family cafe serves breakfast all day." One sentence says what and where.', bn: 'Opening: what it is and where, in one line.' },
+        { en: '"The menu is short, but every dish tastes freshly made." Description plus judgement together.', bn: 'Describe and evaluate in the same breath.' },
+        { en: '"My omelette arrived hot, with crisp toast and strong tea." An example proves the praise.', bn: 'Example: show the reason, do not only claim it.' },
+        { en: '"The only drawback is the noise at lunchtime, when every table fills." One honest weakness.', bn: 'Weakness: honest, specific, and limited.' },
+        { en: '"Prices are fair for the quality, so students will not feel cheated." Judgement linked to a reader.', bn: 'Link value to the reader who cares about it.' },
+        { en: '"If you want a quiet place to work, come before ten in the morning." Advice makes the review useful.', bn: 'Practical tip: when or how to enjoy it best.' },
+        { en: '"Overall, I would happily return, and I recommend it to anyone who loves a slow breakfast." Final verdict.', bn: 'Recommendation: who it suits, stated clearly.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-29-p1', lessonId: 'advanced-29', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Describe it briefly, evaluate it honestly, and recommend it clearly.',
+          answer: 'Describe it briefly, evaluate it honestly, and recommend it clearly.',
+          explanationBn: 'The three jobs of a review: describe, evaluate, recommend.',
+          explanationEn: 'The three jobs of a review: describe, evaluate, recommend.',
+        },
+        {
+          id: 'advanced-29-p2', lessonId: 'advanced-29', type: 'fill_blank',
+          prompt: 'Fill in: The acting was superb; the only ___ was the slow middle section. (drawback / verdict / title)',
+          promptBn: 'Fill in: The acting was superb; the only ___ was the slow middle section. (drawback / verdict / title)',
+          answer: 'drawback',
+          explanationBn: 'A drawback is a disadvantage; naming one honest weakness builds trust.',
+          explanationEn: 'A drawback is a disadvantage; naming one honest weakness builds trust.',
+        },
+        {
+          id: 'advanced-29-p3', lessonId: 'advanced-29', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Overall, I recommend it to anyone who enjoys a quiet, friendly cafe."',
+          promptBn: 'Speaking: say aloud, "Overall, I recommend it to anyone who enjoys a quiet, friendly cafe."',
+          answer: 'Overall, I recommend it to anyone who enjoys a quiet, friendly cafe.',
+          explanationBn: 'A final recommendation names the reader it suits.',
+          explanationEn: 'A final recommendation names the reader it suits.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: plan for two minutes, then write a review of 140-190 words of a film, book, cafe, course or app you know. Give it a title. Paragraph 1: what it is and your overall impression. Paragraph 2: description. Paragraph 3: strengths and one honest weakness, each with an example. Paragraph 4: who you recommend it to, and your final verdict. Do not spoil any ending.',
+      promptEn: 'Writing task: plan for two minutes, then write a review of 140-190 words of a film, book, cafe, course or app you know. Give it a title. Paragraph 1: what it is and your overall impression. Paragraph 2: description. Paragraph 3: strengths and one honest weakness, each with an example. Paragraph 4: who you recommend it to, and your final verdict. Do not spoil any ending.',
+      sampleAnswer:
+        'A Small Cafe with a Big Welcome. Tucked behind the station, this family cafe serves breakfast all day, and it has quickly become my favourite morning stop. The menu is short, but everything tastes freshly made. My omelette arrived hot, with crisp toast, fresh herbs and strong tea, and the owner remembered my order on my second visit. Prices are fair for the quality, so students will not feel cheated. The only drawback is the noise at lunchtime, when every table fills and conversation becomes difficult. If you want a quiet place to read or work, come before ten in the morning. Overall, I would happily return, and I recommend it to anyone who loves a slow, friendly breakfast.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-29-q1', lessonId: 'advanced-29', type: 'mcq',
+          prompt: 'What are the three jobs of a review?',
+          options: ['Describe, evaluate and recommend', 'Summarise, spoil and advertise', 'List, price and address'],
+          answer: 'Describe, evaluate and recommend',
+          explanationBn: 'A review helps readers decide: what it is, how good it is, and whether to try it.',
+          explanationEn: 'A review helps readers decide: what it is, how good it is, and whether to try it.',
+        },
+        {
+          id: 'advanced-29-q2', lessonId: 'advanced-29', type: 'mcq',
+          prompt: 'Which sentence evaluates with evidence?',
+          options: ['The soup was rich and full of fresh herbs.', 'The soup was great.', 'There was soup on the menu.'],
+          answer: 'The soup was rich and full of fresh herbs.',
+          explanationBn: 'A judgement plus a specific detail is evidence; "great" alone is only a claim.',
+          explanationEn: 'A judgement plus a specific detail is evidence; "great" alone is only a claim.',
+        },
+        {
+          id: 'advanced-29-q3', lessonId: 'advanced-29', type: 'fill_blank',
+          prompt: 'Fill in: I recommend this course to anyone who wants to speak with more ___. (confidence / drawback / menu)',
+          answer: 'confidence',
+          explanationBn: 'A recommendation names the reader and the benefit they will get.',
+          explanationEn: 'A recommendation names the reader and the benefit they will get.',
+        },
+        {
+          id: 'advanced-29-q4', lessonId: 'advanced-29', type: 'mcq',
+          prompt: 'Why include one honest weakness in a positive review?',
+          options: ['It makes the praise believable', 'It fills space', 'Readers only want bad news'],
+          answer: 'It makes the praise believable',
+          explanationBn: 'Balanced reviews are trusted; praise-only texts read like advertisements.',
+          explanationEn: 'Balanced reviews are trusted; praise-only texts read like advertisements.',
+        },
+        {
+          id: 'advanced-29-q5', lessonId: 'advanced-29', type: 'matching',
+          prompt: 'Match each review part with its job:',
+          promptBn: 'Match each review part with its job:',
+          pairs: [
+            ['Paragraph 1', 'what it is and overall impression'],
+            ['Paragraph 3', 'strengths, weakness and examples'],
+            ['Paragraph 4', 'recommendation and final verdict'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Open with identity and impression, evaluate in the middle, recommend at the end.',
+          explanationEn: 'Open with identity and impression, evaluate in the middle, recommend at the end.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -8272,7 +8416,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

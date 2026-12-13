@@ -11,7 +11,7 @@ describe('skim and scan reading pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-28')).toHaveLength(1);
     expect(getNextLessonId('advanced-27')).toBe('advanced-28');
-    expect(getNextLessonId('advanced-28')).toBeUndefined();
+    expect(getNextLessonId('advanced-28')).toBe('advanced-29');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-28');
