@@ -5371,6 +5371,149 @@ const opinionArticleReadingLesson: LessonContent = {
   },
 };
 
+// Writing: Write an Opinion Essay — View, Reasons & Conclusion.
+// Plan first: view, two or three developed reasons, conclusion in new words.
+const opinionEssayWritingLesson: LessonContent = {
+  id: 'advanced-15',
+  courseId: 'advanced',
+  order: 15,
+  titleEn: 'Writing: Write an Opinion Essay — View, Reasons & Conclusion',
+  titleBn: 'Writing: Write an Opinion Essay — View, Reasons & Conclusion',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: should students be allowed to use phones in class? Say your view in one sentence, then give one reason.',
+      promptBn: 'Warm-up: should students be allowed to use phones in class? Say your view in one sentence, then give one reason.',
+      quickQuestion: 'Which opening states a clear view?',
+      quickOptions: ['Phones are a thing in schools today.', 'In my view, students should keep phones in their bags during lessons.', 'Some people like phones and some people do not.'],
+      quickAnswer: 'In my view, students should keep phones in their bags during lessons.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this plan when a school, exam or job task asks for your opinion in writing: state your view early, develop two or three reasons, and finish by restating your view in different words. At B2 the reader must never guess where you stand, and every reason needs more than a label — it needs an explanation or an example.',
+      whenToUseEn: 'Use this plan when a school, exam or job task asks for your opinion in writing: state your view early, develop two or three reasons, and finish by restating your view in different words. At B2 the reader must never guess where you stand, and every reason needs more than a label — it needs an explanation or an example.',
+      structure: 'Paragraph 1: introduce the topic in your own words and state your view (In my view, ...). Paragraph 2: first reason — point, explanation, example (Firstly, ... For example, ...). Paragraph 3: second reason, different from the first (Another reason is that ...). Paragraph 4 (optional): answer the other side briefly (Admittedly, ... However, ...). Final paragraph: restate your view in new words (Overall, ... / In conclusion, ...). Plan for two minutes before you write.',
+      rulesBn: [
+        'State your view in the introduction, not only at the end: "In my view, students should keep phones in their bags during lessons." The reader knows your position from the start.',
+        'Develop every reason: point, then why, then an example. "Phones distract students" is a label. Add why: "One buzzing phone can break the concentration of a whole row."',
+        'Each body paragraph has one reason only. If a sentence starts a new reason, it belongs in a new paragraph with its own topic sentence.',
+        'Use linking words for real connections: firstly / another reason (adding), however / admittedly (contrast), as a result (result), for example (example). One linker per move is enough.',
+        'Answer the other side in one or two sentences, then return to your view: "Admittedly, phones can help students check a word. However, a dictionary does the same job without messages."',
+        'Conclude in new words and add no new reason: "Overall, bags are the right place for phones during lessons." A new idea in the conclusion has no support.',
+      ],
+      commonMistake: {
+        wrong: 'Phones are bad. Also homework is bad. In conclusion, schools should give free tablets to every student.',
+        right: 'In my view, students should keep phones in their bags during lessons. Firstly, one buzzing phone can break the concentration of a whole row. Overall, bags are the right place for phones during lessons.',
+        noteBn: 'Do not list undeveloped labels, jump to a new topic, or introduce a new idea in the conclusion. One view, developed reasons, same view in new words at the end.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Many schools are still deciding what to do about phones in the classroom.', bn: 'introduction — the topic in your own words, no copying the question.' },
+        { en: 'In my view, students should keep their phones in their bags during lessons.', bn: 'your view — stated early, so the reader knows your position.' },
+        { en: 'Firstly, a phone can break concentration in seconds.', bn: 'first reason — the point of the paragraph.' },
+        { en: 'One buzzing phone makes a whole row look up, and the teacher must start the explanation again.', bn: 'explanation — why the point matters.' },
+        { en: 'For example, in my own class one message turned a quiet reading task into five minutes of talking.', bn: 'example — one real, specific case that supports the point.' },
+        { en: 'Another reason is fairness: not every student owns the same phone, so lessons should not depend on one.', bn: 'second reason — different from the first, in its own paragraph.' },
+        { en: 'Admittedly, a phone can help a student check a new word. However, a class dictionary does the same job without messages.', bn: 'the other side — admitted, then answered, then back to your view.' },
+        { en: 'Overall, bags are the right place for phones during lessons, and breaks are the time to use them.', bn: 'conclusion — the same view in new words, no new reason.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-15-p1', lessonId: 'advanced-15', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'In my view, students should keep their phones in their bags during lessons.',
+          answer: 'In my view, students should keep their phones in their bags during lessons.',
+          explanationBn: 'In my view states the opinion clearly in the introduction.',
+          explanationEn: 'In my view states the opinion clearly in the introduction.',
+        },
+        {
+          id: 'advanced-15-p2', lessonId: 'advanced-15', type: 'fill_blank',
+          prompt: 'Fill in: Admittedly, a phone can help a student check a new word. ___, a class dictionary does the same job without messages.',
+          promptBn: 'Fill in: Admittedly, a phone can help a student check a new word. ___, a class dictionary does the same job without messages.',
+          answer: 'However',
+          explanationBn: 'However turns back from the admitted point to your own view.',
+          explanationEn: 'However turns back from the admitted point to your own view.',
+        },
+        {
+          id: 'advanced-15-p3', lessonId: 'advanced-15', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Overall, bags are the right place for phones during lessons."',
+          promptBn: 'Speaking: say aloud, "Overall, bags are the right place for phones during lessons."',
+          answer: 'Overall, bags are the right place for phones during lessons.',
+          explanationBn: 'Overall introduces the conclusion: the same view in new words.',
+          explanationEn: 'Overall introduces the conclusion: the same view in new words.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: plan for two minutes, then write a short opinion essay of 120-160 words: "Should every student learn to cook at school?" Paragraph 1: topic and your view. Paragraphs 2 and 3: one developed reason each, with an example. Final paragraph: your view in new words. Use in my view, firstly, for example, another reason and overall once each.',
+      promptEn: 'Writing task: plan for two minutes, then write a short opinion essay of 120-160 words: "Should every student learn to cook at school?" Paragraph 1: topic and your view. Paragraphs 2 and 3: one developed reason each, with an example. Final paragraph: your view in new words. Use in my view, firstly, for example, another reason and overall once each.',
+      sampleAnswer:
+        'Many young people leave school without knowing how to cook a simple meal. In my view, every student should learn basic cooking at school. Firstly, cooking is a life skill that saves money and protects health. For example, a student who can cook rice, eggs and vegetables does not need to buy fast food every day. Another reason is confidence: students who cook once a week at school feel ready to help at home and to live alone later. Admittedly, lessons need time and a kitchen, however one lesson a week is enough for the basics. Overall, basic cooking belongs in every school timetable.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-15-q1', lessonId: 'advanced-15', type: 'mcq',
+          prompt: 'Where should your view appear in an opinion essay?',
+          options: ['Only in the final sentence, as a surprise.', 'In the introduction, and again in new words in the conclusion.', 'Nowhere — the reader should guess it.'],
+          answer: 'In the introduction, and again in new words in the conclusion.',
+          explanationBn: 'The reader must know your position from the start; the conclusion restates it in different words.',
+          explanationEn: 'The reader must know your position from the start; the conclusion restates it in different words.',
+        },
+        {
+          id: 'advanced-15-q2', lessonId: 'advanced-15', type: 'mcq',
+          prompt: 'Which sentence develops the reason "Phones distract students"?',
+          options: ['Phones are very distracting and bad.', 'One buzzing phone makes a whole row look up, and the teacher must start again.', 'Many students have phones.'],
+          answer: 'One buzzing phone makes a whole row look up, and the teacher must start again.',
+          explanationBn: 'A developed reason explains why the point matters; the other sentences only repeat the label or state a fact.',
+          explanationEn: 'A developed reason explains why the point matters; the other sentences only repeat the label or state a fact.',
+        },
+        {
+          id: 'advanced-15-q3', lessonId: 'advanced-15', type: 'fill_blank',
+          prompt: 'Fill in: ___, bags are the right place for phones during lessons.',
+          answer: 'Overall',
+          explanationBn: 'Overall introduces the conclusion, where the view returns in new words.',
+          explanationEn: 'Overall introduces the conclusion, where the view returns in new words.',
+        },
+        {
+          id: 'advanced-15-q4', lessonId: 'advanced-15', type: 'mcq',
+          prompt: 'What is wrong with this conclusion? "In conclusion, schools should also give every student a free tablet."',
+          options: ['It introduces a new idea with no support.', 'It is too short to be a conclusion.', 'It uses the word conclusion.'],
+          answer: 'It introduces a new idea with no support.',
+          explanationBn: 'A conclusion restates the view in new words; a new proposal there has no developed reasons behind it.',
+          explanationEn: 'A conclusion restates the view in new words; a new proposal there has no developed reasons behind it.',
+        },
+        {
+          id: 'advanced-15-q5', lessonId: 'advanced-15', type: 'matching',
+          prompt: 'Match each linker with its job:',
+          promptBn: 'Match each linker with its job:',
+          pairs: [
+            ['Firstly', 'first reason'],
+            ['However', 'contrast'],
+            ['Overall', 'conclusion'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Firstly orders reasons, However shows contrast, and Overall introduces the conclusion.',
+          explanationEn: 'Firstly orders reasons, However shows contrast, and Overall introduces the conclusion.',
+        },
+      ],
+    },
+  },
+};
+
 // Speaking: Give a Short Presentation — Open, Explain & Close.
 // A short talk has five parts: opening, overview, main points, summary, questions.
 const presentationSpeakingLesson: LessonContent = {
@@ -5996,7 +6139,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

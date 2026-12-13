@@ -11,7 +11,7 @@ describe('B2 opinion article reading pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-14')).toHaveLength(1);
     expect(getNextLessonId('advanced-13')).toBe('advanced-14');
-    expect(getNextLessonId('advanced-14')).toBeUndefined();
+    expect(getNextLessonId('advanced-14')).toBe('advanced-15');
   });
 
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
