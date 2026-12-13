@@ -8084,6 +8084,148 @@ const wordFormationLesson: LessonContent = {
   },
 };
 
+const skimScanReadingLesson: LessonContent = {
+  id: 'advanced-28',
+  courseId: 'advanced',
+  order: 28,
+  titleEn: 'Reading: Skim for the Gist, Scan for Specific Information',
+  titleBn: 'Reading: Skim for the Gist, Scan for Specific Information',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you have one minute with a long notice. First say what it is about in five words. Then find only the closing date. Notice that those are two different reading jobs.',
+      promptBn: 'Warm-up: you have one minute with a long notice. First say what it is about in five words. Then find only the closing date. Notice that those are two different reading jobs.',
+      quickQuestion: 'You need the price of one course from a long page. Which skill do you use first?',
+      quickOptions: ['Scanning for the course name and a number', 'Reading every sentence slowly', 'Translating unknown words'],
+      quickAnswer: 'Scanning for the course name and a number',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Skim when you need the gist: what a text is mainly about and whether it is useful. Read the title, headings, first and last sentences and repeated key words, and ignore small details. Scan when you already know your target: a name, date, number, place or key word. Move your eyes quickly until the target stands out, then slow down and read that sentence carefully to check it really answers your question.',
+      whenToUseEn: 'Skim when you need the gist: what a text is mainly about and whether it is useful. Read the title, headings, first and last sentences and repeated key words, and ignore small details. Scan when you already know your target: a name, date, number, place or key word. Move your eyes quickly until the target stands out, then slow down and read that sentence carefully to check it really answers your question.',
+      structure: 'Two-pass method. Pass 1, skim (about one minute): title + headings + first sentence of each paragraph + last paragraph, then say the main idea in one short sentence. Pass 2, scan (one target at a time): turn your question into target words, think of a synonym the text might use, hunt for capitals, numbers and those words, stop at the match, and read the full sentence before you answer.',
+      rulesBn: [
+        'Skimming answers: "What is this about?" Scanning answers: "Where is the detail I need?"',
+        'While skimming, do not stop for unknown words or numbers; they are detail, not gist.',
+        'Before scanning, decide the target type: a person, a place, a date, a price or a reason. The type tells your eyes what shape to look for.',
+        'The text may use a synonym: a question about cost may match "fee" or "charge"; a question about a deadline may match "apply by".',
+        'A matching word is not yet an answer. Read the whole sentence: another date or number nearby may belong to a different event.',
+        'Use both together: skim first to learn the layout, then scan inside the right section instead of the whole page.',
+        'Finish with a check: does my answer answer the exact question, with the right person, place and time?',
+      ],
+      commonMistake: {
+        wrong: 'The notice mentions 10 May and 24 May, so the course starts on 10 May.',
+        right: 'Registration closes on 10 May; the course itself starts on 24 May.',
+        noteBn: 'Scanning found a date, but the wrong one. Always read the sentence around the match and check what the date belongs to before you answer.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Notice title: "Evening Computer Course for Beginners". Skim result: a beginner computer course in the evening.', bn: 'Skim: the title alone gives the gist; no detail needed yet.' },
+        { en: '"Classes run on Mondays and Wednesdays from 6 to 8 in the evening." Scan target "which days" gives Mondays and Wednesdays.', bn: 'Scan: the target was days, so day names stand out and other words are ignored.' },
+        { en: '"The fee is 1,500 taka, and students pay half." Scan target "cost" matches the synonym "fee".', bn: 'Scan with a synonym: cost in the question, fee in the text.' },
+        { en: '"Apply by 10 May at the front desk. Classes begin on 24 May." The deadline is 10 May, not the start date.', bn: 'Check the sentence: two dates, two different jobs.' },
+        { en: '"Bring a notebook; computers are provided in Room 204." Scan target "room" gives Room 204.', bn: 'Scan: a capital letter plus a number is easy for the eyes to catch.' },
+        { en: 'First sentences: "Many adults want computer skills for work." "This course teaches documents, email and safe searching." Gist: practical computer skills for jobs.', bn: 'Skim: first sentences of paragraphs carry the main ideas.' },
+        { en: '"The teacher, Ms Rahman, has taught beginners for nine years." Scan target "teacher" gives Ms Rahman.', bn: 'Scan: a name after a title word is the target shape.' },
+        { en: 'Last sentence: "Places are limited, so early application is advised." Skim result: apply soon or lose a place.', bn: 'Skim: the final sentence often gives the writer\u2019s main message or warning.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-28-p1', lessonId: 'advanced-28', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Skim for the main idea, then scan for the exact detail.',
+          answer: 'Skim for the main idea, then scan for the exact detail.',
+          explanationBn: 'Skimming gives the gist; scanning finds one specific detail.',
+          explanationEn: 'Skimming gives the gist; scanning finds one specific detail.',
+        },
+        {
+          id: 'advanced-28-p2', lessonId: 'advanced-28', type: 'fill_blank',
+          prompt: 'Fill in: To find the closing date quickly, I ___ the notice for dates, then read that sentence carefully. (skim / scan)',
+          promptBn: 'Fill in: To find the closing date quickly, I ___ the notice for dates, then read that sentence carefully. (skim / scan)',
+          answer: 'scan',
+          explanationBn: 'A known target, a date, means scanning; then check the full sentence.',
+          explanationEn: 'A known target, a date, means scanning; then check the full sentence.',
+        },
+        {
+          id: 'advanced-28-p3', lessonId: 'advanced-28', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "First I skim the headings, then I scan for the date I need."',
+          promptBn: 'Speaking: say aloud, "First I skim the headings, then I scan for the date I need."',
+          answer: 'First I skim the headings, then I scan for the date I need.',
+          explanationBn: 'Skim first for layout and gist, scan second for the target detail.',
+          explanationEn: 'Skim first for layout and gist, scan second for the target detail.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: choose any English notice, article or web page. Write 4 lines: (1) the gist in one sentence after a one-minute skim, (2) one target question you chose, (3) the exact detail you found by scanning, with the sentence it came from, (4) one synonym pair you noticed, such as cost and fee.',
+      promptEn: 'Writing task: choose any English notice, article or web page. Write 4 lines: (1) the gist in one sentence after a one-minute skim, (2) one target question you chose, (3) the exact detail you found by scanning, with the sentence it came from, (4) one synonym pair you noticed, such as cost and fee.',
+      sampleAnswer:
+        'Gist: the notice is about an evening computer course for beginners. My target question was: when does registration close? I scanned for dates and found "Apply by 10 May at the front desk", so registration closes on 10 May. Synonym pair: cost in my question, fee in the notice.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-28-q1', lessonId: 'advanced-28', type: 'mcq',
+          prompt: 'What is skimming mainly for?',
+          options: ['Getting the general idea quickly', 'Finding one exact date', 'Checking every unknown word'],
+          answer: 'Getting the general idea quickly',
+          explanationBn: 'Skimming reads titles, headings and first/last sentences for the gist.',
+          explanationEn: 'Skimming reads titles, headings and first/last sentences for the gist.',
+        },
+        {
+          id: 'advanced-28-q2', lessonId: 'advanced-28', type: 'mcq',
+          prompt: 'You need the room number from a long notice. What do you do?',
+          options: ['Scan for a capital letter and number, then read that sentence', 'Read the whole notice word by word', 'Memorise the first paragraph'],
+          answer: 'Scan for a capital letter and number, then read that sentence',
+          explanationBn: 'Scanning hunts a known target shape; the sentence check confirms it.',
+          explanationEn: 'Scanning hunts a known target shape; the sentence check confirms it.',
+        },
+        {
+          id: 'advanced-28-q3', lessonId: 'advanced-28', type: 'fill_blank',
+          prompt: 'Fill in: A question about cost may match the word ___ in the text. (fee / room / Monday)',
+          answer: 'fee',
+          explanationBn: 'Texts often use a synonym: cost in the question, fee in the text.',
+          explanationEn: 'Texts often use a synonym: cost in the question, fee in the text.',
+        },
+        {
+          id: 'advanced-28-q4', lessonId: 'advanced-28', type: 'mcq',
+          prompt: '"Apply by 10 May. Classes begin on 24 May." When does registration close?',
+          options: ['10 May', '24 May', 'It does not say'],
+          answer: '10 May',
+          explanationBn: 'The sentence around the date shows 10 May is the deadline; 24 May is the start.',
+          explanationEn: 'The sentence around the date shows 10 May is the deadline; 24 May is the start.',
+        },
+        {
+          id: 'advanced-28-q5', lessonId: 'advanced-28', type: 'matching',
+          prompt: 'Match each reading job with the right skill:',
+          promptBn: 'Match each reading job with the right skill:',
+          pairs: [
+            ['What is this text about?', 'skimming'],
+            ['Where is the price?', 'scanning'],
+            ['Is this date the deadline or the start?', 'read the sentence carefully'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Skim for gist, scan for a target, then read carefully to confirm.',
+          explanationEn: 'Skim for gist, scan for a target, then read carefully to confirm.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -8130,7 +8272,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
