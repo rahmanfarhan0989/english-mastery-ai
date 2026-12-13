@@ -45,7 +45,6 @@ interface AppContextValue {
   isFirebaseLive: boolean;
   t: (key: TranslationKey) => string;
   toggleLang: () => void;
-  toggleTheme: () => void;
   updateProfile: (patch: Partial<UserProfile>) => Promise<void>;
   recordLessonAttempt: (
     lessonId: string,
@@ -72,7 +71,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     },
   });
   const [srsQueue, setSrsQueue] = useState<SrsItem[]>([]);
-  const [theme, setTheme] = useState<Theme>('dark');
+  // Light-only site: the night/dark version was removed, so the theme is
+  // always light and the 'dark' class is never applied.
+  const theme: Theme = 'light';
   const [isReady, setIsReady] = useState(false);
   const [authUser, setAuthUser] = useState<AuthUserInfo | null>(null);
   const [authNotice, setAuthNotice] = useState<string | null>(null);
@@ -131,8 +132,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   };
 
   useEffect(() => {
-    document.documentElement.classList.toggle('dark', theme === 'dark');
-  }, [theme]);
+    document.documentElement.classList.remove('dark');
+  }, []);
 
   useEffect(() => {
     let active = true;
@@ -418,10 +419,6 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     void updateProfile({ lang: nextLang });
   };
 
-  const toggleTheme = () => {
-    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
-  };
-
   const recordLessonAttempt = async (
     lessonId: string,
     nextLessonId: string | undefined,
@@ -545,7 +542,6 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         isFirebaseLive: isFirebaseConfigured,
         t,
         toggleLang,
-        toggleTheme,
         updateProfile,
         recordLessonAttempt,
         upsertSrsItems,

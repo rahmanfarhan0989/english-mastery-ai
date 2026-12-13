@@ -6,9 +6,7 @@ import {
   Globe,
   Home,
   Mic,
-  Moon,
   Sparkles,
-  Sun,
   User,
   Users,
   Zap,
@@ -16,7 +14,7 @@ import {
 import { useApp } from '../context/AppContext';
 
 export const AppShell: React.FC = () => {
-  const { profile, theme, toggleLang, toggleTheme, t } = useApp();
+  const { profile, toggleLang, t } = useApp();
 
   const tabs = [
     { to: '/', label: t('appHome'), icon: Home, end: true },
@@ -76,14 +74,6 @@ export const AppShell: React.FC = () => {
             >
               <Globe className="h-3.5 w-3.5 text-emerald-600" />
               {profile.lang.toUpperCase()}
-            </button>
-            <button
-              type="button"
-              onClick={toggleTheme}
-              aria-label="Toggle theme"
-              className="rounded-xl border border-slate-200 dark:border-slate-800 p-1.5"
-            >
-              {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
             </button>
           </div>
         </div>

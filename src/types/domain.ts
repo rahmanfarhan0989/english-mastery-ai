@@ -1,5 +1,5 @@
 export type Lang = 'bn' | 'en';
-export type Theme = 'dark' | 'light';
+export type Theme = 'light';
 export type StageId = 'foundation' | 'builder' | 'communicator' | 'advanced' | 'ielts' | 'skills';
 export type CefrLevel = 'A0-A1' | 'A2' | 'B1' | 'B2' | 'B2-C1';
 export type PlanTier = 'free' | 'premium' | 'pro';

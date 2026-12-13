@@ -8,9 +8,7 @@ import {
   Home,
   Menu,
   Mic,
-  Moon,
   Sparkles,
-  Sun,
   Trophy,
   X,
   Zap,
@@ -48,7 +46,7 @@ const IELTS_SUBMENU = [
 ];
 
 export const PublicLayout: React.FC = () => {
-  const { profile, authUser, theme, toggleLang, toggleTheme } = useApp();
+  const { profile, authUser, toggleLang } = useApp();
   const location = useLocation();
   const LEARNING_ROUTE_PREFIXES = [
     '/learn',
@@ -258,14 +256,6 @@ export const PublicLayout: React.FC = () => {
             >
               <Globe className="h-3.5 w-3.5 text-emerald-600" />
               {profile.lang.toUpperCase()}
-            </button>
-            <button
-              type="button"
-              onClick={toggleTheme}
-              aria-label="Toggle theme"
-              className="rounded-full border border-slate-200 dark:border-slate-800 p-2 hover:border-emerald-500"
-            >
-              {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
             </button>
             <Link
               to="/account"
