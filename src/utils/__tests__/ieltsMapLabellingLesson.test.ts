@@ -11,7 +11,7 @@ describe('ielts map labelling lesson pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-24')).toHaveLength(1);
     expect(getNextLessonId('advanced-23')).toBe('advanced-24');
-    expect(getNextLessonId('advanced-24')).toBeUndefined();
+    expect(getNextLessonId('advanced-24')).toBe('advanced-25');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-24');

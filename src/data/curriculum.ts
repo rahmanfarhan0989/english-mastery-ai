@@ -7659,6 +7659,147 @@ const ieltsMapLabellingLesson: LessonContent = {
   },
 };
 
+const inversionLesson: LessonContent = {
+  id: 'advanced-25',
+  courseId: 'advanced',
+  order: 25,
+  titleEn: 'Grammar: Inversion for Emphasis — Never, Rarely & Not Only',
+  titleBn: 'Grammar: Inversion for Emphasis — Never, Rarely & Not Only',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: read these two sentences aloud. "I have never seen such a long queue." "Never have I seen such a long queue." Which one sounds stronger and more formal, and why? Say one short sentence.',
+      promptBn: 'Warm-up: read these two sentences aloud. "I have never seen such a long queue." "Never have I seen such a long queue." Which one sounds stronger and more formal, and why? Say one short sentence.',
+      quickQuestion: 'In "Never have I seen such a long queue", what comes straight after Never?',
+      quickOptions: ['The auxiliary verb have, then the subject I', 'The subject I, then the verb have', 'The main verb seen'],
+      quickAnswer: 'The auxiliary verb have, then the subject I',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use inversion when a negative or limiting expression starts the sentence and you want strong emphasis, especially in formal writing, reports, speeches and exam essays. In everyday conversation, the plain order is usually more natural.',
+      whenToUseEn: 'Use inversion when a negative or limiting expression starts the sentence and you want strong emphasis, especially in formal writing, reports, speeches and exam essays. In everyday conversation, the plain order is usually more natural.',
+      structure: 'Pattern: negative or limiting expression + auxiliary verb + subject + main verb. It looks like question order, but it is a statement with a full stop. If the plain sentence has an auxiliary or modal (have, had, can, should, will), move it before the subject: "She has seldom missed a class" becomes "Seldom has she missed a class." If there is no auxiliary, add do, does or did and put the main verb back to its base form: "We rarely receive complaints" becomes "Rarely do we receive complaints." With be, move be itself: "He is rarely late" becomes "Rarely is he late."',
+      rulesBn: [
+        'Never, rarely and seldom at the front need inversion: Never have I seen..., Rarely does she complain...',
+        'Not only inverts the first clause only; the second clause keeps normal order: Not only did the course help my grammar, but it also improved my confidence.',
+        'Hardly, scarcely and barely pair with when, and no sooner pairs with than; the first event is usually past perfect: Hardly had we sat down when the phone rang.',
+        'Only after, only when and not until invert the main clause, not the time clause: Only after the results arrived did we understand the problem.',
+        'Under no circumstances and on no account give strong formal warnings: Under no circumstances should you share your password.',
+        'The negative meaning is already in the first expression, so do not add another not: say "Never have I seen it", not "Never have I not seen it".',
+      ],
+      commonMistake: {
+        wrong: 'Never I have seen such a helpful teacher.',
+        right: 'Never have I seen such a helpful teacher.',
+        noteBn: 'After a fronted negative expression, the auxiliary verb comes before the subject, exactly as in a question.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Never have I seen such a long queue at the ticket office.', bn: 'Never + have + I + seen: strong emphasis on the experience.' },
+        { en: 'Rarely does our small team finish a project before the deadline.', bn: 'No auxiliary in the plain sentence, so does appears and finish stays in base form.' },
+        { en: 'Seldom has the library been so quiet on a Saturday morning.', bn: 'Seldom is a more formal word for rarely.' },
+        { en: 'Not only did the new timetable save time, but it also reduced costs.', bn: 'Inversion in the first clause only; normal order after but.' },
+        { en: 'Hardly had we opened the shop when the first customers arrived.', bn: 'Hardly + past perfect, then when + past simple.' },
+        { en: 'No sooner had the rain stopped than children ran outside to play.', bn: 'No sooner always pairs with than, not when.' },
+        { en: 'Only after she checked the figures did she notice the mistake.', bn: 'The inversion sits in the main clause after the only after clause.' },
+        { en: 'Under no circumstances should visitors enter the laboratory alone.', bn: 'A formal warning pattern with a modal verb.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-25-p1', lessonId: 'advanced-25', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Never have I seen such a long queue at the ticket office.',
+          answer: 'Never have I seen such a long queue at the ticket office.',
+          explanationBn: 'After Never, the auxiliary have comes before the subject I.',
+          explanationEn: 'After Never, the auxiliary have comes before the subject I.',
+        },
+        {
+          id: 'advanced-25-p2', lessonId: 'advanced-25', type: 'fill_blank',
+          prompt: 'Fill in: Rarely ___ our small team finish a project before the deadline.',
+          promptBn: 'Fill in: Rarely ___ our small team finish a project before the deadline.',
+          answer: 'does',
+          explanationBn: 'The plain sentence has no auxiliary, so add does and keep finish in its base form.',
+          explanationEn: 'The plain sentence has no auxiliary, so add does and keep finish in its base form.',
+        },
+        {
+          id: 'advanced-25-p3', lessonId: 'advanced-25', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Not only did the new timetable save time, but it also reduced costs."',
+          promptBn: 'Speaking: say aloud, "Not only did the new timetable save time, but it also reduced costs."',
+          answer: 'Not only did the new timetable save time, but it also reduced costs.',
+          explanationBn: 'Invert after not only in the first clause; keep normal order in the second clause.',
+          explanationEn: 'Invert after not only in the first clause; keep normal order in the second clause.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: rewrite these plain ideas as four emphatic sentences for a formal report. Use never, rarely, not only ... but also, and only after. 1) I have never received so many applications. 2) The office rarely closes early. 3) The course improved my writing and my speaking. 4) We understood the problem after we read the report. Then read your four sentences aloud.',
+      promptEn: 'Writing task: rewrite these plain ideas as four emphatic sentences for a formal report. Use never, rarely, not only ... but also, and only after. 1) I have never received so many applications. 2) The office rarely closes early. 3) The course improved my writing and my speaking. 4) We understood the problem after we read the report. Then read your four sentences aloud.',
+      sampleAnswer:
+        'Never have I received so many applications. Rarely does the office close early. Not only did the course improve my writing, but it also improved my speaking. Only after we read the report did we understand the problem.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-25-q1', lessonId: 'advanced-25', type: 'mcq',
+          prompt: 'Choose the correct emphatic sentence:',
+          options: ['Never have I seen such a helpful teacher.', 'Never I have seen such a helpful teacher.', 'Never have seen I such a helpful teacher.'],
+          answer: 'Never have I seen such a helpful teacher.',
+          explanationBn: 'The order is negative expression + auxiliary + subject + main verb.',
+          explanationEn: 'The order is negative expression + auxiliary + subject + main verb.',
+        },
+        {
+          id: 'advanced-25-q2', lessonId: 'advanced-25', type: 'mcq',
+          prompt: 'Rewrite with inversion: "She rarely complains about the food."',
+          options: ['Rarely does she complain about the food.', 'Rarely she does complain about the food.', 'Rarely does she complains about the food.'],
+          answer: 'Rarely does she complain about the food.',
+          explanationBn: 'Add does, put it before the subject, and return complain to its base form.',
+          explanationEn: 'Add does, put it before the subject, and return complain to its base form.',
+        },
+        {
+          id: 'advanced-25-q3', lessonId: 'advanced-25', type: 'fill_blank',
+          prompt: 'Fill in: No sooner had the rain stopped ___ children ran outside to play.',
+          answer: 'than',
+          explanationBn: 'No sooner pairs with than; hardly and scarcely pair with when.',
+          explanationEn: 'No sooner pairs with than; hardly and scarcely pair with when.',
+        },
+        {
+          id: 'advanced-25-q4', lessonId: 'advanced-25', type: 'mcq',
+          prompt: 'Choose the correct sentence:',
+          options: ['Only after she checked the figures did she notice the mistake.', 'Only after did she check the figures she noticed the mistake.', 'Only after she checked the figures she did notice the mistake.'],
+          answer: 'Only after she checked the figures did she notice the mistake.',
+          explanationBn: 'With only after, the time clause keeps normal order and the main clause inverts.',
+          explanationEn: 'With only after, the time clause keeps normal order and the main clause inverts.',
+        },
+        {
+          id: 'advanced-25-q5', lessonId: 'advanced-25', type: 'matching',
+          prompt: 'Match each opening with its pattern:',
+          promptBn: 'Match each opening with its pattern:',
+          pairs: [
+            ['Hardly had we sat down', 'when the phone rang'],
+            ['No sooner had we sat down', 'than the phone rang'],
+            ['Not only did it save time', 'but it also reduced costs'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Hardly pairs with when, no sooner with than, and not only with but also in normal order.',
+          explanationEn: 'Hardly pairs with when, no sooner with than, and not only with but also in normal order.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -7705,7 +7846,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
