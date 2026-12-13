@@ -11,7 +11,7 @@ describe('context clues reading pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-20')).toHaveLength(1);
     expect(getNextLessonId('advanced-19')).toBe('advanced-20');
-    expect(getNextLessonId('advanced-20')).toBeUndefined();
+    expect(getNextLessonId('advanced-20')).toBe('advanced-21');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-20');

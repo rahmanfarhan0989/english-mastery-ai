@@ -7088,6 +7088,149 @@ const contextCluesReadingLesson: LessonContent = {
 };
 
 
+
+const reportWritingLesson: LessonContent = {
+  id: 'advanced-21',
+  courseId: 'advanced',
+  order: 21,
+  titleEn: 'Writing: Write a Short Report — Findings & Recommendations',
+  titleBn: 'Writing: Write a Short Report — Findings & Recommendations',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: your club manager asks, "How are the Saturday speaking sessions going, and what should we change?" Which answer fits a report best?',
+      promptBn: 'Warm-up: your club manager asks, "How are the Saturday speaking sessions going, and what should we change?" Which answer fits a report best?',
+      quickQuestion: 'Which sentence belongs in a report?',
+      quickOptions: ['Honestly, Saturdays are a total mess and I hate it!', 'Most members said the sessions were useful, but the room was often too small.', 'Dear Manager, I hope you are well and having a lovely day.'],
+      quickAnswer: 'Most members said the sessions were useful, but the room was often too small.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this lesson when a teacher, manager or club organiser asks you to describe a situation and suggest changes. A short report gives findings first, then recommendations that answer those findings, so a busy reader can decide quickly.',
+      whenToUseEn: 'Use this lesson when a teacher, manager or club organiser asks you to describe a situation and suggest changes. A short report gives findings first, then recommendations that answer those findings, so a busy reader can decide quickly.',
+      structure: 'Four headed sections: 1. Introduction — one or two sentences: "The aim of this report is to..." plus where the information came from (a short survey, interviews, your own visits). 2. Current situation — the facts: who uses it, when, and what works well. 3. Problems — what people reported, with quantities: most, many, a few, around half. 4. Recommendations — two or three specific changes, each with a reason: "I would recommend + -ing...", "It would be a good idea to...", "The club should...". Keep the tone neutral and formal: no contractions, no slang, and use passives such as "members were asked" where they sound natural.',
+      rulesBn: [
+        'Turn every point in the task into a heading: if the task asks for the current situation, problems and changes, those become your three main sections.',
+        'State the aim in the introduction and say how you collected the information; do not start with your personal feelings.',
+        'Report findings, not opinions: "Most members said..." and "It was found that..." sound more objective than "I think...".',
+        'Use quantities to be accurate: most, many, a few and around half are safer than everybody or nobody.',
+        'Link each recommendation to a problem you described, and give a reason: recommend booking a larger room because late arrivals had nowhere to sit.',
+        'Check the grammar after recommend: recommend + -ing (I would recommend starting earlier) or recommend that + subject + verb; never recommend to start.',
+      ],
+      commonMistake: {
+        wrong: 'Writing a chatty opinion piece with no headings: "I think Saturdays are terrible and the club must fix everything now!"',
+        right: 'Using headings and neutral findings, then specific recommendations: "Problems: the room was often full. Recommendations: I would recommend booking the larger hall, since around half of the members had to stand."',
+        noteBn: 'A report is not an essay or a complaint. Headings, findings and linked recommendations are what make it a report.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Introduction: The aim of this report is to describe the Saturday speaking sessions at Riverside Language Club and to suggest how they could be improved.', bn: 'Introduction: aim + topic + purpose in one sentence.' },
+        { en: 'Introduction: The information is based on a short survey of thirty members and two Saturday visits.', bn: 'Introduction: say where the information came from.' },
+        { en: 'Current situation: The sessions run from 10 to 11.30 every Saturday and are attended by around twenty-five members.', bn: 'Current situation: basic facts — when, how often, how many.' },
+        { en: 'Current situation: Most members said the topics were interesting and the leaders were well prepared.', bn: 'Finding: most + said reports what people told you, not your opinion.' },
+        { en: 'Problems: However, around half of the members reported that the room was too small, and late arrivals sometimes had nowhere to sit.', bn: 'Problems: a quantity (around half) makes the finding accurate.' },
+        { en: 'Problems: A few members also mentioned that sessions often started fifteen minutes late.', bn: 'Problems: a few = a small number; keep each problem separate and clear.' },
+        { en: 'Recommendations: I would recommend booking the larger hall on the first floor, since it can seat forty people.', bn: 'Recommendation: recommend + -ing, with a reason after since.' },
+        { en: 'Recommendations: It would also be a good idea to start on time and to ask members to book a place online.', bn: 'Recommendation: it would be a good idea to + verb answers the late-start problem.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-21-p1', lessonId: 'advanced-21', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'The aim of this report is to describe the current situation and recommend two changes.',
+          answer: 'The aim of this report is to describe the current situation and recommend two changes.',
+          explanationBn: 'A report introduction states the aim in one clear sentence.',
+          explanationEn: 'A report introduction states the aim in one clear sentence.',
+        },
+        {
+          id: 'advanced-21-p2', lessonId: 'advanced-21', type: 'fill_blank',
+          prompt: 'Fill in the correct form: "I would recommend ___ (book) the larger hall for Saturday sessions."',
+          promptBn: 'Fill in the correct form: "I would recommend ___ (book) the larger hall for Saturday sessions."',
+          answer: 'booking',
+          explanationBn: 'Recommend is followed by -ing: recommend booking, not recommend to book.',
+          explanationEn: 'Recommend is followed by -ing: recommend booking, not recommend to book.',
+        },
+        {
+          id: 'advanced-21-p3', lessonId: 'advanced-21', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Most members were satisfied, but around half said the room was too small."',
+          promptBn: 'Speaking: say aloud, "Most members were satisfied, but around half said the room was too small."',
+          answer: 'Most members were satisfied, but around half said the room was too small.',
+          explanationBn: 'Quantities such as most and around half make findings accurate and neutral.',
+          explanationEn: 'Quantities such as most and around half make findings accurate and neutral.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: your college director wants to improve the evening study room and has asked for a short report of 140–190 words. Describe how students use the room now, explain two problems, and recommend two changes with reasons. Use a title and the headings Introduction, Current situation, Problems and Recommendations. Keep the tone neutral and formal.',
+      promptEn: 'Writing task: your college director wants to improve the evening study room and has asked for a short report of 140–190 words. Describe how students use the room now, explain two problems, and recommend two changes with reasons. Use a title and the headings Introduction, Current situation, Problems and Recommendations. Keep the tone neutral and formal.',
+      sampleAnswer:
+        'Report on the Evening Study Room. Introduction: The aim of this report is to describe how students use the evening study room and to suggest improvements. It is based on a short survey of forty students. Current situation: The room is open from 5 to 9 p.m. on weekdays and is used by around thirty students each evening, mainly for quiet reading and group projects. Most students said the room was comfortable and well lit. Problems: However, many students reported that there were not enough power sockets for laptops. In addition, the room often became noisy after 7 p.m., which made concentration difficult. Recommendations: I would recommend installing extra sockets at every table, since most students now bring a laptop. It would also be a good idea to create a quiet zone at the back of the room for students who need silence.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-21-q1', lessonId: 'advanced-21', type: 'mcq',
+          prompt: 'What should the introduction of a short report do?',
+          options: ['State the aim and say where the information came from', 'Give your strongest personal opinion first', 'Thank the reader and ask about their health'],
+          answer: 'State the aim and say where the information came from',
+          explanationBn: 'The introduction states the aim, for example "The aim of this report is to...", and the source of the information.',
+          explanationEn: 'The introduction states the aim, for example "The aim of this report is to...", and the source of the information.',
+        },
+        {
+          id: 'advanced-21-q2', lessonId: 'advanced-21', type: 'mcq',
+          prompt: 'Which sentence reports a finding most accurately?',
+          options: ['Everybody hates the room and nobody ever goes there.', 'Around half of the students surveyed said the room was too noisy.', 'In my opinion the room is a disaster, honestly.'],
+          answer: 'Around half of the students surveyed said the room was too noisy.',
+          explanationBn: 'A quantity such as around half, plus who was asked, makes a finding accurate and neutral.',
+          explanationEn: 'A quantity such as around half, plus who was asked, makes a finding accurate and neutral.',
+        },
+        {
+          id: 'advanced-21-q3', lessonId: 'advanced-21', type: 'fill_blank',
+          prompt: 'Fill in the correct form: "I would recommend ___ (extend) the opening hours until 10 p.m."',
+          answer: 'extending',
+          explanationBn: 'Recommend + -ing: recommend extending, never recommend to extend.',
+          explanationEn: 'Recommend + -ing: recommend extending, never recommend to extend.',
+        },
+        {
+          id: 'advanced-21-q4', lessonId: 'advanced-21', type: 'mcq',
+          prompt: 'A good recommendation in a report should...',
+          options: ['be specific, answer a problem you described, and give a reason', 'be as general as possible, such as "make everything better"', 'introduce a completely new topic at the end'],
+          answer: 'be specific, answer a problem you described, and give a reason',
+          explanationBn: 'Recommendations must link back to the findings: problem first, then a specific change with a reason.',
+          explanationEn: 'Recommendations must link back to the findings: problem first, then a specific change with a reason.',
+        },
+        {
+          id: 'advanced-21-q5', lessonId: 'advanced-21', type: 'matching',
+          prompt: 'Match each report section with its job:',
+          promptBn: 'Match each report section with its job:',
+          pairs: [
+            ['Introduction', 'state the aim and the source of information'],
+            ['Problems', 'report what people said was wrong, with quantities'],
+            ['Recommendations', 'suggest specific changes with reasons'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Introduction gives the aim, Problems gives findings, and Recommendations gives linked changes.',
+          explanationEn: 'Introduction gives the aim, Problems gives findings, and Recommendations gives linked changes.',
+        },
+      ],
+    },
+  },
+};
+
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -7134,7 +7277,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
