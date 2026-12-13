@@ -6804,6 +6804,148 @@ const jobInterviewLesson: LessonContent = {
   },
 };
 
+
+const linkingWordsLesson: LessonContent = {
+  id: 'advanced-4',
+  courseId: 'advanced',
+  order: 4,
+  titleEn: 'Vocabulary: Linking Words — Contrast, Cause & Addition',
+  titleBn: 'Vocabulary: Linking Words — Contrast, Cause & Addition',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: The course was expensive. Many students still joined it. Which word joins these ideas to show a surprising contrast?',
+      promptBn: 'Warm-up: The course was expensive. Many students still joined it. Which word joins these ideas to show a surprising contrast?',
+      quickQuestion: 'The course was expensive. ___, many students still joined it.',
+      quickOptions: ['However', 'Because', 'For example'],
+      quickAnswer: 'However',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use linking words to show how ideas connect: contrast (however, although, despite), cause and result (because, therefore, as a result), addition (moreover, in addition) and examples (for example, such as). The right word also needs the right grammar after it.',
+      whenToUseEn: 'Use linking words to show how ideas connect: contrast (however, although, despite), cause and result (because, therefore, as a result), addition (moreover, in addition) and examples (for example, such as). The right word also needs the right grammar after it.',
+      structure: 'Choose in two steps. First, what is the connection: contrast, cause, result, addition or example? Second, what grammar follows? Although + subject + verb (Although it rained, we played). Despite / in spite of + noun or -ing (Despite the rain, we played). However / therefore / moreover start a new sentence and take a comma (It rained. However, we played). Because + subject + verb; because of + noun.',
+      rulesBn: [
+        'Contrast inside one sentence: although / even though + subject + verb. Although the shop was small, it had many customers.',
+        'Contrast with a noun: despite / in spite of + noun or verb-ing, never a full clause. Despite the noise, she slept well.',
+        'Contrast between sentences: However, ... with a full stop before it and a comma after it. However is not but, so one comma cannot join two sentences with it.',
+        'Cause: because + subject + verb, or because of + noun. Result: therefore / as a result / consequently at the start of a new sentence.',
+        'Addition: moreover / furthermore / in addition add a stronger second point. Example: for example / for instance introduce one clear case; such as goes before a list inside a sentence.',
+        'Use one or two linking words per paragraph. A link in every sentence sounds heavy and hides your main ideas.',
+      ],
+      commonMistake: {
+        wrong: 'Despite it was raining, we went to the market. Although it was raining, but we went.',
+        right: 'Despite the rain, we went to the market. Although it was raining, we went.',
+        noteBn: 'Despite needs a noun or -ing, not a clause, and it never takes of. Although already shows contrast, so do not add but in the same sentence.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Although the library opens late, students queue outside from eight.', bn: 'Although + subject + verb shows a surprising contrast.' },
+        { en: 'Despite the long queue, Nadia got a seat near the window.', bn: 'Despite + noun: no verb clause after despite.' },
+        { en: 'The tickets were cheap. However, the seats were far from the stage.', bn: 'However starts a new sentence and takes a comma.' },
+        { en: 'Because the road was flooded, the bus took a longer route.', bn: 'Because + subject + verb gives the cause.' },
+        { en: 'The road was flooded. As a result, the bus arrived forty minutes late.', bn: 'As a result shows the result in a new sentence.' },
+        { en: 'The course teaches speaking. Moreover, it gives weekly feedback on writing.', bn: 'Moreover adds a stronger second point.' },
+        { en: 'In addition to grammar, we practised listening every Friday.', bn: 'In addition to + noun adds one more thing.' },
+        { en: 'Some fruits, such as mangoes and lychees, grow well in this district.', bn: 'Such as introduces examples inside the sentence.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-4-p1', lessonId: 'advanced-4', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Although the train was slow, we arrived on time.',
+          answer: 'Although the train was slow, we arrived on time.',
+          explanationBn: 'Although joins a contrast inside one sentence and needs a subject and verb after it.',
+          explanationEn: 'Although joins a contrast inside one sentence and needs a subject and verb after it.',
+        },
+        {
+          id: 'advanced-4-p2', lessonId: 'advanced-4', type: 'fill_blank',
+          prompt: 'Fill in one word: Despite ___ heavy traffic, she reached the office before nine.',
+          promptBn: 'Fill in one word: Despite ___ heavy traffic, she reached the office before nine.',
+          answer: 'the',
+          explanationBn: 'Despite is followed by a noun phrase: despite the heavy traffic. Never despite of.',
+          explanationEn: 'Despite is followed by a noun phrase: despite the heavy traffic. Never despite of.',
+        },
+        {
+          id: 'advanced-4-p3', lessonId: 'advanced-4', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "The plan is simple. However, it needs careful timing."',
+          promptBn: 'Speaking: say aloud, "The plan is simple. However, it needs careful timing."',
+          answer: 'The plan is simple. However, it needs careful timing.',
+          explanationBn: 'Pause at the full stop, then say However with a short pause after it.',
+          explanationEn: 'Pause at the full stop, then say However with a short pause after it.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write a short paragraph of 5 sentences about learning English or your town. Use although once, despite once, however once, one result linker (therefore / as a result) and one addition or example linker (moreover / for example). Check the grammar after each linker.',
+      promptEn: 'Writing task: write a short paragraph of 5 sentences about learning English or your town. Use although once, despite once, however once, one result linker (therefore / as a result) and one addition or example linker (moreover / for example). Check the grammar after each linker.',
+      sampleAnswer:
+        'Although English grammar felt hard at first, daily practice made it easier. Despite my busy schedule, I studied for twenty minutes every morning. Some days I felt tired. However, I still reviewed my word list. As a result, I can now hold a short conversation. Moreover, I enjoy reading short stories in English.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-4-q1', lessonId: 'advanced-4', type: 'mcq',
+          prompt: '___ the high price, many people bought the phone.',
+          options: ['Despite', 'Although', 'However'],
+          answer: 'Despite',
+          explanationBn: 'A noun phrase follows (the high price), so use despite. Although needs a subject and verb.',
+          explanationEn: 'A noun phrase follows (the high price), so use despite. Although needs a subject and verb.',
+        },
+        {
+          id: 'advanced-4-q2', lessonId: 'advanced-4', type: 'mcq',
+          prompt: 'Which sentence is correct?',
+          options: ['Although he was tired, he finished the report.', 'Although he was tired, but he finished the report.', 'Despite he was tired, he finished the report.'],
+          answer: 'Although he was tired, he finished the report.',
+          explanationBn: 'Although takes a clause and needs no but. Despite cannot take a clause.',
+          explanationEn: 'Although takes a clause and needs no but. Despite cannot take a clause.',
+        },
+        {
+          id: 'advanced-4-q3', lessonId: 'advanced-4', type: 'fill_blank',
+          prompt: 'Fill in one word: The shop closed early. ___, we bought our food from the market.',
+          answer: 'Therefore',
+          explanationBn: 'Therefore starts a new sentence and shows a result. As a result would also work as a phrase.',
+          explanationEn: 'Therefore starts a new sentence and shows a result. As a result would also work as a phrase.',
+        },
+        {
+          id: 'advanced-4-q4', lessonId: 'advanced-4', type: 'mcq',
+          prompt: 'Which linker adds a stronger second point?',
+          options: ['Moreover', 'Despite', 'Because of'],
+          answer: 'Moreover',
+          explanationBn: 'Moreover and furthermore add a point. Despite shows contrast and because of shows cause.',
+          explanationEn: 'Moreover and furthermore add a point. Despite shows contrast and because of shows cause.',
+        },
+        {
+          id: 'advanced-4-q5', lessonId: 'advanced-4', type: 'matching',
+          prompt: 'Match each linker with its job:',
+          promptBn: 'Match each linker with its job:',
+          pairs: [
+            ['however', 'contrast between sentences'],
+            ['as a result', 'result'],
+            ['for example', 'one clear case'],
+          ],
+          answer: 'matched',
+          explanationBn: 'First choose the connection, then check the grammar that must follow the linker.',
+          explanationEn: 'First choose the connection, then check the grammar that must follow the linker.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -6812,7 +6954,6 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'advanced-4', courseId: 'advanced', order: 4, titleEn: 'Linking Words', titleBn: 'Linking Words' },
 ];
 
 const foundationBuilt = [
@@ -6823,7 +6964,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, formalWritingLesson, debateArgumentLesson, b2QuizLesson, ieltsWritingTask1Lesson, reportedSpeechLesson, mixedConditionalsLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, formalWritingLesson, debateArgumentLesson, b2QuizLesson, ieltsWritingTask1Lesson, reportedSpeechLesson, mixedConditionalsLesson, linkingWordsLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
