@@ -6946,6 +6946,148 @@ const linkingWordsLesson: LessonContent = {
   },
 };
 
+const contextCluesReadingLesson: LessonContent = {
+  id: 'advanced-20',
+  courseId: 'advanced',
+  order: 20,
+  titleEn: 'Reading: Guess Unknown Words from Context Clues',
+  titleBn: 'Reading: Guess Unknown Words from Context Clues',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: "The path was slippery, so Mina walked slowly and held the rail." You may not know "slippery". Which clues help you guess it?',
+      promptBn: 'Warm-up: "The path was slippery, so Mina walked slowly and held the rail." You may not know "slippery". Which clues help you guess it?',
+      quickQuestion: 'In that sentence, "slippery" most likely means...',
+      quickOptions: ['easy to fall on', 'very long', 'full of people'],
+      quickAnswer: 'easy to fall on',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this lesson when you read a B2 text and meet a word you do not know. Instead of stopping at every new word, use the words around it to guess a meaning that is good enough to keep reading, then check only the words that really matter.',
+      whenToUseEn: 'Use this lesson when you read a B2 text and meet a word you do not know. Instead of stopping at every new word, use the words around it to guess a meaning that is good enough to keep reading, then check only the words that really matter.',
+      structure: 'Five steps: 1. Read to the end of the sentence; do not stop at the new word. 2. Name its word class: noun, verb, adjective or adverb. 3. Hunt for a clue: a definition (which means, in other words), an example (such as, for example), an opposite (but, however, unlike), a reason or result (because, so), or a word part you know (un-, re-, -less, -ful). 4. Guess a simple meaning and put it into the sentence. 5. Check: does the sentence still make sense? If the word is central to the text, confirm it in a dictionary afterwards.',
+      rulesBn: [
+        'A rough meaning is often enough: "a kind of tool" or "something bad" can carry you through the paragraph.',
+        'Punctuation can be a clue: commas, dashes and brackets often hold a short explanation of a hard word.',
+        'Link words point the way: because gives a reason, so gives a result, but and however signal an opposite.',
+        'Break the word into parts: hopeless = hope + -less (without hope); reread = re- (again) + read.',
+        'Use the situation: ask what would be normal here, and let that guide your guess.',
+        'Do not guess and forget important words: if a word repeats or decides the main idea, check it after reading.',
+      ],
+      commonMistake: {
+        wrong: 'Stopping at every unknown word and losing the main idea of the paragraph.',
+        right: 'Guessing a rough meaning from the clues, finishing the paragraph, then checking only key words.',
+        noteBn: 'Reading is about the message first. A dictionary break for every word breaks your understanding of the whole text.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'The library lends tools as well as books: drills, ladders and other equipment that people need only once or twice a year.', bn: 'Example clue: such as-style list shows equipment means tools and things you use.' },
+        { en: 'Unlike his talkative sister, Arif is reserved; he listens quietly and rarely speaks first.', bn: 'Opposite clue: unlike + talkative, so reserved means quiet and not open.' },
+        { en: 'The road was flooded, so buses could not pass and passengers had to walk.', bn: 'Result clue: so + buses could not pass, so flooded means covered with water.' },
+        { en: 'A nocturnal animal, which means an animal active at night, sleeps through the day.', bn: 'Definition clue: which means explains nocturnal directly.' },
+        { en: 'She felt hopeless after the third rejection, as if nothing she tried would ever work.', bn: 'Word-part clue: hope + -less = without hope, confirmed by the rest of the sentence.' },
+        { en: 'The soup was bland, so he added lemon, chilli and a little salt to give it flavour.', bn: 'Action clue: adding flavour shows bland means without much taste.' },
+        { en: 'Please do not discard the box; keep it, because you may need it to return the item.', bn: 'Opposite action clue: do not discard, keep it, so discard means throw away.' },
+        { en: 'His explanation was brief but clear: two sentences, and everyone understood.', bn: 'Situation clue: two sentences shows brief means short.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-20-p1', lessonId: 'advanced-20', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Do not stop at every new word; use the clues around it and keep reading.',
+          answer: 'Do not stop at every new word; use the clues around it and keep reading.',
+          explanationBn: 'The message of the paragraph matters more than one single word.',
+          explanationEn: 'The message of the paragraph matters more than one single word.',
+        },
+        {
+          id: 'advanced-20-p2', lessonId: 'advanced-20', type: 'fill_blank',
+          prompt: 'Fill in the clue type: "Citrus fruits, such as oranges and lemons, grow well here." The words oranges and lemons are an ___ clue for citrus.',
+          promptBn: 'Fill in the clue type: "Citrus fruits, such as oranges and lemons, grow well here." The words oranges and lemons are an ___ clue for citrus.',
+          answer: 'example',
+          explanationBn: 'Such as introduces examples, so this is an example clue.',
+          explanationEn: 'Such as introduces examples, so this is an example clue.',
+        },
+        {
+          id: 'advanced-20-p3', lessonId: 'advanced-20', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "The word probably means quiet, because the sentence contrasts him with his talkative sister."',
+          promptBn: 'Speaking: say aloud, "The word probably means quiet, because the sentence contrasts him with his talkative sister."',
+          answer: 'The word probably means quiet, because the sentence contrasts him with his talkative sister.',
+          explanationBn: 'Say your guess and the clue that supports it: guess + because + clue.',
+          explanationEn: 'Say your guess and the clue that supports it: guess + because + clue.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: read this sentence: "The old bridge was fragile, so only one person could cross at a time, and everyone held the rope." Write three sentences: 1. your guessed meaning of fragile, 2. the clue or clues you used, 3. the sentence again with your meaning in place of fragile. Then do the same for one unknown word from your own reading this week.',
+      promptEn: 'Writing task: read this sentence: "The old bridge was fragile, so only one person could cross at a time, and everyone held the rope." Write three sentences: 1. your guessed meaning of fragile, 2. the clue or clues you used, 3. the sentence again with your meaning in place of fragile. Then do the same for one unknown word from your own reading this week.',
+      sampleAnswer:
+        'Fragile probably means weak and easy to break. The clues are the result after so: only one person could cross at a time, and everyone held the rope, which shows the bridge was not strong. The old bridge was weak and easy to break, so only one person could cross at a time, and everyone held the rope.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-20-q1', lessonId: 'advanced-20', type: 'mcq',
+          prompt: '"Unlike the noisy market, the garden was tranquil." Tranquil most likely means...',
+          options: ['calm and quiet', 'full of shops', 'very expensive'],
+          answer: 'calm and quiet',
+          explanationBn: 'Unlike signals an opposite of noisy, so tranquil means calm and quiet.',
+          explanationEn: 'Unlike signals an opposite of noisy, so tranquil means calm and quiet.',
+        },
+        {
+          id: 'advanced-20-q2', lessonId: 'advanced-20', type: 'mcq',
+          prompt: 'What is the best first step when you meet an unknown word?',
+          options: ['Stop and open the dictionary at once', 'Read to the end of the sentence and look for clues', 'Skip the whole paragraph'],
+          answer: 'Read to the end of the sentence and look for clues',
+          explanationBn: 'Finish the sentence first; the surrounding words often explain the new word.',
+          explanationEn: 'Finish the sentence first; the surrounding words often explain the new word.',
+        },
+        {
+          id: 'advanced-20-q3', lessonId: 'advanced-20', type: 'fill_blank',
+          prompt: 'Fill in one word: "A habitat, which ___ the place where a plant or animal lives, must be protected."',
+          answer: 'means',
+          explanationBn: 'Which means introduces a definition clue.',
+          explanationEn: 'Which means introduces a definition clue.',
+        },
+        {
+          id: 'advanced-20-q4', lessonId: 'advanced-20', type: 'mcq',
+          prompt: 'Using word parts, "careless" most likely means...',
+          options: ['without care', 'full of care', 'careful again'],
+          answer: 'without care',
+          explanationBn: 'The ending -less means without: careless = without care.',
+          explanationEn: 'The ending -less means without: careless = without care.',
+        },
+        {
+          id: 'advanced-20-q5', lessonId: 'advanced-20', type: 'matching',
+          prompt: 'Match each clue signal with its clue type:',
+          promptBn: 'Match each clue signal with its clue type:',
+          pairs: [
+            ['such as oranges and lemons', 'example clue'],
+            ['unlike his talkative sister', 'opposite clue'],
+            ['which means active at night', 'definition clue'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Such as gives examples, unlike gives an opposite, and which means gives a definition.',
+          explanationEn: 'Such as gives examples, unlike gives an opposite, and which means gives a definition.',
+        },
+      ],
+    },
+  },
+};
+
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -6992,7 +7134,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

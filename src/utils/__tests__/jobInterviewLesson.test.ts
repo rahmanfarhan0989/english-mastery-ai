@@ -11,7 +11,7 @@ describe('job interview speaking pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-19')).toHaveLength(1);
     expect(getNextLessonId('advanced-18')).toBe('advanced-19');
-    expect(getNextLessonId('advanced-19')).toBeUndefined();
+    expect(getNextLessonId('advanced-19')).toBe('advanced-20');
   });
 
   it('contains a dialogue, practice, a speaking task and answerable quiz questions', () => {
