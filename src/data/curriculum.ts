@@ -7515,6 +7515,150 @@ const b2Quiz3Lesson: LessonContent = {
   },
 };
 
+
+// IELTS rotation pack. Research basis: British Council Take IELTS Listening
+// format and IELTS.org listening task types. Original plan and wording.
+const ieltsMapLabellingLesson: LessonContent = {
+  id: 'advanced-24',
+  courseId: 'advanced',
+  order: 24,
+  titleEn: 'IELTS Listening: Map & Plan Labelling — Follow the Speaker',
+  titleBn: 'IELTS Listening: Map & Plan Labelling — Follow the Speaker',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: imagine a plan of a community centre. The entrance is at the bottom and north is at the top. Where would you expect the reception desk to be, and why? Say one short sentence.',
+      promptBn: 'Warm-up: imagine a plan of a community centre. The entrance is at the bottom and north is at the top. Where would you expect the reception desk to be, and why? Say one short sentence.',
+      quickQuestion: 'Before the recording starts, what should you find first on a map or plan?',
+      quickOptions: ['The starting point, the compass and the fixed landmarks', 'The longest place name on the list', 'A place you already know from your own town'],
+      quickAnswer: 'The starting point, the compass and the fixed landmarks',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this in IELTS Listening when a speaker describes a place and you must match places to letters on a map, plan or diagram, or write labels inside a word limit.',
+      whenToUseEn: 'Use this in IELTS Listening when a speaker describes a place and you must match places to letters on a map, plan or diagram, or write labels inside a word limit.',
+      structure: 'Before you listen: 1. Check whether you write letters or words, and note any word limit. 2. Find the starting point, usually the entrance or reception. 3. Check the compass so you know which way is north. 4. Circle fixed landmarks such as a road, river, stairs or main hall. While you listen: follow the speaker with your pen, one direction at a time, and write each answer at once. If you miss one place, let it go and rejoin at the next landmark.',
+      rulesBn: [
+        'Opposite means facing across a path or road; next to and beside mean directly side by side.',
+        'Between needs two landmarks: the cafe is between the hall and the library.',
+        'On your left and on your right depend on the direction the speaker is walking, not on the top of the page.',
+        'Behind, in front of, at the end of and in the corner describe fixed positions on the plan.',
+        'Listen for change signals such as actually, instead and used to be: the final position is the answer, not the first one mentioned.',
+        'Answers follow the order of the recording, so if you miss one, move on and rejoin at the next landmark instead of freezing.',
+      ],
+      commonMistake: {
+        wrong: 'The speaker says, "The cafe used to be next to the entrance, but now it is opposite the library." I write the letter next to the entrance.',
+        right: 'The speaker says the cafe moved, so I write the letter opposite the library.',
+        noteBn: 'Used to be describes the old position. The answer is the final, current position.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'As you come in through the main entrance, the reception desk is directly in front of you.', bn: 'Start at the entrance and fix your position first.' },
+        { en: 'Turn left at reception and the computer room is on your right, next to the stairs.', bn: 'Left and right follow the walking direction.' },
+        { en: 'The cafe is opposite the library, across the central corridor.', bn: 'Opposite means facing across a space.' },
+        { en: 'Between the main hall and the garden gate, you will find the bicycle store.', bn: 'Between needs two landmarks.' },
+        { en: 'Go straight ahead to the end of the corridor and the toilets are in the far corner.', bn: 'At the end of and in the corner fix the position.' },
+        { en: 'The art room is behind the main hall, on the north side of the building.', bn: 'Behind plus a compass direction.' },
+        { en: 'The office used to be beside the entrance, but it has moved next to the library.', bn: 'Used to be is the old position; listen for the final one.' },
+        { en: 'If you miss a place, keep following the speaker and rejoin at the next landmark you recognise.', bn: 'Do not freeze: the next answer is still coming.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-24-p1', lessonId: 'advanced-24', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Turn left at reception and the computer room is on your right, next to the stairs.',
+          answer: 'Turn left at reception and the computer room is on your right, next to the stairs.',
+          explanationBn: 'Follow the walking direction step by step: turn, side, then landmark.',
+          explanationEn: 'Follow the walking direction step by step: turn, side, then landmark.',
+        },
+        {
+          id: 'advanced-24-p2', lessonId: 'advanced-24', type: 'fill_blank',
+          prompt: 'Fill in: The cafe is ___ the library, across the central corridor.',
+          promptBn: 'Fill in: The cafe is ___ the library, across the central corridor.',
+          answer: 'opposite',
+          explanationBn: 'Across the corridor means the cafe faces the library, so opposite is correct.',
+          explanationEn: 'Across the corridor means the cafe faces the library, so opposite is correct.',
+        },
+        {
+          id: 'advanced-24-p3', lessonId: 'advanced-24', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Between the main hall and the garden gate, you will find the bicycle store."',
+          promptBn: 'Speaking: say aloud, "Between the main hall and the garden gate, you will find the bicycle store."',
+          answer: 'Between the main hall and the garden gate, you will find the bicycle store.',
+          explanationBn: 'Between works when you name the two landmarks on each side.',
+          explanationEn: 'Between works when you name the two landmarks on each side.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing and speaking task: draw a simple plan of a place you know with an entrance and four rooms or areas. Write 4 direction sentences using opposite, between, next to and at the end of, starting from the entrance. Then read them aloud as if you were the speaker in the test.',
+      promptEn: 'Writing and speaking task: draw a simple plan of a place you know with an entrance and four rooms or areas. Write 4 direction sentences using opposite, between, next to and at the end of, starting from the entrance. Then read them aloud as if you were the speaker in the test.',
+      sampleAnswer:
+        'As you come in through the main entrance, the reception desk is directly in front of you. The cafe is opposite the library, across the central corridor. Between the main hall and the garden gate, you will find the bicycle store. Go straight ahead to the end of the corridor and the toilets are in the far corner.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-24-q1', lessonId: 'advanced-24', type: 'mcq',
+          prompt: 'The speaker says: "The office used to be beside the entrance, but it has moved next to the library." Which position is the answer?',
+          options: ['Next to the library', 'Beside the entrance', 'Opposite the entrance'],
+          answer: 'Next to the library',
+          explanationBn: 'Used to be gives the old position; the answer is the final, current position.',
+          explanationEn: 'Used to be gives the old position; the answer is the final, current position.',
+        },
+        {
+          id: 'advanced-24-q2', lessonId: 'advanced-24', type: 'mcq',
+          prompt: 'You miss one place on the plan while listening. What is the best move?',
+          options: ['Keep following the speaker and rejoin at the next landmark', 'Stop listening and search the whole map again', 'Guess every remaining answer at once'],
+          answer: 'Keep following the speaker and rejoin at the next landmark',
+          explanationBn: 'Answers follow the recording order, so rejoining protects the answers still to come.',
+          explanationEn: 'Answers follow the recording order, so rejoining protects the answers still to come.',
+        },
+        {
+          id: 'advanced-24-q3', lessonId: 'advanced-24', type: 'fill_blank',
+          prompt: 'Fill in: Between the main hall and the garden gate, you will find the ___ store.',
+          answer: 'bicycle',
+          explanationBn: 'The two landmarks fix the position; the place between them is the bicycle store.',
+          explanationEn: 'The two landmarks fix the position; the place between them is the bicycle store.',
+        },
+        {
+          id: 'advanced-24-q4', lessonId: 'advanced-24', type: 'mcq',
+          prompt: 'The speaker is walking north and says a room is on your left. On the plan, that room is on which side?',
+          options: ['The west side', 'The east side', 'The south side'],
+          answer: 'The west side',
+          explanationBn: 'Facing north, your left hand points west, so the room is on the west side.',
+          explanationEn: 'Facing north, your left hand points west, so the room is on the west side.',
+        },
+        {
+          id: 'advanced-24-q5', lessonId: 'advanced-24', type: 'matching',
+          prompt: 'Match each phrase with its meaning:',
+          promptBn: 'Match each phrase with its meaning:',
+          pairs: [
+            ['opposite the library', 'facing it across a space'],
+            ['next to the stairs', 'directly beside them'],
+            ['at the end of the corridor', 'at its far point'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Opposite faces across, next to is directly beside, and at the end of is the far point.',
+          explanationEn: 'Opposite faces across, next to is directly beside, and at the end of is the far point.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -7561,7 +7705,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

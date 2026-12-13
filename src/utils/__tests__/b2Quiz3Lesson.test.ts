@@ -11,7 +11,7 @@ describe('b2 third check quiz pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-23')).toHaveLength(1);
     expect(getNextLessonId('advanced-22')).toBe('advanced-23');
-    expect(getNextLessonId('advanced-23')).toBeUndefined();
+    expect(getNextLessonId('advanced-23')).toBe('advanced-24');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-23');
