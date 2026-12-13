@@ -8798,6 +8798,149 @@ const ieltsTrueFalseNotGivenLesson: LessonContent = {
   },
 };
 
+
+const causativeLesson: LessonContent = {
+  id: 'advanced-33',
+  courseId: 'advanced',
+  order: 33,
+  titleEn: 'Grammar: Have Something Done — Services Someone Does for You',
+  titleBn: 'Grammar: Have Something Done — Services Someone Does for You',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: Rina did not repair her own laptop. A technician repaired it for her yesterday. How can she say this in one sentence beginning with "I had my laptop..."? Say your sentence aloud.',
+      promptBn: 'Warm-up: Rina did not repair her own laptop. A technician repaired it for her yesterday. How can she say this in one sentence beginning with "I had my laptop..."? Say your sentence aloud.',
+      quickQuestion: 'In "I had my laptop repaired", who repaired the laptop?',
+      quickOptions: ['Someone else, arranged by me', 'I repaired it myself', 'Nobody repaired it'],
+      quickAnswer: 'Someone else, arranged by me',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use have or get + thing + past participle when another person does a job for you, usually a service you arrange or pay for. The focus is on the thing and the result, not on the worker.',
+      whenToUseEn: 'Use have or get + thing + past participle when another person does a job for you, usually a service you arrange or pay for. The focus is on the thing and the result, not on the worker.',
+      structure: 'Pattern: subject + have/get + thing + past participle. Only have/get changes for tense; the thing and the past participle stay the same. Get means the same as have here but sounds more informal and can suggest effort. Compare: have + person + base verb (I had the technician check it) names the worker; get + person + to + verb (I got my brother to help) means persuade.',
+      rulesBn: [
+        'Word order matters: the thing goes between have/get and the past participle — have my hair cut, never have cut my hair for this meaning.',
+        'Change only have/get for time: I have my eyes tested every year. I had them tested yesterday. I am having them tested tomorrow. I have just had them tested. I will have them tested next week.',
+        'Questions and negatives in simple tenses use do, does or did: Did you have the parcel delivered? We do not have a newspaper delivered.',
+        'Add by + person only when the worker matters: We had the poster designed by a local artist.',
+        'The same pattern can describe something bad that happened to you, not a service you arranged: He had his bicycle stolen outside the station.',
+        'Do not confuse it with the perfect tenses: I had repaired my laptop means I did it myself before another past moment; I had my laptop repaired means someone else did it.',
+        'With a person after have, use the base verb with no to: I will have the assistant send the file. With get + person, keep to: I got the assistant to send the file.',
+      ],
+      commonMistake: {
+        wrong: 'I had cut my hair at the salon yesterday.',
+        right: 'I had my hair cut at the salon yesterday.',
+        noteBn: 'For a service someone does for you, put the thing between have and the past participle: had + my hair + cut.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'I had my laptop repaired yesterday, so it works again now.', bn: 'Past service: a technician did the repair.' },
+        { en: 'We have the office cleaned twice a week.', bn: 'Regular arrangement in the present simple.' },
+        { en: 'She is having her passport photo taken this afternoon.', bn: 'Arranged plan with present continuous.' },
+        { en: 'I need to get my phone screen replaced before Friday.', bn: 'Get + thing + past participle, informal.' },
+        { en: 'They have just had their house painted.', bn: 'Present perfect: have had + thing + past participle.' },
+        { en: 'Did you have the documents translated, or did you translate them yourself?', bn: 'Question with did + have.' },
+        { en: 'We had the wedding cake made by a bakery near the river.', bn: 'By + person because the maker matters.' },
+        { en: 'He had his wallet stolen on the bus, so he cancelled his cards.', bn: 'Bad experience, not an arranged service.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-33-p1', lessonId: 'advanced-33', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I had my bicycle serviced before the long ride.',
+          answer: 'I had my bicycle serviced before the long ride.',
+          explanationBn: 'Had + my bicycle + serviced shows someone else did the service.',
+          explanationEn: 'Had + my bicycle + serviced shows someone else did the service.',
+        },
+        {
+          id: 'advanced-33-p2', lessonId: 'advanced-33', type: 'fill_blank',
+          prompt: 'A tailor shortened her dress for her. She had her dress ___ (shorten).',
+          promptBn: 'A tailor shortened her dress for her. She had her dress ___ (shorten).',
+          answer: 'shortened',
+          explanationBn: 'After have + thing, use the past participle: had her dress shortened.',
+          explanationEn: 'After have + thing, use the past participle: had her dress shortened.',
+        },
+        {
+          id: 'advanced-33-p3', lessonId: 'advanced-33', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I need to get my watch fixed this week."',
+          promptBn: 'Speaking: say aloud, "I need to get my watch fixed this week."',
+          answer: 'I need to get my watch fixed this week.',
+          explanationBn: 'Get + my watch + fixed is the informal service pattern.',
+          explanationEn: 'Get + my watch + fixed is the informal service pattern.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write four sentences about services. Use one past service, one regular arrangement, one future plan, and one thing you need to get done. Use have or get + thing + past participle in every sentence.',
+      promptEn: 'Writing task: write four sentences about services. Use one past service, one regular arrangement, one future plan, and one thing you need to get done. Use have or get + thing + past participle in every sentence.',
+      sampleAnswer:
+        'I had my shoes repaired last month. We have our water tank cleaned every six months. I am having my eyes tested next Tuesday. I need to get my broken umbrella fixed before the rainy season.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-33-q1', lessonId: 'advanced-33', type: 'mcq',
+          prompt: 'A mechanic repaired Tom\'s car yesterday. Which sentence says the same thing?',
+          options: ['Tom had his car repaired yesterday.', 'Tom had repaired his car yesterday.', 'Tom had repair his car yesterday.'],
+          answer: 'Tom had his car repaired yesterday.',
+          explanationBn: 'Had + his car + repaired means someone else repaired it for Tom.',
+          explanationEn: 'Had + his car + repaired means someone else repaired it for Tom.',
+        },
+        {
+          id: 'advanced-33-q2', lessonId: 'advanced-33', type: 'mcq',
+          prompt: 'Which sentence is correct for a service you arrange?',
+          options: ['I am having my hair cut tomorrow.', 'I am having cut my hair tomorrow.', 'I am having my hair to cut tomorrow.'],
+          answer: 'I am having my hair cut tomorrow.',
+          explanationBn: 'The thing, my hair, goes between having and the past participle cut.',
+          explanationEn: 'The thing, my hair, goes between having and the past participle cut.',
+        },
+        {
+          id: 'advanced-33-q3', lessonId: 'advanced-33', type: 'fill_blank',
+          prompt: 'I got my brother ___ (help) me move the desk.',
+          answer: 'to help',
+          explanationBn: 'Get + person needs to + verb: got my brother to help.',
+          explanationEn: 'Get + person needs to + verb: got my brother to help.',
+        },
+        {
+          id: 'advanced-33-q4', lessonId: 'advanced-33', type: 'mcq',
+          prompt: 'What does "She had her bag stolen at the market" mean?',
+          options: ['Someone stole her bag; it happened to her.', 'She arranged for someone to steal her bag.', 'She stole a bag at the market.'],
+          answer: 'Someone stole her bag; it happened to her.',
+          explanationBn: 'The same pattern can describe a bad experience you did not arrange.',
+          explanationEn: 'The same pattern can describe a bad experience you did not arrange.',
+        },
+        {
+          id: 'advanced-33-q5', lessonId: 'advanced-33', type: 'matching',
+          prompt: 'Match each pattern with its use:',
+          promptBn: 'Match each pattern with its use:',
+          pairs: [
+            ['have + thing + past participle', 'A service someone does for you'],
+            ['have + person + base verb', 'Instruct a person to do something'],
+            ['get + person + to + verb', 'Persuade a person to do something'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Thing + past participle is the service pattern; person patterns name the worker.',
+          explanationEn: 'Thing + past participle is the service pattern; person patterns name the worker.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -8844,7 +8987,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

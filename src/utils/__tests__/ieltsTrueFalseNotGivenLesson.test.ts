@@ -11,7 +11,7 @@ describe('IELTS true false not given reading pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-32')).toHaveLength(1);
     expect(getNextLessonId('advanced-31')).toBe('advanced-32');
-    expect(getNextLessonId('advanced-32')).toBeUndefined();
+    expect(getNextLessonId('advanced-32')).toBe('advanced-33');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-32');
