@@ -7941,6 +7941,149 @@ const negotiateDeadlineLesson: LessonContent = {
   },
 };
 
+
+const wordFormationLesson: LessonContent = {
+  id: 'advanced-27',
+  courseId: 'advanced',
+  order: 27,
+  titleEn: 'Vocabulary: Word Formation — Prefixes & Suffixes That Change Words',
+  titleBn: 'Vocabulary: Word Formation — Prefixes & Suffixes That Change Words',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you know the word "care". Say three words from the same family and one sentence with each, for example careful, careless and carefully.',
+      promptBn: 'Warm-up: you know the word "care". Say three words from the same family and one sentence with each, for example careful, careless and carefully.',
+      quickQuestion: 'In "Her careful work impressed everyone", which word class is "careful"?',
+      quickOptions: ['An adjective describing work', 'A verb', 'An adverb describing a verb'],
+      quickAnswer: 'An adjective describing work',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use word formation when you meet a long new word in reading, or when your sentence needs a different form of a word you already know. A prefix at the front usually changes the meaning (un-, dis-, re-, mis-). A suffix at the end usually changes the word class: -tion, -ment, -ness and -ity make nouns; -ful, -less, -ous and -able make adjectives; -ly makes adverbs; -ise and -en make verbs.',
+      whenToUseEn: 'Use word formation when you meet a long new word in reading, or when your sentence needs a different form of a word you already know. A prefix at the front usually changes the meaning (un-, dis-, re-, mis-). A suffix at the end usually changes the word class: -tion, -ment, -ness and -ity make nouns; -ful, -less, -ous and -able make adjectives; -ly makes adverbs; -ise and -en make verbs.',
+      structure: 'Four-step check for any gap. 1) Read the whole sentence. 2) Decide the word class the gap needs: after a/the/this or a possessive word, usually a noun; before a noun or after be/seem/become, an adjective; describing a verb or adjective, an adverb. 3) Check the meaning: does the sentence need a negative prefix such as un-, in-, im-, ir-, dis- or mis-? 4) Build the word and check spelling: happy -> happiness (y becomes i), possible -> possibility, decide -> decision, rely -> reliable.',
+      rulesBn: [
+        'Noun suffixes: decide -> decision (-tion/-sion), develop -> development (-ment), happy -> happiness (-ness), possible -> possibility (-ity).',
+        'Adjective suffixes: care -> careful / careless (-ful = with, -less = without), danger -> dangerous (-ous), rely -> reliable (-able).',
+        'Adverb suffix: careful -> carefully, quick -> quickly. Watch happy -> happily (y becomes i).',
+        'Verb suffixes: modern -> modernise (-ise), wide -> widen (-en).',
+        'Negative prefixes: un- is the most common (unfair, unknown); im- before p, b, m (impossible, impatient); ir- before r (irregular); il- before l (illegal); dis- and mis- change actions (disagree, misunderstand).',
+        'Other prefixes: re- means again (rewrite, rebuild); over- means too much (overcook, overuse).',
+        'Sometimes two changes happen together: care -> careless -> carelessly; fortune -> fortunate -> unfortunately.',
+      ],
+      commonMistake: {
+        wrong: 'We need to organisation the files before Friday.',
+        right: 'We need to organise the files before Friday.',
+        noteBn: 'After "to" you need a verb. The suffix -tion makes a noun (organisation), so it cannot follow "to". Check the word class first, then build the word.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'The decision was difficult, but everyone accepted it.', bn: 'decide (verb) + -sion = decision (noun), after "The".' },
+        { en: 'Her happiness was clear when she saw the results.', bn: 'happy (adjective) -> happiness (noun); y becomes i before -ness.' },
+        { en: 'Be careful with the glass; it breaks easily.', bn: 'care + -ful = careful (adjective, "with care").' },
+        { en: 'A careless driver caused the accident.', bn: 'care + -less = careless (adjective, "without care").' },
+        { en: 'He drove carefully through the rain.', bn: 'careful + -ly = carefully (adverb describing "drove").' },
+        { en: 'It is impossible to finish today, so let us plan for tomorrow.', bn: 'im- + possible = impossible; im- comes before p.' },
+        { en: 'Please rewrite the first paragraph more clearly.', bn: 're- + write = rewrite (write again).' },
+        { en: 'Unfortunately, the train was cancelled.', bn: 'fortune -> fortunate -> unfortunately: a prefix and a suffix together.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-27-p1', lessonId: 'advanced-27', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Her careful work impressed everyone in the office.',
+          answer: 'Her careful work impressed everyone in the office.',
+          explanationBn: 'Care + -ful = careful, an adjective before the noun "work".',
+          explanationEn: 'Care + -ful = careful, an adjective before the noun "work".',
+        },
+        {
+          id: 'advanced-27-p2', lessonId: 'advanced-27', type: 'fill_blank',
+          prompt: 'Fill in with the right form of DECIDE: We made a quick ___ and left at once.',
+          promptBn: 'Fill in with the right form of DECIDE: We made a quick ___ and left at once.',
+          answer: 'decision',
+          explanationBn: 'After "a quick" the gap needs a noun: decide -> decision.',
+          explanationEn: 'After "a quick" the gap needs a noun: decide -> decision.',
+        },
+        {
+          id: 'advanced-27-p3', lessonId: 'advanced-27', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "It is impossible today, but we can rewrite the plan tomorrow."',
+          promptBn: 'Speaking: say aloud, "It is impossible today, but we can rewrite the plan tomorrow."',
+          answer: 'It is impossible today, but we can rewrite the plan tomorrow.',
+          explanationBn: 'Impossible uses im- before p; rewrite uses re- meaning again.',
+          explanationEn: 'Impossible uses im- before p; rewrite uses re- meaning again.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write 4 sentences about your studies or work. Use one noun form (decision, development, happiness or possibility), one adjective with -ful or -less, one adverb with -ly, and one negative word with un-, im- or dis-. Check each word class before you finish.',
+      promptEn: 'Writing task: write 4 sentences about your studies or work. Use one noun form (decision, development, happiness or possibility), one adjective with -ful or -less, one adverb with -ly, and one negative word with un-, im- or dis-. Check each word class before you finish.',
+      sampleAnswer:
+        'My decision to study every morning changed my routine. I am careful with new words and write them in a notebook. I review them quietly on the bus. It felt impossible at first, but now the habit is easy.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-27-q1', lessonId: 'advanced-27', type: 'mcq',
+          prompt: 'Choose the right form of HAPPY: Her ___ was clear when she smiled.',
+          options: ['happiness', 'happyly', 'unhappy'],
+          answer: 'happiness',
+          explanationBn: 'After "Her" the gap needs a noun: happy -> happiness, with y changing to i.',
+          explanationEn: 'After "Her" the gap needs a noun: happy -> happiness, with y changing to i.',
+        },
+        {
+          id: 'advanced-27-q2', lessonId: 'advanced-27', type: 'mcq',
+          prompt: 'Which prefix makes the opposite of "possible"?',
+          options: ['im- (impossible)', 'un- (unpossible)', 'dis- (dispossible)'],
+          answer: 'im- (impossible)',
+          explanationBn: 'Before p, the negative prefix is im-: impossible, impatient.',
+          explanationEn: 'Before p, the negative prefix is im-: impossible, impatient.',
+        },
+        {
+          id: 'advanced-27-q3', lessonId: 'advanced-27', type: 'fill_blank',
+          prompt: 'Fill in with the right form of CARE: He drove ___ through the rain. (adverb)',
+          answer: 'carefully',
+          explanationBn: 'Describing the verb "drove" needs an adverb: care -> careful -> carefully.',
+          explanationEn: 'Describing the verb "drove" needs an adverb: care -> careful -> carefully.',
+        },
+        {
+          id: 'advanced-27-q4', lessonId: 'advanced-27', type: 'mcq',
+          prompt: 'Choose the correct sentence:',
+          options: ['We need to organise the files.', 'We need to organisation the files.', 'We need to organised the files.'],
+          answer: 'We need to organise the files.',
+          explanationBn: 'After "to" use the base verb organise; organisation is a noun.',
+          explanationEn: 'After "to" use the base verb organise; organisation is a noun.',
+        },
+        {
+          id: 'advanced-27-q5', lessonId: 'advanced-27', type: 'matching',
+          prompt: 'Match each suffix with the word class it usually makes:',
+          promptBn: 'Match each suffix with the word class it usually makes:',
+          pairs: [
+            ['-tion / -ment / -ness', 'noun'],
+            ['-ful / -less / -ous', 'adjective'],
+            ['-ly', 'adverb'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Suffixes usually change the word class; prefixes usually change the meaning.',
+          explanationEn: 'Suffixes usually change the word class; prefixes usually change the meaning.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -7987,7 +8130,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

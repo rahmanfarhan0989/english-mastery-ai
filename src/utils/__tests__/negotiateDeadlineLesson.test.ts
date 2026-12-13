@@ -11,7 +11,7 @@ describe('negotiate a deadline speaking dialogue pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-26')).toHaveLength(1);
     expect(getNextLessonId('advanced-25')).toBe('advanced-26');
-    expect(getNextLessonId('advanced-26')).toBeUndefined();
+    expect(getNextLessonId('advanced-26')).toBe('advanced-27');
   });
   it('contains a dialogue, practice, a speaking task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-26');
