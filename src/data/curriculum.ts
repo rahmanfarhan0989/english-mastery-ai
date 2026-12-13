@@ -6521,6 +6521,148 @@ const ieltsSummaryCompletionLesson: LessonContent = {
 };
 
 
+const mixedConditionalsLesson: LessonContent = {
+  id: 'advanced-3',
+  courseId: 'advanced',
+  order: 3,
+  titleEn: 'Grammar: Mixed Conditionals — Past Cause, Present Result',
+  titleBn: 'Grammar: Mixed Conditionals — Past Cause, Present Result',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: Rafi did not save money last year, so he cannot buy a bike now. How can you join these two ideas with if?',
+      promptBn: 'Warm-up: Rafi did not save money last year, so he cannot buy a bike now. How can you join these two ideas with if?',
+      quickQuestion: 'Rafi did not save last year, so he cannot buy a bike now. Which sentence joins them correctly?',
+      quickOptions: ['If Rafi had saved money last year, he could buy a bike now.', 'If Rafi would save money last year, he could buy a bike now.', 'If Rafi had saved money last year, he could have buy a bike now.'],
+      quickAnswer: 'If Rafi had saved money last year, he could buy a bike now.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use mixed conditionals when the condition and the result are in different times: a past choice with a result now, or a present fact with a result in the past.',
+      whenToUseEn: 'Use mixed conditionals when the condition and the result are in different times: a past choice with a result now, or a present fact with a result in the past.',
+      structure: 'Two patterns: 1. Past cause, present result: If + past perfect (had + past participle), would/could/might + base verb. Example: If I had studied computing, I would work in IT now. 2. Present fact, past result: If + past simple (were for be), would/could/might have + past participle. Example: If I were braver, I would have spoken at the meeting yesterday. Ask two questions: When is the condition? When is the result? Then choose each half separately.',
+      rulesBn: [
+        'Past condition + present result: If + had + past participle, would + base verb. Time words like now, today and still often mark the present result.',
+        'Present or always-true condition + past result: If + past simple, would have + past participle.',
+        'Use were for all persons with be in the present half: If I were you, If she were here.',
+        'Never use would in the if half: If I had known, not If I would have known.',
+        'Do not add have to a present result: If I had saved, I could buy it now — not could have buy, and not would have bought now.',
+        'Both halves are unreal: the sentence imagines a different past or a different present, so the real situation is the opposite.',
+      ],
+      commonMistake: {
+        wrong: 'If I would have studied harder, I would have a better job now.',
+        right: 'If I had studied harder, I would have a better job now.',
+        noteBn: 'No would in the if half. A past condition uses had + past participle; a present result uses would + base verb.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'If Nadia had taken the morning bus, she would be at the office now.', bn: 'Past cause, present result: she did not take it, so she is not there now.' },
+        { en: 'If we had booked earlier, the hotel would be cheaper today.', bn: 'A past booking choice changes the price now.' },
+        { en: 'If I had learned to swim as a child, I could join the river trip today.', bn: 'A past skill gap limits a present choice.' },
+        { en: 'If the shop had repaired the roof last winter, the floor would not be wet now.', bn: 'Negative past condition, present result with would not.' },
+        { en: 'If Rafi were more patient, he would have waited for the second bus yesterday.', bn: 'Present character, past result: would have + past participle.' },
+        { en: 'If I spoke French, I would have understood the guide in Paris last week.', bn: 'A present ability I do not have, a past result that did not happen.' },
+        { en: 'If she were not afraid of heights, she would have climbed the tower with us.', bn: 'Always-true fear, one past event.' },
+        { en: 'If this road were wider, the ambulance would have arrived sooner.', bn: 'Present fact about the road, past result about the arrival.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-3-p1', lessonId: 'advanced-3', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'If I had saved money last year, I could buy a bike now.',
+          answer: 'If I had saved money last year, I could buy a bike now.',
+          explanationBn: 'Past cause with had saved, present result with could buy now.',
+          explanationEn: 'Past cause with had saved, present result with could buy now.',
+        },
+        {
+          id: 'advanced-3-p2', lessonId: 'advanced-3', type: 'fill_blank',
+          prompt: 'Fill in: If she ___ (be) braver, she would have asked the question yesterday.',
+          promptBn: 'Fill in: If she ___ (be) braver, she would have asked the question yesterday.',
+          answer: 'were',
+          explanationBn: 'A present fact uses past simple in the if half, and be becomes were for all persons.',
+          explanationEn: 'A present fact uses past simple in the if half, and be becomes were for all persons.',
+        },
+        {
+          id: 'advanced-3-p3', lessonId: 'advanced-3', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "If I had started earlier, I would be finished now."',
+          promptBn: 'Speaking: say aloud, "If I had started earlier, I would be finished now."',
+          answer: 'If I had started earlier, I would be finished now.',
+          explanationBn: 'Say the two times clearly: had started in the past, would be finished now.',
+          explanationEn: 'Say the two times clearly: had started in the past, would be finished now.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write 4 sentences about your own life. Two past cause, present result sentences (If I had..., I would... now) and two present fact, past result sentences (If I were..., I would have...). Underline the time words now/today or yesterday/last week.',
+      promptEn: 'Writing task: write 4 sentences about your own life. Two past cause, present result sentences (If I had..., I would... now) and two present fact, past result sentences (If I were..., I would have...). Underline the time words now/today or yesterday/last week.',
+      sampleAnswer:
+        'If I had practised English every day last year, I would speak more confidently now. If we had left home earlier, we would be at the station already. If I were better at maths, I would have passed the test last month. If Rafi spoke Arabic, he would have helped the visitors yesterday.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-3-q1', lessonId: 'advanced-3', type: 'mcq',
+          prompt: 'If I had taken that job in 2022, I ___ in Dhaka now.',
+          options: ['would live', 'would have lived', 'will live'],
+          answer: 'would live',
+          explanationBn: 'The result is now, so use would + base verb, without have.',
+          explanationEn: 'The result is now, so use would + base verb, without have.',
+        },
+        {
+          id: 'advanced-3-q2', lessonId: 'advanced-3', type: 'mcq',
+          prompt: 'If he were taller, he ___ the top shelf yesterday.',
+          options: ['would have reached', 'would reach now', 'had reached'],
+          answer: 'would have reached',
+          explanationBn: 'Present fact, past result: would have + past participle.',
+          explanationEn: 'Present fact, past result: would have + past participle.',
+        },
+        {
+          id: 'advanced-3-q3', lessonId: 'advanced-3', type: 'fill_blank',
+          prompt: 'Fill in one word: If we ___ booked earlier, the tickets would be cheaper today.',
+          answer: 'had',
+          explanationBn: 'A past condition needs had + past participle: If we had booked earlier.',
+          explanationEn: 'A past condition needs had + past participle: If we had booked earlier.',
+        },
+        {
+          id: 'advanced-3-q4', lessonId: 'advanced-3', type: 'mcq',
+          prompt: 'Which sentence is correct?',
+          options: ['If I had known, I would help you now.', 'If I would have known, I would help you now.', 'If I had known, I would have help you now.'],
+          answer: 'If I had known, I would help you now.',
+          explanationBn: 'No would in the if half, and a present result takes would + base verb.',
+          explanationEn: 'No would in the if half, and a present result takes would + base verb.',
+        },
+        {
+          id: 'advanced-3-q5', lessonId: 'advanced-3', type: 'matching',
+          prompt: 'Match each half with its time:',
+          promptBn: 'Match each half with its time:',
+          pairs: [
+            ['If I had saved', 'past condition'],
+            ['I could buy it now', 'present result'],
+            ['I would have helped yesterday', 'past result'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Choose each half by its own time: condition time and result time can differ.',
+          explanationEn: 'Choose each half by its own time: condition time and result time can differ.',
+        },
+      ],
+    },
+  },
+};
+
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -6529,7 +6671,6 @@ const upperSyllabus: Array<{
   titleEn: string;
   titleBn: string;
 }> = [
-  { id: 'advanced-3', courseId: 'advanced', order: 3, titleEn: 'Mixed Conditionals', titleBn: 'Mixed Conditionals' },
   { id: 'advanced-4', courseId: 'advanced', order: 4, titleEn: 'Linking Words', titleBn: 'Linking Words' },
 ];
 
@@ -6541,7 +6682,7 @@ const foundationBuilt = [
 
 const builderBuilt = [...builderSeeds.map(buildLesson), doctorLesson, weatherLesson, announcementLesson, storyWritingLesson, changePlanLesson, a2QuizLesson, ieltsHeadingsLesson];
 
-const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, formalWritingLesson, debateArgumentLesson, b2QuizLesson, ieltsWritingTask1Lesson, reportedSpeechLesson, ...upperSyllabus.map((item) =>
+const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesson, interviewListeningLesson, b1StoryWritingLesson, agreeDisagreeLesson, b1QuizLesson, ieltsFormLesson, passiveVoiceLesson, conditionalDialogueLesson, opinionVocabularyLesson, newsBulletinLesson, paragraphWritingLesson, smallTalkLesson, b1Quiz2Lesson, ieltsSpeakingPart1Lesson, relativeClausesLesson, problemSolvingDialogueLesson, workplaceCollocationsLesson, talkListeningLesson, formalWritingLesson, debateArgumentLesson, b2QuizLesson, ieltsWritingTask1Lesson, reportedSpeechLesson, mixedConditionalsLesson, ...upperSyllabus.map((item) =>
   buildLesson({
     id: item.id,
     courseId: item.courseId,
