@@ -6234,6 +6234,149 @@ const reportedSpeechLesson: LessonContent = {
   },
 };
 
+// Quiz: B2 Second Check — review chart writing, strong adjectives, opinion
+// reading and writing, and meeting action points in one place.
+const b2Quiz2Lesson: LessonContent = {
+  id: 'advanced-17',
+  courseId: 'advanced',
+  order: 17,
+  titleEn: 'Quiz: B2 Second Check — Charts, Opinions & Meetings',
+  titleBn: 'Quiz: B2 Second Check — Charts, Opinions & Meetings',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you have finished five more B2 lessons — IELTS chart writing, strong adjectives, opinion article reading, opinion essay writing and meeting action points. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      promptBn: 'Warm-up: you have finished five more B2 lessons — IELTS chart writing, strong adjectives, opinion article reading, opinion essay writing and meeting action points. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      quickQuestion: 'In an IELTS Writing Task 1 overview, what should you avoid?',
+      quickOptions: ['Specific numbers', 'The main trend', 'A comparison'],
+      quickAnswer: 'Specific numbers',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this check after the five B2 lessons from chart writing to meeting action points. It shows which topics are strong and which ones need one more round of practice.',
+      whenToUseEn: 'Use this check after the five B2 lessons from chart writing to meeting action points. It shows which topics are strong and which ones need one more round of practice.',
+      structure: 'Check one topic at a time: 1. Chart writing — introduction, overview with no numbers, two detail groups. 2. Strong adjectives — absolutely exhausted, not very exhausted. 3. Opinion reading — the writer view, reasons and evidence, other views. 4. Opinion essay — clear view, two developed reasons, conclusion in new words. 5. Meetings — action point, owner, by-deadline, final check. Mark each topic: strong or review.',
+      rulesBn: [
+        'Read each example line and say the rule behind it before you look at the quiz — a quiz checks what you can use, not what you can remember.',
+        'Chart writing: the overview gives the big picture with no numbers; save numbers for the detail paragraphs.',
+        'Strong adjectives take absolutely, really or completely — not very: absolutely exhausted, really fascinating.',
+        'In an opinion article, separate the writer view from other people views, then check the evidence.',
+        'In an opinion essay, develop each reason with an explanation or example, and add no new idea in the conclusion.',
+        'A meeting action point needs a person and a deadline: Sara will book the room by Thursday.',
+      ],
+      commonMistake: {
+        wrong: 'Overall, sales rose from 20 to 90. I was very exhausted. Someone will do it soon.',
+        right: 'Overall, sales rose sharply over the period. I was absolutely exhausted. Sara will book the room by Thursday.',
+        noteBn: 'No numbers in the overview, absolutely with a strong adjective, and a named owner with a by-deadline.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Overall, bus use rose steadily, while car use fell over the period.', bn: 'Chart writing: overview with the main trend and no numbers.' },
+        { en: 'The figure increased sharply from 20% in 2010 to 55% in 2020.', bn: 'Chart writing: detail group with numbers and a comparison.' },
+        { en: 'After the long walk, we were absolutely exhausted.', bn: 'Strong adjective: absolutely exhausted, not very exhausted.' },
+        { en: 'The new museum is really fascinating for children.', bn: 'Strong adjective: really fascinating.' },
+        { en: 'The writer argues that parks need more trees, and gives shade as evidence.', bn: 'Opinion reading: writer view plus evidence.' },
+        { en: 'Some shop owners disagree, but the writer answers their worry about parking.', bn: 'Opinion reading: other view, then the writer answer.' },
+        { en: 'In my view, schools should teach cooking because it builds a life skill.', bn: 'Opinion essay: clear view with a reason.' },
+        { en: 'So, action point: Rafi will print the list by Friday. Is that clear?', bn: 'Meeting: action, owner, by-deadline and a check.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-17-p1', lessonId: 'advanced-17', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Overall, bus use rose steadily over the period.',
+          answer: 'Overall, bus use rose steadily over the period.',
+          explanationBn: 'An overview starts with Overall and gives the main trend with no numbers.',
+          explanationEn: 'An overview starts with Overall and gives the main trend with no numbers.',
+        },
+        {
+          id: 'advanced-17-p2', lessonId: 'advanced-17', type: 'fill_blank',
+          prompt: 'Fill in: After the long walk, we were ___ exhausted.',
+          promptBn: 'Fill in: After the long walk, we were ___ exhausted.',
+          answer: 'absolutely',
+          explanationBn: 'Strong adjectives like exhausted take absolutely, not very.',
+          explanationEn: 'Strong adjectives like exhausted take absolutely, not very.',
+        },
+        {
+          id: 'advanced-17-p3', lessonId: 'advanced-17', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Sara will book the room by Thursday. Is that clear?"',
+          promptBn: 'Speaking: say aloud, "Sara will book the room by Thursday. Is that clear?"',
+          answer: 'Sara will book the room by Thursday. Is that clear?',
+          explanationBn: 'A clear action point names the person, the job and the deadline, then checks.',
+          explanationEn: 'A clear action point names the person, the job and the deadline, then checks.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing check: write 4 sentences, one for each weak topic you found: one chart overview sentence with no numbers, one strong-adjective sentence, one opinion sentence with a reason, and one meeting action point with a name and a by-deadline. Then read your sentences aloud.',
+      promptEn: 'Writing check: write 4 sentences, one for each weak topic you found: one chart overview sentence with no numbers, one strong-adjective sentence, one opinion sentence with a reason, and one meeting action point with a name and a by-deadline. Then read your sentences aloud.',
+      sampleAnswer:
+        'Overall, online classes became more popular over the period. The first lesson was really fascinating. In my view, schools should teach cooking because it builds a life skill. Rafi will print the list by Friday.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-17-q1', lessonId: 'advanced-17', type: 'mcq',
+          prompt: 'Which sentence is a good IELTS Writing Task 1 overview?',
+          options: ['Overall, bus use rose steadily, while car use fell.', 'Overall, bus use rose from 20% to 55%.', 'I think buses are better than cars.'],
+          answer: 'Overall, bus use rose steadily, while car use fell.',
+          explanationBn: 'An overview gives the main trend with no numbers and no opinion.',
+          explanationEn: 'An overview gives the main trend with no numbers and no opinion.',
+        },
+        {
+          id: 'advanced-17-q2', lessonId: 'advanced-17', type: 'mcq',
+          prompt: 'After the long walk, we were ___ exhausted.',
+          options: ['absolutely', 'very', 'more'],
+          answer: 'absolutely',
+          explanationBn: 'Exhausted is a strong adjective, so use absolutely, not very.',
+          explanationEn: 'Exhausted is a strong adjective, so use absolutely, not very.',
+        },
+        {
+          id: 'advanced-17-q3', lessonId: 'advanced-17', type: 'fill_blank',
+          prompt: 'Fill in: In my view, schools should teach cooking ___ it builds a life skill.',
+          answer: 'because',
+          explanationBn: 'Because introduces the reason for your view in an opinion essay.',
+          explanationEn: 'Because introduces the reason for your view in an opinion essay.',
+        },
+        {
+          id: 'advanced-17-q4', lessonId: 'advanced-17', type: 'mcq',
+          prompt: 'Which is a clear meeting action point?',
+          options: ['Sara will book the room by Thursday.', 'Someone will do it soon.', 'We should think about the room.'],
+          answer: 'Sara will book the room by Thursday.',
+          explanationBn: 'A clear action point names the person, the job and the by-deadline.',
+          explanationEn: 'A clear action point names the person, the job and the by-deadline.',
+        },
+        {
+          id: 'advanced-17-q5', lessonId: 'advanced-17', type: 'matching',
+          prompt: 'Match each line with its job:',
+          promptBn: 'Match each line with its job:',
+          pairs: [
+            ['Overall, sales rose sharply.', 'chart overview, no numbers'],
+            ['The writer argues that parks need trees.', 'writer view in an opinion article'],
+            ['To sum up, cooking is a life skill.', 'opinion essay conclusion'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Overall starts a chart overview, argues shows the writer view, and To sum up closes an essay.',
+          explanationEn: 'Overall starts a chart overview, argues shows the writer view, and To sum up closes an essay.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -6282,7 +6425,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

@@ -11,7 +11,7 @@ describe('B2 meeting action points communication pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-16')).toHaveLength(1);
     expect(getNextLessonId('advanced-15')).toBe('advanced-16');
-    expect(getNextLessonId('advanced-16')).toBeUndefined();
+    expect(getNextLessonId('advanced-16')).toBe('advanced-17');
   });
 
   it('contains examples, practice, a speaking task and answerable quiz questions', () => {
