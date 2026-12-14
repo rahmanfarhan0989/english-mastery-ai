@@ -11,7 +11,7 @@ describe('discussion listening pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-36')).toHaveLength(1);
     expect(getNextLessonId('advanced-35')).toBe('advanced-36');
-    expect(getNextLessonId('advanced-36')).toBeUndefined();
+    expect(getNextLessonId('advanced-36')).toBe('advanced-37');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-36');

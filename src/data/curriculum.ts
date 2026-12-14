@@ -9368,6 +9368,149 @@ const discussionListeningLesson: LessonContent = {
   },
 };
 
+
+const articleWritingLesson: LessonContent = {
+  id: 'advanced-37',
+  courseId: 'advanced',
+  order: 37,
+  titleEn: 'Writing: Write an Article Readers Want to Finish',
+  titleBn: 'Writing: Write an Article Readers Want to Finish',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you see two titles for a student website: "My Hobby" and "The Ten-Minute Hobby That Saved My Sundays". Which one makes you want to read, and why?',
+      promptBn: 'Warm-up: you see two titles for a student website: "My Hobby" and "The Ten-Minute Hobby That Saved My Sundays". Which one makes you want to read, and why?',
+      quickQuestion: 'What is the main job of an article title?',
+      quickOptions: ['make the right reader curious', 'list every idea in the text', 'sound as formal as possible'],
+      quickAnswer: 'make the right reader curious',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this pattern when you write for a magazine, school website or newsletter and your reader can stop reading at any line. An article is not an essay with a title on top: it speaks to a known reader, shares a personal angle and keeps that reader moving to the end.',
+      whenToUseEn: 'Use this pattern when you write for a magazine, school website or newsletter and your reader can stop reading at any line. An article is not an essay with a title on top: it speaks to a known reader, shares a personal angle and keeps that reader moving to the end.',
+      structure: 'Four parts: 1. Title: short and specific, with a promise, a contrast or a direct line to the reader. 2. Hook opening: two or three sentences with a small scene, a surprising personal fact or a rhetorical line such as "Have you ever...?" 3. Body: one paragraph for each content point, idea then reason then a concrete personal example. 4. Send-off: a final thought, a small recommendation or a line that hands the topic back to the reader. For a B2 practice article, aim for about 140-190 words.',
+      rulesBn: [
+        'Know your reader before you write: students, club members and parents need different examples and a different tone.',
+        'Answer every content point in the task. A lively style cannot save a missing point.',
+        'Talk to the reader with you and we, and use I for your own experience. Contractions are natural here; slang and text-speak are not.',
+        'Make examples concrete: one real moment ("my notebook lived beside the kettle") beats a general claim ("it was very useful").',
+        'Link paragraphs with simple signals: What is more, That said, Above all, In the end. One linker per move is enough.',
+        'Vary sentence length: a short sentence after two longer ones gives the reader a small push forward.',
+        'End by returning to the opening idea or inviting the reader to try one small step. Do not add a brand-new topic in the last line.',
+      ],
+      commonMistake: {
+        wrong: 'In this article I will discuss my hobby. Firstly, it is good. Secondly, it is interesting. In conclusion, my hobby is very good.',
+        right: 'Ten quiet minutes changed my Sundays. I started sketching the view from our balcony, and soon the whole week felt calmer. Would a small ritual do the same for you?',
+        noteBn: 'The first version announces the topic like a school essay. An article opens with a scene or a hook, speaks to the reader and ends with a thought the reader can carry away.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Title: "The Ten-Minute Hobby That Saved My Sundays"', bn: 'A specific promise in the title, not a label.' },
+        { en: '"Have you ever reached Sunday night and felt the weekend never really happened?"', bn: 'Hook: a rhetorical line the reader answers in their head.' },
+        { en: '"That was me last winter, until a cheap sketchbook moved in beside our kettle."', bn: 'Personal scene: small, concrete and easy to picture.' },
+        { en: '"I draw for ten minutes while the tea brews. Some pages are honestly terrible, and that is the point."', bn: 'Personal angle with a light, honest tone.' },
+        { en: '"What is more, the habit costs almost nothing, so there is no excuse to skip it."', bn: 'Second content point with a simple linker.' },
+        { en: '"That said, you do not need to copy my hobby. A short walk or three lines in a notebook can do the same job."', bn: 'Advice that widens the idea for the reader.' },
+        { en: '"Above all, keep it small enough to survive a busy week."', bn: 'Above all marks the most important advice.' },
+        { en: '"So, what will your ten minutes look like this Sunday?"', bn: 'Send-off: the topic is handed back to the reader.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-37-p1', lessonId: 'advanced-37', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Have you ever reached Sunday night and felt the weekend never really happened?',
+          answer: 'Have you ever reached Sunday night and felt the weekend never really happened?',
+          explanationBn: 'A rhetorical opening line makes the reader think of their own experience.',
+          explanationEn: 'A rhetorical opening line makes the reader think of their own experience.',
+        },
+        {
+          id: 'advanced-37-p2', lessonId: 'advanced-37', type: 'fill_blank',
+          prompt: '___ all, keep the habit small enough to survive a busy week.',
+          promptBn: '___ all, keep the habit small enough to survive a busy week.',
+          answer: 'Above',
+          explanationBn: 'Above all introduces the most important point or piece of advice.',
+          explanationEn: 'Above all introduces the most important point or piece of advice.',
+        },
+        {
+          id: 'advanced-37-p3', lessonId: 'advanced-37', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "So, what will your ten minutes look like this Sunday?"',
+          promptBn: 'Speaking: say aloud, "So, what will your ten minutes look like this Sunday?"',
+          answer: 'So, what will your ten minutes look like this Sunday?',
+          explanationBn: 'A closing line to the reader makes the ending memorable.',
+          explanationEn: 'A closing line to the reader makes the ending memorable.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: a student website asks: "What small habit has improved your week? Why does it help, and what advice would you give other students?" Write an article of about 140-190 words with a specific title, a hook opening, one paragraph for each point with a concrete personal example, and a send-off line to the reader.',
+      promptEn: 'Writing task: a student website asks: "What small habit has improved your week? Why does it help, and what advice would you give other students?" Write an article of about 140-190 words with a specific title, a hook opening, one paragraph for each point with a concrete personal example, and a send-off line to the reader.',
+      sampleAnswer:
+        'The Notebook by the Kettle\nHave you ever reached Sunday night and felt the weekend never really happened? That was me last winter, until a cheap notebook moved in beside our kettle. While the tea brews each morning, I write three lines: one plan, one worry and one small thing I am glad about. Some entries are honestly dull, and that is fine. What is more, the habit costs almost nothing and takes less time than checking my phone, so I rarely skip it. That said, you do not need my exact routine. A short walk after lunch or ten minutes of music can do the same job. Above all, keep it small enough to survive your busiest week. So, where will your notebook live?',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-37-q1', lessonId: 'advanced-37', type: 'mcq',
+          prompt: 'Which opening best fits an article for a student website?',
+          options: ['In this article I will discuss habits.', 'Have you ever reached Sunday night and felt the weekend never really happened?', 'Habits are defined as regular practices.'],
+          answer: 'Have you ever reached Sunday night and felt the weekend never really happened?',
+          explanationBn: 'A hook speaks to the reader instead of announcing the topic.',
+          explanationEn: 'A hook speaks to the reader instead of announcing the topic.',
+        },
+        {
+          id: 'advanced-37-q2', lessonId: 'advanced-37', type: 'mcq',
+          prompt: 'The task asks three content points. What should the body do?',
+          options: ['Answer each point, with a reason or example.', 'Answer the easiest point in great detail.', 'Repeat the title in every paragraph.'],
+          answer: 'Answer each point, with a reason or example.',
+          explanationBn: 'Every content point must be answered; style cannot replace a missing point.',
+          explanationEn: 'Every content point must be answered; style cannot replace a missing point.',
+        },
+        {
+          id: 'advanced-37-q3', lessonId: 'advanced-37', type: 'fill_blank',
+          prompt: 'That ___, you do not need my exact routine; a short walk can do the same job.',
+          answer: 'said',
+          explanationBn: 'That said introduces a contrasting or limiting idea.',
+          explanationEn: 'That said introduces a contrasting or limiting idea.',
+        },
+        {
+          id: 'advanced-37-q4', lessonId: 'advanced-37', type: 'mcq',
+          prompt: 'Which example is most concrete for an article?',
+          options: ['My hobby is very useful and interesting.', 'A cheap notebook moved in beside our kettle, and I write three lines while the tea brews.', 'Many people have hobbies in modern society.'],
+          answer: 'A cheap notebook moved in beside our kettle, and I write three lines while the tea brews.',
+          explanationBn: 'A small real scene is easier to picture and remember than a general claim.',
+          explanationEn: 'A small real scene is easier to picture and remember than a general claim.',
+        },
+        {
+          id: 'advanced-37-q5', lessonId: 'advanced-37', type: 'matching',
+          prompt: 'Match each article part with its job:',
+          promptBn: 'Match each article part with its job:',
+          pairs: [
+            ['Title', 'make the right reader curious'],
+            ['Hook opening', 'pull the reader into the topic'],
+            ['Send-off', 'leave a final thought with the reader'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Title, hook and send-off each keep a browsing reader reading.',
+          explanationEn: 'Title, hook and send-off each keep a browsing reader reading.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -9414,7 +9557,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
