@@ -9654,6 +9654,148 @@ const politeRefusalLesson: LessonContent = {
 };
 
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
+const b2Quiz5Lesson: LessonContent = {
+  id: 'advanced-39',
+  courseId: 'advanced',
+  order: 39,
+  titleEn: 'Quiz: B2 Fifth Check — Evidence, Services, Clarifying & Saying No',
+  titleBn: 'Quiz: B2 Fifth Check — Evidence, Services, Clarifying & Saying No',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you have finished seven more B2 lessons — IELTS True, False or Not Given, have something done, clarifying questions, dependent prepositions, discussion listening, article writing and saying no politely. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      promptBn: 'Warm-up: you have finished seven more B2 lessons — IELTS True, False or Not Given, have something done, clarifying questions, dependent prepositions, discussion listening, article writing and saying no politely. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      quickQuestion: 'A text says nothing about the price of a course. A statement gives a price. What is the answer?',
+      quickOptions: ['Not Given', 'False', 'True'],
+      quickAnswer: 'Not Given',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this check after the seven B2 lessons from True, False or Not Given to saying no politely. It shows which topics are strong and which ones need one more round of practice.',
+      whenToUseEn: 'Use this check after the seven B2 lessons from True, False or Not Given to saying no politely. It shows which topics are strong and which ones need one more round of practice.',
+      structure: 'Check one topic at a time: 1. True, False or Not Given — judge only the text, watch limiting words. 2. Have something done — have + object + past participle for a service. 3. Clarifying — echo, ask, then say it back to check. 4. Dependent prepositions — learn the whole pair, for example depend on. 5. Discussion listening — note who says what, with their reason and signal. 6. Article writing — title, hook, body, send-off for a reader. 7. Saying no — thanks, softened no, one reason, a real alternative. Mark each topic: strong or review.',
+      rulesBn: [
+        'Missing information is Not Given, not False; False needs words in the text that contradict the statement.',
+        'For a service someone does for you, use have + object + past participle: I had my phone repaired.',
+        'When you do not understand, ask early and say the point back in your own words to check it.',
+        'Learn preposition pairs as one unit: interested in, good at, depend on, apologise for.',
+        'In a discussion, separate each speaker and note agreement, partial agreement or a changed mind.',
+        'An article speaks to a reader: a clear title, a hook, short paragraphs and a send-off, not an essay announcement.',
+        'Say no with thanks, one short reason and a real alternative; a fake maybe helps nobody.',
+      ],
+      commonMistake: {
+        wrong: 'The text does not say it, so it is False. I repaired my phone at the shop yesterday, I did it myself. It depends of the weather.',
+        right: 'The text does not say it, so it is Not Given. I had my phone repaired at the shop yesterday. It depends on the weather.',
+        noteBn: 'Judge only the text, use have something done for services, and learn depend on as a whole pair.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'The text gives no price, so the price statement is Not Given.', bn: 'True, False or Not Given: missing information is not a contradiction.' },
+        { en: 'I had my bicycle serviced before the long ride.', bn: 'Have something done: have + object + past participle.' },
+        { en: 'Sorry, do you mean the morning class or the evening class?', bn: 'Clarifying: offer the two possible meanings.' },
+        { en: 'So, if I understand correctly, we meet on Friday, not Thursday.', bn: 'Checking: say the point back in your own words.' },
+        { en: 'She is interested in photography and good at editing.', bn: 'Dependent prepositions: interested in, good at.' },
+        { en: 'Omar partly agrees: he likes evening classes, but the bus home is a problem.', bn: 'Discussion listening: who says what, with a reason.' },
+        { en: 'A small garden taught our street to share.', bn: 'Article title: clear, personal and interesting for a reader.' },
+        { en: 'Thank you for asking. I am afraid I cannot help this weekend, but I can help on Tuesday.', bn: 'Saying no: thanks, softened no, reason, real alternative.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-39-p1', lessonId: 'advanced-39', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I had my bicycle serviced before the long ride.',
+          answer: 'I had my bicycle serviced before the long ride.',
+          explanationBn: 'Have + object + past participle shows a service someone did for you.',
+          explanationEn: 'Have + object + past participle shows a service someone did for you.',
+        },
+        {
+          id: 'advanced-39-p2', lessonId: 'advanced-39', type: 'fill_blank',
+          prompt: 'Fill in: Our plan depends ___ the weather. (one preposition)',
+          promptBn: 'Fill in: Our plan depends ___ the weather. (one preposition)',
+          answer: 'on',
+          explanationBn: 'Depend on is a fixed pair; depend of is not correct.',
+          explanationEn: 'Depend on is a fixed pair; depend of is not correct.',
+        },
+        {
+          id: 'advanced-39-p3', lessonId: 'advanced-39', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Thank you for asking. I am afraid I cannot help this weekend, but I can help on Tuesday."',
+          promptBn: 'Speaking: say aloud, "Thank you for asking. I am afraid I cannot help this weekend, but I can help on Tuesday."',
+          answer: 'Thank you for asking. I am afraid I cannot help this weekend, but I can help on Tuesday.',
+          explanationBn: 'A polite refusal gives thanks, a softened no and a real alternative.',
+          explanationEn: 'A polite refusal gives thanks, a softened no and a real alternative.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing check: write 4 sentences, one for each weak topic you found: one have-something-done sentence, one dependent-preposition sentence, one article opening line for a reader, and one polite refusal with an alternative. Then read your sentences aloud.',
+      promptEn: 'Writing check: write 4 sentences, one for each weak topic you found: one have-something-done sentence, one dependent-preposition sentence, one article opening line for a reader, and one polite refusal with an alternative. Then read your sentences aloud.',
+      sampleAnswer:
+        'I had my bicycle serviced before the long ride. Our plan depends on the weather, and I am interested in the morning route. A small garden taught our street to share. Thank you for asking; I am afraid I cannot help this weekend, but I can help on Tuesday.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-39-q1', lessonId: 'advanced-39', type: 'mcq',
+          prompt: 'A text says a club opened in 2018. A statement says it opened in 2019. What is the answer?',
+          options: ['False', 'Not Given', 'True'],
+          answer: 'False',
+          explanationBn: 'The text contradicts the year, so the statement is False, not Not Given.',
+          explanationEn: 'The text contradicts the year, so the statement is False, not Not Given.',
+        },
+        {
+          id: 'advanced-39-q2', lessonId: 'advanced-39', type: 'mcq',
+          prompt: 'Which sentence means a shop did the work for you?',
+          options: ['I had my phone repaired yesterday.', 'I repaired my phone yesterday myself.', 'I have repair my phone yesterday.'],
+          answer: 'I had my phone repaired yesterday.',
+          explanationBn: 'Had + object + past participle shows a service done by someone else.',
+          explanationEn: 'Had + object + past participle shows a service done by someone else.',
+        },
+        {
+          id: 'advanced-39-q3', lessonId: 'advanced-39', type: 'fill_blank',
+          prompt: 'Fill in: She apologised ___ arriving late. (one preposition)',
+          answer: 'for',
+          explanationBn: 'Apologise for + the reason; apologise to + the person.',
+          explanationEn: 'Apologise for + the reason; apologise to + the person.',
+        },
+        {
+          id: 'advanced-39-q4', lessonId: 'advanced-39', type: 'mcq',
+          prompt: 'In a discussion, Sara first supports evening classes, then says the late bus changes her mind. What should your note say?',
+          options: ['Sara changed her mind because of the late bus', 'Sara never liked evening classes', 'Sara agrees with everyone'],
+          answer: 'Sara changed her mind because of the late bus',
+          explanationBn: 'Note each speaker, their final view and the reason for any change.',
+          explanationEn: 'Note each speaker, their final view and the reason for any change.',
+        },
+        {
+          id: 'advanced-39-q5', lessonId: 'advanced-39', type: 'matching',
+          prompt: 'Match each line with its job:',
+          promptBn: 'Match each line with its job:',
+          pairs: [
+            ['Do you mean Friday or Thursday?', 'clarifying question'],
+            ['A small garden taught our street to share.', 'article title'],
+            ['I cannot help this weekend, but I can help on Tuesday.', 'polite refusal with alternative'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Clarifying offers the possible meanings, an article title invites a reader, and a polite refusal offers a real alternative.',
+          explanationEn: 'Clarifying offers the possible meanings, an article title invites a reader, and a polite refusal offers a real alternative.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -9699,7 +9841,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

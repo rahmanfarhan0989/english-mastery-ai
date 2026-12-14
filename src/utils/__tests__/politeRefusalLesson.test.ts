@@ -11,7 +11,7 @@ describe('polite refusal pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-38')).toHaveLength(1);
     expect(getNextLessonId('advanced-37')).toBe('advanced-38');
-    expect(getNextLessonId('advanced-38')).toBeUndefined();
+    expect(getNextLessonId('advanced-38')).toBe('advanced-39');
   });
   it('contains examples, practice, a speaking task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-38');
