@@ -11,7 +11,7 @@ describe('Wish and if only grammar pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-41')).toHaveLength(1);
     expect(getNextLessonId('advanced-40')).toBe('advanced-41');
-    expect(getNextLessonId('advanced-41')).toBeUndefined();
+    expect(getNextLessonId('advanced-41')).toBe('advanced-42');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-41');

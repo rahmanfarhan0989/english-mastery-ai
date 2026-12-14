@@ -10081,6 +10081,147 @@ const wishIfOnlyLesson: LessonContent = {
   },
 };
 
+const phoneMessageLesson: LessonContent = {
+  id: 'advanced-42',
+  courseId: 'advanced',
+  order: 42,
+  titleEn: 'Speaking Dialogue: Ask the Right Questions and Take a Message',
+  titleBn: 'Speaking Dialogue: Ask the Right Questions and Take a Message',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a caller asks for your manager, who is in a meeting. Say one polite sentence that offers help instead of only saying she is busy.',
+      promptBn: 'Warm-up: a caller asks for your manager, who is in a meeting. Say one polite sentence that offers help instead of only saying she is busy.',
+      quickQuestion: 'Which reply is most helpful on the phone?',
+      quickOptions: ['I am afraid she is in a meeting. Can I take a message?', 'She is busy. Call later.', 'Who are you? Why do you want her?'],
+      quickAnswer: 'I am afraid she is in a meeting. Can I take a message?',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this pattern when you answer a call for someone who is not available, or when you call and must leave a message. On the phone nobody can see your face, so your words must carry the name, the reason, the number and the next step clearly.',
+      whenToUseEn: 'Use this pattern when you answer a call for someone who is not available, or when you call and must leave a message. On the phone nobody can see your face, so your words must carry the name, the reason, the number and the next step clearly.',
+      structure: 'Dialogue: Caller: Hello, could I speak to Ms Rahman, please? You: I am afraid she is with a client until three. Can I take a message? Caller: Yes, please. This is Tanvir from City Print. Could you ask her to call me about Friday delivery? You: Of course. May I take your number? Caller: It is 01712 345 678. You: Let me read that back: 01712 345 678. Is that right? Caller: Yes, thank you. You: I will pass the message on as soon as she is free. Goodbye. The four message facts are who called, where from, what about, and the number to call back.',
+      rulesBn: [
+        'Say who you are first: This is Nadia from Bright School, or Nadia speaking. Use this is or it is, not I am, when you identify yourself on a call.',
+        'Ask for a person politely: Could I speak to Mr Karim, please? If that person is you, answer: Speaking.',
+        'When someone is unavailable, soften it and offer the next step: I am afraid he is not in today. Would you like to leave a message?',
+        'Ask for the four facts in order: name, organisation, reason, and callback number. Spell a difficult name letter by letter and say numbers in small groups.',
+        'Always read the number and any time or date back, then wait for yes. Reading back catches one wrong digit before it costs a lost call.',
+        'Close with a promise you can keep: I will give her the message today, then thank the caller and say goodbye. Do not promise a callback time you do not control.',
+      ],
+      commonMistake: {
+        wrong: 'I am Tanvir. Give me Ms Rahman. My number is 01712345678, tell her quickly.',
+        right: 'This is Tanvir from City Print. Could I speak to Ms Rahman, please? If she is busy, could you ask her to call me on 01712 345 678?',
+        noteBn: 'Use this is for your name on the phone, ask politely, and say the number in groups so it can be written down.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Good morning, Green Clinic, Sara speaking. How can I help you?', bn: 'Answering for an organisation: place, name, offer of help.' },
+        { en: 'Hello, this is Arif from North Travel. Could I speak to the accounts team, please?', bn: 'Caller identifies himself before asking for someone.' },
+        { en: 'Speaking. Oh, hello, Mr Das. Thank you for calling back.', bn: 'Speaking means: I am the person you asked for.' },
+        { en: 'I am afraid Dr Sen is with a patient. Can I take a message?', bn: 'Unavailable person: soften, then offer a message.' },
+        { en: 'May I ask who is calling, please? And could you spell your surname for me?', bn: 'Ask for the name and spelling politely.' },
+        { en: 'Could you ask him to call me about the invoice before Thursday?', bn: 'A clear message: action, topic and time limit.' },
+        { en: 'Let me read that back: 01998 220 431. Did I get that right?', bn: 'Read the number back and wait for confirmation.' },
+        { en: 'Thank you. I will pass your message on this afternoon. Goodbye.', bn: 'Close with a promise you control, thanks and goodbye.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-42-p1', lessonId: 'advanced-42', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I am afraid she is in a meeting. Can I take a message?',
+          answer: 'I am afraid she is in a meeting. Can I take a message?',
+          explanationBn: 'Soften the bad news, then offer to take a message.',
+          explanationEn: 'Soften the bad news, then offer to take a message.',
+        },
+        {
+          id: 'advanced-42-p2', lessonId: 'advanced-42', type: 'fill_blank',
+          prompt: 'Fill in: Let me read that ___ to you: 01712 345 678. Is that right? (one word)',
+          promptBn: 'Fill in: Let me read that ___ to you: 01712 345 678. Is that right? (one word)',
+          answer: 'back',
+          explanationBn: 'Read back means repeat information to check it is correct.',
+          explanationEn: 'Read back means repeat information to check it is correct.',
+        },
+        {
+          id: 'advanced-42-p3', lessonId: 'advanced-42', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "This is Tanvir from City Print. Could you ask her to call me about Friday delivery?"',
+          promptBn: 'Speaking: say aloud, "This is Tanvir from City Print. Could you ask her to call me about Friday delivery?"',
+          answer: 'This is Tanvir from City Print. Could you ask her to call me about Friday delivery?',
+          explanationBn: 'Name, organisation, then a clear requested action with its topic.',
+          explanationEn: 'Name, organisation, then a clear requested action with its topic.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: role-play both sides of a one-minute call. First be the caller: give your name and organisation, ask for a person, and leave a message with a topic and your number in groups. Then be the receiver: say the person is unavailable, ask who is calling, read the number back, and close with a promise. Record yourself if you can and check all four message facts are present.',
+      promptEn: 'Speaking task: role-play both sides of a one-minute call. First be the caller: give your name and organisation, ask for a person, and leave a message with a topic and your number in groups. Then be the receiver: say the person is unavailable, ask who is calling, read the number back, and close with a promise. Record yourself if you can and check all four message facts are present.',
+      sampleAnswer:
+        'Caller: Hello, this is Maya from River Books. Could I speak to Mr Chowdhury, please? Receiver: I am afraid he is out until lunch. Can I take a message? Caller: Yes, please. Could you ask him to call me about Saturday opening hours? My number is 01844 902 117. Receiver: Let me read that back: 01844 902 117. Is that right? Caller: Yes, thank you. Receiver: I will pass the message on when he returns. Goodbye.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-42-q1', lessonId: 'advanced-42', type: 'mcq',
+          prompt: 'You call an office and introduce yourself. Which opening is natural?',
+          options: ['Hello, this is Rina from Sunrise School.', 'Hello, I am being Rina from Sunrise School.', 'Hello, myself Rina, give me the manager.'],
+          answer: 'Hello, this is Rina from Sunrise School.',
+          explanationBn: 'On the phone, identify yourself with this is plus your name and organisation.',
+          explanationEn: 'On the phone, identify yourself with this is plus your name and organisation.',
+        },
+        {
+          id: 'advanced-42-q2', lessonId: 'advanced-42', type: 'mcq',
+          prompt: 'A caller asks for you by name. What is the short natural answer?',
+          options: ['Speaking.', 'Yes, I am he in person now.', 'Who wants to know?'],
+          answer: 'Speaking.',
+          explanationBn: 'Speaking means you are the person the caller asked for.',
+          explanationEn: 'Speaking means you are the person the caller asked for.',
+        },
+        {
+          id: 'advanced-42-q3', lessonId: 'advanced-42', type: 'fill_blank',
+          prompt: 'Fill in: I am afraid he is not available. Can I take a ___? (one word)',
+          answer: 'message',
+          explanationBn: 'Take a message means write down information for the absent person.',
+          explanationEn: 'Take a message means write down information for the absent person.',
+        },
+        {
+          id: 'advanced-42-q4', lessonId: 'advanced-42', type: 'mcq',
+          prompt: 'Which message gives the absent person everything needed to act?',
+          options: ['Someone called about something. Call them.', 'Tanvir from City Print called about Friday delivery. Please call 01712 345 678.', 'A man was angry. His number is somewhere on the desk.'],
+          answer: 'Tanvir from City Print called about Friday delivery. Please call 01712 345 678.',
+          explanationBn: 'A complete message has who, where from, what about, and the callback number.',
+          explanationEn: 'A complete message has who, where from, what about, and the callback number.',
+        },
+        {
+          id: 'advanced-42-q5', lessonId: 'advanced-42', type: 'matching',
+          prompt: 'Match each phone phrase with its job:',
+          promptBn: 'Match each phone phrase with its job:',
+          pairs: [
+            ['Could I speak to Ms Rahman, please?', 'asking for a person'],
+            ['Let me read that back.', 'checking details'],
+            ['I will pass the message on today.', 'closing promise'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Ask politely, check by reading back, and close with a promise you can keep.',
+          explanationEn: 'Ask politely, check by reading back, and close with a promise you can keep.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -10126,7 +10267,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
