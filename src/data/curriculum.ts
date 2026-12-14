@@ -9511,6 +9511,148 @@ const articleWritingLesson: LessonContent = {
   },
 };
 
+const politeRefusalLesson: LessonContent = {
+  id: 'advanced-38',
+  courseId: 'advanced',
+  order: 38,
+  titleEn: 'Communication: Say No Politely — Decline and Keep the Relationship',
+  titleBn: 'Communication: Say No Politely — Decline and Keep the Relationship',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a colleague asks you to finish her report tonight, but you already have a family dinner. Which feels better: "No, I cannot" or "Thanks for asking me. I am afraid I cannot tonight, but I can look at it first thing tomorrow"? Why?',
+      promptBn: 'Warm-up: a colleague asks you to finish her report tonight, but you already have a family dinner. Which feels better: "No, I cannot" or "Thanks for asking me. I am afraid I cannot tonight, but I can look at it first thing tomorrow"? Why?',
+      quickQuestion: 'What does a polite refusal usually start with?',
+      quickOptions: ['thanks or a kind comment', 'a long list of excuses', 'the word no, loudly'],
+      quickAnswer: 'thanks or a kind comment',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this pattern when you must refuse an invitation, a favour, extra work or an offer, but you want to keep the relationship warm. A bare "No, I cannot" can sound cold in English, even when you mean no harm.',
+      whenToUseEn: 'Use this pattern when you must refuse an invitation, a favour, extra work or an offer, but you want to keep the relationship warm. A bare "No, I cannot" can sound cold in English, even when you mean no harm.',
+      structure: 'Four parts: 1. Thank or praise: "Thanks for thinking of me" / "That sounds lovely." 2. Soften the no: "I am afraid I cannot..." / "I would love to, but..." / "I will not be able to..." 3. One short, honest reason: "I already have plans that evening" / "My plate is full this week." 4. A door left open, only if you mean it: "Could we do it next week instead?" / "What I could do is..." At work, add a trade-off question: "I can take this on, but something else would need to move. Which should come first?"',
+      rulesBn: [
+        'I am afraid here means "I am sorry to say", not fear: "I am afraid I cannot make it on Friday." Make it means be able to attend.',
+        'Keep the reason short and general. A long story sounds like an excuse and invites arguments.',
+        'Do not say "I will try" or "Maybe" when you already know the answer is no. A clear, kind no is fairer than a soft maybe.',
+        'Offer an alternative only if you will really do it. A false promise damages trust more than a refusal.',
+        'Match the strength to the situation: friendly for invitations, measured for work ("I am not in a position to take that on this week"), firm for boundaries ("I am not comfortable with that").',
+        'If someone pushes after your no, repeat it calmly without new reasons: "I understand it is urgent, and my answer is still no for tonight."',
+        'End warmly: wish them well or thank them again, so the last feeling is kind, not cold.',
+      ],
+      commonMistake: {
+        wrong: 'No. I am busy. Ask someone else. (Or: "Maybe, I will try" when you know you will not.)',
+        right: 'Thanks for asking me. I am afraid I cannot finish it tonight because I have a family commitment, but I can check it first thing tomorrow if that helps.',
+        noteBn: 'The first version is honest but cold, and the fake maybe is warm but dishonest. A good refusal is both: kind words, a clear no, one short reason, and a real alternative only if you mean it.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: '"Thanks for thinking of me. I am afraid I cannot make it on Saturday."', bn: 'Thanks plus a softened no. Make it = be able to attend.' },
+        { en: '"That sounds lovely, but I already have plans that evening. Could we meet next week instead?"', bn: 'Praise, short reason, then a real alternative.' },
+        { en: '"I would love to help, but my plate is full this week."', bn: 'My plate is full = I already have too much work.' },
+        { en: '"I am not in a position to take that on right now."', bn: 'A measured, professional way to refuse extra work.' },
+        { en: '"I can take this on, but the client report would need to move to Monday. Which should come first?"', bn: 'At work: name the trade-off and let the manager choose.' },
+        { en: '"What I could do is send you my notes before the meeting."', bn: 'What I could do is... offers a smaller, real help.' },
+        { en: '"Thank you for the offer. After thinking it over, I have decided to decline."', bn: 'Decline is the formal B2 verb for a polite refusal.' },
+        { en: '"I understand it is urgent, and my answer is still no for tonight. I hope it goes well."', bn: 'Firm and kind when someone pushes: repeat, do not add excuses.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-38-p1', lessonId: 'advanced-38', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Thanks for thinking of me, but I am afraid I cannot make it on Saturday.',
+          answer: 'Thanks for thinking of me, but I am afraid I cannot make it on Saturday.',
+          explanationBn: 'Thanks first, then a softened no: I am afraid I cannot make it.',
+          explanationEn: 'Thanks first, then a softened no: I am afraid I cannot make it.',
+        },
+        {
+          id: 'advanced-38-p2', lessonId: 'advanced-38', type: 'fill_blank',
+          prompt: 'I would love to help, but my ___ is full this week.',
+          promptBn: 'I would love to help, but my ___ is full this week.',
+          answer: 'plate',
+          explanationBn: 'My plate is full means I already have too much work.',
+          explanationEn: 'My plate is full means I already have too much work.',
+        },
+        {
+          id: 'advanced-38-p3', lessonId: 'advanced-38', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "What I could do is send you my notes before the meeting."',
+          promptBn: 'Speaking: say aloud, "What I could do is send you my notes before the meeting."',
+          answer: 'What I could do is send you my notes before the meeting.',
+          explanationBn: 'What I could do is... offers a smaller help you can really give.',
+          explanationEn: 'What I could do is... offers a smaller help you can really give.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task (about one minute): refuse three requests politely. 1. A friend invites you to dinner on a night you are busy. 2. A colleague asks you to take on extra work in a full week. 3. Your manager adds a new task when your plate is already full. For each one, use thanks or praise, a softened no, one short reason, and a real alternative or trade-off question only if you mean it.',
+      promptEn: 'Speaking task (about one minute): refuse three requests politely. 1. A friend invites you to dinner on a night you are busy. 2. A colleague asks you to take on extra work in a full week. 3. Your manager adds a new task when your plate is already full. For each one, use thanks or praise, a softened no, one short reason, and a real alternative or trade-off question only if you mean it.',
+      sampleAnswer:
+        'That sounds lovely, thanks for asking. I am afraid I cannot make it on Friday because I already have plans, but could we meet next week instead? I would love to help with the slides, but my plate is full this week. What I could do is check them on Monday morning. I can take on the new task, but the client report would need to move. Which should come first?',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-38-q1', lessonId: 'advanced-38', type: 'mcq',
+          prompt: 'A friend invites you to dinner and you cannot go. Which reply is kindest and clearest?',
+          options: ['No, I am busy.', 'That sounds lovely, but I am afraid I cannot make it that evening. Could we meet next week?', 'Maybe. I will try. (You know you will not go.)'],
+          answer: 'That sounds lovely, but I am afraid I cannot make it that evening. Could we meet next week?',
+          explanationBn: 'Praise, a softened clear no, and a real alternative. A fake maybe is not kind.',
+          explanationEn: 'Praise, a softened clear no, and a real alternative. A fake maybe is not kind.',
+        },
+        {
+          id: 'advanced-38-q2', lessonId: 'advanced-38', type: 'mcq',
+          prompt: 'In "I am afraid I cannot come", what does I am afraid mean?',
+          options: ['I am frightened', 'I am sorry to say', 'I am not sure'],
+          answer: 'I am sorry to say',
+          explanationBn: 'I am afraid softens unwelcome news; it is not about fear.',
+          explanationEn: 'I am afraid softens unwelcome news; it is not about fear.',
+        },
+        {
+          id: 'advanced-38-q3', lessonId: 'advanced-38', type: 'fill_blank',
+          prompt: 'I am not in a ___ to take that on this week.',
+          answer: 'position',
+          explanationBn: 'I am not in a position to... is a measured professional refusal.',
+          explanationEn: 'I am not in a position to... is a measured professional refusal.',
+        },
+        {
+          id: 'advanced-38-q4', lessonId: 'advanced-38', type: 'mcq',
+          prompt: 'Your manager adds work when your week is already full. What is the best move?',
+          options: ['Say yes and quietly miss both deadlines.', 'Name the trade-off: "I can do this, but the report would move. Which comes first?"', 'Give a long story about your whole week.'],
+          answer: 'Name the trade-off: "I can do this, but the report would move. Which comes first?"',
+          explanationBn: 'A trade-off question is honest about capacity and lets the manager choose the priority.',
+          explanationEn: 'A trade-off question is honest about capacity and lets the manager choose the priority.',
+        },
+        {
+          id: 'advanced-38-q5', lessonId: 'advanced-38', type: 'matching',
+          prompt: 'Match each phrase with its job:',
+          promptBn: 'Match each phrase with its job:',
+          pairs: [
+            ['Thanks for thinking of me', 'thank or praise first'],
+            ['I am afraid I cannot', 'soften the no'],
+            ['What I could do is...', 'offer a real alternative'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Thank, soften, then offer only what you will really do.',
+          explanationEn: 'Thank, soften, then offer only what you will really do.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -9557,7 +9699,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

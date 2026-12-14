@@ -11,7 +11,7 @@ describe('article writing pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-37')).toHaveLength(1);
     expect(getNextLessonId('advanced-36')).toBe('advanced-37');
-    expect(getNextLessonId('advanced-37')).toBeUndefined();
+    expect(getNextLessonId('advanced-37')).toBe('advanced-38');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-37');
