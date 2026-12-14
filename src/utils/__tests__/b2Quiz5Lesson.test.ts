@@ -11,7 +11,7 @@ describe('B2 fifth check quiz pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-39')).toHaveLength(1);
     expect(getNextLessonId('advanced-38')).toBe('advanced-39');
-    expect(getNextLessonId('advanced-39')).toBeUndefined();
+    expect(getNextLessonId('advanced-39')).toBe('advanced-40');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-39');

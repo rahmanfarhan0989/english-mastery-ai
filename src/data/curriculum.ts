@@ -9796,6 +9796,150 @@ const b2Quiz5Lesson: LessonContent = {
   },
 };
 
+
+// IELTS rotation pack. Research basis: British Council Take IELTS Speaking
+// preparation and cue-card guidance. Card, notes and talk below are original.
+const ieltsSpeakingPart2Lesson: LessonContent = {
+  id: 'advanced-40',
+  courseId: 'advanced',
+  order: 40,
+  titleEn: 'IELTS Speaking Part 2: Presentation Talk from a Cue Card',
+  titleBn: 'IELTS Speaking Part 2: Presentation Talk from a Cue Card',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: in IELTS Speaking Part 2 you get a cue card, one minute to prepare with notes, then you talk for one to two minutes. What should your notes look like?',
+      promptBn: 'Warm-up: in IELTS Speaking Part 2 you get a cue card, one minute to prepare with notes, then you talk for one to two minutes. What should your notes look like?',
+      quickQuestion: 'In IELTS Speaking Part 2, how long do you get to prepare?',
+      quickOptions: ['One minute', 'Five minutes', 'No preparation time'],
+      quickAnswer: 'One minute',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this drill for IELTS Speaking Part 2: turn a cue card into keyword notes in one minute, then talk in a clear order until the examiner stops you at two minutes.',
+      whenToUseEn: 'Use this drill for IELTS Speaking Part 2: turn a cue card into keyword notes in one minute, then talk in a clear order until the examiner stops you at two minutes.',
+      structure: 'One-minute plan: 1. Read the card and choose the first example that comes to mind; do not search for a perfect one. 2. Write two or three key words for each bullet point, in the card order; notes are prompts, not sentences. 3. Star one small moment you can tell as a short story, with a place, a person or a detail. 4. Save your strongest reasons and feelings for the final explain point. Then talk: open by naming the topic, follow your notes in order, tell the starred moment, and finish with why it matters. Aim to keep talking until you are stopped; finishing after one minute gives the examiner too little language to hear.',
+      rulesBn: [
+        'You get one minute to prepare with paper and a pencil, then you speak for one to two minutes; the examiner stops you at two minutes.',
+        'Write key words, not full sentences: full sentences take too long to write and make you read instead of speak.',
+        'Follow the bullet points in order; they are your outline, and the last explain point is where reasons and feelings belong.',
+        'One specific detail or small story fills time naturally and sounds more fluent than a list of general ideas.',
+        'If you lose a word, say it another way and keep going; do not stop the talk to hunt for one perfect word.',
+        'There is no memorised script to learn: a flexible plan works for any card, a memorised answer does not.',
+      ],
+      commonMistake: {
+        wrong: 'Writing full sentences in the preparation minute, then reading them and stopping after forty seconds because the notes are finished.',
+        right: 'Writing key words for each bullet, starring one small story, then talking in order with reasons and feelings until the examiner stops you.',
+        noteBn: 'Notes should prompt your talk, not script it; aim to use the full two minutes.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Card: Describe a skill you learned as an adult. Say what it is, how you learned it, how long it took, and explain how it changed your daily life.', bn: 'Original cue card: three points, then an explain point.' },
+        { en: 'Notes: swimming — neighbour pool, Saturday mornings / instructor, breathing first / three months, still slow / explain: river trips, confidence, exercise I enjoy.', bn: 'Keyword notes: two or three words per bullet, strongest ideas last.' },
+        { en: 'I would like to talk about learning to swim, which I only started last year, at the age of twenty-six.', bn: 'Opening: name the topic and add one personal detail.' },
+        { en: 'At first, I could not even float, so my instructor made me practise breathing with my face in the water.', bn: 'Story moment: a specific scene, told in past tenses.' },
+        { en: 'After about three months, I could swim one full length of the pool without stopping, although I was still quite slow.', bn: 'Progress point: time, result and an honest limit with although.' },
+        { en: 'The biggest change is that I no longer avoid water; last month I joined my cousins on a river trip and actually enjoyed it.', bn: 'Explain point: a reason plus a real example.' },
+        { en: 'It also gave me exercise that does not feel like a duty, so I go twice a week without forcing myself.', bn: 'Explain point continued: a second reason keeps the talk going.' },
+        { en: 'That is why this skill matters to me: it turned something I feared into part of my normal week.', bn: 'Closing: return to the explain point in one clear sentence.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-40-p1', lessonId: 'advanced-40', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Write key words, not full sentences, and keep talking until the examiner stops you.',
+          answer: 'Write key words, not full sentences, and keep talking until the examiner stops you.',
+          explanationBn: 'Keyword notes prompt your talk; full sentences turn speaking into reading.',
+          explanationEn: 'Keyword notes prompt your talk; full sentences turn speaking into reading.',
+        },
+        {
+          id: 'advanced-40-p2', lessonId: 'advanced-40', type: 'fill_blank',
+          prompt: 'Fill in: In Part 2 you get ___ minute to prepare and then talk for up to two minutes. (one number word)',
+          promptBn: 'Fill in: In Part 2 you get ___ minute to prepare and then talk for up to two minutes. (one number word)',
+          answer: 'one',
+          explanationBn: 'Preparation is one minute with paper and a pencil for notes.',
+          explanationEn: 'Preparation is one minute with paper and a pencil for notes.',
+        },
+        {
+          id: 'advanced-40-p3', lessonId: 'advanced-40', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I would like to talk about learning to swim, which I only started last year."',
+          promptBn: 'Speaking: say aloud, "I would like to talk about learning to swim, which I only started last year."',
+          answer: 'I would like to talk about learning to swim, which I only started last year.',
+          explanationBn: 'A clear opening names the topic and adds one personal detail.',
+          explanationEn: 'A clear opening names the topic and adds one personal detail.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: use this card — Describe a place in your town where people meet. Say where it is, who goes there, what people do there, and explain why it is important. Give yourself exactly one minute to write keyword notes, then talk for up to two minutes without stopping. Record yourself if you can and check: did you follow the bullets, tell one small moment, and finish with reasons?',
+      promptEn: 'Speaking task: use this card — Describe a place in your town where people meet. Say where it is, who goes there, what people do there, and explain why it is important. Give yourself exactly one minute to write keyword notes, then talk for up to two minutes without stopping. Record yourself if you can and check: did you follow the bullets, tell one small moment, and finish with reasons?',
+      sampleAnswer:
+        'Notes: tea stall by the bus stand / drivers, students, old men / tea, news, waiting / explain: cheap, everyone equal, town memory. Talk: I would like to talk about a small tea stall near our bus stand. It is only a tin roof and four benches, but from early morning it is full: bus drivers before their first trip, students on their way to college, and old men who read the newspaper aloud to each other. People drink tea, share local news and wait for buses, and the owner remembers how everyone takes their tea. One morning my bus was cancelled, and within ten minutes three strangers had told me which alternative route to take. That is why the place matters: it costs almost nothing, everyone is equal on those benches, and half the town passes through it every day.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-40-q1', lessonId: 'advanced-40', type: 'mcq',
+          prompt: 'How long do you speak in IELTS Speaking Part 2?',
+          options: ['One to two minutes, until the examiner stops you', 'Exactly thirty seconds', 'As long as you like'],
+          answer: 'One to two minutes, until the examiner stops you',
+          explanationBn: 'Aim to keep talking until you are stopped at two minutes; finishing early gives the examiner too little to hear.',
+          explanationEn: 'Aim to keep talking until you are stopped at two minutes; finishing early gives the examiner too little to hear.',
+        },
+        {
+          id: 'advanced-40-q2', lessonId: 'advanced-40', type: 'mcq',
+          prompt: 'What should your one-minute notes contain?',
+          options: ['Two or three key words for each bullet point', 'Full sentences to read aloud', 'A memorised opening paragraph'],
+          answer: 'Two or three key words for each bullet point',
+          explanationBn: 'Key words prompt natural speaking; sentences are slow to write and turn the talk into reading.',
+          explanationEn: 'Key words prompt natural speaking; sentences are slow to write and turn the talk into reading.',
+        },
+        {
+          id: 'advanced-40-q3', lessonId: 'advanced-40', type: 'fill_blank',
+          prompt: 'Fill in: Save your strongest reasons and feelings for the final ___ point on the card. (one word)',
+          answer: 'explain',
+          explanationBn: 'The last bullet asks you to explain, and reasons with feelings are what fill the second minute.',
+          explanationEn: 'The last bullet asks you to explain, and reasons with feelings are what fill the second minute.',
+        },
+        {
+          id: 'advanced-40-q4', lessonId: 'advanced-40', type: 'mcq',
+          prompt: 'You forget the exact word you wanted in the middle of your talk. What is the best move?',
+          options: ['Say it another way and keep going', 'Stop and stay silent until you remember', 'Start the whole talk again'],
+          answer: 'Say it another way and keep going',
+          explanationBn: 'Paraphrasing keeps fluency; a long silence costs more than one missing word.',
+          explanationEn: 'Paraphrasing keeps fluency; a long silence costs more than one missing word.',
+        },
+        {
+          id: 'advanced-40-q5', lessonId: 'advanced-40', type: 'matching',
+          prompt: 'Match each note with its job in the talk:',
+          promptBn: 'Match each note with its job in the talk:',
+          pairs: [
+            ['swimming, started last year', 'opening detail'],
+            ['could not float, breathing practice', 'small story moment'],
+            ['no longer avoid water, river trip', 'explain point with example'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Open with the topic, tell one specific moment, and finish with reasons and an example.',
+          explanationEn: 'Open with the topic, tell one specific moment, and finish with reasons and an example.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -9841,7 +9985,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
