@@ -11,7 +11,7 @@ describe('clarifying question speaking dialogue pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-34')).toHaveLength(1);
     expect(getNextLessonId('advanced-33')).toBe('advanced-34');
-    expect(getNextLessonId('advanced-34')).toBeUndefined();
+    expect(getNextLessonId('advanced-34')).toBe('advanced-35');
   });
   it('contains examples, practice, a speaking task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-34');

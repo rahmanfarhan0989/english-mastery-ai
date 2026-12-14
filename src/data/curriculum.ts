@@ -9083,6 +9083,148 @@ const clarifyQuestionLesson: LessonContent = {
   },
 };
 
+const dependentPrepositionsLesson: LessonContent = {
+  id: 'advanced-35',
+  courseId: 'advanced',
+  order: 35,
+  titleEn: 'Vocabulary: Dependent Prepositions — Learn the Whole Pair',
+  titleBn: 'Vocabulary: Dependent Prepositions — Learn the Whole Pair',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: say two sentences aloud about yourself. Start one with "I am interested..." and one with "It depends..." Which small word comes next in each?',
+      promptBn: 'Warm-up: say two sentences aloud about yourself. Start one with "I am interested..." and one with "It depends..." Which small word comes next in each?',
+      quickQuestion: 'Which pair is correct?',
+      quickOptions: ['interested in music', 'interested on music', 'interested for music'],
+      quickAnswer: 'interested in music',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use dependent prepositions when a verb, adjective or noun needs one fixed small word after it: depend on, interested in, good at, responsible for, a reason for, a solution to. The preposition belongs to the word before it, so learn the whole pair as one piece of vocabulary.',
+      whenToUseEn: 'Use dependent prepositions when a verb, adjective or noun needs one fixed small word after it: depend on, interested in, good at, responsible for, a reason for, a solution to. The preposition belongs to the word before it, so learn the whole pair as one piece of vocabulary.',
+      structure: 'Three families: (1) Verb + preposition: depend on, rely on, listen to, belong to, apologise for (a thing) / apologise to (a person), succeed in, prevent someone from, congratulate someone on. (2) Adjective + preposition: interested in, good/bad at, afraid/proud/aware of, famous/responsible for, keen on, similar to, different from, worried about, bored with. (3) Noun + preposition: a reason for, a solution to, an increase in, a lack of, access to. After the preposition use a noun, a pronoun or an -ing verb: interested in learning, good at drawing, apologised for being late.',
+      rulesBn: [
+        'Learn the pair, not the single word: not "responsible" but "responsible for something"; not "succeed" but "succeed in doing something".',
+        'After any preposition, a verb takes the -ing form: keen on joining, tired of waiting. Never say interested in learn or good at to draw.',
+        'Some verbs change meaning with the preposition: apologise for the delay but apologise to the guests; angry about a situation but angry with a person.',
+        'Group pairs by preposition to remember them: on — depend on, rely on, keen on; of — afraid of, proud of, aware of, lack of; for — famous for, responsible for, reason for.',
+        'Watch pairs that look similar but differ: similar to, different from; married to, interested in; good at, bad at.',
+        'Some common verbs take no preposition before their object: discuss the plan, enter the room, answer the question, call me. Adding one is a common error.',
+        'In questions, the preposition often stays at the end: What are you interested in? Who does this bag belong to? That is normal, natural English.',
+      ],
+      commonMistake: {
+        wrong: 'It depends of the price, and I am interested on buying it.',
+        right: 'It depends on the price, and I am interested in buying it.',
+        noteBn: 'Depend always takes on, interested always takes in. There is no logic to guess from — the pair must be learned together.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'The picnic depends on the weather, so check the forecast on Friday.', bn: 'Verb pair: depend on.' },
+        { en: 'Mina is interested in photography and keen on joining the camera club.', bn: 'Adjective pairs: interested in, keen on.' },
+        { en: 'He is good at fixing bikes but bad at remembering names.', bn: 'Skill pairs: good at, bad at, both with -ing.' },
+        { en: 'The manager apologised to the team for the late report.', bn: 'Apologise to a person, for a thing.' },
+        { en: 'Our new timetable is similar to last year, but different from the winter one.', bn: 'Contrast pair: similar to, different from.' },
+        { en: 'She succeeded in finishing the course while working full time.', bn: 'Succeed in + -ing, not to + verb.' },
+        { en: 'Nobody knew the reason for the delay, but the driver found a solution to the problem.', bn: 'Noun pairs: reason for, solution to.' },
+        { en: 'Who is responsible for locking the office at night?', bn: 'Responsible for + -ing.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-35-p1', lessonId: 'advanced-35', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'It depends on the price, but I am interested in buying it.',
+          answer: 'It depends on the price, but I am interested in buying it.',
+          explanationBn: 'Depend on and interested in are fixed pairs; learn them as single units.',
+          explanationEn: 'Depend on and interested in are fixed pairs; learn them as single units.',
+        },
+        {
+          id: 'advanced-35-p2', lessonId: 'advanced-35', type: 'fill_blank',
+          prompt: 'She is very good ___ explaining difficult ideas simply.',
+          promptBn: 'She is very good ___ explaining difficult ideas simply.',
+          answer: 'at',
+          explanationBn: 'Good at + -ing shows a skill. Good in is not the pair.',
+          explanationEn: 'Good at + -ing shows a skill. Good in is not the pair.',
+        },
+        {
+          id: 'advanced-35-p3', lessonId: 'advanced-35', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I am proud of my progress, and I am keen on learning more."',
+          promptBn: 'Speaking: say aloud, "I am proud of my progress, and I am keen on learning more."',
+          answer: 'I am proud of my progress, and I am keen on learning more.',
+          explanationBn: 'Proud of and keen on are fixed adjective pairs; keen on is followed by -ing.',
+          explanationEn: 'Proud of and keen on are fixed adjective pairs; keen on is followed by -ing.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write 4 sentences about your studies or work. Use four different pairs from this lesson, one from each group if you can: a verb pair (depend on, rely on, succeed in), an adjective pair (interested in, good at, proud of, keen on), a noun pair (reason for, solution to) and one pair followed by an -ing verb. Underline each pair and check the preposition before you finish.',
+      promptEn: 'Writing task: write 4 sentences about your studies or work. Use four different pairs from this lesson, one from each group if you can: a verb pair (depend on, rely on, succeed in), an adjective pair (interested in, good at, proud of, keen on), a noun pair (reason for, solution to) and one pair followed by an -ing verb. Underline each pair and check the preposition before you finish.',
+      sampleAnswer:
+        'My study plan depends on my work hours each week. I am interested in speaking practice and good at learning new words. The main reason for my slow progress is a lack of time, so my solution to the problem is twenty minutes of practice every morning.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-35-q1', lessonId: 'advanced-35', type: 'mcq',
+          prompt: 'Which sentence is correct?',
+          options: ['It depends on how much time we have.', 'It depends of how much time we have.', 'It depends from how much time we have.'],
+          answer: 'It depends on how much time we have.',
+          explanationBn: 'Depend always pairs with on.',
+          explanationEn: 'Depend always pairs with on.',
+        },
+        {
+          id: 'advanced-35-q2', lessonId: 'advanced-35', type: 'mcq',
+          prompt: 'Which sentence is correct?',
+          options: ['She apologised to her teacher for being late.', 'She apologised for her teacher to being late.', 'She apologised at her teacher about being late.'],
+          answer: 'She apologised to her teacher for being late.',
+          explanationBn: 'Apologise to a person, for the thing you did, with -ing after for.',
+          explanationEn: 'Apologise to a person, for the thing you did, with -ing after for.',
+        },
+        {
+          id: 'advanced-35-q3', lessonId: 'advanced-35', type: 'fill_blank',
+          prompt: 'He finally succeeded ___ passing his driving test.',
+          answer: 'in',
+          explanationBn: 'Succeed in + -ing is the fixed pair.',
+          explanationEn: 'Succeed in + -ing is the fixed pair.',
+        },
+        {
+          id: 'advanced-35-q4', lessonId: 'advanced-35', type: 'mcq',
+          prompt: 'Which sentence needs no extra preposition?',
+          options: ['We discussed the plan after lunch.', 'We discussed about the plan after lunch.', 'We discussed on the plan after lunch.'],
+          answer: 'We discussed the plan after lunch.',
+          explanationBn: 'Discuss takes a direct object with no preposition.',
+          explanationEn: 'Discuss takes a direct object with no preposition.',
+        },
+        {
+          id: 'advanced-35-q5', lessonId: 'advanced-35', type: 'matching',
+          prompt: 'Match each word with its dependent preposition:',
+          promptBn: 'Match each word with its dependent preposition:',
+          pairs: [
+            ['interested', 'in'],
+            ['responsible', 'for'],
+            ['similar', 'to'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Interested in, responsible for and similar to are fixed pairs to learn as units.',
+          explanationEn: 'Interested in, responsible for and similar to are fixed pairs to learn as units.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -9129,7 +9271,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
