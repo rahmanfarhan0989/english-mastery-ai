@@ -10364,6 +10364,147 @@ const registerVocabularyLesson: LessonContent = {
   },
 };
 
+const inferenceReadingLesson: LessonContent = {
+  id: 'advanced-44',
+  courseId: 'advanced',
+  order: 44,
+  titleEn: 'Reading: Infer What the Text Suggests — Clues, Not Guesses',
+  titleBn: 'Reading: Infer What the Text Suggests — Clues, Not Guesses',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: read this line — "Rina checked the clock three times and tapped her foot while the bus was late." The text never says Rina was impatient. Which clues suggest it?',
+      promptBn: 'Warm-up: read this line — "Rina checked the clock three times and tapped her foot while the bus was late." The text never says Rina was impatient. Which clues suggest it?',
+      quickQuestion: 'What can we infer from Rina checking the clock and tapping her foot?',
+      quickOptions: ['She was impatient or worried about time', 'She had missed the bus yesterday', 'She did not like buses at all'],
+      quickAnswer: 'She was impatient or worried about time',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Writers do not state everything directly. At B2, reading often asks what a text suggests or implies, not only what it says. An inference is a small, safe step from clues in the text: the writer implies, the reader infers. It is not a free guess and not your own opinion about the topic.',
+      whenToUseEn: 'Writers do not state everything directly. At B2, reading often asks what a text suggests or implies, not only what it says. An inference is a small, safe step from clues in the text: the writer implies, the reader infers. It is not a free guess and not your own opinion about the topic.',
+      structure: 'Four steps: 1. Find the clue words — actions, repeated details, or loaded words such as only, finally, claimed, even. 2. Ask what those clues usually mean in real life. 3. Make the smallest conclusion the clues support, using probably or suggests. 4. Check the opposite: could the text still be true if your idea were false? If yes easily, your inference is too strong.',
+      rulesBn: [
+        'Stated means the text says it in words. Implied means the clues point to it but the text never says it directly.',
+        'Loaded words carry attitude: claimed suggests doubt, finally suggests a long wait, only three people suggests the writer expected more.',
+        'Weak praise can imply criticism: "The food was edible" is not a compliment, because stronger praise was available and not used.',
+        'Keep the inference small. "She was worried about time" fits the clues; "She hated the bus company" goes far beyond them.',
+        'Two clues pointing the same way make an inference stronger than one clue alone.',
+        'In exam options, reject answers that are true in real life but have no clue in this text, and answers with always, never or everyone when the text is softer.',
+      ],
+      commonMistake: {
+        wrong: 'Text: "Only twelve students joined the new club." Inference: "The club is a complete failure and will close soon."',
+        right: 'Inference: "Fewer students joined than the writer expected, so the start was disappointing."',
+        noteBn: 'Only suggests disappointment about the number. Closing soon is a leap with no clue in the text.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Text: "He read the letter twice, then folded it carefully and put it in his pocket." Inference: the letter mattered to him and he wanted to keep it private.', bn: 'Actions are clues: rereading, folding carefully, pocket.' },
+        { en: 'Text: "The manager claimed the new system was faster." Inference: the writer may doubt the claim.', bn: 'Claimed carries doubt; said or showed would be neutral or positive.' },
+        { en: 'Text: "After six months of delays, the bridge finally opened." Inference: people had waited a long time and probably felt relief.', bn: 'Finally plus delays suggests a long, difficult wait.' },
+        { en: 'Text: "The hotel room was clean enough." Inference: the writer was not impressed.', bn: 'Weak praise: clean enough is far from spotless or comfortable.' },
+        { en: 'Text: "Sara smiled at the gift, but her eyes stayed on the door." Inference: she was distracted or waiting for someone.', bn: 'But contrasts the smile with where her attention really was.' },
+        { en: 'Text: "Even the youngest children finished the puzzle." Inference: the puzzle was quite easy.', bn: 'Even marks the surprising end of the scale.' },
+        { en: 'Text: "The report praises the new buses but says nothing about their cost." Inference: cost may be a weak point the writer avoids.', bn: 'What a text leaves out can also be a clue.' },
+        { en: 'Text: "Tom answered every message within a minute, all evening." Inference: he was probably waiting for an important reply.', bn: 'Repeated fast replies suggest expectation, not just politeness.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-44-p1', lessonId: 'advanced-44', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'The clues suggest she was worried, but the text never says it directly.',
+          answer: 'The clues suggest she was worried, but the text never says it directly.',
+          explanationBn: 'Suggest is the safe verb for an inference: strong enough, not too strong.',
+          explanationEn: 'Suggest is the safe verb for an inference: strong enough, not too strong.',
+        },
+        {
+          id: 'advanced-44-p2', lessonId: 'advanced-44', type: 'fill_blank',
+          prompt: 'Fill in the missing word: The writer ___ an idea with clues, and the reader infers it. (one word, meaning suggests without stating)',
+          promptBn: 'Fill in the missing word: The writer ___ an idea with clues, and the reader infers it. (one word, meaning suggests without stating)',
+          answer: 'implies',
+          explanationBn: 'The writer implies; the reader infers. Keep the two roles apart.',
+          explanationEn: 'The writer implies; the reader infers. Keep the two roles apart.',
+        },
+        {
+          id: 'advanced-44-p3', lessonId: 'advanced-44', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Only twelve students joined, so the start was probably disappointing."',
+          promptBn: 'Speaking: say aloud, "Only twelve students joined, so the start was probably disappointing."',
+          answer: 'Only twelve students joined, so the start was probably disappointing.',
+          explanationBn: 'Only is the clue and probably keeps the inference at a safe size.',
+          explanationEn: 'Only is the clue and probably keeps the inference at a safe size.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: read this short text — "The cafe had been open for a month. The owner still wiped the empty tables every hour, and the new sign in the window promised free tea with every meal." Write 4 sentences: (1) one stated fact, (2) one inference about the cafe, (3) the clue words that support it, (4) one idea that would be too strong and why.',
+      promptEn: 'Writing task: read this short text — "The cafe had been open for a month. The owner still wiped the empty tables every hour, and the new sign in the window promised free tea with every meal." Write 4 sentences: (1) one stated fact, (2) one inference about the cafe, (3) the clue words that support it, (4) one idea that would be too strong and why.',
+      sampleAnswer:
+        'Stated fact: the cafe had been open for a month and offered free tea with every meal. Inference: the cafe probably did not have many customers yet. The clues are empty tables, still wiping them every hour, and a free-tea offer to attract people. It would be too strong to say the cafe will close soon, because the text gives no clue about its money or future.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-44-q1', lessonId: 'advanced-44', type: 'mcq',
+          prompt: 'Text: "Nadia kept her coat on and stood near the door during the whole party." What can we infer?',
+          options: ['She probably did not plan to stay long or did not feel settled', 'She was the host of the party', 'She had just bought a new coat'],
+          answer: 'She probably did not plan to stay long or did not feel settled',
+          explanationBn: 'Coat on plus standing near the door are clues of someone ready to leave.',
+          explanationEn: 'Coat on plus standing near the door are clues of someone ready to leave.',
+        },
+        {
+          id: 'advanced-44-q2', lessonId: 'advanced-44', type: 'mcq',
+          prompt: 'In "The company claimed its prices were the lowest", what does claimed suggest?',
+          options: ['The writer fully believes the company', 'The writer may doubt the statement', 'The prices were checked by experts'],
+          answer: 'The writer may doubt the statement',
+          explanationBn: 'Claimed is a loaded reporting verb; it leaves room for doubt.',
+          explanationEn: 'Claimed is a loaded reporting verb; it leaves room for doubt.',
+        },
+        {
+          id: 'advanced-44-q3', lessonId: 'advanced-44', type: 'fill_blank',
+          prompt: 'Fill in the missing word: A good inference is the smallest step the ___ support. (one word, meaning hints in the text)',
+          answer: 'clues',
+          explanationBn: 'Every inference must point back to clue words in the text.',
+          explanationEn: 'Every inference must point back to clue words in the text.',
+        },
+        {
+          id: 'advanced-44-q4', lessonId: 'advanced-44', type: 'mcq',
+          prompt: 'Text: "The exam was not exactly easy." What does the writer imply?',
+          options: ['The exam was very easy', 'The exam was quite difficult', 'Nobody took the exam'],
+          answer: 'The exam was quite difficult',
+          explanationBn: 'Not exactly easy is understatement: saying less to suggest the opposite.',
+          explanationEn: 'Not exactly easy is understatement: saying less to suggest the opposite.',
+        },
+        {
+          id: 'advanced-44-q5', lessonId: 'advanced-44', type: 'matching',
+          prompt: 'Match each clue word with what it usually suggests:',
+          promptBn: 'Match each clue word with what it usually suggests:',
+          pairs: [
+            ['only twelve people came', 'fewer than expected'],
+            ['the train finally arrived', 'a long wait'],
+            ['he claimed it was true', 'possible doubt'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Only, finally and claimed each carry a small hidden meaning.',
+          explanationEn: 'Only, finally and claimed each carry a small hidden meaning.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -10409,7 +10550,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
