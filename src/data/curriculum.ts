@@ -8941,6 +8941,148 @@ const causativeLesson: LessonContent = {
   },
 };
 
+const clarifyQuestionLesson: LessonContent = {
+  id: 'advanced-34',
+  courseId: 'advanced',
+  order: 34,
+  titleEn: 'Speaking Dialogue: Ask a Clarifying Question & Check Understanding',
+  titleBn: 'Speaking Dialogue: Ask a Clarifying Question & Check Understanding',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: your manager says, "Send the short version to the usual people before the usual time." You are not sure who or when. Say one polite question aloud to check.',
+      promptBn: 'Warm-up: your manager says, "Send the short version to the usual people before the usual time." You are not sure who or when. Say one polite question aloud to check.',
+      quickQuestion: 'Which is the most helpful first move when an instruction is unclear?',
+      quickOptions: ['Ask about the exact unclear part', 'Say nothing and guess', 'Say "I do not understand you" and stop'],
+      quickAnswer: 'Ask about the exact unclear part',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use clarifying questions when you heard most of a message but one detail, word or step is unclear, and when you want to confirm times, numbers, names or decisions before you act.',
+      whenToUseEn: 'Use clarifying questions when you heard most of a message but one detail, word or step is unclear, and when you want to confirm times, numbers, names or decisions before you act.',
+      structure: 'Three-step pattern: (1) soften and signal — Sorry, just to clarify... / Sorry, I did not quite catch that. (2) Ask about the exact gap — Do you mean Friday or Monday? What exactly do you mean by "short version"? Could you give me an example? (3) Say it back and confirm — So, if I understand correctly, I send two pages to the sales team by 4 pm. Is that right? Dialogue: Manager: Please send the short version to the usual people before the usual time. Rina: Sorry, just to clarify — by "short version", do you mean the two-page summary? Manager: Yes, the summary, not the full report. Rina: And the usual people — is that the sales team, or sales and finance? Manager: Sales only this time. Rina: So, if I understand correctly, I send the two-page summary to the sales team before 4 pm today. Is that right? Manager: Exactly. Thanks for checking. Rina: No problem. I will confirm by email once it is sent.',
+      rulesBn: [
+        'Name the problem precisely: not hearing (Sorry, I did not catch the time), not knowing a word (What does "summary" mean here?), or not seeing the point (Could you give me an example?). Each problem has a different question.',
+        'Repeat what you did understand and ask only about the gap: "You said before the usual time — is that 4 pm?" This shows listening and keeps the conversation moving.',
+        'Soften with sorry, just, quite and a bit: "Sorry, I am not quite sure I follow." sounds polite; a bare "What?" or "Repeat again" can sound rude.',
+        'Use echo questions for facts: "At 4 pm?" or "To the sales team?" with rising intonation checks a time, name or number in two seconds.',
+        'Say the whole idea back in your own words to check meaning, not just words: "So what you are saying is the deadline has moved to Monday." Then let the speaker confirm or correct you.',
+        'Ask for an example or a different wording when an idea is abstract: "Could you put that another way?" or "Could you give me an example of what you mean?"',
+        'When you are the speaker, check lightly: "Does that make sense?" or "Shall I go over that part again?" Avoid "Do you understand?", which can sound like a test.',
+      ],
+      commonMistake: {
+        wrong: 'What means "short version"? Repeat again please.',
+        right: 'What does "short version" mean here? Could you say that again, please?',
+        noteBn: 'Use What does ... mean?, not What means...? Say that again already includes repetition, so never add again after repeat.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Sorry, I did not quite catch the date. Is the meeting on the 12th or the 20th?', bn: 'Not hearing: ask only about the missed fact.' },
+        { en: 'Just to clarify, do you mean the two-page summary or the full report?', bn: 'Offer two choices to make answering easy.' },
+        { en: 'What exactly do you mean by "as soon as possible" — today or this week?', bn: 'Turn a vague phrase into a clear time.' },
+        { en: 'Could you put that another way? I am not sure I follow the second step.', bn: 'Ask for different wording for one step.' },
+        { en: 'So, if I understand correctly, we start with the small group first. Is that right?', bn: 'Say it back and invite correction.' },
+        { en: 'At six thirty? Sorry, could you spell the street name for me?', bn: 'Echo the time, then check the name.' },
+        { en: 'Could you give me an example of a good opening line?', bn: 'An example makes an abstract idea concrete.' },
+        { en: 'Does that make sense, or shall I go over the last part again?', bn: 'Light check when you are the speaker.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-34-p1', lessonId: 'advanced-34', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Sorry, just to clarify, do you mean Friday or Monday?',
+          answer: 'Sorry, just to clarify, do you mean Friday or Monday?',
+          explanationBn: 'A softener plus two clear choices makes the check easy to answer.',
+          explanationEn: 'A softener plus two clear choices makes the check easy to answer.',
+        },
+        {
+          id: 'advanced-34-p2', lessonId: 'advanced-34', type: 'fill_blank',
+          prompt: 'So, if I understand ___, we send the summary today. Is that right?',
+          promptBn: 'So, if I understand ___, we send the summary today. Is that right?',
+          answer: 'correctly',
+          explanationBn: 'If I understand correctly introduces your own-words summary for checking.',
+          explanationEn: 'If I understand correctly introduces your own-words summary for checking.',
+        },
+        {
+          id: 'advanced-34-p3', lessonId: 'advanced-34', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Sorry, I did not quite catch that. Could you say it again, please?"',
+          promptBn: 'Speaking: say aloud, "Sorry, I did not quite catch that. Could you say it again, please?"',
+          answer: 'Sorry, I did not quite catch that. Could you say it again, please?',
+          explanationBn: 'Quite softens the request; say it again needs no extra again.',
+          explanationEn: 'Quite softens the request; say it again needs no extra again.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: role-play a one-minute check. A partner gives you a vague instruction, such as "Book the usual room for the usual group." Ask three clarifying questions: one about a word or phrase, one echo question about a time or number, and one say-it-back check beginning "So, if I understand correctly...".',
+      promptEn: 'Speaking task: role-play a one-minute check. A partner gives you a vague instruction, such as "Book the usual room for the usual group." Ask three clarifying questions: one about a word or phrase, one echo question about a time or number, and one say-it-back check beginning "So, if I understand correctly...".',
+      sampleAnswer:
+        'Sorry, just to clarify — by "the usual room", do you mean the small meeting room on the second floor? At ten o\'clock, or ten thirty? So, if I understand correctly, I book the small room for six people at ten thirty tomorrow. Is that right?',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-34-q1', lessonId: 'advanced-34', type: 'mcq',
+          prompt: 'You heard everything except the time. What is the best question?',
+          options: ['Sorry, I did not catch the time — is it 4 pm or 5 pm?', 'I do not understand anything. Start again.', 'What means the time?'],
+          answer: 'Sorry, I did not catch the time — is it 4 pm or 5 pm?',
+          explanationBn: 'Repeat what you understood and ask only about the exact gap.',
+          explanationEn: 'Repeat what you understood and ask only about the exact gap.',
+        },
+        {
+          id: 'advanced-34-q2', lessonId: 'advanced-34', type: 'mcq',
+          prompt: 'Which sentence is correct and polite?',
+          options: ['What does "summary" mean here?', 'What means "summary" here?', 'Repeat again the summary please.'],
+          answer: 'What does "summary" mean here?',
+          explanationBn: 'Use What does ... mean? and never repeat again.',
+          explanationEn: 'Use What does ... mean? and never repeat again.',
+        },
+        {
+          id: 'advanced-34-q3', lessonId: 'advanced-34', type: 'fill_blank',
+          prompt: 'So what you are ___ is that the deadline has moved to Monday.',
+          answer: 'saying',
+          explanationBn: 'So what you are saying is... introduces a say-it-back check.',
+          explanationEn: 'So what you are saying is... introduces a say-it-back check.',
+        },
+        {
+          id: 'advanced-34-q4', lessonId: 'advanced-34', type: 'mcq',
+          prompt: 'Your explanation was long. How do you check politely?',
+          options: ['Does that make sense, or shall I go over the last part again?', 'Do you understand? Yes or no?', 'You understand, right?'],
+          answer: 'Does that make sense, or shall I go over the last part again?',
+          explanationBn: 'A light check offers help instead of testing the listener.',
+          explanationEn: 'A light check offers help instead of testing the listener.',
+        },
+        {
+          id: 'advanced-34-q5', lessonId: 'advanced-34', type: 'matching',
+          prompt: 'Match each problem with its clarifying question:',
+          promptBn: 'Match each problem with its clarifying question:',
+          pairs: [
+            ['You did not hear a fact', 'Sorry, I did not catch the date.'],
+            ['A word is unclear', 'What does "summary" mean here?'],
+            ['You want to confirm the whole idea', 'So, if I understand correctly... Is that right?'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Each problem — hearing, word meaning, whole idea — has its own question type.',
+          explanationEn: 'Each problem — hearing, word meaning, whole idea — has its own question type.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -8987,7 +9129,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

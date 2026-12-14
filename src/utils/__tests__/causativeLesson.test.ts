@@ -11,7 +11,7 @@ describe('causative have something done grammar pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-33')).toHaveLength(1);
     expect(getNextLessonId('advanced-32')).toBe('advanced-33');
-    expect(getNextLessonId('advanced-33')).toBeUndefined();
+    expect(getNextLessonId('advanced-33')).toBe('advanced-34');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-33');
