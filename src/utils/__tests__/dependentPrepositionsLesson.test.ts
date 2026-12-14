@@ -11,7 +11,7 @@ describe('dependent prepositions vocabulary pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-35')).toHaveLength(1);
     expect(getNextLessonId('advanced-34')).toBe('advanced-35');
-    expect(getNextLessonId('advanced-35')).toBeUndefined();
+    expect(getNextLessonId('advanced-35')).toBe('advanced-36');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-35');

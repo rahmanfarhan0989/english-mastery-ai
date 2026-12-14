@@ -9225,6 +9225,149 @@ const dependentPrepositionsLesson: LessonContent = {
   },
 };
 
+
+const discussionListeningLesson: LessonContent = {
+  id: 'advanced-36',
+  courseId: 'advanced',
+  order: 36,
+  titleEn: 'Listening: Follow a Discussion — Who Says What?',
+  titleBn: 'Listening: Follow a Discussion — Who Says What?',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: three friends discuss evening classes. Before you listen, draw three rows and label them Speaker 1, Speaker 2 and Speaker 3. What two things will you write in each row?',
+      promptBn: 'Warm-up: three friends discuss evening classes. Before you listen, draw three rows and label them Speaker 1, Speaker 2 and Speaker 3. What two things will you write in each row?',
+      quickQuestion: 'What is the best note for one speaker?',
+      quickOptions: ['main point + reason', 'every word they say', 'only the first word'],
+      quickAnswer: 'main point + reason',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this method when several people discuss one topic and you must remember who holds which view. Do not chase every word: track each speaker main point, their reason, and whether they agree, partly agree or disagree with the person before them.',
+      whenToUseEn: 'Use this method when several people discuss one topic and you must remember who holds which view. Do not chase every word: track each speaker main point, their reason, and whether they agree, partly agree or disagree with the person before them.',
+      structure: 'Make a small grid before listening: Speaker | main point in 2-4 words | reason or example | signal word. Listen 1: gist only, fill the main-point column. Listen 2: check the reason and the exact attitude. Useful signals: Exactly / That is true = agreement; I see your point, but = partial agreement; I am not so sure / Actually = disagreement or correction; What matters most is = main reason; At first I thought... but now = a changed mind, so use the final view.',
+      rulesBn: [
+        'Write a short label, not a sentence: "price too high", "needs practice", "time is difficult". Short notes keep your ears free.',
+        'Match the attitude and reason, not a repeated topic word. Two speakers can both say "online" and mean opposite things.',
+        'Watch for rejected ideas: "Some people love online classes, but I need a teacher in the room." The real view comes after but.',
+        'A changed mind replaces the first idea: "At first the price worried me, but the free trial changed my mind." Note the final position.',
+        'Agreement needs evidence from both speakers. One strong statement is not proof that the other person agrees.',
+        'Expect paraphrase: a speaker who says "the fee is more than I can manage" matches the idea "too expensive", even without that word.',
+        'If you miss one speaker, leave the row blank and keep listening. You can often complete it from how the next speaker responds.',
+      ],
+      commonMistake: {
+        wrong: 'Speaker 2 said the word online, so Speaker 2 wants online classes.',
+        right: 'Speaker 2 mentioned online classes but rejected them: "Online lessons are convenient, but I lose focus at home." Speaker 2 prefers a classroom.',
+        noteBn: 'A mentioned idea is not always the speaker view. Listen past but, however and actually for the real position.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Lina: "Evening classes at the community centre suit me because I finish work at six and the centre is near my home."', bn: 'Speaker 1 main point: evening class; reason: time and place.' },
+        { en: 'Omar: "Exactly. The time is good, although the fee is more than I can manage this month."', bn: 'Speaker 2 agrees about time; problem: price, paraphrased.' },
+        { en: 'Sara: "I see your point about the fee, but the first lesson is free, so we can try before we pay."', bn: 'Speaker 3 partly agrees; solution: free first lesson.' },
+        { en: 'Omar: "At first I wanted online lessons, but I lose focus at home, so a classroom is better for me."', bn: 'Changed mind: final view is classroom, not online.' },
+        { en: 'Lina: "What matters most to me is speaking practice with real people, not only grammar exercises."', bn: 'Main reason signal: what matters most is.' },
+        { en: 'Sara: "I am not so sure we need two classes a week. One class plus homework may be enough."', bn: 'Disagreement signal: I am not so sure.' },
+        { en: 'Omar: "That is true. One class is cheaper, and we can review together on Sunday."', bn: 'Agreement with an added reason.' },
+        { en: 'Lina: "So we agree: one evening class, try the free lesson first, and decide about the fee after that."', bn: 'Final summary: the shared decision.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-36-p1', lessonId: 'advanced-36', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I see your point about the fee, but the first lesson is free.',
+          answer: 'I see your point about the fee, but the first lesson is free.',
+          explanationBn: 'I see your point, but shows partial agreement before a different idea.',
+          explanationEn: 'I see your point, but shows partial agreement before a different idea.',
+        },
+        {
+          id: 'advanced-36-p2', lessonId: 'advanced-36', type: 'fill_blank',
+          prompt: 'At first I wanted online lessons, ___ I lose focus at home, so a classroom is better for me.',
+          promptBn: 'At first I wanted online lessons, ___ I lose focus at home, so a classroom is better for me.',
+          answer: 'but',
+          explanationBn: 'But introduces the real final view after the rejected first idea.',
+          explanationEn: 'But introduces the real final view after the rejected first idea.',
+        },
+        {
+          id: 'advanced-36-p3', lessonId: 'advanced-36', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "What matters most to me is speaking practice with real people."',
+          promptBn: 'Speaking: say aloud, "What matters most to me is speaking practice with real people."',
+          answer: 'What matters most to me is speaking practice with real people.',
+          explanationBn: 'What matters most is signals the speaker main reason.',
+          explanationEn: 'What matters most is signals the speaker main reason.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: listen to any short discussion, podcast or video with two or three speakers, or read the example dialogue again. Make a grid with one row per speaker and write their main point, one reason and one signal word. Then write 4 sentences: one for each speaker view and one sentence saying what they finally agree on, or that they do not agree.',
+      promptEn: 'Writing task: listen to any short discussion, podcast or video with two or three speakers, or read the example dialogue again. Make a grid with one row per speaker and write their main point, one reason and one signal word. Then write 4 sentences: one for each speaker view and one sentence saying what they finally agree on, or that they do not agree.',
+      sampleAnswer:
+        'Lina wants an evening class near home because she finishes work at six and needs speaking practice. Omar agrees about the time but worries about the fee, and he finally prefers a classroom to online lessons. Sara suggests trying the free first lesson and taking only one class a week. In the end, they agree to try one evening class before deciding about payment.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-36-q1', lessonId: 'advanced-36', type: 'mcq',
+          prompt: 'Omar says the fee is more than he can manage. What does he mean?',
+          options: ['The class is too expensive for him now.', 'He wants to manage the community centre.', 'He has already paid the fee.'],
+          answer: 'The class is too expensive for him now.',
+          explanationBn: 'This is paraphrase: more than I can manage means too expensive for him.',
+          explanationEn: 'This is paraphrase: more than I can manage means too expensive for him.',
+        },
+        {
+          id: 'advanced-36-q2', lessonId: 'advanced-36', type: 'mcq',
+          prompt: 'What is Omar final view about online lessons?',
+          options: ['He prefers a classroom because he loses focus at home.', 'He prefers online lessons because they are convenient.', 'He has not decided anything.'],
+          answer: 'He prefers a classroom because he loses focus at home.',
+          explanationBn: 'At first... but shows a changed mind; use the final view.',
+          explanationEn: 'At first... but shows a changed mind; use the final view.',
+        },
+        {
+          id: 'advanced-36-q3', lessonId: 'advanced-36', type: 'fill_blank',
+          prompt: 'Sara says, "I see your ___ about the fee, but the first lesson is free."',
+          answer: 'point',
+          explanationBn: 'I see your point, but is a partial-agreement signal.',
+          explanationEn: 'I see your point, but is a partial-agreement signal.',
+        },
+        {
+          id: 'advanced-36-q4', lessonId: 'advanced-36', type: 'mcq',
+          prompt: 'Which note best records Lina main reason?',
+          options: ['speaking practice with people', 'grammar exercises only', 'online lessons at home'],
+          answer: 'speaking practice with people',
+          explanationBn: 'What matters most to me is signals her main reason.',
+          explanationEn: 'What matters most to me is signals her main reason.',
+        },
+        {
+          id: 'advanced-36-q5', lessonId: 'advanced-36', type: 'matching',
+          prompt: 'Match each signal with its meaning:',
+          promptBn: 'Match each signal with its meaning:',
+          pairs: [
+            ['Exactly', 'full agreement'],
+            ['I am not so sure', 'disagreement'],
+            ['At first I thought... but now', 'changed mind'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Signal words show attitude quickly, so note them beside each speaker.',
+          explanationEn: 'Signal words show attitude quickly, so note them beside each speaker.',
+        },
+      ],
+    },
+  },
+};
+
 // Communicator (B1) & Advanced (B2) syllabus items (structured for Phase 1 roadmap, interactive content unlocks in later phase)
 const upperSyllabus: Array<{
   id: string;
@@ -9271,7 +9414,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
