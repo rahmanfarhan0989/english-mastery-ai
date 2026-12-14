@@ -10222,6 +10222,148 @@ const phoneMessageLesson: LessonContent = {
   },
 };
 
+
+const registerVocabularyLesson: LessonContent = {
+  id: 'advanced-43',
+  courseId: 'advanced',
+  order: 43,
+  titleEn: 'Vocabulary: Right Register — Casual Words and Official Words',
+  titleBn: 'Vocabulary: Right Register — Casual Words and Official Words',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you need one more day for a report. Say it once to a close friend, then once to a manager you do not know well. Notice which words change.',
+      promptBn: 'Warm-up: you need one more day for a report. Say it once to a close friend, then once to a manager you do not know well. Notice which words change.',
+      quickQuestion: 'Which sentence fits an official email to a new manager?',
+      quickOptions: ['Hey, can I get another day for this?', 'I am writing to request an additional day to complete the report.', 'Give me one more day, okay?'],
+      quickAnswer: 'I am writing to request an additional day to complete the report.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Register means how casual or official your language is. Use casual words with friends and family. Use official words with people you do not know well, in serious situations, and in most exam writing. The meaning can stay the same while the words change.',
+      whenToUseEn: 'Register means how casual or official your language is. Use casual words with friends and family. Use official words with people you do not know well, in serious situations, and in most exam writing. The meaning can stay the same while the words change.',
+      structure: 'Eight pairs, casual then official: ask for -> request; need -> require; get -> receive; buy -> purchase; help -> assist; put off -> postpone; find out -> discover; a lot of -> many / a large number of. Casual style also uses contractions (I am -> I\'m) and phrasal verbs. Official style usually uses full forms and one-word verbs.',
+      rulesBn: [
+        'Choose for the reader first: friend or family can be casual; a new manager, an office, or an examiner needs a more official style.',
+        'Phrasal verbs often sound casual: put off, find out, get in touch. Their one-word partners postpone, discover and contact sound more official.',
+        'Contractions (can\'t, I\'ll, it\'s) suit speech and friendly messages. In official writing, write the full forms: cannot, I will, it is.',
+        'Keep one level in one text. Do not mix Hey and thanks a lot with I am writing to request in the same message.',
+        'More official is not always better. With a close friend, very official words can sound cold or strange.',
+        'When you are not sure, choose neutral words: help, need, ask and many are safe in most situations.',
+      ],
+      commonMistake: {
+        wrong: 'Hey Sir, I can\'t finish today. Can you put it off and give me a lot of extra time?',
+        right: 'Dear Sir, I am unable to finish today. Could the deadline be postponed? I would appreciate additional time.',
+        noteBn: 'Hey, can\'t, put off and a lot of are casual. An official message needs full forms and official word choices throughout.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Casual: Can I ask for a day off next week? Official: I am writing to request a day of leave next week.', bn: 'ask for becomes request in official style.' },
+        { en: 'Casual: I need your help with this form. Official: I require your assistance with this form.', bn: 'need and help become require and assistance.' },
+        { en: 'Casual: Did you get my message? Official: Did you receive my message?', bn: 'get becomes receive.' },
+        { en: 'Casual: You can buy tickets at the door. Official: Tickets may be purchased at the entrance.', bn: 'buy becomes purchase; may adds official distance.' },
+        { en: 'Casual: Let\'s put off the meeting till Friday. Official: The meeting has been postponed until Friday.', bn: 'put off becomes postpone; till becomes until.' },
+        { en: 'Casual: I want to find out why the bus was late. Official: We are investigating why the bus was delayed.', bn: 'find out becomes a one-word official verb.' },
+        { en: 'Casual: A lot of students joined the club. Official: A large number of students joined the club.', bn: 'a lot of becomes a large number of before countable nouns.' },
+        { en: 'Casual: Thanks a lot, see you soon! Official: Thank you for your time. I look forward to your reply.', bn: 'Closings also carry register.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-43-p1', lessonId: 'advanced-43', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I am writing to request an additional day to complete the report.',
+          answer: 'I am writing to request an additional day to complete the report.',
+          explanationBn: 'Request and additional are official choices; there are no contractions.',
+          explanationEn: 'Request and additional are official choices; there are no contractions.',
+        },
+        {
+          id: 'advanced-43-p2', lessonId: 'advanced-43', type: 'fill_blank',
+          prompt: 'Fill in the official word: The meeting has been ___ until Friday. (one word, meaning put off)',
+          promptBn: 'Fill in the official word: The meeting has been ___ until Friday. (one word, meaning put off)',
+          answer: 'postponed',
+          explanationBn: 'Postpone is the one-word official partner of put off.',
+          explanationEn: 'Postpone is the one-word official partner of put off.',
+        },
+        {
+          id: 'advanced-43-p3', lessonId: 'advanced-43', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Thank you for your time. I look forward to your reply."',
+          promptBn: 'Speaking: say aloud, "Thank you for your time. I look forward to your reply."',
+          answer: 'Thank you for your time. I look forward to your reply.',
+          explanationBn: 'A complete, official closing with no contractions or casual shortcuts.',
+          explanationEn: 'A complete, official closing with no contractions or casual shortcuts.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write the same message twice, two sentences each time. Message: you cannot come on Thursday, you want Friday instead, and you need the address. First write to a close friend in casual style. Then write to an office in official style. Check that each version keeps one level from start to finish.',
+      promptEn: 'Writing task: write the same message twice, two sentences each time. Message: you cannot come on Thursday, you want Friday instead, and you need the address. First write to a close friend in casual style. Then write to an office in official style. Check that each version keeps one level from start to finish.',
+      sampleAnswer:
+        'To a friend: Hi! I can\'t make it on Thursday, sorry. Can we meet on Friday instead? Oh, and can you send me the address? To an office: Dear Sir or Madam, I am unable to attend on Thursday. Would Friday be possible instead? I would also be grateful if you could confirm the address.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-43-q1', lessonId: 'advanced-43', type: 'mcq',
+          prompt: 'Which sentence is official in style?',
+          options: ['Hey, I need a hand with this.', 'I require assistance with this matter.', 'Can you help me out real quick?'],
+          answer: 'I require assistance with this matter.',
+          explanationBn: 'Require and assistance are official choices, with no contraction or casual phrase.',
+          explanationEn: 'Require and assistance are official choices, with no contraction or casual phrase.',
+        },
+        {
+          id: 'advanced-43-q2', lessonId: 'advanced-43', type: 'mcq',
+          prompt: 'What is the official one-word partner of the phrasal verb put off?',
+          options: ['postpone', 'cancel forever', 'put on'],
+          answer: 'postpone',
+          explanationBn: 'Put off and postpone mean move to a later time; postpone is more official.',
+          explanationEn: 'Put off and postpone mean move to a later time; postpone is more official.',
+        },
+        {
+          id: 'advanced-43-q3', lessonId: 'advanced-43', type: 'fill_blank',
+          prompt: 'Fill in the official word: Tickets may be ___ online or at the entrance. (one word, meaning bought)',
+          answer: 'purchased',
+          explanationBn: 'Purchase is the official partner of buy.',
+          explanationEn: 'Purchase is the official partner of buy.',
+        },
+        {
+          id: 'advanced-43-q4', lessonId: 'advanced-43', type: 'mcq',
+          prompt: 'A student writes to a new manager: "Hey, I can\'t come tomorrow, sorry!" What is the main problem?',
+          options: ['The grammar is impossible to understand', 'The register is too casual for the reader', 'The sentence is too long'],
+          answer: 'The register is too casual for the reader',
+          explanationBn: 'Hey and can\'t suit a friend, not a new manager in an official message.',
+          explanationEn: 'Hey and can\'t suit a friend, not a new manager in an official message.',
+        },
+        {
+          id: 'advanced-43-q5', lessonId: 'advanced-43', type: 'matching',
+          prompt: 'Match each casual phrase with its official partner:',
+          promptBn: 'Match each casual phrase with its official partner:',
+          pairs: [
+            ['ask for', 'request'],
+            ['find out', 'discover'],
+            ['a lot of people', 'a large number of people'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Official style prefers request, discover and a large number of.',
+          explanationEn: 'Official style prefers request, discover and a large number of.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -10267,7 +10409,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
