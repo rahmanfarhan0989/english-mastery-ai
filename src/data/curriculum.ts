@@ -9940,6 +9940,147 @@ const ieltsSpeakingPart2Lesson: LessonContent = {
   },
 };
 
+const wishIfOnlyLesson: LessonContent = {
+  id: 'advanced-41',
+  courseId: 'advanced',
+  order: 41,
+  titleEn: 'Grammar: Wish and If Only — Wishes, Regrets and Annoying Habits',
+  titleBn: 'Grammar: Wish and If Only — Wishes, Regrets and Annoying Habits',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: your room is far from your office and the journey takes an hour every day. Say one sentence about the life you want instead.',
+      promptBn: 'Warm-up: your room is far from your office and the journey takes an hour every day. Say one sentence about the life you want instead.',
+      quickQuestion: 'Which sentence wishes the present were different?',
+      quickOptions: ['I wish I lived nearer my office.', 'I wish I live nearer my office.', 'I hope I lived nearer my office yesterday.'],
+      quickAnswer: 'I wish I lived nearer my office.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use wish and if only when reality is not what you want: a present situation you want to change, a past action you regret, or a habit of another person that annoys you. If only means the same as wish but feels stronger.',
+      whenToUseEn: 'Use wish and if only when reality is not what you want: a present situation you want to change, a past action you regret, or a habit of another person that annoys you. If only means the same as wish but feels stronger.',
+      structure: 'The verb after wish moves one step back in time. Present wish: wish / if only + past simple (I wish I had more free time = I do not have it now). Past regret: wish / if only + past perfect, had + past participle (I wish I had saved the file = I did not save it). Annoying habit: wish + person + would / would not + base verb (I wish he would not play music at midnight). For ability, use could: I wish I could swim. For be, were fits every person in careful English: I wish I were taller.',
+      rulesBn: [
+        'Present wish takes the past simple, but the meaning is now: I wish I knew the answer means I do not know it at this moment.',
+        'Past regret takes the past perfect: I wish I had left earlier means I left late and cannot change it now.',
+        'Use wish + would only for another person or thing you want to change, never for your own wish: I wish you would listen, not I wish I would be taller.',
+        'Use could for an ability you do not have: If only I could drive. Use could have + past participle for a missed chance in the past.',
+        'If only is stronger than wish and can stand alone as a complete sentence: If only I had checked the date!',
+        'Hope is different: hope looks at a real possible future (I hope it stops raining), wish imagines a different reality.',
+      ],
+      commonMistake: {
+        wrong: 'I wish I would have more time, and I wish I studied harder last year.',
+        right: 'I wish I had more time, and I wish I had studied harder last year.',
+        noteBn: 'No would for your own present wish, and a past regret needs had + past participle.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'I wish our flat had a bigger kitchen; cooking for six people in this one is a daily puzzle.', bn: 'Present wish: wish + past simple, the flat does not have it now.' },
+        { en: 'If only I were better at remembering names, meetings would feel much easier.', bn: 'Present wish with were for be, stronger with if only.' },
+        { en: 'She wishes she could play the piano, but lessons never fitted her work hours.', bn: 'Ability wish: wish + could.' },
+        { en: 'I wish I had taken a photo of the old market before it was pulled down.', bn: 'Past regret: wish + past perfect, the chance is gone.' },
+        { en: 'If only we had not trusted that shortcut, we would have caught the last bus.', bn: 'Past regret, negative: had not + past participle.' },
+        { en: 'He wishes he could have joined the trip, but his passport arrived a week late.', bn: 'Missed chance: could have + past participle.' },
+        { en: 'I wish the neighbours would not drill holes at seven in the morning.', bn: 'Annoying habit: wish + person + would not.' },
+        { en: 'I hope the rain stops before noon, but I wish I owned a proper raincoat.', bn: 'Hope for a real possibility, wish for a different reality.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-41-p1', lessonId: 'advanced-41', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I wish I had checked the train time before I left home.',
+          answer: 'I wish I had checked the train time before I left home.',
+          explanationBn: 'A past regret uses wish + had + past participle.',
+          explanationEn: 'A past regret uses wish + had + past participle.',
+        },
+        {
+          id: 'advanced-41-p2', lessonId: 'advanced-41', type: 'fill_blank',
+          prompt: 'Fill in: I wish I ___ swim across the river like my cousins. (ability word)',
+          promptBn: 'Fill in: I wish I ___ swim across the river like my cousins. (ability word)',
+          answer: 'could',
+          explanationBn: 'For an ability you do not have, use wish + could.',
+          explanationEn: 'For an ability you do not have, use wish + could.',
+        },
+        {
+          id: 'advanced-41-p3', lessonId: 'advanced-41', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "If only I had saved the file before the power cut."',
+          promptBn: 'Speaking: say aloud, "If only I had saved the file before the power cut."',
+          answer: 'If only I had saved the file before the power cut.',
+          explanationBn: 'If only + past perfect gives a strong past regret.',
+          explanationEn: 'If only + past perfect gives a strong past regret.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write four sentences about your own life. Sentence 1: a present wish with wish + past simple. Sentence 2: an ability wish with could. Sentence 3: a past regret with wish or if only + past perfect. Sentence 4: an annoying habit with wish + would or would not. Check each verb form before you finish.',
+      promptEn: 'Writing task: write four sentences about your own life. Sentence 1: a present wish with wish + past simple. Sentence 2: an ability wish with could. Sentence 3: a past regret with wish or if only + past perfect. Sentence 4: an annoying habit with wish + would or would not. Check each verb form before you finish.',
+      sampleAnswer:
+        'I wish my desk faced a window instead of a wall. I wish I could type without looking at the keyboard. If only I had started saving money in my first job, my course fees would be easier now. I wish my brother would not borrow my charger without asking.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-41-q1', lessonId: 'advanced-41', type: 'mcq',
+          prompt: 'You do not speak French now, but you want to. Which sentence is correct?',
+          options: ['I wish I spoke French.', 'I wish I speak French.', 'I wish I would speak French myself.'],
+          answer: 'I wish I spoke French.',
+          explanationBn: 'A present wish uses wish + past simple; the past form means unreal now, not past time.',
+          explanationEn: 'A present wish uses wish + past simple; the past form means unreal now, not past time.',
+        },
+        {
+          id: 'advanced-41-q2', lessonId: 'advanced-41', type: 'mcq',
+          prompt: 'You missed the application deadline last month. Which sentence shows the regret?',
+          options: ['I wish I had applied on time.', 'I wish I apply on time.', 'I wish I would apply on time yesterday.'],
+          answer: 'I wish I had applied on time.',
+          explanationBn: 'A past regret uses wish + past perfect: had + past participle.',
+          explanationEn: 'A past regret uses wish + past perfect: had + past participle.',
+        },
+        {
+          id: 'advanced-41-q3', lessonId: 'advanced-41', type: 'fill_blank',
+          prompt: 'Fill in: I wish you ___ not leave your shoes in the doorway every day. (one word, annoying habit)',
+          answer: 'would',
+          explanationBn: 'For another person and an annoying habit, use wish + would not + base verb.',
+          explanationEn: 'For another person and an annoying habit, use wish + would not + base verb.',
+        },
+        {
+          id: 'advanced-41-q4', lessonId: 'advanced-41', type: 'mcq',
+          prompt: 'Which pair is correct?',
+          options: ['I hope it stays dry tomorrow; I wish I owned an umbrella.', 'I wish it stays dry tomorrow; I hope I owned an umbrella.', 'I hope I had owned an umbrella yesterday tomorrow.'],
+          answer: 'I hope it stays dry tomorrow; I wish I owned an umbrella.',
+          explanationBn: 'Hope looks at a real possible future; wish imagines a different present reality.',
+          explanationEn: 'Hope looks at a real possible future; wish imagines a different present reality.',
+        },
+        {
+          id: 'advanced-41-q5', lessonId: 'advanced-41', type: 'matching',
+          prompt: 'Match each sentence with its meaning:',
+          promptBn: 'Match each sentence with its meaning:',
+          pairs: [
+            ['I wish I lived by the sea.', 'present wish'],
+            ['If only I had locked the door!', 'past regret'],
+            ['I wish he would stop humming.', 'annoying habit'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Past simple for a present wish, past perfect for a regret, would for a habit you want changed.',
+          explanationEn: 'Past simple for a present wish, past perfect for a regret, would for a habit you want changed.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -9985,7 +10126,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

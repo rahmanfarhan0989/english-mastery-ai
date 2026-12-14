@@ -11,7 +11,7 @@ describe('IELTS Speaking Part 2 cue card pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-40')).toHaveLength(1);
     expect(getNextLessonId('advanced-39')).toBe('advanced-40');
-    expect(getNextLessonId('advanced-40')).toBeUndefined();
+    expect(getNextLessonId('advanced-40')).toBe('advanced-41');
   });
   it('contains examples, practice, a speaking task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-40');
