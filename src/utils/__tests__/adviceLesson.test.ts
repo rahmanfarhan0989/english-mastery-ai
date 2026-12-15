@@ -11,7 +11,7 @@ describe('give advice pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-62')).toHaveLength(1);
     expect(getNextLessonId('advanced-61')).toBe('advanced-62');
-    expect(getNextLessonId('advanced-62')).toBeUndefined();
+    expect(getNextLessonId('advanced-62')).toBe('advanced-63');
   });
   it('contains examples, practice, a speaking task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-62');

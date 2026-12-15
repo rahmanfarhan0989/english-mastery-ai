@@ -13088,6 +13088,151 @@ const adviceLesson: LessonContent = {
   },
 };
 
+// Quiz rotation pack. Research basis: British Council Cambridge B2 First
+// overview (B2 learners express opinions, follow news and write clear detailed
+// texts). All examples, questions and answers original.
+const b2Quiz8Lesson: LessonContent = {
+  id: 'advanced-63',
+  courseId: 'advanced',
+  order: 63,
+  titleEn: 'Quiz: B2 Eighth Check — Essays, Future Forms, News & Advice',
+  titleBn: 'Quiz: B2 Eighth Check — Essays, Future Forms, News & Advice',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you have finished seven more B2 lessons — an IELTS Writing Task 2 essay, will be doing and will have done, comparing two options, technology and online-life words, reading a news report, summarising a text and giving advice kindly. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      promptBn: 'Warm-up: you have finished seven more B2 lessons. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      quickQuestion: 'At eight tonight, I ___ my homework, so do not call me then. Which form shows an action in progress at a future moment?',
+      quickOptions: ['will be doing', 'will have done yesterday', 'do done'],
+      quickAnswer: 'will be doing',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this check after the seven B2 lessons from the IELTS essay to giving advice. It shows which topics are strong and which ones need one more round of practice.',
+      whenToUseEn: 'Use this check after the seven B2 lessons from the IELTS essay to giving advice. It shows which topics are strong and which ones need one more round of practice.',
+      structure: 'Check one topic at a time: 1. IELTS Task 2 — paraphrase, clear position, one developed idea per body paragraph, restating conclusion. 2. Future forms — will be + verb-ing for in progress at a future moment, will have + past participle for finished by then. 3. Compare options — same points, trade-off, recommendation, agreement. 4. Technology words — download, upload, back up, strong password, screen time. 5. News report — headline, lead, facts, quotes, certainty words. 6. Summary — main idea and key points in your own words, much shorter. 7. Advice — check first, choose the strength, give a reason, return the choice. Mark each topic: strong or review.',
+      rulesBn: [
+        'An IELTS Task 2 essay needs at least 250 words, a paraphrased introduction and a position that never changes sides.',
+        'Will be doing pictures an action in progress at a future moment; will have done pictures it finished by a future moment. Use by for not later than.',
+        'Compare two options on the same points, name the trade-off, then recommend one: I would go with... Shall we...?',
+        'Download means receive a file, upload means send one, and back up means keep a safe copy. Advice about safety: strong passwords protect your data.',
+        'A news lead answers who, what, where and when. Separate facts from opinions and quoted words, and watch will versus may for certainty.',
+        'A summary keeps the main idea and key points, drops examples and details, and uses your own words and sentence shapes.',
+        'Kind advice checks first, then suggests softly with you could or have you thought about. Had better is a strong warning. Advice is uncountable; advise is the verb.',
+      ],
+      commonMistake: {
+        wrong: 'By Friday, I will be finished the report. I suggest you to back up your photos. The news says the library will definitely open, so it is a fact I can copy in my summary.',
+        right: 'By Friday, I will have finished the report. I suggest backing up your photos. The report says the library may open on Sundays, so my summary says the writer reports a possible change.',
+        noteBn: 'Finished by a future moment needs will have + past participle, suggest takes verb-ing, and a summary keeps certainty words honest in your own words.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'It is sometimes argued that practical finance should be part of the school curriculum. I largely agree with this view.', bn: 'IELTS Task 2: paraphrase plus a clear position.' },
+        { en: 'At this time tomorrow, we will be travelling to the coast.', bn: 'Future continuous: in progress at a future moment.' },
+        { en: 'By the time you arrive, I will have cooked dinner.', bn: 'Future perfect: finished before a future moment.' },
+        { en: 'The library room is quieter, whereas the park is closer. I would go with the library, so shall we book it?', bn: 'Compare, recommend and agree in one move.' },
+        { en: 'Back up your photos, use a strong password and limit your screen time before bed.', bn: 'Technology words in natural collocations.' },
+        { en: 'Headline: City Library to Open on Sundays. Lead: The city library will open on Sundays from next month, the manager said yesterday.', bn: 'News report: short headline, then a lead with the key facts.' },
+        { en: 'Original: Long journeys make many workers tired and leave little time for family. Summary: The writer says long travel harms workers and family life.', bn: 'Summary: shorter, own words, no new opinion.' },
+        { en: 'Have you thought about saving a little each week? It is your choice, of course.', bn: 'Soft advice that returns the decision.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-63-p1', lessonId: 'advanced-63', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'By Friday, I will have finished the report.',
+          answer: 'By Friday, I will have finished the report.',
+          explanationBn: 'Will have + past participle shows something finished by a future moment.',
+          explanationEn: 'Will have + past participle shows something finished by a future moment.',
+        },
+        {
+          id: 'advanced-63-p2', lessonId: 'advanced-63', type: 'fill_blank',
+          prompt: 'Fill in: I suggest ___ up your photos before you change your phone. (one word)',
+          promptBn: 'Fill in: I suggest ___ up your photos before you change your phone. (one word)',
+          answer: 'backing',
+          explanationBn: 'Suggest + verb-ing: I suggest backing up your photos.',
+          explanationEn: 'Suggest + verb-ing: I suggest backing up your photos.',
+        },
+        {
+          id: 'advanced-63-p3', lessonId: 'advanced-63', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "The park is closer, whereas the library is quieter, so I would go with the library."',
+          promptBn: 'Speaking: say aloud, "The park is closer, whereas the library is quieter, so I would go with the library."',
+          answer: 'The park is closer, whereas the library is quieter, so I would go with the library.',
+          explanationBn: 'Compare on the same points, then recommend one option.',
+          explanationEn: 'Compare on the same points, then recommend one option.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing check: write 4 sentences, one for each weak topic you found: one essay position sentence, one future sentence with by, one two-sentence news lead or summary line, and one soft advice sentence. Then read your sentences aloud.',
+      promptEn: 'Writing check: write 4 sentences, one for each weak topic you found: one essay position sentence, one future sentence with by, one news lead or summary line, and one soft advice sentence. Then read your sentences aloud.',
+      sampleAnswer:
+        'I largely agree that schools should teach practical money skills, although lessons must stay short. By the end of this month, I will have saved enough for a new phone. The city library will open on Sundays from next month, its manager said yesterday. Have you thought about backing up your photos every week? It is your choice, of course.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-63-q1', lessonId: 'advanced-63', type: 'mcq',
+          prompt: 'Which introduction fits IELTS Writing Task 2 best?',
+          options: ['In this modern era, money is money and schools are schools. Both sides are good.', 'It is sometimes argued that practical finance should be part of the school curriculum. I largely agree with this view.', 'I am going to tell you many things about money, school, cooking and driving.'],
+          answer: 'It is sometimes argued that practical finance should be part of the school curriculum. I largely agree with this view.',
+          explanationBn: 'Paraphrase the question and state a clear position; avoid memorised openings.',
+          explanationEn: 'Paraphrase the question and state a clear position; avoid memorised openings.',
+        },
+        {
+          id: 'advanced-63-q2', lessonId: 'advanced-63', type: 'mcq',
+          prompt: 'By the time the guests arrive, we ___ dinner.',
+          options: ['will have cooked', 'will be cook', 'have cooking yesterday'],
+          answer: 'will have cooked',
+          explanationBn: 'Finished before a future moment: will have + past participle.',
+          explanationEn: 'Finished before a future moment: will have + past participle.',
+        },
+        {
+          id: 'advanced-63-q3', lessonId: 'advanced-63', type: 'fill_blank',
+          prompt: 'Fill in the technology word: Please ___ up your files so you do not lose them. (one word)',
+          answer: 'back',
+          explanationBn: 'Back up means keep a safe copy of your files.',
+          explanationEn: 'Back up means keep a safe copy of your files.',
+        },
+        {
+          id: 'advanced-63-q4', lessonId: 'advanced-63', type: 'mcq',
+          prompt: 'A news report says: The bridge may reopen next week, officials said. What is true?',
+          options: ['The bridge will certainly reopen next week.', 'Reopening next week is possible, not certain, and officials are the source.', 'The writer promises to reopen the bridge.'],
+          answer: 'Reopening next week is possible, not certain, and officials are the source.',
+          explanationBn: 'May shows possibility, and said shows who the information comes from.',
+          explanationEn: 'May shows possibility, and said shows who the information comes from.',
+        },
+        {
+          id: 'advanced-63-q5', lessonId: 'advanced-63', type: 'matching',
+          prompt: 'Match each line with its job:',
+          promptBn: 'Match each line with its job:',
+          pairs: [
+            ['The writer says long travel harms workers and family life.', 'summary in own words'],
+            ['Have you thought about saving a little each week?', 'soft advice'],
+            ['The park is closer, whereas the library is quieter.', 'comparing two options'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Summarise in your own words, advise softly, and compare on the same points.',
+          explanationEn: 'Summarise in your own words, advise softly, and compare on the same points.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -13133,7 +13278,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson, b2Quiz8Lesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
