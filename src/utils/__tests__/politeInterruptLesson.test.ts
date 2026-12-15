@@ -11,7 +11,7 @@ describe('polite interrupt communication pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-46')).toHaveLength(1);
     expect(getNextLessonId('advanced-45')).toBe('advanced-46');
-    expect(getNextLessonId('advanced-46')).toBeUndefined();
+    expect(getNextLessonId('advanced-46')).toBe('advanced-47');
   });
   it('contains examples, practice, a speaking task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-46');

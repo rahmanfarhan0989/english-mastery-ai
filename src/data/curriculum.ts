@@ -10788,6 +10788,152 @@ const politeInterruptLesson: LessonContent = {
 };
 
 
+// Quiz rotation pack. Research basis: British Council B2 First overview
+// (CEFR B2 across reading, writing, listening and speaking). Original check
+// covering advanced-40 to advanced-46 only.
+const b2Quiz6Lesson: LessonContent = {
+  id: 'advanced-47',
+  courseId: 'advanced',
+  order: 47,
+  titleEn: 'Quiz: B2 Sixth Check — Cue Cards, Wishes, Messages & Proposals',
+  titleBn: 'Quiz: B2 Sixth Check — Cue Cards, Wishes, Messages & Proposals',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you have finished seven more B2 lessons — IELTS Speaking Part 2, wish and if only, phone messages, right register, inferring meaning, writing a proposal and interrupting politely. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      promptBn: 'Warm-up: you have finished seven more B2 lessons — IELTS Speaking Part 2, wish and if only, phone messages, right register, inferring meaning, writing a proposal and interrupting politely. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      quickQuestion: 'You wish a present situation were different. Which form fits: I wish I ___ more time?',
+      quickOptions: ['had', 'have', 'will have'],
+      quickAnswer: 'had',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this check after the seven B2 lessons from IELTS Speaking Part 2 to interrupting politely. It shows which topics are strong and which ones need one more round of practice.',
+      whenToUseEn: 'Use this check after the seven B2 lessons from IELTS Speaking Part 2 to interrupting politely. It shows which topics are strong and which ones need one more round of practice.',
+      structure: 'Check one topic at a time: 1. Speaking Part 2 — one minute of keyword notes, then talk in cue-card order. 2. Wish / if only — past simple for a present wish, past perfect for a regret, would for an annoying habit. 3. Phone messages — who, organisation, topic, callback number, then read back. 4. Register — casual words for friends, official words for formal readers, one level in a message. 5. Inference — one small safe step from clue words, not a big guess. 6. Proposal — headings, a specific plan, benefits, a drawback answer, a recommendation. 7. Interrupting — enter softly, one point, hand back. Mark each topic: strong or review.',
+      rulesBn: [
+        'Cue-card notes are keywords, not full sentences; star the story moment you will describe.',
+        'Wish steps one tense back: I wish I had..., I wish I had studied...; use would for habits that annoy you, not for yourself.',
+        'A phone message needs who, organisation, topic and callback number; read the number back to check it.',
+        'Keep one register in a message: ask for / need / get with friends; request / require / receive in official writing.',
+        'Infer in one small step from clue words like only, finally or claimed; reject answers that are too strong.',
+        'A proposal persuades a decision-maker: specific plan, would/could benefits, and It is recommended that...',
+        'Interrupt with a soft opener and just, add one connected point, then hand back with Please go on.',
+      ],
+      commonMistake: {
+        wrong: 'I wish I will have more time. Please give the message to him, he knows my number. Dear Sir, I need a lot of help, gonna call you.',
+        right: 'I wish I had more time. Could I take your number and read it back to check? Dear Sir, I require some assistance and will contact you.',
+        noteBn: 'Wish uses a past form, a message needs a checked callback number, and official writing needs official words throughout.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Notes: lake — early morning — cold water — proud. Then I talk in that order.', bn: 'Speaking Part 2: keyword notes, not full sentences.' },
+        { en: 'I wish I lived nearer my school, and if only I had left earlier yesterday.', bn: 'Wish: past simple for now, past perfect for a regret.' },
+        { en: 'I wish he would stop tapping his pen during the test.', bn: 'Wish + would: an annoying habit of another person.' },
+        { en: 'This is Sara from Bright School. Could Mr Rahman call me back on 01712 345678?', bn: 'Phone message: who, organisation, topic, callback number.' },
+        { en: 'Casual: Can I get the form? Official: Could I receive the form, please?', bn: 'Register: get for friends, receive for official readers.' },
+        { en: 'The cafe finally opened, so readers can infer it was expected for a long time.', bn: 'Inference: finally is the clue word; one small safe step.' },
+        { en: 'It is recommended that the library stay open until nine during exams.', bn: 'Proposal: a clear recommendation for a decision-maker.' },
+        { en: 'Sorry to interrupt, but could I just check one date? Thanks, please go on.', bn: 'Interrupting: soft entry, one point, hand back.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-47-p1', lessonId: 'advanced-47', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Sorry to interrupt, but could I just check one date?',
+          answer: 'Sorry to interrupt, but could I just check one date?',
+          explanationBn: 'A soft opener plus just keeps an interruption small and polite.',
+          explanationEn: 'A soft opener plus just keeps an interruption small and polite.',
+        },
+        {
+          id: 'advanced-47-p2', lessonId: 'advanced-47', type: 'fill_blank',
+          prompt: 'Fill in: I wish I ___ known about the course earlier. (one word, regret)',
+          promptBn: 'Fill in: I wish I ___ known about the course earlier. (one word, regret)',
+          answer: 'had',
+          explanationBn: 'A regret about the past uses wish + past perfect: I wish I had known.',
+          explanationEn: 'A regret about the past uses wish + past perfect: I wish I had known.',
+        },
+        {
+          id: 'advanced-47-p3', lessonId: 'advanced-47', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "This is Sara from Bright School. Could you call me back this afternoon?"',
+          promptBn: 'Speaking: say aloud, "This is Sara from Bright School. Could you call me back this afternoon?"',
+          answer: 'This is Sara from Bright School. Could you call me back this afternoon?',
+          explanationBn: 'On the phone, say This is plus your name and organisation, then the callback request.',
+          explanationEn: 'On the phone, say This is plus your name and organisation, then the callback request.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing check: write 4 sentences, one for each weak topic you found: one wish sentence, one official-register sentence, one safe inference from a clue word, and one proposal recommendation. Then read your sentences aloud.',
+      promptEn: 'Writing check: write 4 sentences, one for each weak topic you found: one wish sentence, one official-register sentence, one safe inference from a clue word, and one proposal recommendation. Then read your sentences aloud.',
+      sampleAnswer:
+        'I wish I had more time to practise speaking every day. I require a copy of the timetable for next term. The shop finally reopened, so local people had probably waited for it. It is recommended that the reading room stay open until nine during exam weeks.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-47-q1', lessonId: 'advanced-47', type: 'mcq',
+          prompt: 'In IELTS Speaking Part 2, what should your one-minute notes look like?',
+          options: ['Keywords in cue-card order, with one starred story moment', 'Full sentences to read aloud', 'A memorised essay about a different topic'],
+          answer: 'Keywords in cue-card order, with one starred story moment',
+          explanationBn: 'Keyword notes keep you talking naturally and in order; full sentences invite reading.',
+          explanationEn: 'Keyword notes keep you talking naturally and in order; full sentences invite reading.',
+        },
+        {
+          id: 'advanced-47-q2', lessonId: 'advanced-47', type: 'mcq',
+          prompt: 'Which sentence shows a regret about the past?',
+          options: ['If only I had saved more money last year.', 'I wish I save more money now.', 'I wish I will save more money.'],
+          answer: 'If only I had saved more money last year.',
+          explanationBn: 'A past regret uses if only / wish + past perfect.',
+          explanationEn: 'A past regret uses if only / wish + past perfect.',
+        },
+        {
+          id: 'advanced-47-q3', lessonId: 'advanced-47', type: 'fill_blank',
+          prompt: 'Fill in the official word: We ___ your reply by Friday. (require / need — choose the official one)',
+          answer: 'require',
+          explanationBn: 'Require is the official-register partner of need.',
+          explanationEn: 'Require is the official-register partner of need.',
+        },
+        {
+          id: 'advanced-47-q4', lessonId: 'advanced-47', type: 'mcq',
+          prompt: 'A text says: "The hall was only half full." What is a safe inference?',
+          options: ['The writer suggests attendance was lower than hoped', 'Nobody enjoyed the event at all', 'The hall will close next month'],
+          answer: 'The writer suggests attendance was lower than hoped',
+          explanationBn: 'Only is the clue word; a safe inference is one small step, not a big guess.',
+          explanationEn: 'Only is the clue word; a safe inference is one small step, not a big guess.',
+        },
+        {
+          id: 'advanced-47-q5', lessonId: 'advanced-47', type: 'matching',
+          prompt: 'Match each line with its job:',
+          promptBn: 'Match each line with its job:',
+          pairs: [
+            ['Could I take your number and read it back?', 'phone message check'],
+            ['It is recommended that the library open later.', 'proposal recommendation'],
+            ['Thanks, please go on.', 'hand the turn back'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Read numbers back, recommend clearly in a proposal, and hand back after interrupting.',
+          explanationEn: 'Read numbers back, recommend clearly in a proposal, and hand back after interrupting.',
+        },
+      ],
+    },
+  },
+};
+
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -10833,7 +10979,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
