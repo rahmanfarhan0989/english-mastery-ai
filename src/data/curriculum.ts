@@ -12231,6 +12231,148 @@ const ieltsWritingTask2Lesson: LessonContent = {
   },
 };
 
+const futureFormsLesson: LessonContent = {
+  id: 'advanced-57',
+  courseId: 'advanced',
+  order: 57,
+  titleEn: 'Grammar: Will Be Doing & Will Have Done — Looking Ahead',
+  titleBn: 'Grammar: Will Be Doing & Will Have Done — Looking Ahead',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: imagine tomorrow at 9 in the morning. What will you be doing then? And what will you have finished by Friday? Say one sentence for each.',
+      promptBn: 'Warm-up: say what you will be doing tomorrow at 9, and what you will have finished by Friday.',
+      quickQuestion: 'Which sentence means the work is finished before Friday?',
+      quickOptions: ['I will be writing the report on Friday.', 'I will have written the report by Friday.', 'I write the report every Friday.'],
+      quickAnswer: 'I will have written the report by Friday.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use will be + verb-ing for an action in progress at a future moment, and will have + past participle for an action completed before a future moment. Together they let you picture a future day clearly: what is happening then, and what is already done by then.',
+      whenToUseEn: 'Use will be + verb-ing for an action in progress at a future moment, and will have + past participle for an action completed before a future moment. Together they let you picture a future day clearly: what is happening then, and what is already done by then.',
+      structure: 'Future continuous: subject + will be + verb-ing. At nine tomorrow, I will be travelling to Chattogram. Future perfect: subject + will have + past participle. By Friday, I will have finished the report. Negatives use will not (won\u2019t) be / have; questions start with Will you be ...? or Will you have ...?',
+      rulesBn: [
+        'Choose a future moment first. In the middle of the action at that moment: will be + verb-ing. Finished before that moment: will have + past participle.',
+        'Time words help: at this time tomorrow, at nine, all morning point to will be doing. By Friday, by then, by the time you arrive point to will have done.',
+        'By means not later than. By six means at six or before six, never after six.',
+        'After by the time, when and before, use the present simple for the future: By the time you arrive, I will have cooked dinner. Not: by the time you will arrive.',
+        'The future continuous can ask politely about plans: Will you be using the car this evening? It sounds softer than a direct request.',
+        'Do not use continuous forms with state verbs like know, own and believe: By June, I will have known her for a year.',
+        'If there is no future moment to look back from, plain will is enough: I will finish it soon.',
+      ],
+      commonMistake: {
+        wrong: 'By the time you will reach home, I will finish cooking until eight.',
+        right: 'By the time you reach home, I will have finished cooking.',
+        noteBn: 'Two fixes: present simple after by the time, and will have finished because cooking is complete before that moment. Until is for actions that continue, not for a finished result.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'At this time tomorrow, I will be sitting in my English class.', bn: 'In progress at a future moment: will be + verb-ing.' },
+        { en: 'Do not call at nine; we will be having dinner then.', bn: 'The action surrounds the moment, it does not start or end there.' },
+        { en: 'By Friday, I will have finished the first draft of my essay.', bn: 'Completed before Friday: will have + past participle.' },
+        { en: 'By the time the guests arrive, we will have cleaned the house.', bn: 'Present simple after by the time: arrive, not will arrive.' },
+        { en: 'Will you be using your laptop this afternoon, or can I borrow it?', bn: 'Polite check about plans with the future continuous.' },
+        { en: 'In two years, she will have saved enough for a small shop.', bn: 'In + period also gives a future finishing point.' },
+        { en: 'He will not have read the book by Monday, so give him one more day.', bn: 'Negative: will not have + past participle.' },
+        { en: 'This time next week, they will be flying home, and by Sunday they will have told us everything.', bn: 'Both forms in one picture: happening then, done by then.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-57-p1', lessonId: 'advanced-57', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'By Friday, I will have finished the report.',
+          answer: 'By Friday, I will have finished the report.',
+          explanationBn: 'By Friday plus will have finished shows completion before Friday.',
+          explanationEn: 'By Friday plus will have finished shows completion before Friday.',
+        },
+        {
+          id: 'advanced-57-p2', lessonId: 'advanced-57', type: 'fill_blank',
+          prompt: 'Fill in: At nine tomorrow, I will be ___ to work. (travel, one word)',
+          promptBn: 'Fill in: At nine tomorrow, I will be ___ to work. (travel, one word)',
+          answer: 'travelling',
+          explanationBn: 'Will be + verb-ing: will be travelling.',
+          explanationEn: 'Will be + verb-ing: will be travelling.',
+        },
+        {
+          id: 'advanced-57-p3', lessonId: 'advanced-57', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "By the time you arrive, I will have cooked dinner."',
+          promptBn: 'Speaking: say aloud, "By the time you arrive, I will have cooked dinner."',
+          answer: 'By the time you arrive, I will have cooked dinner.',
+          explanationBn: 'Present simple after by the time, future perfect for the finished action.',
+          explanationEn: 'Present simple after by the time, future perfect for the finished action.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write four sentences about next week. Use will be + verb-ing twice for actions in progress at a future moment, and will have + past participle twice for actions finished by a future moment. Include one by the time sentence with the present simple.',
+      promptEn: 'Writing task: write four sentences about next week. Use will be + verb-ing twice for actions in progress at a future moment, and will have + past participle twice for actions finished by a future moment. Include one by the time sentence with the present simple.',
+      sampleAnswer:
+        'At this time next Monday, I will be travelling to Dhaka for a short course. During the week, I will be practising spoken English every evening. By Wednesday, I will have finished the first two units of my grammar book. By the time I return home on Friday, I will have met students from three different cities.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-57-q1', lessonId: 'advanced-57', type: 'mcq',
+          prompt: 'Choose the correct sentence: At nine tomorrow, she ___ in the exam hall.',
+          options: ['will be sitting', 'will have sat down yesterday', 'sits every day at nine only'],
+          answer: 'will be sitting',
+          explanationBn: 'In progress at nine tomorrow: will be + verb-ing.',
+          explanationEn: 'In progress at nine tomorrow: will be + verb-ing.',
+        },
+        {
+          id: 'advanced-57-q2', lessonId: 'advanced-57', type: 'mcq',
+          prompt: 'Choose the correct sentence: By June, they ___ the new bridge.',
+          options: ['will be build', 'will have built', 'builds'],
+          answer: 'will have built',
+          explanationBn: 'Completed by June: will have + past participle (built).',
+          explanationEn: 'Completed by June: will have + past participle (built).',
+        },
+        {
+          id: 'advanced-57-q3', lessonId: 'advanced-57', type: 'fill_blank',
+          prompt: 'Fill in one word: By the time you ___ home, dinner will be ready. (reach)',
+          answer: 'reach',
+          explanationBn: 'After by the time, use the present simple for the future.',
+          explanationEn: 'After by the time, use the present simple for the future.',
+        },
+        {
+          id: 'advanced-57-q4', lessonId: 'advanced-57', type: 'mcq',
+          prompt: 'Which question politely checks a plan?',
+          options: ['Will you be using the meeting room this afternoon?', 'Use the meeting room now!', 'You will have used the meeting room yesterday?'],
+          answer: 'Will you be using the meeting room this afternoon?',
+          explanationBn: 'The future continuous asks about plans softly, without pressure.',
+          explanationEn: 'The future continuous asks about plans softly, without pressure.',
+        },
+        {
+          id: 'advanced-57-q5', lessonId: 'advanced-57', type: 'matching',
+          prompt: 'Match each sentence with its meaning:',
+          promptBn: 'Match each sentence with its meaning:',
+          pairs: [
+            ['At nine, I will be travelling.', 'in progress at that moment'],
+            ['By nine, I will have arrived.', 'finished before that moment'],
+            ['By the time you call, I will have left.', 'present simple after by the time'],
+          ],
+          answer: 'matched',
+          explanationBn: 'At + moment means in progress; by + moment means finished before.',
+          explanationEn: 'At + moment means in progress; by + moment means finished before.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -12276,7 +12418,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
