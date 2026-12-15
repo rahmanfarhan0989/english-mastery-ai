@@ -10646,6 +10646,148 @@ const proposalWritingLesson: LessonContent = {
   },
 };
 
+const politeInterruptLesson: LessonContent = {
+  id: 'advanced-46',
+  courseId: 'advanced',
+  order: 46,
+  titleEn: 'Communication: Interrupt Politely — Join In, Add One Point & Hand Back',
+  titleBn: 'Communication: Interrupt Politely — Join In, Add One Point & Hand Back',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: in a team meeting, a colleague is explaining a plan with a wrong date. The meeting will move on in one minute. Do you stay silent, shout "Wait!", or join in politely with one short point?',
+      promptBn: 'Warm-up: in a team meeting, a colleague is explaining a plan with a wrong date. The meeting will move on in one minute. Do you stay silent, shout "Wait!", or join in politely with one short point?',
+      quickQuestion: 'What is the polite way to join in?',
+      quickOptions: ['Sorry to interrupt, but could I just check one date?', 'Wait! You are wrong.', 'Talk louder until everyone stops'],
+      quickAnswer: 'Sorry to interrupt, but could I just check one date?',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Interrupting politely lets you add an urgent fact, correct a mistake or ask a quick question without taking over the conversation. The skill is not only joining in; it is also handing the turn back and, when you are interrupted, finishing your point calmly.',
+      whenToUseEn: 'Interrupting politely lets you add an urgent fact, correct a mistake or ask a quick question without taking over the conversation. The skill is not only joining in; it is also handing the turn back and, when you are interrupted, finishing your point calmly.',
+      structure: 'Use three moves: 1. Enter softly — Sorry to interrupt, but... / Could I just add one thing? / Can I stop you there for a second? 2. Add ONE short, connected point. 3. Hand back — Thanks. Please go on. / Sorry, you were saying? If someone interrupts you: Sorry, could I just finish this point? Then, to return: As I was saying,...',
+      rulesBn: [
+        'Wait for a small pause if you can, and use the person\'s name: "Sorry to jump in, Mina, but..."',
+        'Just makes the request smaller and softer: Could I just check...? Could I just add...?',
+        'Keep to one point. A long new topic after "Sorry to interrupt" feels like taking over.',
+        'Connect your point to what is being said: "On that date, could I just check...?"',
+        'Always hand back: "That was all from me. Please go on."',
+        'If you are interrupted, stay calm: "Could I just finish this point? I am nearly done." Then continue with "As I was saying,..."',
+      ],
+      commonMistake: {
+        wrong: 'Wait! Stop. I want to say something long now.',
+        right: 'Sorry to interrupt, but could I just add one thing about the date? ... Thanks, please go on.',
+        noteBn: 'Bare commands like Wait! or Stop! sound rude in a meeting. A soft opener, one point and handing back keep the relationship.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Sorry to interrupt, but could I just check the delivery date?', bn: 'Soft opener plus a quick check.' },
+        { en: 'Can I jump in for a second? The room is booked from ten, not nine.', bn: 'Jump in = join a conversation quickly.' },
+        { en: 'Could I just add one thing to that? Students asked for evening classes too.', bn: 'Add one connected point, not a new topic.' },
+        { en: 'Sorry, can I stop you there? That price is from last year.', bn: 'Firmer: use when a fact is wrong and time is short.' },
+        { en: 'That was all from me. Thanks, please go on.', bn: 'Hand the turn back clearly.' },
+        { en: 'Sorry, you were saying about the timetable?', bn: 'Invite the speaker to continue where they stopped.' },
+        { en: 'Could I just finish this point? I am nearly done.', bn: 'When you are interrupted, ask calmly to finish.' },
+        { en: 'As I was saying, the course starts in March, so we need posters this week.', bn: 'Return to your point after an interruption.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-46-p1', lessonId: 'advanced-46', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Sorry to interrupt, but could I just check one date?',
+          answer: 'Sorry to interrupt, but could I just check one date?',
+          explanationBn: 'Sorry to interrupt plus just makes joining in soft and short.',
+          explanationEn: 'Sorry to interrupt plus just makes joining in soft and short.',
+        },
+        {
+          id: 'advanced-46-p2', lessonId: 'advanced-46', type: 'fill_blank',
+          prompt: 'Fill in the missing word: That was all from me. Please ___ on. (one word)',
+          promptBn: 'Fill in the missing word: That was all from me. Please ___ on. (one word)',
+          answer: 'go',
+          explanationBn: 'Please go on hands the turn back to the speaker.',
+          explanationEn: 'Please go on hands the turn back to the speaker.',
+        },
+        {
+          id: 'advanced-46-p3', lessonId: 'advanced-46', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Could I just finish this point? I am nearly done."',
+          promptBn: 'Speaking: say aloud, "Could I just finish this point? I am nearly done."',
+          answer: 'Could I just finish this point? I am nearly done.',
+          explanationBn: 'A calm way to keep your turn when someone interrupts you.',
+          explanationEn: 'A calm way to keep your turn when someone interrupts you.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: role-play a one-minute meeting. A colleague gives a plan with one wrong fact. Join in politely, add one short point, hand back with "Please go on", then answer an interruption with "Could I just finish this point?" and continue with "As I was saying,..."',
+      promptEn: 'Speaking task: role-play a one-minute meeting. A colleague gives a plan with one wrong fact. Join in politely, add one short point, hand back with "Please go on", then answer an interruption with "Could I just finish this point?" and continue with "As I was saying,..."',
+      sampleAnswer:
+        'Sorry to interrupt, Rafi, but could I just check one date? The hall is free on Friday, not Thursday, so the workshop should move to Friday. That was all from me. Thanks, please go on. ... Could I just finish this point? I am nearly done. As I was saying, if we move to Friday, more students can come after their classes.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-46-q1', lessonId: 'advanced-46', type: 'mcq',
+          prompt: 'Which is the polite way to join a discussion?',
+          options: ['Wait! Stop talking.', 'Sorry to interrupt, but could I just add one thing?', 'I will talk now for five minutes.'],
+          answer: 'Sorry to interrupt, but could I just add one thing?',
+          explanationBn: 'A soft opener and just keep the interruption small.',
+          explanationEn: 'A soft opener and just keep the interruption small.',
+        },
+        {
+          id: 'advanced-46-q2', lessonId: 'advanced-46', type: 'mcq',
+          prompt: 'After your one point, what should you do?',
+          options: ['Hand back: "Thanks, please go on."', 'Start a new long topic', 'Leave the meeting'],
+          answer: 'Hand back: "Thanks, please go on."',
+          explanationBn: 'Handing back shows you borrowed the turn, not took it over.',
+          explanationEn: 'Handing back shows you borrowed the turn, not took it over.',
+        },
+        {
+          id: 'advanced-46-q3', lessonId: 'advanced-46', type: 'fill_blank',
+          prompt: 'Fill in the missing word: As I was ___, the course starts in March. (one word)',
+          answer: 'saying',
+          explanationBn: 'As I was saying returns to your point after an interruption.',
+          explanationEn: 'As I was saying returns to your point after an interruption.',
+        },
+        {
+          id: 'advanced-46-q4', lessonId: 'advanced-46', type: 'mcq',
+          prompt: 'Someone interrupts you mid-point. What is a calm reply?',
+          options: ['Could I just finish this point? I am nearly done.', 'Be quiet!', 'Sorry, I will never speak again.'],
+          answer: 'Could I just finish this point? I am nearly done.',
+          explanationBn: 'It asks politely to complete one point, then you hand over.',
+          explanationEn: 'It asks politely to complete one point, then you hand over.',
+        },
+        {
+          id: 'advanced-46-q5', lessonId: 'advanced-46', type: 'matching',
+          prompt: 'Match each phrase with its job:',
+          promptBn: 'Match each phrase with its job:',
+          pairs: [
+            ['Could I just add one thing?', 'join in softly'],
+            ['Please go on.', 'hand the turn back'],
+            ['As I was saying,...', 'return to your point'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Enter softly, add one point, hand back, and return calmly if interrupted.',
+          explanationEn: 'Enter softly, add one point, hand back, and return calmly if interrupted.',
+        },
+      ],
+    },
+  },
+};
+
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -10691,7 +10833,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

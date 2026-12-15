@@ -11,7 +11,7 @@ describe('proposal writing pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-45')).toHaveLength(1);
     expect(getNextLessonId('advanced-44')).toBe('advanced-45');
-    expect(getNextLessonId('advanced-45')).toBeUndefined();
+    expect(getNextLessonId('advanced-45')).toBe('advanced-46');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-45');
