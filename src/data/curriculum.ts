@@ -12659,6 +12659,149 @@ const technologyVocabularyLesson: LessonContent = {
   },
 };
 
+const newsReportReadingLesson: LessonContent = {
+  id: 'advanced-60',
+  courseId: 'advanced',
+  order: 60,
+  titleEn: 'Reading: Read a News Report — Headline, Lead, Facts & Quotes',
+  titleBn: 'Reading: Read a News Report — Headline, Lead, Facts & Quotes',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: read this headline: "City Library to Open on Sundays". What do you know, and what do you still need to find out?',
+      promptBn: 'Warm-up: read the headline and say what you know and what is missing.',
+      quickQuestion: 'What does a good first paragraph of a news report usually give you?',
+      quickOptions: ['Who, what, where and when in a few lines.', 'Only the writer\'s personal opinion.', 'A long story about the writer\'s childhood.'],
+      quickAnswer: 'Who, what, where and when in a few lines.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this method when you read news in English. Do not start with every unknown word. First read the headline and the lead, the first paragraph. Then scan for names, numbers and dates. Finally separate facts from opinions and quotes, so you know what happened and who said what.',
+      whenToUseEn: 'Use this method when you read news in English. Do not start with every unknown word. First read the headline and the lead, the first paragraph. Then scan for names, numbers and dates. Finally separate facts from opinions and quotes, so you know what happened and who said what.',
+      structure: 'Four steps: 1) Headline: the shortest form of the story. 2) Lead: who, what, where, when and why. 3) Body: details, numbers and background, usually from most to less important. 4) Quotes and opinion: words inside quotation marks belong to a speaker, not always to the writer.',
+      rulesBn: [
+        'Headlines use short grammar: "Library to Open on Sundays" means the library is going to open on Sundays. Articles like the and a are often missing.',
+        'The lead answers the big questions fast: who did what, where, when and why. If you understand the lead, you understand the story.',
+        'Scan the body for capital letters, numbers and dates. These carry the specific information: names, places, times and amounts.',
+        'According to, said and told reporters show the source. Ask: who says this, and is that person part of the story?',
+        'A fact can be checked: "The library will open at 9 a.m." An opinion shows a view: "It is a wonderful idea." Words like wonderful, terrible and clearly often signal opinion.',
+        'Watch small change words: will, may, plans to and is expected to are not the same as has already happened.',
+        'Check the date of the report. Old news can be true but no longer useful for a decision today.',
+        'Finish with a one-sentence summary in your own words. If you cannot summarise it, reread the lead, not the whole text.',
+      ],
+      commonMistake: {
+        wrong: 'The headline says "Free Buses for Students", so every student in the country can travel free forever.',
+        right: 'The headline is only a short sign. I need the lead to check which students, which city and from when.',
+        noteBn: 'A headline leaves out limits. Always check who, where and when in the lead before you believe or share the story.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Headline: "City Library to Open on Sundays from March".', bn: 'The headline is short: to open means is going to open.' },
+        { en: 'Lead: The city library in Chattogram will open on Sundays from 1 March so that students can study at the weekend.', bn: 'The lead gives who, what, where, when and why.' },
+        { en: 'The library will be open from 9 a.m. to 5 p.m., and two extra staff members will work on Sundays.', bn: 'Numbers and times are specific information to scan for.' },
+        { en: 'According to the library manager, about 300 students asked for Sunday opening last year.', bn: 'According to shows the source of the information.' },
+        { en: '"Sunday is my only free day, so this change helps me a lot," said one college student.', bn: 'Words in quotation marks belong to the speaker.' },
+        { en: 'The change will cost the city a small amount each month, but leaders say the benefit is worth it.', bn: 'Leaders say shows this is their view, not a checked fact.' },
+        { en: 'A similar plan in another city may start later this year, although no date has been announced.', bn: 'May and no date announced mean it is not certain yet.' },
+        { en: 'Summary: From March, students in the city can use the library on Sundays from 9 to 5.', bn: 'A good summary keeps the main fact and drops small details.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-60-p1', lessonId: 'advanced-60', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Read the headline first, then check the lead for who, where and when.',
+          answer: 'Read the headline first, then check the lead for who, where and when.',
+          explanationBn: 'The lead answers the big questions of a news report.',
+          explanationEn: 'The lead answers the big questions of a news report.',
+        },
+        {
+          id: 'advanced-60-p2', lessonId: 'advanced-60', type: 'fill_blank',
+          prompt: 'Fill in one word: ___ to the manager, about 300 students asked for Sunday opening. (source phrase)',
+          promptBn: 'Fill in one word: the source phrase before "to the manager".',
+          answer: 'According',
+          explanationBn: 'According to shows who the information comes from.',
+          explanationEn: 'According to shows who the information comes from.',
+        },
+        {
+          id: 'advanced-60-p3', lessonId: 'advanced-60', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "The headline is short, so I check the lead for the facts."',
+          promptBn: 'Speaking: say the sentence aloud.',
+          answer: 'The headline is short, so I check the lead for the facts.',
+          explanationBn: 'Headline and lead are the two key parts of a news report.',
+          explanationEn: 'Headline and lead are the two key parts of a news report.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: use the library report in the examples. Write a 4-sentence summary in your own words: sentence 1 who, what, where and when; sentence 2 one number or time detail; sentence 3 one quote changed into your own words; sentence 4 say if the plan is certain or only possible, and why.',
+      promptEn: 'Writing task: use the library report in the examples. Write a 4-sentence summary in your own words: sentence 1 who, what, where and when; sentence 2 one number or time detail; sentence 3 one quote changed into your own words; sentence 4 say if the plan is certain or only possible, and why.',
+      sampleAnswer:
+        'From 1 March, the city library in Chattogram will open on Sundays so students can study at the weekend. It will be open from 9 a.m. to 5 p.m., after about 300 students asked for the change. One student said Sunday is her only free day, so the new hours help her a lot. The Sunday opening is certain because a date and times are given, but the similar plan in another city is only possible.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-60-q1', lessonId: 'advanced-60', type: 'mcq',
+          prompt: 'In the headline "City Library to Open on Sundays", to open means:',
+          options: ['is going to open', 'opened yesterday', 'must never open'],
+          answer: 'is going to open',
+          explanationBn: 'Headlines use to + verb for a future plan.',
+          explanationEn: 'Headlines use to + verb for a future plan.',
+        },
+        {
+          id: 'advanced-60-q2', lessonId: 'advanced-60', type: 'mcq',
+          prompt: 'Which sentence is an opinion, not a fact?',
+          options: ['This is a wonderful change for students.', 'The library opens at 9 a.m.', 'About 300 students asked for Sunday opening.'],
+          answer: 'This is a wonderful change for students.',
+          explanationBn: 'Wonderful shows a view; the other sentences can be checked.',
+          explanationEn: 'Wonderful shows a view; the other sentences can be checked.',
+        },
+        {
+          id: 'advanced-60-q3', lessonId: 'advanced-60', type: 'fill_blank',
+          prompt: 'Fill in one word: The first paragraph of a news report is called the ___.',
+          answer: 'lead',
+          explanationBn: 'The lead gives who, what, where, when and why.',
+          explanationEn: 'The lead gives who, what, where, when and why.',
+        },
+        {
+          id: 'advanced-60-q4', lessonId: 'advanced-60', type: 'mcq',
+          prompt: 'A report says a plan "may start later this year". This means:',
+          options: ['It is possible but not certain.', 'It has already started.', 'It will definitely start tomorrow.'],
+          answer: 'It is possible but not certain.',
+          explanationBn: 'May shows possibility, not a confirmed fact.',
+          explanationEn: 'May shows possibility, not a confirmed fact.',
+        },
+        {
+          id: 'advanced-60-q5', lessonId: 'advanced-60', type: 'matching',
+          prompt: 'Match each part with its job:',
+          promptBn: 'Match each part with its job:',
+          pairs: [
+            ['headline', 'the shortest form of the story'],
+            ['lead', 'who, what, where, when and why'],
+            ['according to', 'shows the source of information'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Headline, lead and according to help you read news fast and safely.',
+          explanationEn: 'Headline, lead and according to help you read news fast and safely.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -12704,7 +12847,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
