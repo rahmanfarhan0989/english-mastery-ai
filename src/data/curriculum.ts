@@ -13660,6 +13660,148 @@ const explainHowLesson: LessonContent = {
   },
 };
 
+const moneyVocabularyLesson: LessonContent = {
+  id: 'advanced-67',
+  courseId: 'advanced',
+  order: 67,
+  titleEn: 'Vocabulary: Money & Budget — Earn, Spend, Save, Borrow & Owe',
+  titleBn: 'Vocabulary: Money & Budget — Earn, Spend, Save, Borrow & Owe',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: think about last month. Where did your money come from, what was your biggest expense, and did you save anything? Say three short sentences.',
+      promptBn: 'Warm-up: where did money come from, what was the biggest expense, and did you save? Say three sentences.',
+      quickQuestion: 'Which sentence uses spend correctly?',
+      quickOptions: ['I spend most of my money on rent.', 'I spend most of my money for rent.', 'I spend most of my money to rent.'],
+      quickAnswer: 'I spend most of my money on rent.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use these words to talk about income, monthly expenses, saving for a goal, borrowing and lending, and whether something is affordable, at work, in IELTS speaking and in everyday life.',
+      whenToUseEn: 'Use these words to talk about income, monthly expenses, saving for a goal, borrowing and lending, and whether something is affordable, at work, in IELTS speaking and in everyday life.',
+      structure: 'Four groups: 1. Money in: earn, income, salary. I earn a small income from freelance work. 2. Money out: spend money on, expense, bill, afford, waste. Rent is my biggest expense. I cannot afford a new phone yet. 3. Keeping money: save up for, savings, budget, cut back on. I am saving up for a laptop, so I cut back on eating out. 4. Borrowing: borrow from, lend to, owe, pay back, debt. I borrowed 500 taka from my brother, so I owe him 500 taka and I will pay him back on Friday.',
+      rulesBn: [
+        'Spend money on something: I spend a lot on transport. Waste money on is spend with a bad result.',
+        'Earn is the verb for money from work; income is the noun for money coming in; salary is regular pay from a job.',
+        'An expense is money you must pay out; a bill is the paper or message asking you to pay for a service.',
+        'Afford means have enough money for something: can afford, cannot afford, affordable (adjective).',
+        'Save up for a goal; savings is the money you have kept. A budget is a plan; stick to a budget means follow it.',
+        'Cut back on something means spend less on it: cut back on snacks, cut back on data.',
+        'Borrow from a person, lend to a person. The borrower owes money and pays it back; debt is money owed.',
+      ],
+      commonMistake: {
+        wrong: 'Can you borrow me some money? I spend money for food.',
+        right: 'Can you lend me some money? I spend money on food.',
+        noteBn: 'Borrow is taking, lend is giving. Spend goes with on, not for.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'My income is small, so I follow a strict monthly budget.', bn: 'Income in, budget as the plan.' },
+        { en: 'Rent and food are my biggest expenses every month.', bn: 'Expenses: money you must pay out.' },
+        { en: 'I spend most of my money on transport and mobile data.', bn: 'Spend money on something.' },
+        { en: 'This course is affordable, but I cannot afford the exam fee yet.', bn: 'Affordable adjective; afford verb.' },
+        { en: 'I am saving up for a better laptop for my online work.', bn: 'Save up for a clear goal.' },
+        { en: 'To build my savings, I cut back on eating out.', bn: 'Savings kept; cut back on spending.' },
+        { en: 'He borrowed money from a friend and paid it back in two weeks.', bn: 'Borrow from; pay back.' },
+        { en: 'I do not like debt, so I only lend small amounts to people I trust.', bn: 'Debt owed; lend to a person.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-67-p1', lessonId: 'advanced-67', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I am saving up for a better laptop.',
+          answer: 'I am saving up for a better laptop.',
+          explanationBn: 'Save up for + goal.',
+          explanationEn: 'Save up for + goal.',
+        },
+        {
+          id: 'advanced-67-p2', lessonId: 'advanced-67', type: 'fill_blank',
+          prompt: 'Fill in the preposition: She spends most of her money ___ rent and food.',
+          promptBn: 'Fill in the preposition: She spends most of her money ___ rent and food.',
+          answer: 'on',
+          explanationBn: 'Spend money on something.',
+          explanationEn: 'Spend money on something.',
+        },
+        {
+          id: 'advanced-67-p3', lessonId: 'advanced-67', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I cut back on eating out to build my savings."',
+          promptBn: 'Speaking: say aloud, "I cut back on eating out to build my savings."',
+          answer: 'I cut back on eating out to build my savings.',
+          explanationBn: 'Cut back on means spend less on something.',
+          explanationEn: 'Cut back on means spend less on something.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write 5-7 sentences about your monthly budget. Say where your income comes from, name two big expenses, say what you spend money on, name one thing you are saving up for, and one thing you cut back on. Use afford or affordable once.',
+      promptEn: 'Writing task: write 5-7 sentences about your monthly budget. Say where your income comes from, name two big expenses, say what you spend money on, name one thing you are saving up for, and one thing you cut back on. Use afford or affordable once.',
+      sampleAnswer:
+        'My income comes from freelance work, so it changes every month. Because of that, I follow a simple budget. Rent and food are my biggest expenses, and I spend quite a lot on transport too. At the moment I am saving up for a better laptop, so I cut back on eating out and new clothes. The laptop is not cheap, but if I save a little every week, it will become affordable by the end of the year.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-67-q1', lessonId: 'advanced-67', type: 'mcq',
+          prompt: 'Choose the correct sentence:',
+          options: ['Can you borrow me 500 taka?', 'Can you lend me 500 taka?', 'Can you owe me 500 taka?'],
+          answer: 'Can you lend me 500 taka?',
+          explanationBn: 'Lend is giving money for a short time; borrow is taking it.',
+          explanationEn: 'Lend is giving money for a short time; borrow is taking it.',
+        },
+        {
+          id: 'advanced-67-q2', lessonId: 'advanced-67', type: 'mcq',
+          prompt: 'Rent is my biggest monthly ___.',
+          options: ['income', 'expense', 'savings'],
+          answer: 'expense',
+          explanationBn: 'An expense is money you pay out.',
+          explanationEn: 'An expense is money you pay out.',
+        },
+        {
+          id: 'advanced-67-q3', lessonId: 'advanced-67', type: 'fill_blank',
+          prompt: 'Fill in the verb: I am saving ___ for a new phone.',
+          answer: 'up',
+          explanationBn: 'Save up for a goal.',
+          explanationEn: 'Save up for a goal.',
+        },
+        {
+          id: 'advanced-67-q4', lessonId: 'advanced-67', type: 'mcq',
+          prompt: 'Which sentence means spend less on something?',
+          options: ['I cut back on snacks.', 'I waste money on snacks.', 'I owe money on snacks.'],
+          answer: 'I cut back on snacks.',
+          explanationBn: 'Cut back on means reduce spending on something.',
+          explanationEn: 'Cut back on means reduce spending on something.',
+        },
+        {
+          id: 'advanced-67-q5', lessonId: 'advanced-67', type: 'matching',
+          prompt: 'Match each word with its meaning:',
+          promptBn: 'Match each word with its meaning:',
+          pairs: [
+            ['income', 'money coming in'],
+            ['debt', 'money owed to someone'],
+            ['affordable', 'not too expensive to pay for'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Income in, debt owed, affordable within your money.',
+          explanationEn: 'Income in, debt owed, affordable within your money.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -13705,7 +13847,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson, b2Quiz8Lesson, ieltsListeningMultipleChoiceLesson, participleClausesLesson, explainHowLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson, b2Quiz8Lesson, ieltsListeningMultipleChoiceLesson, participleClausesLesson, explainHowLesson, moneyVocabularyLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

@@ -11,7 +11,7 @@ describe('Explain how it works speaking dialogue pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-66')).toHaveLength(1);
     expect(getNextLessonId('advanced-65')).toBe('advanced-66');
-    expect(getNextLessonId('advanced-66')).toBeUndefined();
+    expect(getNextLessonId('advanced-66')).toBe('advanced-67');
   });
   it('contains examples, practice, a speaking task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-66');
