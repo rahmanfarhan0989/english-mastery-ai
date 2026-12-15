@@ -11,7 +11,7 @@ describe('news report reading pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-60')).toHaveLength(1);
     expect(getNextLessonId('advanced-59')).toBe('advanced-60');
-    expect(getNextLessonId('advanced-60')).toBeUndefined();
+    expect(getNextLessonId('advanced-60')).toBe('advanced-61');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-60');

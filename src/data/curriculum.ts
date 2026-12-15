@@ -12802,6 +12802,149 @@ const newsReportReadingLesson: LessonContent = {
   },
 };
 
+const summaryWritingLesson: LessonContent = {
+  id: 'advanced-61',
+  courseId: 'advanced',
+  order: 61,
+  titleEn: 'Writing: Summarise a Text in Your Own Words',
+  titleBn: 'Writing: Summarise a Text in Your Own Words',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a friend asks, "What was that long article about?" Can you answer in two sentences without reading it again?',
+      promptBn: 'Warm-up: say the main point of a text in two sentences.',
+      quickQuestion: 'What does a good summary contain?',
+      quickOptions: ['The main ideas in your own words, much shorter than the original.', 'Every example and detail, copied carefully.', 'Your personal opinion about the writer.'],
+      quickAnswer: 'The main ideas in your own words, much shorter than the original.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use a summary when you need to show you understood a text, share its main message with someone, or use its ideas in your own writing without copying. A summary is much shorter than the original. A paraphrase is different: it restates one part in your own words at about the same length.',
+      whenToUseEn: 'Use a summary when you need to show you understood a text, share its main message with someone, or use its ideas in your own writing without copying. A summary is much shorter than the original. A paraphrase is different: it restates one part in your own words at about the same length.',
+      structure: 'Five steps: 1) Read the whole text once for the general idea. 2) Find the main idea and two or three key points. 3) Note key words only, not full sentences. 4) Close the text and write from your notes in your own words. 5) Check: same meaning, no new opinion, much shorter.',
+      rulesBn: [
+        'Read first, write second. If you write while you look at the text, you will copy its sentences.',
+        'Keep the main idea and the key points. Drop examples, stories, repeated ideas and minor details.',
+        'Change both words and structure: use synonyms, change the word form (decide to decision), or change active to passive.',
+        'Keep names, numbers and technical words that have no safe synonym. Changing them can change the meaning.',
+        'Report, do not judge. Use the writer argues, explains or points out, and keep your own opinion out of the summary.',
+        'A summary is usually about a quarter to a third of the original length, unless a task gives you a word limit.',
+        'Start with a clear signal: The text is about..., The writer argues that..., or In short,...',
+        'Changing only one or two words in a copied sentence is not your own words. Rewrite the whole sentence.',
+      ],
+      commonMistake: {
+        wrong: 'Original: "Regular exercise improves sleep quality." Summary: "Regular exercise improves the quality of sleep, and I think everyone should do it."',
+        right: 'The writer says exercising regularly helps people sleep better.',
+        noteBn: 'The wrong version copies the sentence shape and adds a personal opinion. A summary changes the structure and reports only the writer\'s idea.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Original idea: Many students feel tired in morning classes because they use their phones late at night.', bn: 'First find the main idea: phones at night, tired students.' },
+        { en: 'Key-word notes: students, tired, morning, phones, late night.', bn: 'Notes hold key words only, so you cannot copy sentences.' },
+        { en: 'Summary sentence: The writer links students\' morning tiredness to late-night phone use.', bn: 'New words and a new structure, same meaning.' },
+        { en: 'Paraphrase: Because learners stay on their phones until late, they often arrive at early lessons feeling exhausted.', bn: 'A paraphrase keeps the detail and stays about the same length.' },
+        { en: 'Too much detail: One student, Rafi, checked messages at 1 a.m. on Tuesday and yawned in class.', bn: 'Examples like this belong in the original, not the summary.' },
+        { en: 'Reporting verb: The article suggests that schools should teach healthy sleep habits.', bn: 'Suggests reports the writer\'s view without adding yours.' },
+        { en: 'Word-form change: The city decided to plant more trees. Summary: The city\'s decision was to increase tree planting.', bn: 'Decided becomes decision; the structure changes too.' },
+        { en: 'Final check: Is it shorter, in my words, and free of my opinion? Then it is a summary.', bn: 'Use these three questions before you finish.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-61-p1', lessonId: 'advanced-61', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Read the whole text first, then write the main ideas in your own words.',
+          answer: 'Read the whole text first, then write the main ideas in your own words.',
+          explanationBn: 'Reading first stops you copying sentences.',
+          explanationEn: 'Reading first stops you copying sentences.',
+        },
+        {
+          id: 'advanced-61-p2', lessonId: 'advanced-61', type: 'fill_blank',
+          prompt: 'Fill in one word: A summary gives only the ___ ideas and leaves out examples and minor details.',
+          promptBn: 'Fill in one word: only the ___ ideas.',
+          answer: 'main',
+          explanationBn: 'A summary keeps main ideas only.',
+          explanationEn: 'A summary keeps main ideas only.',
+        },
+        {
+          id: 'advanced-61-p3', lessonId: 'advanced-61', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "In short, the writer argues that sleep helps students learn."',
+          promptBn: 'Speaking: say the sentence aloud.',
+          answer: 'In short, the writer argues that sleep helps students learn.',
+          explanationBn: 'In short and the writer argues signal a neutral summary.',
+          explanationEn: 'In short and the writer argues signal a neutral summary.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: imagine a 150-word article argues that city parks should stay open later in summer because workers need exercise after work, families need safe evening space, and lights and staff can keep parks safe. Write a summary of 40 to 55 words in your own words: name the main idea, give two key reasons, and add no opinion of your own.',
+      promptEn: 'Writing task: imagine a 150-word article argues that city parks should stay open later in summer because workers need exercise after work, families need safe evening space, and lights and staff can keep parks safe. Write a summary of 40 to 55 words in your own words: name the main idea, give two key reasons, and add no opinion of your own.',
+      sampleAnswer:
+        'The writer argues that city parks should close later during summer. Longer hours would let workers exercise after their jobs and give families a safe place to spend the evening. The article adds that good lighting and park staff can deal with safety concerns.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-61-q1', lessonId: 'advanced-61', type: 'mcq',
+          prompt: 'How is a summary different from a paraphrase?',
+          options: ['A summary is much shorter and keeps only main ideas.', 'A summary copies exact sentences.', 'A summary adds your personal opinion.'],
+          answer: 'A summary is much shorter and keeps only main ideas.',
+          explanationBn: 'A paraphrase restates a part at about the same length; a summary condenses.',
+          explanationEn: 'A paraphrase restates a part at about the same length; a summary condenses.',
+        },
+        {
+          id: 'advanced-61-q2', lessonId: 'advanced-61', type: 'mcq',
+          prompt: 'Why should you close the text before writing?',
+          options: ['So you write from key-word notes in your own words.', 'So you can guess the meaning.', 'So your summary becomes longer.'],
+          answer: 'So you write from key-word notes in your own words.',
+          explanationBn: 'Writing while looking at the text leads to copying.',
+          explanationEn: 'Writing while looking at the text leads to copying.',
+        },
+        {
+          id: 'advanced-61-q3', lessonId: 'advanced-61', type: 'fill_blank',
+          prompt: 'Fill in one word: Changing only one or two words in a copied sentence is not a real ___ of the idea.',
+          answer: 'paraphrase',
+          explanationBn: 'A real paraphrase changes words and structure.',
+          explanationEn: 'A real paraphrase changes words and structure.',
+        },
+        {
+          id: 'advanced-61-q4', lessonId: 'advanced-61', type: 'mcq',
+          prompt: 'Which sentence belongs in a neutral summary?',
+          options: ['The writer suggests that parks should open later.', 'I totally agree with this brilliant idea.', 'Everyone must support this plan now.'],
+          answer: 'The writer suggests that parks should open later.',
+          explanationBn: 'Reporting verbs keep the summary neutral.',
+          explanationEn: 'Reporting verbs keep the summary neutral.',
+        },
+        {
+          id: 'advanced-61-q5', lessonId: 'advanced-61', type: 'matching',
+          prompt: 'Match each part with its job:',
+          promptBn: 'Match each part with its job:',
+          pairs: [
+            ['main idea', 'the central message of the text'],
+            ['key-word notes', 'short notes that stop copying'],
+            ['reporting verb', 'shows the idea belongs to the writer'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Main idea, key-word notes and reporting verbs make a safe summary.',
+          explanationEn: 'Main idea, key-word notes and reporting verbs make a safe summary.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -12847,7 +12990,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
