@@ -12085,6 +12085,152 @@ const b2Quiz7Lesson: LessonContent = {
 };
 
 
+
+// IELTS rotation pack. Research basis: British Council Take IELTS Writing
+// preparation (Task 2: at least 250 words, about 40 minutes, formal essay,
+// counts twice as much as Task 1). All prompts, examples and answers original.
+const ieltsWritingTask2Lesson: LessonContent = {
+  id: 'advanced-56',
+  courseId: 'advanced',
+  order: 56,
+  titleEn: 'IELTS Writing Task 2: Plan a Clear 250-Word Essay',
+  titleBn: 'IELTS Writing Task 2: Plan a Clear 250-Word Essay',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: IELTS Writing Task 2 asks for a formal essay of at least 250 words in about 40 minutes, and it counts twice as much as Task 1. Read this original question: Some people think students should learn practical money skills at school. Do you agree or disagree? Say your opinion in one sentence.',
+      promptBn: 'Warm-up: read the question and say your opinion in one sentence.',
+      quickQuestion: 'How many words does IELTS Writing Task 2 need at least?',
+      quickOptions: ['150 words', '250 words', '500 words'],
+      quickAnswer: '250 words',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this method for every IELTS Writing Task 2 essay: opinion, discussion, advantages and disadvantages, problem and solution, or a two-part question. The structure stays the same; only the job of each body paragraph changes.',
+      whenToUseEn: 'Use this method for every IELTS Writing Task 2 essay: opinion, discussion, advantages and disadvantages, problem and solution, or a two-part question. The structure stays the same; only the job of each body paragraph changes.',
+      structure: 'Spend 5 minutes planning, about 30 minutes writing and 5 minutes checking. Write four paragraphs: 1. Introduction — paraphrase the question in your own words, then state your position clearly. 2. Body paragraph 1 — one main idea: topic sentence, explanation, specific example. 3. Body paragraph 2 — a second idea, the other view, or the second part of the question, built the same way. 4. Conclusion — restate your position in new words, with no new ideas. Aim for 260 to 290 words.',
+      rulesBn: [
+        'Answer every part of the question. Underline the topic words and the question words before you plan.',
+        'Your position must be clear from the introduction to the conclusion. Do not change sides halfway.',
+        'Paraphrase, do not copy: change the words and the sentence shape, but keep the meaning exactly.',
+        'One body paragraph, one main idea. Explain why, then give a specific example — a list of ideas with no explanation is weak.',
+        'Use formal English: no contractions, no slang, no rhetorical questions, no memorised opening lines.',
+        'Linking words help the reader, but one per sentence is enough. Firstly, however, for example and in conclusion are plenty.',
+        'Leave five minutes to check: word count, paragraph breaks, verb endings, articles and spelling.',
+      ],
+      commonMistake: {
+        wrong: 'In this modern era of technology, money is very important. Some people agree and some people disagree. Both sides are good. In conclusion, schools should also teach cooking, driving and swimming.',
+        right: 'Some people argue that schools should teach practical money skills. I agree, because young people who understand budgets and saving make safer choices as adults.',
+        noteBn: 'The weak version copies a memorised opening, hides the position and adds new ideas in the conclusion. The strong version paraphrases and states a clear position.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Question: Children should learn money skills at school. Paraphrase: It is sometimes argued that practical finance should be part of the school curriculum.', bn: 'Paraphrase: same meaning, new words and new sentence shape.' },
+        { en: 'I largely agree with this view, although parents also have an important role to play.', bn: 'Position: clear, with a small balance point.' },
+        { en: 'One clear benefit is that students learn to plan spending before they earn a salary.', bn: 'Body paragraph topic sentence: one main idea.' },
+        { en: 'This matters because small weekly habits, such as saving part of an allowance, become automatic in adult life.', bn: 'Explanation: answers why the idea matters.' },
+        { en: 'For example, a teenager who tracks bus fares and snacks for a month can see exactly where money disappears.', bn: 'Example: specific and easy to picture, not a fake statistic.' },
+        { en: 'However, schools already have crowded timetables, so money lessons must replace something less useful.', bn: 'Second body paragraph: the other side, introduced with however.' },
+        { en: 'In conclusion, teaching practical money skills at school is worthwhile, provided lessons stay short and practical.', bn: 'Conclusion: position restated, no new argument.' },
+        { en: 'Plan in five minutes: position agree, idea 1 habits, example allowance, idea 2 timetable, answer short weekly lesson.', bn: 'A five-minute plan is notes, not full sentences.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-56-p1', lessonId: 'advanced-56', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I largely agree that schools should teach practical money skills.',
+          answer: 'I largely agree that schools should teach practical money skills.',
+          explanationBn: 'A clear position in the introduction guides the whole essay.',
+          explanationEn: 'A clear position in the introduction guides the whole essay.',
+        },
+        {
+          id: 'advanced-56-p2', lessonId: 'advanced-56', type: 'fill_blank',
+          prompt: 'Fill in: In ___, teaching money skills at school is worthwhile. (one word)',
+          promptBn: 'Fill in: In ___, teaching money skills at school is worthwhile. (one word)',
+          answer: 'conclusion',
+          explanationBn: 'In conclusion opens the final paragraph, which restates the position.',
+          explanationEn: 'In conclusion opens the final paragraph, which restates the position.',
+        },
+        {
+          id: 'advanced-56-p3', lessonId: 'advanced-56', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "One clear benefit is that students learn to plan their spending early."',
+          promptBn: 'Speaking: say aloud, "One clear benefit is that students learn to plan their spending early."',
+          answer: 'One clear benefit is that students learn to plan their spending early.',
+          explanationBn: 'A topic sentence names the one main idea of the paragraph.',
+          explanationEn: 'A topic sentence names the one main idea of the paragraph.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: plan for five minutes, then write a four-paragraph essay of 260 to 290 words answering: Some people think students should learn practical money skills at school. Do you agree or disagree? Paraphrase in the introduction, state your position, develop one idea per body paragraph with an example, and restate your position in the conclusion. Check for five minutes at the end.',
+      promptEn: 'Writing task: plan for five minutes, then write a four-paragraph essay of 260 to 290 words answering: Some people think students should learn practical money skills at school. Do you agree or disagree? Paraphrase in the introduction, state your position, develop one idea per body paragraph with an example, and restate your position in the conclusion. Check for five minutes at the end.',
+      sampleAnswer:
+        'It is sometimes argued that practical finance should be part of the school curriculum. I largely agree with this view, because early money habits protect young people, although lessons must fit an already busy timetable. One clear benefit is that students learn to plan spending before they earn a salary. This matters because small weekly habits become automatic in adult life. For example, a teenager who tracks bus fares and snacks for a month can see exactly where money disappears, and can then save a small amount each week. However, schools already teach many subjects, so money lessons could overload teachers and students. A short weekly lesson linked to mathematics would solve this problem without removing other subjects. In conclusion, teaching practical money skills at school is worthwhile, provided the lessons stay short, practical and connected to real life.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-56-q1', lessonId: 'advanced-56', type: 'mcq',
+          prompt: 'What must a Task 2 introduction do?',
+          options: ['Copy the question and list every idea', 'Paraphrase the question and state a clear position', 'Tell a long personal story about money'],
+          answer: 'Paraphrase the question and state a clear position',
+          explanationBn: 'The introduction shows the examiner your position from the start.',
+          explanationEn: 'The introduction shows the examiner your position from the start.',
+        },
+        {
+          id: 'advanced-56-q2', lessonId: 'advanced-56', type: 'mcq',
+          prompt: 'Which body paragraph is strongest?',
+          options: ['Money is good. Saving is good. Banks are good. Shopping is bad.', 'One main idea, explained with a reason and supported by a specific example', 'Five ideas, each in one short sentence, with no examples'],
+          answer: 'One main idea, explained with a reason and supported by a specific example',
+          explanationBn: 'Developed ideas score better than lists of undeveloped points.',
+          explanationEn: 'Developed ideas score better than lists of undeveloped points.',
+        },
+        {
+          id: 'advanced-56-q3', lessonId: 'advanced-56', type: 'fill_blank',
+          prompt: 'Fill in the number: Task 2 needs at least ___ words in about 40 minutes.',
+          answer: '250',
+          explanationBn: 'Task 2 needs at least 250 words; aim for 260 to 290.',
+          explanationEn: 'Task 2 needs at least 250 words; aim for 260 to 290.',
+        },
+        {
+          id: 'advanced-56-q4', lessonId: 'advanced-56', type: 'mcq',
+          prompt: 'What should the conclusion avoid?',
+          options: ['Restating the position in new words', 'Summarising the two main ideas', 'Introducing a brand-new argument'],
+          answer: 'Introducing a brand-new argument',
+          explanationBn: 'New ideas belong in body paragraphs, not in the conclusion.',
+          explanationEn: 'New ideas belong in body paragraphs, not in the conclusion.',
+        },
+        {
+          id: 'advanced-56-q5', lessonId: 'advanced-56', type: 'matching',
+          prompt: 'Match each line with its paragraph job:',
+          promptBn: 'Match each line with its paragraph job:',
+          pairs: [
+            ['I largely agree with this view.', 'introduction position'],
+            ['For example, a teenager who tracks snacks can see where money disappears.', 'body paragraph example'],
+            ['In conclusion, the lessons are worthwhile if they stay practical.', 'conclusion restatement'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Position first, example in the body, restatement at the end.',
+          explanationEn: 'Position first, example in the body, restatement at the end.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -12130,7 +12276,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

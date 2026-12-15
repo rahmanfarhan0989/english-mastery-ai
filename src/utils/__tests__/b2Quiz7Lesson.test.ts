@@ -11,7 +11,7 @@ describe('B2 seventh check quiz pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-55')).toHaveLength(1);
     expect(getNextLessonId('advanced-54')).toBe('advanced-55');
-    expect(getNextLessonId('advanced-55')).toBeUndefined();
+    expect(getNextLessonId('advanced-55')).toBe('advanced-56');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-55');
