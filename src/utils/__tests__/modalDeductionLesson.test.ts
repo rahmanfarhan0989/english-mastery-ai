@@ -11,7 +11,7 @@ describe('Modal deduction grammar pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-49')).toHaveLength(1);
     expect(getNextLessonId('advanced-48')).toBe('advanced-49');
-    expect(getNextLessonId('advanced-49')).toBeUndefined();
+    expect(getNextLessonId('advanced-49')).toBe('advanced-50');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-49');

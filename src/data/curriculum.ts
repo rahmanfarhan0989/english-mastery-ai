@@ -11224,6 +11224,149 @@ const modalDeductionLesson: LessonContent = {
   },
 };
 
+const storytellingLesson: LessonContent = {
+  id: 'advanced-50',
+  courseId: 'advanced',
+  order: 50,
+  titleEn: 'Speaking Storytelling: Tell a Short Story People Want to Hear',
+  titleBn: 'Speaking Storytelling: Tell a Short Story People Want to Hear',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: think of one small surprising moment from your life. Say one opening line aloud that makes a listener ask, Then what happened?',
+      promptBn: 'Warm-up: think of one small surprising moment from your life. Say one opening line aloud that makes a listener ask, Then what happened?',
+      quickQuestion: 'Which opening makes a listener want to hear more?',
+      quickOptions: ['Last year I went to a market and bought some things and came home.', 'You will not believe what happened to me at the market last year.', 'Markets are places where people buy and sell things.'],
+      quickAnswer: 'You will not believe what happened to me at the market last year.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this shape when a friend, colleague or examiner asks about something that happened to you. A good short story is not every detail in order. It has a hook, a clear setting, one problem, a turning point, your feeling, and an ending that shows why the story matters.',
+      whenToUseEn: 'Use this shape when a friend, colleague or examiner asks about something that happened to you. A good short story is not every detail in order. It has a hook, a clear setting, one problem, a turning point, your feeling, and an ending that shows why the story matters.',
+      structure: 'Dialogue: Rina: You look tired. What happened? Sam: You will not believe my morning. I was waiting for the bus in the rain when I realised I had left my office key at home. Rina: Oh no. Then what did you do? Sam: I ran back, but just then my neighbour came out with an umbrella and said, Sam, is this yours? She had found the key near the gate. Rina: Lucky! Sam: I know. In the end I caught the next bus, and now I check my pocket twice before I leave. Notice the tenses: past continuous for the background (I was waiting), past simple for the main events (I ran, she came), and past perfect for something earlier (I had left, she had found).',
+      rulesBn: [
+        'Start with a hook, not the whole background: You will not believe what happened, or That reminds me of the time when... Give the place and time in one short line.',
+        'Set the scene with the past continuous: It was raining, people were rushing, I was standing near the gate. This is the picture behind the action.',
+        'Move the story forward with the past simple: Suddenly the lights went out. I opened the bag and found a different phone.',
+        'Jump back with the past perfect when something happened earlier: When I reached the station, I realised I had left my ticket on the table.',
+        'Mark the turning point with a timing phrase and a short pause: at first, just then, all of a sudden, a few minutes later, in the end.',
+        'Show one feeling with a strong, natural phrase: My heart was beating fast. I could not stop laughing. It was such a relief.',
+        'Finish with the result or the point, not a new detail: In the end... Looking back, I learnt that... Then stop and let the listener react.',
+        'Keep it to about one minute. Choose three or four events only, and answer the listener questions (No way! Then what?) instead of restarting from the beginning.',
+      ],
+      commonMistake: {
+        wrong: 'Yesterday I go to the station and I am waiting and then I realise I leave my ticket and I run home and...',
+        right: 'Yesterday I was waiting at the station when I realised I had left my ticket at home, so I ran back to get it.',
+        noteBn: 'A finished story lives in past tenses: past continuous for the background, past simple for events, past perfect for the earlier moment.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'That reminds me of the time I got on the wrong bus in a new city.', bn: 'Hook: connect your story to what the listener just said.' },
+        { en: 'It was getting dark and the street was almost empty.', bn: 'Setting: past continuous paints the background picture.' },
+        { en: 'I was paying for my tea when my phone suddenly rang.', bn: 'Background action interrupted by a main event.' },
+        { en: 'When I opened my bag, I realised I had taken the wrong notebook by mistake.', bn: 'Past perfect: the earlier mistake explains the problem.' },
+        { en: 'At first nobody moved. Then, all of a sudden, a small boy started clapping.', bn: 'Timing phrases build the turning point.' },
+        { en: 'The driver looked at me and said, This is the last stop, my friend.', bn: 'One short line of direct speech brings a person to life.' },
+        { en: 'I was so embarrassed that I could not say a word for a minute.', bn: 'Feeling: so + adjective + that shows the reaction clearly.' },
+        { en: 'In the end, the mistake gave me the best afternoon of the whole trip.', bn: 'Ending: result plus why the story matters.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-50-p1', lessonId: 'advanced-50', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I was waiting for the bus when I realised I had left my key at home.',
+          answer: 'I was waiting for the bus when I realised I had left my key at home.',
+          explanationBn: 'Past continuous background, past simple event, past perfect earlier action.',
+          explanationEn: 'Past continuous background, past simple event, past perfect earlier action.',
+        },
+        {
+          id: 'advanced-50-p2', lessonId: 'advanced-50', type: 'fill_blank',
+          prompt: 'Fill in the timing phrase: At first the room was silent. ___, all of a sudden, everyone started laughing. (one word meaning after that)',
+          promptBn: 'Fill in the timing phrase: At first the room was silent. ___, all of a sudden, everyone started laughing. (one word meaning after that)',
+          answer: 'Then',
+          explanationBn: 'Then moves the story to the next event before the turning point.',
+          explanationEn: 'Then moves the story to the next event before the turning point.',
+        },
+        {
+          id: 'advanced-50-p3', lessonId: 'advanced-50', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "In the end, it was such a relief, and I learnt to check my pocket twice."',
+          promptBn: 'Speaking: say aloud, "In the end, it was such a relief, and I learnt to check my pocket twice."',
+          answer: 'In the end, it was such a relief, and I learnt to check my pocket twice.',
+          explanationBn: 'A clear ending: result, feeling and the point of the story.',
+          explanationEn: 'A clear ending: result, feeling and the point of the story.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: Tell a true or imagined story in 60 to 90 seconds. Use a hook, one setting line with the past continuous, three main events in the past simple, one earlier moment with the past perfect, a turning point phrase, one feeling, and an ending with in the end or looking back. Record yourself if you can and listen once for the tenses.',
+      promptEn: 'Speaking task: Tell a true or imagined story in 60 to 90 seconds. Use a hook, one setting line with the past continuous, three main events in the past simple, one earlier moment with the past perfect, a turning point phrase, one feeling, and an ending with in the end or looking back. Record yourself if you can and listen once for the tenses.',
+      sampleAnswer:
+        'You will not believe what happened on my way to class last week. It was raining hard and I was running to the bus stop with my bag over my head. Just then, a rickshaw stopped beside me and the driver said, Get in, you will be late. I jumped in, and only then I realised I had left my notebook in the tea stall. My heart was beating fast. We turned back, the stall owner was already holding the notebook at the door, and I reached class two minutes early. In the end, a stranger and a kind shopkeeper saved my morning, and now I always look back at the table before I leave.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-50-q1', lessonId: 'advanced-50', type: 'mcq',
+          prompt: 'Which sentence sets the scene as background in a story?',
+          options: ['It was raining and people were rushing home.', 'It rains and people rush home every day.', 'It will rain and people will rush home.'],
+          answer: 'It was raining and people were rushing home.',
+          explanationBn: 'Past continuous describes the background picture behind the main events.',
+          explanationEn: 'Past continuous describes the background picture behind the main events.',
+        },
+        {
+          id: 'advanced-50-q2', lessonId: 'advanced-50', type: 'mcq',
+          prompt: 'When I got to the airport, I realised I ___ my passport at home. Which form shows the earlier action?',
+          options: ['had left', 'leave', 'am leaving'],
+          answer: 'had left',
+          explanationBn: 'Past perfect (had + past participle) jumps back to the earlier moment.',
+          explanationEn: 'Past perfect (had + past participle) jumps back to the earlier moment.',
+        },
+        {
+          id: 'advanced-50-q3', lessonId: 'advanced-50', type: 'fill_blank',
+          prompt: 'Fill in the missing word: ___ the end, the wrong bus took me to the most beautiful part of the city. (one word)',
+          answer: 'In',
+          explanationBn: 'In the end introduces the final result of the story.',
+          explanationEn: 'In the end introduces the final result of the story.',
+        },
+        {
+          id: 'advanced-50-q4', lessonId: 'advanced-50', type: 'mcq',
+          prompt: 'Your listener says, No way! Then what happened? What is the best next move?',
+          options: ['Continue from the turning point with the next event.', 'Restart the story from your childhood.', 'Explain the grammar of every verb you used.'],
+          answer: 'Continue from the turning point with the next event.',
+          explanationBn: 'Listener questions show interest; keep the story moving forward.',
+          explanationEn: 'Listener questions show interest; keep the story moving forward.',
+        },
+        {
+          id: 'advanced-50-q5', lessonId: 'advanced-50', type: 'matching',
+          prompt: 'Match each story part with its job:',
+          promptBn: 'Match each story part with its job:',
+          pairs: [
+            ['You will not believe what happened', 'hook'],
+            ['I was walking home in the dark', 'setting'],
+            ['Looking back, I learnt to slow down', 'ending point'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Hook first, setting behind the action, and a point at the end.',
+          explanationEn: 'Hook first, setting behind the action, and a point at the end.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -11269,7 +11412,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
