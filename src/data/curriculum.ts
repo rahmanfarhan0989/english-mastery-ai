@@ -11367,6 +11367,149 @@ const storytellingLesson: LessonContent = {
   },
 };
 
+const environmentVocabularyLesson: LessonContent = {
+  id: 'advanced-51',
+  courseId: 'advanced',
+  order: 51,
+  titleEn: 'Vocabulary: Environment & Climate — Problems, Causes & Solutions',
+  titleBn: 'Vocabulary: Environment & Climate — Problems, Causes & Solutions',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: look around your street or campus. Name one environmental problem you can see, one cause, and one small solution. Say three short sentences aloud.',
+      promptBn: 'Warm-up: look around your street or campus. Name one environmental problem you can see, one cause, and one small solution. Say three short sentences aloud.',
+      quickQuestion: 'Which sentence names a problem, a cause and a solution clearly?',
+      quickOptions: ['Nature is bad because people are bad, so we must do good things.', 'Plastic waste blocks our drains because people throw bottles in the street, so the council should add more bins and collect them daily.', 'The environment is a very important topic in the modern world today.'],
+      quickAnswer: 'Plastic waste blocks our drains because people throw bottles in the street, so the council should add more bins and collect them daily.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use these words when you discuss news, write an essay or proposal, or answer a broader speaking question about your town or country. Strong answers follow one clear frame: name the problem, explain the cause, then give a realistic solution. Specific words are better than repeating bad, good and nature.',
+      whenToUseEn: 'Use these words when you discuss news, write an essay or proposal, or answer a broader speaking question about your town or country. Strong answers follow one clear frame: name the problem, explain the cause, then give a realistic solution. Specific words are better than repeating bad, good and nature.',
+      structure: 'Problem words: climate change, air pollution, plastic waste, deforestation. Cause words: carbon emissions, fossil fuels, single-use plastic. Solution words: renewable energy, recycle, cut down on, sustainable. Frame: One serious problem is... This is mainly caused by... One practical solution is to...',
+      rulesBn: [
+        'Climate change is the long-term change in weather patterns. Global warming is the rise in average temperature. They are connected, but they do not mean exactly the same thing.',
+        'Emissions are gases sent into the air. Learn the chunk: cut emissions, reduce carbon emissions, produce emissions. Cars and factories emit gases.',
+        'Fossil fuels are coal, oil and gas. Renewable energy comes from sources nature replaces, such as sun, wind and water: solar power, wind power.',
+        'Pollution is uncountable: air pollution, water pollution, a lot of pollution. Do not say a pollution or pollutions.',
+        'Waste is what we throw away. Plastic waste and household waste are natural chunks. Single-use means used once and then thrown away.',
+        'Deforestation is cutting down large areas of forest. The phrasal verb is chop down: Companies chop down trees faster than new ones grow.',
+        'A species is a type of animal or plant. Endangered species may die out, which means disappear completely.',
+        'Sustainable means able to continue without damaging nature. Use it before a noun: sustainable transport, sustainable farming, a sustainable future.',
+      ],
+      commonMistake: {
+        wrong: 'There are many pollutions in my city because people do a lot of plastic wastes.',
+        right: 'There is a lot of pollution in my city because people throw away too much plastic waste.',
+        noteBn: 'Pollution and waste are uncountable here, so use a lot of pollution and too much plastic waste, not pollutions or wastes.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Climate change is making summers hotter and rain less predictable in many regions.', bn: 'Problem: long-term weather change, not one hot day.' },
+        { en: 'Buses and factories produce carbon emissions, so cleaner transport can cut emissions quickly.', bn: 'Cause and solution with the chunk cut emissions.' },
+        { en: 'If a town depends on fossil fuels, its electricity will stay dirty and expensive.', bn: 'Fossil fuels: coal, oil and gas.' },
+        { en: 'Solar panels on school roofs are one form of renewable energy.', bn: 'Renewable energy is replaced by nature.' },
+        { en: 'Air pollution is worse near busy roads, especially in the morning.', bn: 'Pollution is uncountable: no a, no plural s.' },
+        { en: 'Single-use bottles create plastic waste that can stay in rivers for years.', bn: 'Single-use means used once, then thrown away.' },
+        { en: 'Deforestation removes the homes of endangered species, and some may die out.', bn: 'Die out means disappear completely.' },
+        { en: 'A sustainable city needs clean buses, safe cycling and trees along its streets.', bn: 'Sustainable describes choices that can continue safely.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-51-p1', lessonId: 'advanced-51', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Cleaner buses can cut carbon emissions and reduce air pollution in our city.',
+          answer: 'Cleaner buses can cut carbon emissions and reduce air pollution in our city.',
+          explanationBn: 'Cut emissions and reduce pollution are natural verb chunks.',
+          explanationEn: 'Cut emissions and reduce pollution are natural verb chunks.',
+        },
+        {
+          id: 'advanced-51-p2', lessonId: 'advanced-51', type: 'fill_blank',
+          prompt: 'Fill in the missing word: Energy from the sun and wind is called ___ energy. (one word)',
+          promptBn: 'Fill in the missing word: Energy from the sun and wind is called ___ energy. (one word)',
+          answer: 'renewable',
+          explanationBn: 'Renewable energy comes from sources nature replaces.',
+          explanationEn: 'Renewable energy comes from sources nature replaces.',
+        },
+        {
+          id: 'advanced-51-p3', lessonId: 'advanced-51', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "One practical solution is to cut down on single-use plastic and recycle more household waste."',
+          promptBn: 'Speaking: say aloud, "One practical solution is to cut down on single-use plastic and recycle more household waste."',
+          answer: 'One practical solution is to cut down on single-use plastic and recycle more household waste.',
+          explanationBn: 'Cut down on means reduce; recycle means process used material so it can be used again.',
+          explanationEn: 'Cut down on means reduce; recycle means process used material so it can be used again.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: Write 5 to 6 sentences about one environmental problem in your town. Name the problem, give one cause with because, give one effect, and finish with two practical solutions. Use at least five words from this lesson, such as pollution, emissions, waste, renewable, sustainable or deforestation.',
+      promptEn: 'Writing task: Write 5 to 6 sentences about one environmental problem in your town. Name the problem, give one cause with because, give one effect, and finish with two practical solutions. Use at least five words from this lesson, such as pollution, emissions, waste, renewable, sustainable or deforestation.',
+      sampleAnswer:
+        'One serious problem in my town is plastic waste near the river. This happens because many people throw single-use bottles and bags on the ground, and there are not enough bins. As a result, waste blocks drains and pollutes the water. One practical solution is for shops to charge for plastic bags, so customers bring reusable ones. The council should also add separate bins and recycle household waste every week. Small changes like these can make the town cleaner and more sustainable.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-51-q1', lessonId: 'advanced-51', type: 'mcq',
+          prompt: 'Which sentence uses pollution correctly?',
+          options: ['There is a lot of air pollution near the bus station.', 'There are many air pollutions near the bus station.', 'A pollution is near the bus station.'],
+          answer: 'There is a lot of air pollution near the bus station.',
+          explanationBn: 'Pollution is uncountable, so use a lot of pollution with a singular verb.',
+          explanationEn: 'Pollution is uncountable, so use a lot of pollution with a singular verb.',
+        },
+        {
+          id: 'advanced-51-q2', lessonId: 'advanced-51', type: 'mcq',
+          prompt: 'Coal, oil and gas are examples of what?',
+          options: ['fossil fuels', 'renewable energy', 'endangered species'],
+          answer: 'fossil fuels',
+          explanationBn: 'Fossil fuels are coal, oil and gas; burning them produces emissions.',
+          explanationEn: 'Fossil fuels are coal, oil and gas; burning them produces emissions.',
+        },
+        {
+          id: 'advanced-51-q3', lessonId: 'advanced-51', type: 'fill_blank',
+          prompt: 'Fill in the missing word: Cleaner transport can cut carbon ___ and make the air healthier. (one word)',
+          answer: 'emissions',
+          explanationBn: 'Cut carbon emissions is the natural chunk for sending fewer gases into the air.',
+          explanationEn: 'Cut carbon emissions is the natural chunk for sending fewer gases into the air.',
+        },
+        {
+          id: 'advanced-51-q4', lessonId: 'advanced-51', type: 'mcq',
+          prompt: 'A species that may disappear completely is described as what?',
+          options: ['endangered', 'sustainable', 'single-use'],
+          answer: 'endangered',
+          explanationBn: 'Endangered species are at risk of dying out.',
+          explanationEn: 'Endangered species are at risk of dying out.',
+        },
+        {
+          id: 'advanced-51-q5', lessonId: 'advanced-51', type: 'matching',
+          prompt: 'Match each word with its meaning:',
+          promptBn: 'Match each word with its meaning:',
+          pairs: [
+            ['deforestation', 'cutting down large areas of forest'],
+            ['renewable energy', 'power from sun, wind or water'],
+            ['plastic waste', 'thrown-away plastic material'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Problem, solution and waste words each have one clear job in the frame.',
+          explanationEn: 'Problem, solution and waste words each have one clear job in the frame.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -11412,7 +11555,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

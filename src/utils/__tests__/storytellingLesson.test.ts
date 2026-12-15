@@ -11,7 +11,7 @@ describe('Storytelling speaking pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-50')).toHaveLength(1);
     expect(getNextLessonId('advanced-49')).toBe('advanced-50');
-    expect(getNextLessonId('advanced-50')).toBeUndefined();
+    expect(getNextLessonId('advanced-50')).toBe('advanced-51');
   });
   it('contains examples, practice, a speaking task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-50');
