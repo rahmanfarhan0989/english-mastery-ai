@@ -11,7 +11,7 @@ describe('Participle clauses grammar pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-65')).toHaveLength(1);
     expect(getNextLessonId('advanced-64')).toBe('advanced-65');
-    expect(getNextLessonId('advanced-65')).toBeUndefined();
+    expect(getNextLessonId('advanced-65')).toBe('advanced-66');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-65');

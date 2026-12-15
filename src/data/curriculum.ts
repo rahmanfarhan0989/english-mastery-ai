@@ -13518,6 +13518,148 @@ const participleClausesLesson: LessonContent = {
   },
 };
 
+const explainHowLesson: LessonContent = {
+  id: 'advanced-66',
+  courseId: 'advanced',
+  order: 66,
+  titleEn: 'Speaking Dialogue: Explain How It Works — Steps, Warnings & Checking Questions',
+  titleBn: 'Speaking Dialogue: Explain How It Works — Steps, Warnings & Checking Questions',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a friend asks how to send a large file from your phone. Before you answer, think of the order: what must they do first, what comes next, and how will they know it worked? Say the three steps in short sentences.',
+      promptBn: 'Warm-up: think of three steps in order: first, next, and how to check it worked. Say them aloud.',
+      quickQuestion: 'Which opening helps a listener most before detailed steps?',
+      quickOptions: ['Do it quickly, it is easy.', 'There are three steps, and I will show you each one.', 'You should already know this.'],
+      quickAnswer: 'There are three steps, and I will show you each one.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this pattern when you teach a colleague, customer or friend how to use a machine, app or service, or how to complete a procedure at work or study.',
+      whenToUseEn: 'Use this pattern when you teach a colleague, customer or friend how to use a machine, app or service, or how to complete a procedure at work or study.',
+      structure: 'Five moves: 1. Preview: There are four steps. First, open the booking page. 2. One action per step, in order: Then choose a date. After that, tap a free time. Once you have done that, press Confirm. 3. Say why or what to watch: Make sure the date is right, because changes are not possible later. 4. Warn kindly: Be careful not to press Back, or you will lose the booking. If it does not work, try refreshing the page. 5. Check and hand over: Does that make sense so far? Now you try the last step.',
+      rulesBn: [
+        'Preview the whole job first: say what you will explain and how many steps there are, so the listener can follow the map.',
+        'Use sequence words for order: first, then, next, after that, once you have done that, finally.',
+        'Use short imperative verbs for actions: open, choose, press, wait, check. One action per sentence is clearest.',
+        'Add a reason for important steps: Wait until the light turns green, because the machine is still heating.',
+        'Warn before a mistake, not after: Make sure you save the file before you close the window. Be careful not to delete the original.',
+        'Give a rescue step: If the screen freezes, press the button again. If that does not work, restart the app.',
+        'Check understanding and let the listener try: Is that clear so far? Would you like to try it while I watch?',
+      ],
+      commonMistake: {
+        wrong: 'You press confirm, you choose date, you open page, finished, easy.',
+        right: 'First, open the page. Then choose a date. Finally, press Confirm and check the message.',
+        noteBn: 'Steps in the wrong order confuse the listener. Preview, order each action, warn about the risky step, then check.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Rina: Could you show me how to book a study room online?', bn: 'Asking for a demonstration politely.' },
+        { en: 'Arif: Sure. There are four steps. First, open the library page and sign in.', bn: 'Preview the number of steps, then step one.' },
+        { en: 'Arif: Then choose a date. After that, tap a time that is marked free.', bn: 'Sequence words keep the order clear.' },
+        { en: 'Rina: Like this? I have chosen Friday at three.', bn: 'The listener checks while doing it.' },
+        { en: 'Arif: Exactly. Now press Confirm, but make sure the room number is right, because you cannot change it later.', bn: 'Warning plus reason before the risky step.' },
+        { en: 'Rina: It says the room is already booked. What should I do?', bn: 'A problem appears; ask for the rescue step.' },
+        { en: 'Arif: If that happens, go back and choose the next free time. Do not press Confirm twice.', bn: 'If + problem, then the rescue action.' },
+        { en: 'Arif: That is it. Does that make sense? Now you try booking the second room.', bn: 'Check understanding and hand over the task.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-66-p1', lessonId: 'advanced-66', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'First, open the library page and sign in.',
+          answer: 'First, open the library page and sign in.',
+          explanationBn: 'First opens the sequence; one clear action follows.',
+          explanationEn: 'First opens the sequence; one clear action follows.',
+        },
+        {
+          id: 'advanced-66-p2', lessonId: 'advanced-66', type: 'fill_blank',
+          prompt: 'Fill in the warning: Make ___ the date is right before you press Confirm.',
+          promptBn: 'Fill in the warning: Make ___ the date is right before you press Confirm.',
+          answer: 'sure',
+          explanationBn: 'Make sure + clause warns the listener to check something important.',
+          explanationEn: 'Make sure + clause warns the listener to check something important.',
+        },
+        {
+          id: 'advanced-66-p3', lessonId: 'advanced-66', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "There are three steps, and I will show you each one."',
+          promptBn: 'Speaking: say aloud, "There are three steps, and I will show you each one."',
+          answer: 'There are three steps, and I will show you each one.',
+          explanationBn: 'A preview tells the listener how much is coming.',
+          explanationEn: 'A preview tells the listener how much is coming.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: teach a partner how to do one familiar job in about one minute: send a large file, use a ticket machine, or submit an assignment online. Preview the number of steps, give each step in order with sequence words, add one warning with a reason, one rescue step with if, and finish with a checking question. Speak both parts or record your part.',
+      promptEn: 'Speaking task: teach a partner how to do one familiar job in about one minute: send a large file, use a ticket machine, or submit an assignment online. Preview the number of steps, give each step in order with sequence words, add one warning with a reason, one rescue step with if, and finish with a checking question. Speak both parts or record your part.',
+      sampleAnswer:
+        'I will show you how to submit your assignment. There are four steps. First, open the course page and choose this week. Then tap Upload and select your file. After that, wait until the green tick appears, because the file is still sending. Make sure the file name is yours before you press Submit, as you cannot replace it later. If the upload fails, check your connection and try once more. Finally, press Submit and keep the confirmation number. Does that make sense? Now you try the first step.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-66-q1', lessonId: 'advanced-66', type: 'mcq',
+          prompt: 'Which opening best prepares a listener for instructions?',
+          options: ['Just do it, it is simple.', 'There are four steps. First, open the booking page.', 'You pressed the wrong button again.'],
+          answer: 'There are four steps. First, open the booking page.',
+          explanationBn: 'A preview plus first gives the listener a map of the whole job.',
+          explanationEn: 'A preview plus first gives the listener a map of the whole job.',
+        },
+        {
+          id: 'advanced-66-q2', lessonId: 'advanced-66', type: 'mcq',
+          prompt: 'Choose the clearest warning:',
+          options: ['Make sure you save the file before you close the window.', 'Saving is a thing people do sometimes.', 'You closed it, so the file is gone now.'],
+          answer: 'Make sure you save the file before you close the window.',
+          explanationBn: 'Warn before the mistake: make sure + the action to check.',
+          explanationEn: 'Warn before the mistake: make sure + the action to check.',
+        },
+        {
+          id: 'advanced-66-q3', lessonId: 'advanced-66', type: 'fill_blank',
+          prompt: 'Fill in the sequence phrase: Once you have done ___, press Confirm.',
+          answer: 'that',
+          explanationBn: 'Once you have done that links a finished step to the next one.',
+          explanationEn: 'Once you have done that links a finished step to the next one.',
+        },
+        {
+          id: 'advanced-66-q4', lessonId: 'advanced-66', type: 'mcq',
+          prompt: 'A listener is stuck. Which sentence gives a rescue step?',
+          options: ['If the screen freezes, press the button again.', 'The screen is very modern.', 'You should be faster next time.'],
+          answer: 'If the screen freezes, press the button again.',
+          explanationBn: 'If + problem, then one clear rescue action.',
+          explanationEn: 'If + problem, then one clear rescue action.',
+        },
+        {
+          id: 'advanced-66-q5', lessonId: 'advanced-66', type: 'matching',
+          prompt: 'Match each phrase with its job in an explanation:',
+          promptBn: 'Match each phrase with its job in an explanation:',
+          pairs: [
+            ['There are four steps', 'preview the whole job'],
+            ['Make sure the date is right', 'warn before a mistake'],
+            ['Does that make sense so far?', 'check understanding'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Preview, warn, then check: three moves that keep a listener with you.',
+          explanationEn: 'Preview, warn, then check: three moves that keep a listener with you.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -13563,7 +13705,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson, b2Quiz8Lesson, ieltsListeningMultipleChoiceLesson, participleClausesLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson, b2Quiz8Lesson, ieltsListeningMultipleChoiceLesson, participleClausesLesson, explainHowLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
