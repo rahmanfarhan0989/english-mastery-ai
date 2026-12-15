@@ -13233,6 +13233,149 @@ const b2Quiz8Lesson: LessonContent = {
   },
 };
 
+
+const ieltsListeningMultipleChoiceLesson: LessonContent = {
+  id: 'advanced-64',
+  courseId: 'advanced',
+  order: 64,
+  titleEn: 'IELTS Listening: Multiple Choice — Wait for the Final Meaning',
+  titleBn: 'IELTS Listening: Multiple Choice — Wait for the Final Meaning',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: in IELTS Listening multiple choice, you hear a question with three possible answers, or a sentence beginning with three possible endings. Sometimes a longer list asks you to choose more than one answer. Say in one sentence: why is the first option you hear not always the answer?',
+      promptBn: 'Warm-up: in IELTS Listening multiple choice, say in one sentence why the first option you hear is not always the answer.',
+      quickQuestion: 'You hear: "The class was on Tuesday, but from this week it moves to Thursday." The question asks when the class is now. Which day do you choose?',
+      quickOptions: ['Tuesday', 'Thursday', 'Both days'],
+      quickAnswer: 'Thursday',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this method for IELTS Listening multiple choice, where the recording often mentions wrong options before the speaker corrects, rejects or limits them.',
+      whenToUseEn: 'Use this method for IELTS Listening multiple choice, where the recording often mentions wrong options before the speaker corrects, rejects or limits them.',
+      structure: 'Before the recording: read the question first, then compare the options and find the one detail that makes them different. While listening: keep a light dot beside a possible answer, do not commit yet. Listen for turn words: but, actually, however, instead, in the end, sorry, I mean. Check three traps: a changed plan, the wrong person, and a true fact that does not answer the question. Choose only after the speaker finishes the point, then move to the next question.',
+      rulesBn: [
+        'Read the question before the options: are you listening for a reason, a time, a place, a problem or an opinion?',
+        'Compare options by their difference, not by their shared words. The shared words will probably be spoken for every option.',
+        'A mentioned option is not a chosen option. Speakers often name an idea, then reject it with but or actually.',
+        'Follow the final meaning: a corrected time, price or plan replaces the first one.',
+        'Check whose view the question asks about. Two speakers may disagree, and both views can appear as options.',
+        'The correct option is often paraphrased, while a wrong option repeats the exact words you heard. Match meaning, not words.',
+        'If the instruction says choose TWO answers, treat each option as a separate claim and count your choices before moving on.',
+      ],
+      commonMistake: {
+        wrong: 'I heard the word library in option A, so I chose A at once, before the speaker finished the sentence.',
+        right: 'I heard library, kept a light dot, then the speaker said the library was full, so the group chose the park. I chose the park option.',
+        noteBn: 'Hearing a word only tells you the answer zone has started. Wait for the complete meaning before you commit.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Question: Why did Sara change her course? She says: "The morning course was cheaper, but it clashed with my job, so I took the evening one." Answer: the time, not the price.', bn: 'Changed plan: cheaper is mentioned, then rejected by but.' },
+        { en: 'Question: What does the tutor want changed? Tutor: "Your examples are strong. Please make the introduction shorter." Answer: the introduction, not the examples.', bn: 'True but wrong target: examples are praised, not changed.' },
+        { en: 'Question: When is the meeting? "We planned Friday — sorry, Thursday, because the room is free then." Answer: Thursday.', bn: 'Self-correction: the second day replaces the first.' },
+        { en: 'Question: What does Ben think of the design? Ana: "I love it." Ben: "It looks good, but I find it hard to use." Answer: Ben finds it hard to use.', bn: 'Wrong person trap: Ana loves it, Ben does not.' },
+        { en: 'Question: How will they travel? "The train is faster, but there are no seats left, so we are driving." Answer: by car.', bn: 'Mention then reject: faster does not mean chosen.' },
+        { en: 'Question: What is the main problem with the flat? "It is not expensive, and it is near the station. The trouble is the noise at night." Answer: noise.', bn: 'Negatives clear away two options before the real problem.' },
+        { en: 'Sentence ending: "The workshop was moved because..." Speaker: "Numbers were low at first, but in the end the hall was being repaired, so we changed rooms." Answer: the hall needed repair.', bn: 'In the end signals the reason that settles the choice.' },
+        { en: 'Choose TWO: Which two things must students bring? "Bring your student card and a notebook. Pens are provided, and phones stay off." Answer: student card and notebook.', bn: 'Choose two: count both answers; provided pens are a trap.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-64-p1', lessonId: 'advanced-64', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'The morning course was cheaper, but it clashed with my job.',
+          answer: 'The morning course was cheaper, but it clashed with my job.',
+          explanationBn: 'But turns the meaning: cheaper is mentioned, then rejected.',
+          explanationEn: 'But turns the meaning: cheaper is mentioned, then rejected.',
+        },
+        {
+          id: 'advanced-64-p2', lessonId: 'advanced-64', type: 'fill_blank',
+          prompt: 'Fill in the turn word: We planned Friday, ___ Thursday is the only day the room is free. (one word: actually / because / cheaper)',
+          promptBn: 'Fill in the turn word: We planned Friday, ___ Thursday is the only day the room is free.',
+          answer: 'actually',
+          explanationBn: 'Actually often signals a correction to the first plan.',
+          explanationEn: 'Actually often signals a correction to the first plan.',
+        },
+        {
+          id: 'advanced-64-p3', lessonId: 'advanced-64', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I will wait for the final meaning before I choose my answer."',
+          promptBn: 'Speaking: say aloud, "I will wait for the final meaning before I choose my answer."',
+          answer: 'I will wait for the final meaning before I choose my answer.',
+          explanationBn: 'Waiting for the complete point beats choosing the first word you hear.',
+          explanationEn: 'Waiting for the complete point beats choosing the first word you hear.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Original practice: write one short listening script of 3 sentences about choosing a place to study. Mention two options, reject one with but or actually, then choose the other. Under it, write the multiple-choice question and three options A, B and C, and mark the answer.',
+      promptEn: 'Original practice: write one short listening script of 3 sentences about choosing a place to study. Mention two options, reject one with but or actually, then choose the other. Under it, write the multiple-choice question and three options A, B and C, and mark the answer.',
+      sampleAnswer:
+        'Script: "The cafe is friendly, but it gets too noisy after lunch. Actually, the library room is quiet all day, so let us study there." Question: Where will they study? A the cafe, B the library room, C at home. Answer: B, because the cafe is mentioned then rejected for noise.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-64-q1', lessonId: 'advanced-64', type: 'mcq',
+          prompt: 'You hear: "The tickets cost twenty pounds — sorry, twelve pounds for students." The question asks the student price. What do you choose?',
+          options: ['Twenty pounds', 'Twelve pounds', 'Both prices'],
+          answer: 'Twelve pounds',
+          explanationBn: 'Sorry signals a correction; the final price replaces the first.',
+          explanationEn: 'Sorry signals a correction; the final price replaces the first.',
+        },
+        {
+          id: 'advanced-64-q2', lessonId: 'advanced-64', type: 'mcq',
+          prompt: 'Before the recording starts, what should you do first with a multiple-choice question?',
+          options: ['Choose the longest option', 'Read the question, then compare how the options differ', 'Memorise every word of every option'],
+          answer: 'Read the question, then compare how the options differ',
+          explanationBn: 'The question tells you what to listen for; the difference between options is your target.',
+          explanationEn: 'The question tells you what to listen for; the difference between options is your target.',
+        },
+        {
+          id: 'advanced-64-q3', lessonId: 'advanced-64', type: 'fill_blank',
+          prompt: 'Fill in the turn phrase: The first plan failed, so ___ the end they chose the park. (one word)',
+          answer: 'in',
+          explanationBn: 'In the end signals the final decision after earlier ideas.',
+          explanationEn: 'In the end signals the final decision after earlier ideas.',
+        },
+        {
+          id: 'advanced-64-q4', lessonId: 'advanced-64', type: 'mcq',
+          prompt: 'Ana says the new app is easy. Tom says it is confusing. The question asks what Tom thinks. Which option is correct?',
+          options: ['The app is easy to use', 'The app is confusing', 'Both speakers agree'],
+          answer: 'The app is confusing',
+          explanationBn: 'Check whose view the question asks about; the other speaker is the trap.',
+          explanationEn: 'Check whose view the question asks about; the other speaker is the trap.',
+        },
+        {
+          id: 'advanced-64-q5', lessonId: 'advanced-64', type: 'matching',
+          prompt: 'Match each trap with its signal:',
+          promptBn: 'Match each trap with its signal:',
+          pairs: [
+            ['Friday — sorry, Thursday', 'self-correction'],
+            ['Cheaper, but it clashed with my job', 'mentioned then rejected'],
+            ['Ana loves it; Ben finds it hard to use', 'wrong person trap'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Corrections replace, but rejects, and the question owner decides whose view counts.',
+          explanationEn: 'Corrections replace, but rejects, and the question owner decides whose view counts.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -13278,7 +13421,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson, b2Quiz8Lesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson, b2Quiz8Lesson, ieltsListeningMultipleChoiceLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

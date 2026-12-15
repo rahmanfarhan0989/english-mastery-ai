@@ -11,7 +11,7 @@ describe('B2 eighth check quiz pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-63')).toHaveLength(1);
     expect(getNextLessonId('advanced-62')).toBe('advanced-63');
-    expect(getNextLessonId('advanced-63')).toBeUndefined();
+    expect(getNextLessonId('advanced-63')).toBe('advanced-64');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-63');
