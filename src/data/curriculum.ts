@@ -12373,6 +12373,148 @@ const futureFormsLesson: LessonContent = {
   },
 };
 
+const compareOptionsLesson: LessonContent = {
+  id: 'advanced-58',
+  courseId: 'advanced',
+  order: 58,
+  titleEn: 'Speaking Dialogue: Compare Two Options, Recommend One and Agree on a Choice',
+  titleBn: 'Speaking Dialogue: Compare Two Options, Recommend One and Agree on a Choice',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: think of two ways to travel to a nearby city, for example by bus or by train. Say one good point and one bad point for each, out loud.',
+      promptBn: 'Warm-up: compare bus and train, one good point and one bad point each.',
+      quickQuestion: 'Which sentence compares the two options fairly?',
+      quickOptions: ['The bus is cheaper, whereas the train is faster.', 'The bus is cheap and the train has nice seats.', 'Both are good, so I cannot say anything.'],
+      quickAnswer: 'The bus is cheaper, whereas the train is faster.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this dialogue pattern when two people must choose between two options: a course, a place, a plan or a product. Compare both options on the same points, name the trade-off honestly, recommend one for a clear reason, and check that your partner agrees before you finish.',
+      whenToUseEn: 'Use this dialogue pattern when two people must choose between two options: a course, a place, a plan or a product. Compare both options on the same points, name the trade-off honestly, recommend one for a clear reason, and check that your partner agrees before you finish.',
+      structure: 'Four steps: 1) Open with the choice: We need to decide between ... and ... . 2) Compare on the same points: A is cheaper, whereas B is faster. On the one hand ... . On the other hand ... . 3) Recommend with a reason: Overall, I would go with B, because time matters more for us. 4) Agree and close: Shall we go with B, then? Yes, let us do that.',
+      rulesBn: [
+        'Compare the same point on both sides: price with price, time with time. Do not compare the price of A with the colour of B.',
+        'Comparatives need than when you name the second option: The morning class is quieter than the evening class. Longer adjectives use more: more convenient, more practical.',
+        'Whereas, while and on the other hand show the contrast between the two options in one balanced sentence.',
+        'Name the trade-off: with A we gain ... but we give up ... . A fair comparison mentions a weakness of your favourite too.',
+        'Better needs a reason: better for what? Say better for our budget, or better because we are short of time.',
+        'Recommend softly but clearly: I would go with ..., I would lean towards ..., or If cost matters most, I would choose ... .',
+        'Finish together: ask Shall we go with ...? and wait for agreement. Do not decide alone in a dialogue.',
+      ],
+      commonMistake: {
+        wrong: 'This course is more better and more cheaper, so we must take it, finished.',
+        right: 'This course is better value and cheaper than the other one, so I would go with it. Shall we choose this one?',
+        noteBn: 'Never use more with better or cheaper: better and cheaper already contain the comparison. Also, in a dialogue, recommend and check agreement instead of giving an order.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'A: We need to choose a place for Saturday practice, the library room or the park. Which do you prefer?', bn: 'Step 1: open by naming the two options and inviting your partner.' },
+        { en: 'B: The library room is quieter, whereas the park is more relaxing and completely free.', bn: 'Step 2: whereas compares the same situation from both sides.' },
+        { en: 'A: True. On the one hand, the room has tables for our notebooks. On the other hand, it closes at five.', bn: 'On the one hand / on the other hand balances a strength and a weakness.' },
+        { en: 'B: The park stays open later than the library, but it might rain, and then we would lose the whole session.', bn: 'Comparative plus than, then a real risk of the other option.' },
+        { en: 'A: So the trade-off is comfort and safety against freedom and no cost. Which matters more this week?', bn: 'Name the trade-off, then ask which point matters most.' },
+        { en: 'B: Our exam is close, so quiet practice matters more than fresh air. I would lean towards the library room.', bn: 'I would lean towards is a soft, clear recommendation with a reason.' },
+        { en: 'A: Overall, I agree. The room is less fun, but it is better for focused practice this week.', bn: 'Admit the weakness, then say better for what.' },
+        { en: 'B: Shall we book the library room for Saturday, then? A: Yes, let us do that, and we can try the park next week.', bn: 'Step 4: check agreement and close the decision together.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-58-p1', lessonId: 'advanced-58', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'The bus is cheaper, whereas the train is faster.',
+          answer: 'The bus is cheaper, whereas the train is faster.',
+          explanationBn: 'Whereas puts the two options side by side in one sentence.',
+          explanationEn: 'Whereas puts the two options side by side in one sentence.',
+        },
+        {
+          id: 'advanced-58-p2', lessonId: 'advanced-58', type: 'fill_blank',
+          prompt: 'Fill in one word: The morning class is quieter ___ the evening class.',
+          promptBn: 'Fill in one word: The morning class is quieter ___ the evening class.',
+          answer: 'than',
+          explanationBn: 'A comparative needs than before the second option.',
+          explanationEn: 'A comparative needs than before the second option.',
+        },
+        {
+          id: 'advanced-58-p3', lessonId: 'advanced-58', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Overall, I would go with the train, because time matters more today. Shall we take the train?"',
+          promptBn: 'Speaking: say aloud, "Overall, I would go with the train, because time matters more today. Shall we take the train?"',
+          answer: 'Overall, I would go with the train, because time matters more today. Shall we take the train?',
+          explanationBn: 'Recommend with a reason, then check that your partner agrees.',
+          explanationEn: 'Recommend with a reason, then check that your partner agrees.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: choose two real options, for example studying at home or in a library, or learning online or in a class. Speak for 60 to 90 seconds as both partners: open with the choice, compare both options on two points using whereas and on the other hand, name the trade-off, recommend one with I would go with ... because ..., and close with Shall we ...? Record yourself if you can.',
+      promptEn: 'Speaking task: choose two real options, for example studying at home or in a library, or learning online or in a class. Speak for 60 to 90 seconds as both partners: open with the choice, compare both options on two points using whereas and on the other hand, name the trade-off, recommend one with I would go with ... because ..., and close with Shall we ...? Record yourself if you can.',
+      sampleAnswer:
+        'A: We need to decide between studying at home and studying in the library. B: Home is more comfortable and costs nothing, whereas the library is quieter and helps me focus. A: On the one hand, at home I can study late at night. On the other hand, my phone and family interrupt me there. B: So the trade-off is comfort against concentration. This month our exam is near, so concentration matters more. Overall, I would go with the library. A: I agree, it is less comfortable, but it is better for serious practice. Shall we meet at the library at four? B: Yes, let us do that.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-58-q1', lessonId: 'advanced-58', type: 'mcq',
+          prompt: 'Which sentence compares fairly on the same point?',
+          options: ['The online course is cheaper, whereas the classroom course is more expensive.', 'The online course is cheap and the teacher wears glasses.', 'Both courses are courses.'],
+          answer: 'The online course is cheaper, whereas the classroom course is more expensive.',
+          explanationBn: 'Price is compared with price, using whereas for the contrast.',
+          explanationEn: 'Price is compared with price, using whereas for the contrast.',
+        },
+        {
+          id: 'advanced-58-q2', lessonId: 'advanced-58', type: 'mcq',
+          prompt: 'Choose the correct sentence:',
+          options: ['This room is more quieter than that one.', 'This room is quieter than that one.', 'This room is quietest than that one.'],
+          answer: 'This room is quieter than that one.',
+          explanationBn: 'Quieter already contains the comparison, so more is wrong.',
+          explanationEn: 'Quieter already contains the comparison, so more is wrong.',
+        },
+        {
+          id: 'advanced-58-q3', lessonId: 'advanced-58', type: 'fill_blank',
+          prompt: 'Fill in one word: Overall, I would ___ with the library, because it is quieter.',
+          answer: 'go',
+          explanationBn: 'I would go with means I recommend and choose this option.',
+          explanationEn: 'I would go with means I recommend and choose this option.',
+        },
+        {
+          id: 'advanced-58-q4', lessonId: 'advanced-58', type: 'mcq',
+          prompt: 'What is the best way to finish a decision dialogue?',
+          options: ['Shall we go with the library, then?', 'I have decided. Do not speak.', 'Maybe, maybe not, goodbye.'],
+          answer: 'Shall we go with the library, then?',
+          explanationBn: 'Check agreement with your partner before closing the decision.',
+          explanationEn: 'Check agreement with your partner before closing the decision.',
+        },
+        {
+          id: 'advanced-58-q5', lessonId: 'advanced-58', type: 'matching',
+          prompt: 'Match each phrase with its job:',
+          promptBn: 'Match each phrase with its job:',
+          pairs: [
+            ['A is cheaper, whereas B is faster.', 'compare the two options'],
+            ['The trade-off is cost against time.', 'name what you gain and give up'],
+            ['Shall we go with B, then?', 'agree and close together'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Compare, name the trade-off, then agree together.',
+          explanationEn: 'Compare, name the trade-off, then agree together.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -12418,7 +12560,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

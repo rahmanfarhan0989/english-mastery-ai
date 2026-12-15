@@ -11,7 +11,7 @@ describe('future forms grammar pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-57')).toHaveLength(1);
     expect(getNextLessonId('advanced-56')).toBe('advanced-57');
-    expect(getNextLessonId('advanced-57')).toBeUndefined();
+    expect(getNextLessonId('advanced-57')).toBe('advanced-58');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-57');
