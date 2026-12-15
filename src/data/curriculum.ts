@@ -13376,6 +13376,148 @@ const ieltsListeningMultipleChoiceLesson: LessonContent = {
   },
 };
 
+const participleClausesLesson: LessonContent = {
+  id: 'advanced-65',
+  courseId: 'advanced',
+  order: 65,
+  titleEn: 'Grammar: Participle Clauses — Walking Home, Having Finished, Built to Last',
+  titleBn: 'Grammar: Participle Clauses — Walking Home, Having Finished, Built to Last',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: compare these two sentences. "Because she felt tired, she went to bed early." and "Feeling tired, she went to bed early." They mean the same, but the second is shorter. Say in one sentence: what words disappeared in the shorter sentence?',
+      promptBn: 'Warm-up: compare "Because she felt tired, she went to bed early" with "Feeling tired, she went to bed early". What words disappeared?',
+      quickQuestion: 'In "Walking home, I saw an old friend", who was walking home?',
+      quickOptions: ['The old friend', 'I was', 'Nobody knows'],
+      quickAnswer: 'I was',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use participle clauses to join two ideas about the same subject in fewer words, especially in writing: reports, essays, articles and formal messages.',
+      whenToUseEn: 'Use participle clauses to join two ideas about the same subject in fewer words, especially in writing: reports, essays, articles and formal messages.',
+      structure: 'Three forms: 1. Verb-ing (active, same time or reason): Feeling tired, she rested. 2. Past participle (passive, something done to the subject): Built in 1990, the bridge is still strong. 3. Having + past participle (finished before the main action): Having finished the report, he left. The participle clause has no subject of its own: it borrows the subject of the main clause, so both parts must be about the same person or thing.',
+      rulesBn: [
+        'Same subject rule: the person or thing after the comma must be the one doing or receiving the participle action.',
+        'Verb-ing = active: the subject does the action. Walking home, I met Sara. (I walked.)',
+        'Past participle = passive: the action happens to the subject. Written in simple English, the guide is easy to follow. (Someone wrote the guide.)',
+        'Having + past participle = earlier and finished: Having saved enough money, they bought a small shop.',
+        'Not + participle makes it negative: Not knowing the address, we asked a shopkeeper.',
+        'After before, after, when, while, since and instead of, use verb-ing: Before leaving, check the windows.',
+        'A participle clause has no tense of its own; the main verb shows the time.',
+      ],
+      commonMistake: {
+        wrong: 'Walking to school, the rain started to fall.',
+        right: 'Walking to school, I felt the rain start to fall.',
+        noteBn: 'The rain was not walking. This is a dangling participle: always check that the subject after the comma matches the participle action.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Feeling hungry, we stopped at a small restaurant.', bn: 'Reason: because we felt hungry. Active -ing.' },
+        { en: 'Crossing the bridge, she took a photo of the river.', bn: 'Same time: while she was crossing.' },
+        { en: 'Having finished her homework, Mina called her friend.', bn: 'Earlier action first: homework finished, then the call.' },
+        { en: 'Built from local bamboo, the house stays cool in summer.', bn: 'Passive: someone built the house.' },
+        { en: 'Not understanding the question, he asked the teacher to repeat it.', bn: 'Negative: not + verb-ing.' },
+        { en: 'The train left late, causing problems for many passengers.', bn: 'Result at the end: comma + verb-ing.' },
+        { en: 'Before signing the form, read every line carefully.', bn: 'After before, use verb-ing.' },
+        { en: 'Surprised by the low price, they bought two tickets at once.', bn: 'Passive feeling: the price surprised them.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-65-p1', lessonId: 'advanced-65', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Having finished her homework, Mina called her friend.',
+          answer: 'Having finished her homework, Mina called her friend.',
+          explanationBn: 'Having + past participle shows the first action finished before the second.',
+          explanationEn: 'Having + past participle shows the first action finished before the second.',
+        },
+        {
+          id: 'advanced-65-p2', lessonId: 'advanced-65', type: 'fill_blank',
+          prompt: 'Fill in the participle: ___ in simple English, the guide is easy to follow. (write)',
+          promptBn: 'Fill in the participle: ___ in simple English, the guide is easy to follow. (write)',
+          answer: 'Written',
+          explanationBn: 'Passive meaning: someone wrote the guide, so use the past participle.',
+          explanationEn: 'Passive meaning: someone wrote the guide, so use the past participle.',
+        },
+        {
+          id: 'advanced-65-p3', lessonId: 'advanced-65', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Feeling tired, I went to bed early."',
+          promptBn: 'Speaking: say aloud, "Feeling tired, I went to bed early."',
+          answer: 'Feeling tired, I went to bed early.',
+          explanationBn: 'The -ing clause gives the reason, and I is the subject of both parts.',
+          explanationEn: 'The -ing clause gives the reason, and I is the subject of both parts.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write 4 sentences about your day or your town using one participle clause in each: (1) verb-ing for a reason, (2) having + past participle for an earlier action, (3) a past participle with passive meaning, (4) not + verb-ing. Check that the subject after each comma matches.',
+      promptEn: 'Writing task: write 4 sentences about your day or your town using one participle clause in each: (1) verb-ing for a reason, (2) having + past participle for an earlier action, (3) a past participle with passive meaning, (4) not + verb-ing. Check that the subject after each comma matches.',
+      sampleAnswer:
+        'Feeling fresh after my morning walk, I started work with a clear mind. Having finished the main report, I checked my messages. Built many years ago, our local market is still the heart of the town. Not knowing the new bus time, I asked a driver for help.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-65-q1', lessonId: 'advanced-65', type: 'mcq',
+          prompt: 'Choose the correct sentence:',
+          options: ['Walking home, the rain started.', 'Walking home, I got wet in the rain.', 'Walking home, my bag got wet in the rain.'],
+          answer: 'Walking home, I got wet in the rain.',
+          explanationBn: 'The subject after the comma must be the person walking: I.',
+          explanationEn: 'The subject after the comma must be the person walking: I.',
+        },
+        {
+          id: 'advanced-65-q2', lessonId: 'advanced-65', type: 'mcq',
+          prompt: '"Having saved enough money, they opened a small shop." What happened first?',
+          options: ['They opened the shop', 'They saved the money', 'Both at the same time'],
+          answer: 'They saved the money',
+          explanationBn: 'Having + past participle shows an action finished before the main action.',
+          explanationEn: 'Having + past participle shows an action finished before the main action.',
+        },
+        {
+          id: 'advanced-65-q3', lessonId: 'advanced-65', type: 'fill_blank',
+          prompt: 'Fill in the participle: ___ by the good news, the whole team smiled. (surprise)',
+          answer: 'Surprised',
+          explanationBn: 'Passive meaning: the news surprised the team, so use the past participle.',
+          explanationEn: 'Passive meaning: the news surprised the team, so use the past participle.',
+        },
+        {
+          id: 'advanced-65-q4', lessonId: 'advanced-65', type: 'mcq',
+          prompt: 'Which sentence uses a participle clause after a preposition correctly?',
+          options: ['Before to leave, lock the door.', 'Before leaving, lock the door.', 'Before left, lock the door.'],
+          answer: 'Before leaving, lock the door.',
+          explanationBn: 'After before, after, when, while and instead of, use verb-ing.',
+          explanationEn: 'After before, after, when, while and instead of, use verb-ing.',
+        },
+        {
+          id: 'advanced-65-q5', lessonId: 'advanced-65', type: 'matching',
+          prompt: 'Match each participle form with its meaning:',
+          promptBn: 'Match each participle form with its meaning:',
+          pairs: [
+            ['Feeling tired, she rested', 'active reason, verb-ing'],
+            ['Built in 1990, the bridge is strong', 'passive, past participle'],
+            ['Having finished, he left', 'earlier finished action'],
+          ],
+          answer: 'matched',
+          explanationBn: '-ing is active, past participle is passive, having done is earlier.',
+          explanationEn: '-ing is active, past participle is passive, having done is earlier.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -13421,7 +13563,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson, b2Quiz8Lesson, ieltsListeningMultipleChoiceLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson, b2Quiz8Lesson, ieltsListeningMultipleChoiceLesson, participleClausesLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
