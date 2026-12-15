@@ -11,7 +11,7 @@ describe('IELTS Speaking Part 3 pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-48')).toHaveLength(1);
     expect(getNextLessonId('advanced-47')).toBe('advanced-48');
-    expect(getNextLessonId('advanced-48')).toBeUndefined();
+    expect(getNextLessonId('advanced-48')).toBe('advanced-49');
   });
   it('contains examples, practice, a speaking task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-48');

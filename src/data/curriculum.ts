@@ -11081,6 +11081,149 @@ const ieltsSpeakingPart3Lesson: LessonContent = {
   },
 };
 
+
+const modalDeductionLesson: LessonContent = {
+  id: 'advanced-49',
+  courseId: 'advanced',
+  order: 49,
+  titleEn: "Grammar: Must, Might & Can't — Guess from Evidence",
+  titleBn: "Grammar: Must, Might & Can't — Guess from Evidence",
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: The office lights are on and a bag is on the desk, but nobody answers the phone. Say aloud one sentence guessing where the person is.',
+      promptBn: 'Warm-up: The office lights are on and a bag is on the desk, but nobody answers the phone. Say aloud one sentence guessing where the person is.',
+      quickQuestion: 'Her coat is wet and she is carrying a broken umbrella. Which guess is almost certain?',
+      quickOptions: ['It must have rained.', 'It might rain tomorrow.', "She can't be wet."],
+      quickAnswer: 'It must have rained.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use deduction when you do not know a fact directly, but the evidence lets you guess. The modal verb shows how sure you are.',
+      whenToUseEn: 'Use deduction when you do not know a fact directly, but the evidence lets you guess. The modal verb shows how sure you are.',
+      structure: 'Certainty scale: must = almost sure it is true. might / may / could = possible, not sure. can\'t = almost sure it is not true. Present guess: modal + base verb (She must be tired. He might know. That can\'t be right.) Action happening now: modal + be + -ing (They must be working.) Past guess: modal + have + past participle (She must have left. He might have forgotten. They can\'t have finished already.)',
+      rulesBn: [
+        'Start from evidence: say what you see, then guess — The ground is wet, so it must have rained.',
+        'Must in deduction is not an order. You must be tired means I am almost sure, not I command you.',
+        'The opposite of must is can\'t, not mustn\'t. Mustn\'t means not allowed: You mustn\'t park here.',
+        'Might, may and could are close in meaning here; might is very common in speech, may sounds a little more formal.',
+        'Might not / may not means perhaps not: She might not have seen your message.',
+        'For the past, have is never optional: must have gone, might have been, can\'t have known.',
+        'Couldn\'t have works like can\'t have for a past guess you are almost sure is false.',
+      ],
+      commonMistake: {
+        wrong: 'He mustn\'t be at home; the house is completely dark.',
+        right: 'He can\'t be at home; the house is completely dark.',
+        noteBn: 'Mustn\'t = not allowed. For almost sure it is not true, use can\'t.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'You have worked twelve hours today. You must be exhausted.', bn: 'Must: almost sure it is true now.' },
+        { en: 'That can\'t be her brother; she told me she has no brothers.', bn: 'Can\'t: almost sure it is not true.' },
+        { en: 'He is not answering. He might be in a meeting, or he could be driving.', bn: 'Might / could: possible, not sure.' },
+        { en: 'Listen to that noise upstairs. The neighbours must be moving furniture.', bn: 'Must be + -ing: almost sure about an action now.' },
+        { en: 'The streets are wet this morning. It must have rained in the night.', bn: 'Must have + past participle: almost sure about the past.' },
+        { en: 'I cannot find my keys. I might have left them at the cafe.', bn: 'Might have: a possible past explanation.' },
+        { en: 'She only started ten minutes ago. She can\'t have finished the whole report.', bn: 'Can\'t have: almost sure it did not happen.' },
+        { en: 'He read my message but did not reply. He may not have had time yet.', bn: 'May not have: perhaps it did not happen.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-49-p1', lessonId: 'advanced-49', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'The ground is wet, so it must have rained.',
+          answer: 'The ground is wet, so it must have rained.',
+          explanationBn: 'Evidence first, then must have for an almost certain past guess.',
+          explanationEn: 'Evidence first, then must have for an almost certain past guess.',
+        },
+        {
+          id: 'advanced-49-p2', lessonId: 'advanced-49', type: 'fill_blank',
+          prompt: "Fill in the modal: He only started five minutes ago, so he ___ have finished already. (can't / must — choose the one meaning almost sure not)",
+          promptBn: "Fill in the modal: He only started five minutes ago, so he ___ have finished already. (can't / must — choose the one meaning almost sure not)",
+          answer: "can't",
+          explanationBn: "Can't have means almost sure it did not happen.",
+          explanationEn: "Can't have means almost sure it did not happen.",
+        },
+        {
+          id: 'advanced-49-p3', lessonId: 'advanced-49', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "She might be busy, or she could have forgotten."',
+          promptBn: 'Speaking: say aloud, "She might be busy, or she could have forgotten."',
+          answer: 'She might be busy, or she could have forgotten.',
+          explanationBn: 'Might for a present possibility, could have for a past possibility.',
+          explanationEn: 'Might for a present possibility, could have for a past possibility.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: Write 4 sentences about a small mystery at home or work. Give the evidence, then use must, might or could, can\'t, and one past form with have. Example start: The kitchen window is open...',
+      promptEn: 'Writing task: Write 4 sentences about a small mystery at home or work. Give the evidence, then use must, might or could, can\'t, and one past form with have. Example start: The kitchen window is open...',
+      sampleAnswer:
+        'The kitchen window is open and the floor near it is wet. It must have rained while we were out. The cat might have come in through the window, because there are small wet footprints by the door. It can\'t have been a person, because nothing is missing and the door was still locked.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-49-q1', lessonId: 'advanced-49', type: 'mcq',
+          prompt: 'You see your friend yawning after a night shift. Which sentence is an almost certain guess?',
+          options: ['She must be tired.', 'She mustn\'t be tired.', 'She might tired.'],
+          answer: 'She must be tired.',
+          explanationBn: 'Must + base verb shows you are almost sure it is true.',
+          explanationEn: 'Must + base verb shows you are almost sure it is true.',
+        },
+        {
+          id: 'advanced-49-q2', lessonId: 'advanced-49', type: 'mcq',
+          prompt: 'Which sentence means I am almost sure this is not true?',
+          options: ["That can't be the right address.", "That mustn't be the right address.", 'That might be the right address.'],
+          answer: "That can't be the right address.",
+          explanationBn: "Can't is the negative of must in deduction; mustn't means not allowed.",
+          explanationEn: "Can't is the negative of must in deduction; mustn't means not allowed.",
+        },
+        {
+          id: 'advanced-49-q3', lessonId: 'advanced-49', type: 'fill_blank',
+          prompt: 'Fill in the missing word: I cannot find my phone. I might ___ left it on the bus. (one word)',
+          answer: 'have',
+          explanationBn: 'Past guess: modal + have + past participle. Have is never optional.',
+          explanationEn: 'Past guess: modal + have + past participle. Have is never optional.',
+        },
+        {
+          id: 'advanced-49-q4', lessonId: 'advanced-49', type: 'mcq',
+          prompt: 'The library is silent and every seat is taken. What is the best guess about the students?',
+          options: ['They must be studying for exams.', 'They must study yesterday.', "They can't have seats."],
+          answer: 'They must be studying for exams.',
+          explanationBn: 'Must be + -ing guesses about an action happening now.',
+          explanationEn: 'Must be + -ing guesses about an action happening now.',
+        },
+        {
+          id: 'advanced-49-q5', lessonId: 'advanced-49', type: 'matching',
+          prompt: 'Match each form with its meaning:',
+          promptBn: 'Match each form with its meaning:',
+          pairs: [
+            ['must be', 'almost sure it is true now'],
+            ['might have been', 'possible in the past'],
+            ["can't have been", 'almost sure it was not true'],
+          ],
+          answer: 'matched',
+          explanationBn: 'The modal shows certainty; have moves the guess into the past.',
+          explanationEn: 'The modal shows certainty; have moves the guess into the past.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -11126,7 +11269,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
