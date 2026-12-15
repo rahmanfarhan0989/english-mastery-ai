@@ -12515,6 +12515,150 @@ const compareOptionsLesson: LessonContent = {
   },
 };
 
+
+const technologyVocabularyLesson: LessonContent = {
+  id: 'advanced-59',
+  courseId: 'advanced',
+  order: 59,
+  titleEn: 'Vocabulary: Technology & Online Life — Devices, Apps, Safety & Screen Time',
+  titleBn: 'Vocabulary: Technology & Online Life — Devices, Apps, Safety & Screen Time',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: name three devices you use every week and one app you open every day. Say what each one helps you do.',
+      promptBn: 'Warm-up: name three devices and one app you use, and say what they help you do.',
+      quickQuestion: 'Which sentence uses a natural technology collocation?',
+      quickOptions: ['I download an app and back up my photos.', 'I make a download of an app and do a back up.', 'I open the internet by my hand.'],
+      quickAnswer: 'I download an app and back up my photos.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use these words to talk about daily technology, online learning, work and safety. Learn each word with its partner verb: download an app, charge a device, back up files, protect your data. Then you can describe benefits and problems in a balanced way, not only say good or bad.',
+      whenToUseEn: 'Use these words to talk about daily technology, online learning, work and safety. Learn each word with its partner verb: download an app, charge a device, back up files, protect your data. Then you can describe benefits and problems in a balanced way, not only say good or bad.',
+      structure: 'Four groups: 1) Devices and apps: device, gadget, screen, app, software, update. 2) Actions: download, upload, install, log in, charge, back up, crash, freeze. 3) Online life: connection, signal, data, account, password, privacy, screen time. 4) Opinions: user-friendly, reliable, convenient, addictive, outdated, cutting-edge.',
+      rulesBn: [
+        'A device is any machine you use, for example a phone, tablet or laptop. A gadget is usually a small, clever device.',
+        'Download means bring a file or app to your device. Upload means send a file from your device to the internet.',
+        'Back up means make a safe copy: Back up your photos before you change your phone.',
+        'Data is information. Protect personal data with a strong password and do not share codes with strangers.',
+        'Screen time is the time you spend looking at a screen. Too much screen time can hurt sleep and focus.',
+        'User-friendly means easy to use. Reliable means it works well and you can trust it. Outdated means too old to be useful now.',
+        'If a screen freezes, it stops moving. If an app crashes, it closes suddenly because of a problem.',
+        'Rely on means need something to work or live: Many students rely on online classes, but they also need breaks from screens.',
+      ],
+      commonMistake: {
+        wrong: 'I made a download of this application and my phone is very addictive for me, so I do screen time all day.',
+        right: 'I downloaded this app. It is addictive, so I limit my screen time to one hour in the evening.',
+        noteBn: 'Say download an app, not make a download. A thing is addictive; a person can be addicted to it. Limit your screen time is the natural collocation.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'This tablet is a useful device for reading because the screen is clear and the battery lasts all day.', bn: 'Device, screen and battery are basic words for describing technology.' },
+        { en: 'Before the lesson, download the app and update the software so everything works smoothly.', bn: 'Download an app and update software are natural collocations.' },
+        { en: 'I uploaded my homework to the class page, then backed up a copy on my laptop.', bn: 'Upload sends a file out; back up keeps a safe copy.' },
+        { en: 'The connection is weak in this room, so the video keeps freezing during our call.', bn: 'A weak connection can make a screen freeze.' },
+        { en: 'Use a strong password for every account and never share a login code with anyone.', bn: 'Strong password and login code are safety collocations.' },
+        { en: 'The new dictionary app is user-friendly: I can save words and hear them with one tap.', bn: 'User-friendly means easy for a normal person to use.' },
+        { en: 'Short videos can be addictive, so I set a screen-time limit before I start studying.', bn: 'Addictive describes the thing; limit your screen time is the action.' },
+        { en: 'My old laptop is outdated and slow, but it is still reliable for writing and email.', bn: 'Outdated means old; reliable means it still works well.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-59-p1', lessonId: 'advanced-59', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Back up your photos and use a strong password.',
+          answer: 'Back up your photos and use a strong password.',
+          explanationBn: 'Back up means keep a safe copy; strong password protects your account.',
+          explanationEn: 'Back up means keep a safe copy; strong password protects your account.',
+        },
+        {
+          id: 'advanced-59-p2', lessonId: 'advanced-59', type: 'fill_blank',
+          prompt: 'Fill in one word: I need to ___ the app before I can use it on my phone. (bring it to my phone)',
+          promptBn: 'Fill in one word: bring an app to your phone.',
+          answer: 'download',
+          explanationBn: 'Download means bring a file or app to your device.',
+          explanationEn: 'Download means bring a file or app to your device.',
+        },
+        {
+          id: 'advanced-59-p3', lessonId: 'advanced-59', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "This app is user-friendly and reliable, but I limit my screen time in the evening."',
+          promptBn: 'Speaking: say the sentence aloud.',
+          answer: 'This app is user-friendly and reliable, but I limit my screen time in the evening.',
+          explanationBn: 'User-friendly, reliable and limit my screen time are natural collocations.',
+          explanationEn: 'User-friendly, reliable and limit my screen time are natural collocations.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write 5 to 7 sentences about technology in your daily life. Use at least six words from this lesson: device, app, download, back up, connection, password, screen time, user-friendly, reliable, addictive or outdated. Give one benefit and one problem, and finish with one healthy habit.',
+      promptEn: 'Writing task: write 5 to 7 sentences about technology in your daily life. Use at least six words from this lesson: device, app, download, back up, connection, password, screen time, user-friendly, reliable, addictive or outdated. Give one benefit and one problem, and finish with one healthy habit.',
+      sampleAnswer:
+        'I use my phone as my main device for learning English. I downloaded a dictionary app because it is user-friendly and reliable. Every week I back up my notes and photos, and I use a strong password for my accounts. The connection at home is usually fast, so online lessons are convenient. However, short videos are addictive and can waste my study time. To stay healthy, I limit my screen time after ten at night.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-59-q1', lessonId: 'advanced-59', type: 'mcq',
+          prompt: 'What does back up your files mean?',
+          options: ['Make a safe copy of your files.', 'Delete your files forever.', 'Send your files to a stranger.'],
+          answer: 'Make a safe copy of your files.',
+          explanationBn: 'Back up means keep another safe copy.',
+          explanationEn: 'Back up means keep another safe copy.',
+        },
+        {
+          id: 'advanced-59-q2', lessonId: 'advanced-59', type: 'mcq',
+          prompt: 'Choose the correct sentence:',
+          options: ['Short videos are addictive, so I limit my screen time.', 'Short videos are addicted, so I do screen time.', 'I made a download of an addictive.'],
+          answer: 'Short videos are addictive, so I limit my screen time.',
+          explanationBn: 'A thing is addictive; limit your screen time is natural.',
+          explanationEn: 'A thing is addictive; limit your screen time is natural.',
+        },
+        {
+          id: 'advanced-59-q3', lessonId: 'advanced-59', type: 'fill_blank',
+          prompt: 'Fill in one word: The video keeps freezing because the internet ___ is weak.',
+          answer: 'connection',
+          explanationBn: 'A weak connection can make a video freeze.',
+          explanationEn: 'A weak connection can make a video freeze.',
+        },
+        {
+          id: 'advanced-59-q4', lessonId: 'advanced-59', type: 'mcq',
+          prompt: 'Which word means easy to use?',
+          options: ['user-friendly', 'outdated', 'addictive'],
+          answer: 'user-friendly',
+          explanationBn: 'User-friendly means easy for a normal person to use.',
+          explanationEn: 'User-friendly means easy for a normal person to use.',
+        },
+        {
+          id: 'advanced-59-q5', lessonId: 'advanced-59', type: 'matching',
+          prompt: 'Match each phrase with its meaning:',
+          promptBn: 'Match each phrase with its meaning:',
+          pairs: [
+            ['download an app', 'bring an app to your device'],
+            ['upload a photo', 'send a photo to the internet'],
+            ['a strong password', 'a password that is hard to guess'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Download brings in, upload sends out, and a strong password protects you.',
+          explanationEn: 'Download brings in, upload sends out, and a strong password protects you.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -12560,7 +12704,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

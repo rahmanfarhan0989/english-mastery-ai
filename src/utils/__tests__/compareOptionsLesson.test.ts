@@ -11,7 +11,7 @@ describe('compare options speaking dialogue pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-58')).toHaveLength(1);
     expect(getNextLessonId('advanced-57')).toBe('advanced-58');
-    expect(getNextLessonId('advanced-58')).toBeUndefined();
+    expect(getNextLessonId('advanced-58')).toBe('advanced-59');
   });
   it('contains dialogue examples, practice, a speaking task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-58');
