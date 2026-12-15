@@ -10934,6 +10934,153 @@ const b2Quiz6Lesson: LessonContent = {
 };
 
 
+
+// IELTS rotation pack. Research basis: British Council Take IELTS Speaking
+// Part 3 overview (4-5 minute discussion, broader questions linked to Part 2,
+// opinions, speculation, general examples) and fluency/coherence tips.
+// All questions, answers and examples below are original.
+const ieltsSpeakingPart3Lesson: LessonContent = {
+  id: 'advanced-48',
+  courseId: 'advanced',
+  order: 48,
+  titleEn: 'IELTS Speaking Part 3: Answer Discussion Questions with Opinion, Reason & Example',
+  titleBn: 'IELTS Speaking Part 3: Answer Discussion Questions with Opinion, Reason & Example',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: Part 2 was about your own experience. Part 3 asks about people in general. Answer aloud: Do you think most people learn better alone or in a group? Give one reason.',
+      promptBn: 'Warm-up: Part 2 was about your own experience. Part 3 asks about people in general. Answer aloud: Do you think most people learn better alone or in a group? Give one reason.',
+      quickQuestion: 'In Part 3, which answer is stronger?',
+      quickOptions: ['Yes, I like group study.', 'Many learners benefit from group study because they can test ideas against other people, although some need quiet time first.', 'Group study group study group study.'],
+      quickAnswer: 'Many learners benefit from group study because they can test ideas against other people, although some need quiet time first.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this in IELTS Speaking Part 3, the 4-5 minute discussion after your Part 2 talk. The questions are broader and more abstract, so move from your life to people in general.',
+      whenToUseEn: 'Use this in IELTS Speaking Part 3, the 4-5 minute discussion after your Part 2 talk. The questions are broader and more abstract, so move from your life to people in general.',
+      structure: 'Build each answer in four moves: 1. Opinion — answer directly in one sentence. 2. Reason — say why, with because or the main reason is. 3. Example or effect — make it concrete with for example, or say what follows with as a result. 4. Balance — add a limit with although, however or it depends on. Aim for about 30-60 seconds, then stop and let the examiner ask the next question.',
+      rulesBn: [
+        'Answer the question asked, not a memorised topic; examiners notice prepared speeches.',
+        'Speak about people in general: many people, in most cities, younger workers — not only I and my family.',
+        'Hedge big claims: tend to, usually, might, it could be that — avoid all, always and never.',
+        'Compare when asked: In the past..., whereas nowadays...; speculate with will probably, might and if... would...',
+        'Buy thinking time honestly: That is an interesting question. I have not thought about it much, but I would say...',
+        'If you do not know, say so briefly and give your best general idea; silence helps less than a simple honest answer.',
+        'Signpost your moves: In my view..., The main reason is..., For example..., On the other hand...',
+      ],
+      commonMistake: {
+        wrong: 'Yes. I like online classes. My cousin also likes online classes. We study at night.',
+        right: 'In my view, online classes suit many adults because they can fit lessons around work. For example, a nurse on changing shifts can watch a recorded class at midnight. However, younger students may still need a teacher in the room to stay focused.',
+        noteBn: 'Part 3 needs a general opinion with a reason, an example and a balance — not only a personal story.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Opinion: In my view, cities should protect small parks.', bn: 'Move 1: answer directly, in general terms.' },
+        { en: 'Reason: The main reason is that green space lowers stress for people who live in crowded flats.', bn: 'Move 2: explain why, not just what you think.' },
+        { en: 'Example: For example, families in my area use one small park every evening for walking and games.', bn: 'Move 3: one concrete example makes the idea real.' },
+        { en: 'Balance: However, a park alone cannot solve traffic or air pollution.', bn: 'Move 4: add a limit so the answer sounds thoughtful.' },
+        { en: 'In the past, people bought food daily at local markets, whereas nowadays many order a week of shopping online.', bn: 'Comparing: past versus now, with whereas.' },
+        { en: 'I think we will probably see more part-time courses, because employers value short practical skills.', bn: 'Speculating: will probably plus a reason.' },
+        { en: 'That is an interesting question. I have not thought about it much, but I would say cost is the biggest barrier.', bn: 'Buying thinking time honestly, then still answering.' },
+        { en: 'It depends on the job: a designer may work well from home, while a nurse clearly cannot.', bn: 'It depends on plus two sides is a safe strong answer.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-48-p1', lessonId: 'advanced-48', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'In my view, the main reason is that people need flexible learning.',
+          answer: 'In my view, the main reason is that people need flexible learning.',
+          explanationBn: 'Opinion plus reason is the core of a Part 3 answer.',
+          explanationEn: 'Opinion plus reason is the core of a Part 3 answer.',
+        },
+        {
+          id: 'advanced-48-p2', lessonId: 'advanced-48', type: 'fill_blank',
+          prompt: 'Fill in the hedging word: Young people ___ to learn new apps faster than older people. (tend / always — choose the careful one)',
+          promptBn: 'Fill in the hedging word: Young people ___ to learn new apps faster than older people. (tend / always — choose the careful one)',
+          answer: 'tend',
+          explanationBn: 'Tend to hedges a general claim; always is too strong.',
+          explanationEn: 'Tend to hedges a general claim; always is too strong.',
+        },
+        {
+          id: 'advanced-48-p3', lessonId: 'advanced-48', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "On the other hand, some people prefer quiet study at home."',
+          promptBn: 'Speaking: say aloud, "On the other hand, some people prefer quiet study at home."',
+          answer: 'On the other hand, some people prefer quiet study at home.',
+          explanationBn: 'On the other hand signposts the balance move.',
+          explanationEn: 'On the other hand signposts the balance move.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: answer this Part 3 question aloud for 30-60 seconds using opinion, reason, example and balance: Should every town have a free public library? Record yourself if you can, then listen and check all four moves are there.',
+      promptEn: 'Speaking task: answer this Part 3 question aloud for 30-60 seconds using opinion, reason, example and balance: Should every town have a free public library? Record yourself if you can, then listen and check all four moves are there.',
+      sampleAnswer:
+        'In my view, yes, every town should have a free public library. The main reason is that it gives everyone, rich or poor, a quiet place to read, study and use the internet. For example, students whose homes are crowded can prepare for exams there without paying for a cafe. On the other hand, a library only helps if it opens at useful hours and keeps its books and computers up to date.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-48-q1', lessonId: 'advanced-48', type: 'mcq',
+          prompt: 'What is IELTS Speaking Part 3?',
+          options: ['A 4-5 minute discussion of broader questions linked to the Part 2 topic', 'Reading a cue card aloud', 'Writing an essay about society'],
+          answer: 'A 4-5 minute discussion of broader questions linked to the Part 2 topic',
+          explanationBn: 'Part 3 moves from personal experience to general, abstract discussion.',
+          explanationEn: 'Part 3 moves from personal experience to general, abstract discussion.',
+        },
+        {
+          id: 'advanced-48-q2', lessonId: 'advanced-48', type: 'mcq',
+          prompt: 'Which answer shape is strongest for Part 3?',
+          options: ['Opinion, reason, example, balance', 'One short yes or no', 'A memorised speech about a different topic'],
+          answer: 'Opinion, reason, example, balance',
+          explanationBn: 'Four moves develop an answer without rambling.',
+          explanationEn: 'Four moves develop an answer without rambling.',
+        },
+        {
+          id: 'advanced-48-q3', lessonId: 'advanced-48', type: 'fill_blank',
+          prompt: 'Fill in the balance phrase: Online courses are flexible. On the other ___, some learners miss face-to-face help. (one word)',
+          answer: 'hand',
+          explanationBn: 'On the other hand introduces the other side.',
+          explanationEn: 'On the other hand introduces the other side.',
+        },
+        {
+          id: 'advanced-48-q4', lessonId: 'advanced-48', type: 'mcq',
+          prompt: 'The examiner asks about a topic you know little about. What should you do?',
+          options: ['Say so briefly, then give your best general idea', 'Stay silent until the next question', 'Change the topic to your hobby'],
+          answer: 'Say so briefly, then give your best general idea',
+          explanationBn: 'An honest short admission plus a general idea keeps the discussion moving.',
+          explanationEn: 'An honest short admission plus a general idea keeps the discussion moving.',
+        },
+        {
+          id: 'advanced-48-q5', lessonId: 'advanced-48', type: 'matching',
+          prompt: 'Match each phrase with its job:',
+          promptBn: 'Match each phrase with its job:',
+          pairs: [
+            ['In my view...', 'give your opinion'],
+            ['The main reason is...', 'explain why'],
+            ['We will probably see...', 'speculate about the future'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Signposts show the examiner how your answer is organised.',
+          explanationEn: 'Signposts show the examiner how your answer is organised.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -10979,7 +11126,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

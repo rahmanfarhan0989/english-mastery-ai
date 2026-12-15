@@ -11,7 +11,7 @@ describe('B2 sixth check quiz pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-47')).toHaveLength(1);
     expect(getNextLessonId('advanced-46')).toBe('advanced-47');
-    expect(getNextLessonId('advanced-47')).toBeUndefined();
+    expect(getNextLessonId('advanced-47')).toBe('advanced-48');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-47');
