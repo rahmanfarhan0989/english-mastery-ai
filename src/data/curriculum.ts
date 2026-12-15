@@ -11653,6 +11653,149 @@ const lectureListeningLesson: LessonContent = {
   },
 };
 
+const coverLetterWritingLesson: LessonContent = {
+  id: 'advanced-53',
+  courseId: 'advanced',
+  order: 53,
+  titleEn: 'Writing: Write a Cover Letter That Matches the Advert',
+  titleBn: 'Writing: Write a Cover Letter That Matches the Advert',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a job advert asks for experience with customers, clear writing and weekend availability. Which opening is stronger: "I am a hard worker and I really want this job" or "I have helped customers in a busy shop for two years, and I am available at weekends"? Say why.',
+      promptBn: 'Warm-up: a job advert asks for experience with customers, clear writing and weekend availability. Which opening is stronger? Say why.',
+      quickQuestion: 'What makes a cover letter strong?',
+      quickOptions: ['It repeats every line of your CV.', 'It matches the advert requirements with short evidence.', 'It says you are perfect for every job.'],
+      quickAnswer: 'It matches the advert requirements with short evidence.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use a cover letter or application email when you apply for a job, internship, course or volunteer role. The reader is busy. Your job is not to tell your whole life story; it is to show, quickly, that you match what this advert asks for.',
+      whenToUseEn: 'Use a cover letter or application email when you apply for a job, internship, course or volunteer role. The reader is busy. Your job is not to tell your whole life story; it is to show, quickly, that you match what this advert asks for.',
+      structure: 'Subject: Application for [role] — [your name]. Paragraph 1: I am writing to apply for... which I saw... Paragraph 2: match two requirements with evidence (I have... / In my current role, I...). Paragraph 3: one more skill or quality, with an example. Paragraph 4: availability, attached CV, I would welcome the opportunity to discuss... Close: Yours sincerely (named person) or Yours faithfully (unnamed).',
+      rulesBn: [
+        'Read the advert first and underline three requirements: experience, skills and availability. Your letter must answer those three, in that order if possible.',
+        'Name the exact role in the subject and first sentence: Application for Library Assistant — Sara Rahman. A vague subject like "Job" can be lost or ignored.',
+        'Match, do not list. Weak: I am responsible and friendly. Strong: I have welcomed visitors at a community centre for one year, so I am used to helping people who are nervous or in a hurry.',
+        'Use present perfect for experience up to now: I have worked..., I have organised..., I have used... Then add one concrete detail: how long, how many people, or what result.',
+        'Do not repeat the whole CV. The CV gives the full history; the letter chooses the two or three points that fit this advert and explains why they matter.',
+        'Keep one point per paragraph. A busy reader should see purpose, evidence, skills and next step without searching.',
+        'End with a clear, polite next step: I have attached my CV and would welcome the opportunity to discuss my application. Do not demand an interview or promise things you cannot prove.',
+        'Match greeting and sign-off: Dear Ms Karim, ... Yours sincerely, / Dear Sir or Madam, ... Yours faithfully, Then write your full name.',
+      ],
+      commonMistake: {
+        wrong: 'Dear Sir, I am writing because I want your job. I am very hardworking and honest. Please give me a chance. Yours sincerely, Rafi',
+        right: 'Dear Sir or Madam, I am writing to apply for the position of shop assistant, which I saw on your website. I have helped customers in a busy pharmacy for eighteen months, where I also answered phone enquiries. Yours faithfully, Rafi Islam',
+        noteBn: 'Claims without evidence do not persuade. Show the match with a real example, and match the sign-off to the greeting.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Subject: Application for Library Assistant — Sara Rahman', bn: 'Specific subject: role plus your name.' },
+        { en: 'Dear Ms Karim, I am writing to apply for the position of library assistant, which I saw advertised on the college website.', bn: 'Paragraph 1: role, and where you saw the advert.' },
+        { en: 'I have helped students find books and use the computers at my college library for two years.', bn: 'Evidence with present perfect and a time period.' },
+        { en: 'In this role, I answer questions from new students, so I am used to explaining rules clearly and patiently.', bn: 'Experience linked to a skill the advert wants.' },
+        { en: 'I also keep a simple record of borrowed laptops, which has taught me to check details carefully.', bn: 'A second skill, proved by a concrete task.' },
+        { en: 'I am available on weekday afternoons and Saturday mornings, as requested in the advertisement.', bn: 'Availability answered directly.' },
+        { en: 'I have attached my CV for your consideration and would welcome the opportunity to discuss my application.', bn: 'Polite next step, without demanding.' },
+        { en: 'Yours sincerely, Sara Rahman', bn: 'Named greeting, so Yours sincerely, then full name.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-53-p1', lessonId: 'advanced-53', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I have helped students find books and use the computers at my college library for two years.',
+          answer: 'I have helped students find books and use the computers at my college library for two years.',
+          explanationBn: 'Present perfect plus for two years shows experience up to now.',
+          explanationEn: 'Present perfect plus for two years shows experience up to now.',
+        },
+        {
+          id: 'advanced-53-p2', lessonId: 'advanced-53', type: 'fill_blank',
+          prompt: 'Fill in the missing word: I would welcome the ___ to discuss my application. (one word)',
+          promptBn: 'Fill in the missing word: I would welcome the ___ to discuss my application. (one word)',
+          answer: 'opportunity',
+          explanationBn: 'I would welcome the opportunity to... is a polite, formal next step.',
+          explanationEn: 'I would welcome the opportunity to... is a polite, formal next step.',
+        },
+        {
+          id: 'advanced-53-p3', lessonId: 'advanced-53', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I am writing to apply for this position, and I have attached my CV for your consideration."',
+          promptBn: 'Speaking: say aloud, "I am writing to apply for this position, and I have attached my CV for your consideration."',
+          answer: 'I am writing to apply for this position, and I have attached my CV for your consideration.',
+          explanationBn: 'Purpose first, attachment second: the reader knows why you wrote.',
+          explanationEn: 'Purpose first, attachment second: the reader knows why you wrote.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: choose a real or imagined advert for a job, internship or volunteer role. Underline three requirements. Then write a cover letter or application email of 140-190 words: specific subject, greeting, purpose and where you saw the advert, two matched requirements with evidence, availability, attached CV, polite next step and a matched sign-off with your full name.',
+      promptEn: 'Writing task: choose a real or imagined advert for a job, internship or volunteer role. Underline three requirements. Then write a cover letter or application email of 140-190 words: specific subject, greeting, purpose and where you saw the advert, two matched requirements with evidence, availability, attached CV, polite next step and a matched sign-off with your full name.',
+      sampleAnswer:
+        'Subject: Application for Library Assistant — Sara Rahman. Dear Ms Karim, I am writing to apply for the position of library assistant, which I saw advertised on the college website. I have helped students find books and use the computers at my college library for two years. In this role, I answer questions from new students, so I am used to explaining rules clearly and patiently. I also keep a simple record of borrowed laptops, which has taught me to check details carefully and report problems quickly. I am available on weekday afternoons and Saturday mornings, as requested in the advertisement. I have attached my CV for your consideration and would welcome the opportunity to discuss my application. Yours sincerely, Sara Rahman',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-53-q1', lessonId: 'advanced-53', type: 'mcq',
+          prompt: 'An advert asks for customer experience and weekend availability. Which sentence matches it best?',
+          options: ['I am a very good person and I need a job urgently.', 'I have served customers in a busy shop for two years, and I am available at weekends.', 'My CV contains all the information about me.'],
+          answer: 'I have served customers in a busy shop for two years, and I am available at weekends.',
+          explanationBn: 'It answers both requirements with evidence, not only claims.',
+          explanationEn: 'It answers both requirements with evidence, not only claims.',
+        },
+        {
+          id: 'advanced-53-q2', lessonId: 'advanced-53', type: 'mcq',
+          prompt: 'What should a cover letter do with your CV?',
+          options: ['Repeat every line of it in paragraph form.', 'Choose the points that fit this advert and explain why they matter.', 'Replace it, so you never need to attach a CV.'],
+          answer: 'Choose the points that fit this advert and explain why they matter.',
+          explanationBn: 'The CV gives full history; the letter selects and matches.',
+          explanationEn: 'The CV gives full history; the letter selects and matches.',
+        },
+        {
+          id: 'advanced-53-q3', lessonId: 'advanced-53', type: 'fill_blank',
+          prompt: 'Fill in the missing word: Dear Sir or Madam, ... Yours ___, Rafi Islam. (one word)',
+          answer: 'faithfully',
+          explanationBn: 'An unnamed greeting takes Yours faithfully; a named greeting takes Yours sincerely.',
+          explanationEn: 'An unnamed greeting takes Yours faithfully; a named greeting takes Yours sincerely.',
+        },
+        {
+          id: 'advanced-53-q4', lessonId: 'advanced-53', type: 'mcq',
+          prompt: 'Which subject line is most useful to a busy reader?',
+          options: ['Job', 'Please read this', 'Application for Library Assistant — Sara Rahman'],
+          answer: 'Application for Library Assistant — Sara Rahman',
+          explanationBn: 'Role plus name tells the reader exactly what the email is.',
+          explanationEn: 'Role plus name tells the reader exactly what the email is.',
+        },
+        {
+          id: 'advanced-53-q5', lessonId: 'advanced-53', type: 'matching',
+          prompt: 'Match each part of the letter with its job:',
+          promptBn: 'Match each part of the letter with its job:',
+          pairs: [
+            ['I am writing to apply for...', 'states the purpose'],
+            ['I have helped customers for two years.', 'gives evidence of experience'],
+            ['I would welcome the opportunity to discuss...', 'asks politely for the next step'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Purpose, evidence and next step each have one clear job.',
+          explanationEn: 'Purpose, evidence and next step each have one clear job.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -11698,7 +11841,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

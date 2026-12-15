@@ -11,7 +11,7 @@ describe('Lecture listening and notes pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-52')).toHaveLength(1);
     expect(getNextLessonId('advanced-51')).toBe('advanced-52');
-    expect(getNextLessonId('advanced-52')).toBeUndefined();
+    expect(getNextLessonId('advanced-52')).toBe('advanced-53');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-52');
