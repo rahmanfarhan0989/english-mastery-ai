@@ -11,7 +11,7 @@ describe('summary writing pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-61')).toHaveLength(1);
     expect(getNextLessonId('advanced-60')).toBe('advanced-61');
-    expect(getNextLessonId('advanced-61')).toBeUndefined();
+    expect(getNextLessonId('advanced-61')).toBe('advanced-62');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-61');

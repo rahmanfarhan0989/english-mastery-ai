@@ -12945,6 +12945,149 @@ const summaryWritingLesson: LessonContent = {
   },
 };
 
+const adviceLesson: LessonContent = {
+  id: 'advanced-62',
+  courseId: 'advanced',
+  order: 62,
+  titleEn: 'Communication: Give Advice Without Sounding Bossy — Suggest, Warn & Let Them Choose',
+  titleBn: 'Communication: Give Advice Without Sounding Bossy — Suggest, Warn & Let Them Choose',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: a friend says, "I keep missing the early bus and arriving late." What advice would you give, and how would you say it kindly?',
+      promptBn: 'Warm-up: give kind advice to a friend who arrives late.',
+      quickQuestion: 'Which advice sounds helpful, not bossy?',
+      quickOptions: ['You could set two alarms, but it is your choice.', 'You must wake up earlier. Do it tomorrow.', 'Stop being lazy and fix your life.'],
+      quickAnswer: 'You could set two alarms, but it is your choice.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this pattern when someone has a problem and you want to help without taking control. Good advice has four moves: check they want ideas, offer one or two options at the right strength, give a short reason, and leave the final choice with them. The B2 step is choosing strength: soft for small or sensitive matters, stronger only when there is a real risk.',
+      whenToUseEn: 'Use this pattern when someone has a problem and you want to help without taking control. Good advice has four moves: check they want ideas, offer one or two options at the right strength, give a short reason, and leave the final choice with them. The B2 step is choosing strength: soft for small or sensitive matters, stronger only when there is a real risk.',
+      structure: 'Four moves: 1) Check: "Would you like a suggestion, or do you just want me to listen?" 2) Suggest: soft "You could... / Have you thought about...? / You might want to..."; neutral "You should... / If I were you, I would... / I would suggest + -ing"; strong warning "You had better... or you may..." 3) Reason: "because..." in one short sentence. 4) Release: "But it is your call." / "What do you think?"',
+      rulesBn: [
+        'Ask first when advice was not requested. Sometimes a person wants to be heard, not fixed.',
+        'Soft forms give a choice: You could..., Perhaps you could try + -ing, Have you thought about + -ing?, Why do you not...? is friendly when the idea is simple.',
+        'Neutral forms recommend clearly: You should + base verb, If I were you, I would + base verb, I would suggest + -ing, I would recommend + -ing.',
+        'Strong forms warn about a likely bad result: You had better + base verb, or... Use them for real risk, not for every small idea.',
+        'Give one short reason with because or so that. Advice with a reason is easier to accept than an order.',
+        'Advice is uncountable: some advice, a piece of advice. Advise is the verb: I advise you to wait. Suggest never takes to + person: suggest waiting, not suggest to wait.',
+        'Responding to advice: That is a good point. / I had not thought of that. / I am not sure that would work for me because... / Thanks, I will try that.',
+        'Finish by returning the decision: It is your call, or What feels right to you? Then respect their answer.',
+      ],
+      commonMistake: {
+        wrong: 'You must listen to my advices. I suggest you to leave early.',
+        right: 'Here is a piece of advice: I suggest leaving early, but it is your call.',
+        noteBn: 'Advice has no plural and no an. Suggest takes -ing, and must sounds like an order, not advice.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Rafi: I keep arriving late for my morning class. Mina: Would you like a suggestion, or shall I just listen?', bn: 'Check first: does the person want ideas?' },
+        { en: 'Mina: You could keep your bag by the door, so you do not search for it in the morning.', bn: 'You could is soft and gives a choice, with a reason.' },
+        { en: 'Mina: Have you thought about taking the earlier bus on rainy days?', bn: 'Have you thought about + -ing offers an idea as a question.' },
+        { en: 'Mina: If I were you, I would set two alarms ten minutes apart.', bn: 'If I were you, I would... gives neutral, personal advice.' },
+        { en: 'Mina: I would suggest checking the bus time the night before.', bn: 'Suggest takes -ing: suggest checking.' },
+        { en: 'Mina: You had better leave by seven tomorrow, or the traffic may make you late again.', bn: 'Had better warns about a likely bad result.' },
+        { en: 'Rafi: I had not thought of that. The bag idea is easy, so I will try it this week.', bn: 'Respond to advice warmly and say what you will try.' },
+        { en: 'Mina: Good. It is your call, so choose the idea that fits your morning.', bn: 'Return the decision to the person.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-62-p1', lessonId: 'advanced-62', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'You could try leaving earlier, but it is your call.',
+          answer: 'You could try leaving earlier, but it is your call.',
+          explanationBn: 'You could is soft advice; it is your call returns the choice.',
+          explanationEn: 'You could is soft advice; it is your call returns the choice.',
+        },
+        {
+          id: 'advanced-62-p2', lessonId: 'advanced-62', type: 'fill_blank',
+          prompt: 'Fill in one word: I would suggest ___ the bus time the night before. (check, in the -ing form)',
+          promptBn: 'Fill in one word: suggest + -ing form of check.',
+          answer: 'checking',
+          explanationBn: 'Suggest is followed by the -ing form.',
+          explanationEn: 'Suggest is followed by the -ing form.',
+        },
+        {
+          id: 'advanced-62-p3', lessonId: 'advanced-62', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "If I were you, I would set two alarms."',
+          promptBn: 'Speaking: say the sentence aloud.',
+          answer: 'If I were you, I would set two alarms.',
+          explanationBn: 'If I were you, I would... is a clear advice pattern.',
+          explanationEn: 'If I were you, I would... is a clear advice pattern.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: a friend cannot sleep early and feels tired at work. Give advice in 5 to 6 sentences: ask if they want a suggestion, give one soft idea with you could, one neutral idea with if I were you, one short reason with because, and finish with it is your call. Writing: write your sentences first, then say them aloud.',
+      promptEn: 'Speaking task: a friend cannot sleep early and feels tired at work. Give advice in 5 to 6 sentences: ask if they want a suggestion, give one soft idea with you could, one neutral idea with if I were you, one short reason with because, and finish with it is your call. Writing: write your sentences first, then say them aloud.',
+      sampleAnswer:
+        'Would you like a suggestion, or do you just want me to listen? You could put your phone in another room an hour before bed. If I were you, I would also keep the same wake-up time every day. A regular time helps your body feel sleepy earlier because your routine stays steady. Try one idea first and see how you feel. It is your call, so choose what fits your evenings.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-62-q1', lessonId: 'advanced-62', type: 'mcq',
+          prompt: 'Which sentence gives soft advice and leaves the choice open?',
+          options: ['You could try the earlier bus, but it is your call.', 'You must take the earlier bus tomorrow.', 'Take the earlier bus. End of discussion.'],
+          answer: 'You could try the earlier bus, but it is your call.',
+          explanationBn: 'You could offers an option; it is your call respects the person.',
+          explanationEn: 'You could offers an option; it is your call respects the person.',
+        },
+        {
+          id: 'advanced-62-q2', lessonId: 'advanced-62', type: 'mcq',
+          prompt: 'When is you had better the right strength?',
+          options: ['When ignoring the advice may bring a real problem.', 'For every small friendly idea.', 'When you want to sound like a boss.'],
+          answer: 'When ignoring the advice may bring a real problem.',
+          explanationBn: 'Had better is a warning about a likely bad result.',
+          explanationEn: 'Had better is a warning about a likely bad result.',
+        },
+        {
+          id: 'advanced-62-q3', lessonId: 'advanced-62', type: 'fill_blank',
+          prompt: 'Fill in one word: Here is a piece of ___: leave ten minutes earlier.',
+          answer: 'advice',
+          explanationBn: 'Advice is uncountable: a piece of advice.',
+          explanationEn: 'Advice is uncountable: a piece of advice.',
+        },
+        {
+          id: 'advanced-62-q4', lessonId: 'advanced-62', type: 'mcq',
+          prompt: 'Which sentence is correct?',
+          options: ['I suggest checking the time tonight.', 'I suggest you to check the time tonight.', 'I suggest to checking the time tonight.'],
+          answer: 'I suggest checking the time tonight.',
+          explanationBn: 'Suggest takes the -ing form, not to + verb.',
+          explanationEn: 'Suggest takes the -ing form, not to + verb.',
+        },
+        {
+          id: 'advanced-62-q5', lessonId: 'advanced-62', type: 'matching',
+          prompt: 'Match each phrase with its job:',
+          promptBn: 'Match each phrase with its job:',
+          pairs: [
+            ['Would you like a suggestion?', 'check before advising'],
+            ['You had better leave by seven.', 'warn about a likely problem'],
+            ['It is your call.', 'return the decision'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Check, warn only when needed, and return the decision.',
+          explanationEn: 'Check, warn only when needed, and return the decision.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -12990,7 +13133,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
