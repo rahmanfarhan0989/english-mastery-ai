@@ -11510,6 +11510,149 @@ const environmentVocabularyLesson: LessonContent = {
   },
 };
 
+const lectureListeningLesson: LessonContent = {
+  id: 'advanced-52',
+  courseId: 'advanced',
+  order: 52,
+  titleEn: 'Listening: Follow a Lecture & Take Useful Notes',
+  titleBn: 'Listening: Follow a Lecture & Take Useful Notes',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: imagine a teacher will talk for five minutes about why cities need trees. Before listening, write three headings you expect to hear. Say them aloud.',
+      promptBn: 'Warm-up: imagine a teacher will talk for five minutes about why cities need trees. Before listening, write three headings you expect to hear. Say them aloud.',
+      quickQuestion: 'What is the best way to take notes during a lecture?',
+      quickOptions: ['Write every word the speaker says, in full sentences.', 'Write headings, key words and short phrases, and leave space to add details.', 'Write nothing and try to remember everything later.'],
+      quickAnswer: 'Write headings, key words and short phrases, and leave space to add details.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this method in a class, a training session, a podcast talk or an online lecture. At B2 you do not need every word. You need the structure: the main points in order, one reason or example for each, and the speaker conclusion. Signpost phrases tell you where you are in that structure.',
+      whenToUseEn: 'Use this method in a class, a training session, a podcast talk or an online lecture. At B2 you do not need every word. You need the structure: the main points in order, one reason or example for each, and the speaker conclusion. Signpost phrases tell you where you are in that structure.',
+      structure: 'Before: predict headings from the title. During: listen for signposts — opening (Today I will look at...), new point (Turning now to... / Another key factor is...), example (For instance...), contrast (However...), summary (To sum up...). Notes: heading + key words, arrows for cause and result, a star for important points.',
+      rulesBn: [
+        'Predict before you listen. From the title, guess two or three headings. Prediction gives your brain boxes to put information into.',
+        'An opening signpost gives the plan: Today I will look at three reasons... Write the number three and leave three spaces. You now know the shape of the talk.',
+        'A new-point signpost means start a new heading: Turning now to cost... / Let us move on to health. Do not keep writing under the old heading.',
+        'An example signpost adds support, not a new main point: For example, one school planted... Write it small, under the heading it supports.',
+        'A contrast signpost often carries the speaker real opinion: Many people think trees are only decoration. However, they also cool the street. Note what comes after however.',
+        'Write key words, not sentences. Shade, cooler streets, less energy for fans is enough. Full sentences make you fall behind and miss the next point.',
+        'Use symbols to save time: an arrow for leads to, a plus for also, a question mark for check later. Star anything the speaker repeats or stresses.',
+        'If you miss a detail, let it go and listen for the next signpost. Speakers often repeat main points in the summary: To sum up... is your second chance.',
+      ],
+      commonMistake: {
+        wrong: 'Trying to write every word, then missing the next main point while finishing a long sentence.',
+        right: 'Heading: Cooling. Notes: shade -> cooler streets, less fan use. Then listen for the next signpost.',
+        noteBn: 'Notes are a map of main points, not a copy of the talk. Short notes keep you with the speaker.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Lecturer: Today I will look at three benefits of city trees: cooling, health and saving money.', bn: 'Opening signpost: the plan has three headings.' },
+        { en: 'Notes — 1 Cooling / 2 Health / 3 Money. Leave space under each heading.', bn: 'Predict the structure before the details arrive.' },
+        { en: 'Lecturer: First, trees cool the streets around them. Shade can make a road feel several degrees cooler.', bn: 'Main point one, with a supporting detail.' },
+        { en: 'Lecturer: For instance, one school in our town planted trees beside its classrooms, and afternoon lessons felt easier.', bn: 'Example signpost: small note under the cooling heading.' },
+        { en: 'Lecturer: Turning now to health, green streets encourage people to walk more often.', bn: 'New-point signpost: start heading two.' },
+        { en: 'Lecturer: Many people think planting trees is only a cost. However, shade reduces the need for fans and air conditioning.', bn: 'Contrast signpost: the real point comes after however.' },
+        { en: 'Notes — Money: planting cost, but shade -> less energy, lower bills.', bn: 'Key words and an arrow, not a full sentence.' },
+        { en: 'Lecturer: To sum up, city trees cool streets, support health and can save money over time.', bn: 'Summary signpost: check your three headings against it.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-52-p1', lessonId: 'advanced-52', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Turning now to health, green streets encourage people to walk more often.',
+          answer: 'Turning now to health, green streets encourage people to walk more often.',
+          explanationBn: 'Turning now to is a new-point signpost, so start a new heading in your notes.',
+          explanationEn: 'Turning now to is a new-point signpost, so start a new heading in your notes.',
+        },
+        {
+          id: 'advanced-52-p2', lessonId: 'advanced-52', type: 'fill_blank',
+          prompt: 'Fill in the missing word: To ___ up, city trees cool streets, support health and save money. (one word)',
+          promptBn: 'Fill in the missing word: To ___ up, city trees cool streets, support health and save money. (one word)',
+          answer: 'sum',
+          explanationBn: 'To sum up signals the summary, your chance to check the main points.',
+          explanationEn: 'To sum up signals the summary, your chance to check the main points.',
+        },
+        {
+          id: 'advanced-52-p3', lessonId: 'advanced-52', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "First, trees cool the streets. Turning now to health, green streets encourage walking."',
+          promptBn: 'Speaking: say aloud, "First, trees cool the streets. Turning now to health, green streets encourage walking."',
+          answer: 'First, trees cool the streets. Turning now to health, green streets encourage walking.',
+          explanationBn: 'First and turning now to mark the order of main points.',
+          explanationEn: 'First and turning now to mark the order of main points.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Note-taking task: Listen to any short English talk, lesson or podcast section for three to five minutes. Before listening, predict two or three headings. During listening, write only headings, key words and arrows. After listening, write a three-sentence summary from your notes only: the topic, the main points in order, and the speaker conclusion.',
+      promptEn: 'Note-taking task: Listen to any short English talk, lesson or podcast section for three to five minutes. Before listening, predict two or three headings. During listening, write only headings, key words and arrows. After listening, write a three-sentence summary from your notes only: the topic, the main points in order, and the speaker conclusion.',
+      sampleAnswer:
+        'Notes: 1 Cooling — shade, cooler streets, easier lessons. 2 Health — green streets, walk more. 3 Money — planting cost, but shade leads to less energy and lower bills. Summary: The lecture explained three benefits of city trees. Trees cool streets, encourage walking and can reduce energy costs over time. The speaker concluded that planting trees is a practical investment for a city.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-52-q1', lessonId: 'advanced-52', type: 'mcq',
+          prompt: 'The speaker says: "Turning now to cost..." What should you do in your notes?',
+          options: ['Start a new heading for cost.', 'Write the sentence in full, word for word.', 'Stop listening until the summary.'],
+          answer: 'Start a new heading for cost.',
+          explanationBn: 'Turning now to is a new-point signpost.',
+          explanationEn: 'Turning now to is a new-point signpost.',
+        },
+        {
+          id: 'advanced-52-q2', lessonId: 'advanced-52', type: 'mcq',
+          prompt: 'Which note is most useful during a fast lecture?',
+          options: ['Shade leads to cooler streets and less fan use, which is very important for everyone in the city.', 'Cooling: shade -> cooler streets, less fan use', 'The lecturer talked about trees and streets and many other things.'],
+          answer: 'Cooling: shade -> cooler streets, less fan use',
+          explanationBn: 'A heading, key words and an arrow keep the main point without slowing you down.',
+          explanationEn: 'A heading, key words and an arrow keep the main point without slowing you down.',
+        },
+        {
+          id: 'advanced-52-q3', lessonId: 'advanced-52', type: 'fill_blank',
+          prompt: 'Fill in the missing word: Many people think trees are only decoration. ___, they also cool the street. (one word)',
+          answer: 'However',
+          explanationBn: 'However signals a contrast, and the speaker real point follows it.',
+          explanationEn: 'However signals a contrast, and the speaker real point follows it.',
+        },
+        {
+          id: 'advanced-52-q4', lessonId: 'advanced-52', type: 'mcq',
+          prompt: 'You miss one detail during the lecture. What is the best action?',
+          options: ['Keep thinking about it until you remember it.', 'Let it go and listen for the next signpost.', 'Write a question mark and stop taking notes.'],
+          answer: 'Let it go and listen for the next signpost.',
+          explanationBn: 'Main points are often repeated in the summary; chasing one detail loses the next point.',
+          explanationEn: 'Main points are often repeated in the summary; chasing one detail loses the next point.',
+        },
+        {
+          id: 'advanced-52-q5', lessonId: 'advanced-52', type: 'matching',
+          prompt: 'Match each signpost with its job:',
+          promptBn: 'Match each signpost with its job:',
+          pairs: [
+            ['For instance', 'gives an example'],
+            ['To sum up', 'starts the summary'],
+            ['Turning now to', 'starts a new main point'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Each signpost tells you what kind of information comes next.',
+          explanationEn: 'Each signpost tells you what kind of information comes next.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -11555,7 +11698,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
