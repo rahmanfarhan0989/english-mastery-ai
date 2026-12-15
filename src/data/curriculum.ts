@@ -11796,6 +11796,149 @@ const coverLetterWritingLesson: LessonContent = {
   },
 };
 
+const apologyLesson: LessonContent = {
+  id: 'advanced-54',
+  courseId: 'advanced',
+  order: 54,
+  titleEn: 'Communication: Apologise Properly — Own It, Explain & Put It Right',
+  titleBn: 'Communication: Apologise Properly — Own It, Explain & Put It Right',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you sent your team the wrong file and they lost an hour of work. Which apology is stronger: "Sorry, but nobody told me which file to send" or "I am really sorry. That was my mistake — I should have checked the date. I will send the correct file now and check it with you before Friday"? Say why.',
+      promptBn: 'Warm-up: you sent your team the wrong file and they lost an hour of work. Which apology is stronger? Say why.',
+      quickQuestion: 'What makes an apology believable?',
+      quickOptions: ['A long excuse that blames other people.', 'Sorry, responsibility, a short explanation and a fix.', 'Saying sorry many times, very quickly.'],
+      quickAnswer: 'Sorry, responsibility, a short explanation and a fix.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this pattern when your mistake affects a friend, a colleague, a teacher or a customer: you are late, you forget something, you send the wrong information or you speak too sharply. A single "sorry" is often too small. People want to hear that you understand the problem and that you will put it right.',
+      whenToUseEn: 'Use this pattern when your mistake affects a friend, a colleague, a teacher or a customer: you are late, you forget something, you send the wrong information or you speak too sharply. A single "sorry" is often too small. People want to hear that you understand the problem and that you will put it right.',
+      structure: 'Four moves: 1) Say sorry clearly: I am really sorry / I apologise for... 2) Own it: That was my mistake. I should have... 3) Explain briefly, without blaming: What happened was... 4) Put it right and promise: Let me... now. It will not happen again because...',
+      rulesBn: [
+        'Match the strength to the problem. Small: Sorry about that. Serious: I am really sorry. Formal email: I apologise for the delay / Please accept my apologies.',
+        'Use the right grammar: sorry for + -ing or noun (sorry for being late, sorry for the confusion), sorry about + noun (sorry about the noise), sorry to + verb for this moment (sorry to keep you waiting).',
+        'Own your part before you explain. That was my fault / I should have checked / I should not have said that. Responsibility first makes the explanation sound honest, not like an excuse.',
+        'Keep the explanation short and factual: What happened was that I opened the old file. A long story about traffic, other people and bad luck makes the listener stop trusting you.',
+        'Name the effect on the other person: I know this meant you had to wait / redo the work. This shows you understand why it matters, not only that you feel bad.',
+        'Offer a real fix with a time: Let me send the correct version by three o clock. / How can I make it up to you? A promise without a fix is only words.',
+        'Say what will change: I will set a reminder / check the date first from now on. It will not happen again is stronger when you add the new habit.',
+        'Accept an apology warmly too: That is all right. / Do not worry about it. / Thanks for telling me. Do not punish the person after they have owned the mistake.',
+      ],
+      commonMistake: {
+        wrong: 'Sorry if you were upset, but you should have reminded me, so it is not really my fault.',
+        right: 'I am really sorry I forgot. That was my mistake — I should have written it down. Let me do it now, and I will set a reminder for next time.',
+        noteBn: 'Sorry if... and blaming the other person cancel the apology. Own it, fix it, then promise a change.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'I am really sorry for being late. The bus broke down, but I should have left earlier.', bn: 'Sorry for + -ing, then responsibility.' },
+        { en: 'That was my mistake. I sent the old price list instead of the new one.', bn: 'Own the mistake in one clear sentence.' },
+        { en: 'I should have checked the figures before I sent the report. I know it caused extra work for you.', bn: 'Should have + past participle, plus the effect on them.' },
+        { en: 'What happened was that I saved the file in the wrong folder, so nobody could find it.', bn: 'A short, factual explanation without blame.' },
+        { en: 'Let me put it right now. I will resend the correct file by three o clock and confirm when you receive it.', bn: 'A real fix with a time.' },
+        { en: 'How can I make it up to you? I could cover your Saturday shift.', bn: 'Ask, and offer something concrete.' },
+        { en: 'I apologise for any inconvenience caused. Please accept my apologies for the late reply.', bn: 'Formal written apology for email.' },
+        { en: 'That is all right. Do not worry about it — thanks for telling me straight away.', bn: 'Accepting an apology warmly.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-54-p1', lessonId: 'advanced-54', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'I am really sorry for being late. That was my mistake, and I should have left earlier.',
+          answer: 'I am really sorry for being late. That was my mistake, and I should have left earlier.',
+          explanationBn: 'Sorry for being late, ownership, then should have.',
+          explanationEn: 'Sorry for being late, ownership, then should have.',
+        },
+        {
+          id: 'advanced-54-p2', lessonId: 'advanced-54', type: 'fill_blank',
+          prompt: 'Fill in the missing word: I should ___ checked the figures before I sent the report. (one word)',
+          promptBn: 'Fill in the missing word: I should ___ checked the figures before I sent the report. (one word)',
+          answer: 'have',
+          explanationBn: 'Should have + past participle shows the right action you did not do.',
+          explanationEn: 'Should have + past participle shows the right action you did not do.',
+        },
+        {
+          id: 'advanced-54-p3', lessonId: 'advanced-54', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "I am really sorry. That was my mistake. Let me put it right now, and it will not happen again."',
+          promptBn: 'Speaking: say aloud, "I am really sorry. That was my mistake. Let me put it right now, and it will not happen again."',
+          answer: 'I am really sorry. That was my mistake. Let me put it right now, and it will not happen again.',
+          explanationBn: 'Sorry, ownership, fix and promise in four short moves.',
+          explanationEn: 'Sorry, ownership, fix and promise in four short moves.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'speaking',
+      promptBn: 'Speaking task: choose a real or imagined mistake — late for a meeting, a forgotten message, the wrong file, or a sharp word to a friend. Speak for about one minute using all four moves: say sorry clearly, own it with should have, explain briefly without blaming anyone, name the effect on the other person, offer a fix with a time, and say what will change next time.',
+      promptEn: 'Speaking task: choose a real or imagined mistake — late for a meeting, a forgotten message, the wrong file, or a sharp word to a friend. Speak for about one minute using all four moves: say sorry clearly, own it with should have, explain briefly without blaming anyone, name the effect on the other person, offer a fix with a time, and say what will change next time.',
+      sampleAnswer:
+        'I am really sorry I missed our call yesterday. That was my mistake — I should have checked my calendar in the morning. What happened was that I wrote the time in my notebook but never set a reminder, so I know you waited and then had to rearrange your evening. Let me put it right: I can call you today at six, or tomorrow at the same time, whichever is better for you. From now on I will set a phone reminder for every call, so it will not happen again.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-54-q1', lessonId: 'advanced-54', type: 'mcq',
+          prompt: 'Which apology is strongest after you send the wrong file?',
+          options: ['Sorry, but nobody told me which file you wanted.', 'I am really sorry. That was my mistake — I should have checked the date. I will send the correct file now.', 'Sorry if the file was a problem for you.'],
+          answer: 'I am really sorry. That was my mistake — I should have checked the date. I will send the correct file now.',
+          explanationBn: 'It owns the mistake and offers a fix, without blaming or hiding behind if.',
+          explanationEn: 'It owns the mistake and offers a fix, without blaming or hiding behind if.',
+        },
+        {
+          id: 'advanced-54-q2', lessonId: 'advanced-54', type: 'fill_blank',
+          prompt: 'Fill in the missing word: I am sorry ___ being late this morning. (one word)',
+          answer: 'for',
+          explanationBn: 'Sorry for + -ing: sorry for being late.',
+          explanationEn: 'Sorry for + -ing: sorry for being late.',
+        },
+        {
+          id: 'advanced-54-q3', lessonId: 'advanced-54', type: 'mcq',
+          prompt: 'Why should the explanation come after taking responsibility?',
+          options: ['So it sounds like a fact, not an excuse that blames others.', 'So the apology becomes longer and more formal.', 'So you never need to offer a fix.'],
+          answer: 'So it sounds like a fact, not an excuse that blames others.',
+          explanationBn: 'Ownership first makes a short explanation believable.',
+          explanationEn: 'Ownership first makes a short explanation believable.',
+        },
+        {
+          id: 'advanced-54-q4', lessonId: 'advanced-54', type: 'mcq',
+          prompt: 'Which closing makes a promise believable?',
+          options: ['It will not happen again, probably.', 'I will set a reminder for every call from now on, so it will not happen again.', 'Please do not be angry with me.'],
+          answer: 'I will set a reminder for every call from now on, so it will not happen again.',
+          explanationBn: 'A new habit shows exactly what will change.',
+          explanationEn: 'A new habit shows exactly what will change.',
+        },
+        {
+          id: 'advanced-54-q5', lessonId: 'advanced-54', type: 'matching',
+          prompt: 'Match each phrase with its job in the apology:',
+          promptBn: 'Match each phrase with its job in the apology:',
+          pairs: [
+            ['That was my mistake.', 'takes responsibility'],
+            ['What happened was that I opened the old file.', 'explains briefly'],
+            ['Let me send the correct version by three.', 'offers a fix with a time'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Responsibility, explanation and fix each have one clear job.',
+          explanationEn: 'Responsibility, explanation and fix each have one clear job.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -11841,7 +11984,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

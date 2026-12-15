@@ -11,7 +11,7 @@ describe('Cover letter writing pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-53')).toHaveLength(1);
     expect(getNextLessonId('advanced-52')).toBe('advanced-53');
-    expect(getNextLessonId('advanced-53')).toBeUndefined();
+    expect(getNextLessonId('advanced-53')).toBe('advanced-54');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-53');
