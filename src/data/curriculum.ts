@@ -11939,6 +11939,152 @@ const apologyLesson: LessonContent = {
   },
 };
 
+// Quiz rotation pack. Research basis: British Council Cambridge B2 First
+// overview (B2 upper-intermediate, four papers). Consolidates advanced-48
+// to advanced-54. All examples, questions and answers below are original.
+const b2Quiz7Lesson: LessonContent = {
+  id: 'advanced-55',
+  courseId: 'advanced',
+  order: 55,
+  titleEn: 'Quiz: B2 Seventh Check — Discussion, Deductions, Stories & Apologies',
+  titleBn: 'Quiz: B2 Seventh Check — Discussion, Deductions, Stories & Apologies',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: you have finished seven more B2 lessons — IELTS Speaking Part 3 discussion, guessing from evidence, telling a short story, environment and climate words, following a lecture, writing a cover letter and apologising properly. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      promptBn: 'Warm-up: you have finished seven more B2 lessons. Which one feels strongest? Which one still feels hard? Say one short sentence for each.',
+      quickQuestion: 'The lights are on and music is playing inside. Which guess is almost certain?',
+      quickOptions: ['Someone must be at home.', 'Someone must not be at home.', 'Someone should be at home yesterday.'],
+      quickAnswer: 'Someone must be at home.',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this check after the seven B2 lessons from IELTS Speaking Part 3 to apologising properly. It shows which topics are strong and which ones need one more round of practice.',
+      whenToUseEn: 'Use this check after the seven B2 lessons from IELTS Speaking Part 3 to apologising properly. It shows which topics are strong and which ones need one more round of practice.',
+      structure: 'Check one topic at a time: 1. Speaking Part 3 — general opinion, reason, example, balance. 2. Deductions — must for almost sure yes, might for possible, cannot for almost sure no. 3. Storytelling — hook, setting, problem, turning point, ending. 4. Environment — problem, cause, solution with precise words. 5. Lecture notes — headings, signposts and key words, not every word. 6. Cover letter — match three advert requirements with evidence. 7. Apology — sorry, own it, explain briefly, fix it. Mark each topic: strong or review.',
+      rulesBn: [
+        'Part 3 answers talk about people in general, with opinion, reason, example and a balance point.',
+        'Deduction scale: must be = almost sure yes, might be = possible, cannot be = almost sure no; past form is modal + have + past participle.',
+        'A spoken story needs a hook and a turning point; use past continuous for setting and past simple for main events.',
+        'Environment words: emissions and fossil fuels cause problems; renewable energy and sustainable habits help solve them. Pollution and waste are uncountable.',
+        'Lecture notes use headings and key words with arrows; follow signposts like first, however and in summary.',
+        'A cover letter matches the advert: requirement, evidence, requirement, evidence — it does not repeat the whole CV.',
+        'A strong apology owns the mistake before explaining, then offers a fix with a time.',
+      ],
+      commonMistake: {
+        wrong: 'He must not be at home because the lights are on. I am sorry if you waited, but you should have called me. Dear Sir, I need this job, please give it.',
+        right: 'He must be at home because the lights are on. I am really sorry I was late — I should have left earlier. Dear Sir or Madam, I have two years of experience helping customers, which matches your requirement.',
+        noteBn: 'Must shows a confident yes-deduction, an apology owns the fault, and a cover letter gives matching evidence.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'In my view, remote work helps many parents, although teams still need regular meetings.', bn: 'Part 3: general opinion plus balance.' },
+        { en: 'The road is wet, so it must have rained during the night.', bn: 'Deduction about the past: must have + past participle.' },
+        { en: 'She cannot be the new manager — she only joined the company last week as an assistant.', bn: 'Cannot be: almost sure no, with evidence.' },
+        { en: 'You will never guess what happened on the bus yesterday. I was sitting by the window when...', bn: 'Storytelling: a hook, then past continuous setting.' },
+        { en: 'Burning fossil fuels increases emissions, so cities need cleaner, renewable energy.', bn: 'Environment: cause and solution in one sentence.' },
+        { en: 'Notes: city trees — shade, cooler streets, cleaner air. Star: main benefit.', bn: 'Lecture notes: heading, key words, starred main point.' },
+        { en: 'Your advert asks for clear written English. I have written weekly reports for a school office for two years.', bn: 'Cover letter: requirement matched with evidence.' },
+        { en: 'I am really sorry for the delay. That was my mistake, and I will send the file by three.', bn: 'Apology: sorry, ownership, fix with a time.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-55-p1', lessonId: 'advanced-55', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'The road is wet, so it must have rained during the night.',
+          answer: 'The road is wet, so it must have rained during the night.',
+          explanationBn: 'Must have + past participle makes a confident deduction about the past.',
+          explanationEn: 'Must have + past participle makes a confident deduction about the past.',
+        },
+        {
+          id: 'advanced-55-p2', lessonId: 'advanced-55', type: 'fill_blank',
+          prompt: 'Fill in: I am really sorry ___ being late this morning. (one word)',
+          promptBn: 'Fill in: I am really sorry ___ being late this morning. (one word)',
+          answer: 'for',
+          explanationBn: 'Sorry for + -ing: sorry for being late.',
+          explanationEn: 'Sorry for + -ing: sorry for being late.',
+        },
+        {
+          id: 'advanced-55-p3', lessonId: 'advanced-55', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "In my view, city parks matter because they give crowded areas space to breathe."',
+          promptBn: 'Speaking: say aloud, "In my view, city parks matter because they give crowded areas space to breathe."',
+          answer: 'In my view, city parks matter because they give crowded areas space to breathe.',
+          explanationBn: 'A Part 3 answer starts with a general opinion and a reason.',
+          explanationEn: 'A Part 3 answer starts with a general opinion and a reason.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing check: write 4 sentences, one for each weak topic you found: one general Part 3 opinion with a balance point, one deduction with must or cannot, one environment problem-cause-solution sentence, and one apology with a fix and a time. Then read your sentences aloud.',
+      promptEn: 'Writing check: write 4 sentences, one for each weak topic you found: one general Part 3 opinion with a balance point, one deduction with must or cannot, one environment problem-cause-solution sentence, and one apology with a fix and a time. Then read your sentences aloud.',
+      sampleAnswer:
+        'In my view, online courses help working adults, although younger learners may need more guidance. The classroom is empty and the board is clean, so the lesson cannot have started yet. Plastic waste pollutes rivers, so shops should offer reusable bags. I am really sorry I missed the meeting; that was my mistake, and I will send my notes by six this evening.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-55-q1', lessonId: 'advanced-55', type: 'mcq',
+          prompt: 'Which answer fits IELTS Speaking Part 3 best?',
+          options: ['Yes, I like parks. My friend likes parks too.', 'In my view, parks are important in crowded cities because people need green space, although parks alone cannot solve pollution.', 'Parks are parks and people are people.'],
+          answer: 'In my view, parks are important in crowded cities because people need green space, although parks alone cannot solve pollution.',
+          explanationBn: 'Part 3 needs a general opinion, a reason and a balance point.',
+          explanationEn: 'Part 3 needs a general opinion, a reason and a balance point.',
+        },
+        {
+          id: 'advanced-55-q2', lessonId: 'advanced-55', type: 'mcq',
+          prompt: 'Her coat is wet and she is carrying a broken umbrella. What is the best deduction?',
+          options: ['It must have rained while she was outside.', 'It cannot have rained at all.', 'It must not rain tomorrow.'],
+          answer: 'It must have rained while she was outside.',
+          explanationBn: 'Strong evidence plus must have + past participle shows a confident past deduction.',
+          explanationEn: 'Strong evidence plus must have + past participle shows a confident past deduction.',
+        },
+        {
+          id: 'advanced-55-q3', lessonId: 'advanced-55', type: 'fill_blank',
+          prompt: 'Fill in the environment word: Solar and wind power are forms of ___ energy. (one word)',
+          answer: 'renewable',
+          explanationBn: 'Renewable energy comes from sources that do not run out, like sun and wind.',
+          explanationEn: 'Renewable energy comes from sources that do not run out, like sun and wind.',
+        },
+        {
+          id: 'advanced-55-q4', lessonId: 'advanced-55', type: 'mcq',
+          prompt: 'What makes lecture notes useful after the lecture?',
+          options: ['Every word the lecturer said, copied quickly', 'Headings, key words and arrows that show the structure', 'Only the jokes and examples'],
+          answer: 'Headings, key words and arrows that show the structure',
+          explanationBn: 'Structure notes let you summarise later; copying every word is impossible and unhelpful.',
+          explanationEn: 'Structure notes let you summarise later; copying every word is impossible and unhelpful.',
+        },
+        {
+          id: 'advanced-55-q5', lessonId: 'advanced-55', type: 'matching',
+          prompt: 'Match each line with its job:',
+          promptBn: 'Match each line with its job:',
+          pairs: [
+            ['Your advert asks for report writing; I have written weekly reports for two years.', 'cover letter evidence'],
+            ['You will never guess what happened next.', 'story hook'],
+            ['That was my mistake. Let me fix it by three.', 'apology ownership and fix'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Match evidence to the advert, hook the listener, and own plus fix a mistake.',
+          explanationEn: 'Match evidence to the advert, hook the listener, and own plus fix a mistake.',
+        },
+      ],
+    },
+  },
+};
+
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -11984,7 +12130,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

@@ -11,7 +11,7 @@ describe('Apologise properly communication pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-54')).toHaveLength(1);
     expect(getNextLessonId('advanced-53')).toBe('advanced-54');
-    expect(getNextLessonId('advanced-54')).toBeUndefined();
+    expect(getNextLessonId('advanced-54')).toBe('advanced-55');
   });
   it('contains examples, practice, a speaking task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-54');
