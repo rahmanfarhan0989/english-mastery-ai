@@ -10505,6 +10505,147 @@ const inferenceReadingLesson: LessonContent = {
   },
 };
 
+const proposalWritingLesson: LessonContent = {
+  id: 'advanced-45',
+  courseId: 'advanced',
+  order: 45,
+  titleEn: 'Writing: Write a Proposal — Problem, Plan, Benefits & Recommendation',
+  titleBn: 'Writing: Write a Proposal — Problem, Plan, Benefits & Recommendation',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: your school library closes at 4 pm, but many students can only study after 5 pm. You want the head teacher to keep it open later. Is "Please, please open it!" enough? What else must your writing show?',
+      promptBn: 'Warm-up: your school library closes at 4 pm, but many students can only study after 5 pm. You want the head teacher to keep it open later. Is "Please, please open it!" enough? What else must your writing show?',
+      quickQuestion: 'What makes a proposal persuasive?',
+      quickOptions: ['A clear problem, a specific plan and benefits for the reader', 'Strong feelings and many exclamation marks', 'A long story about the past'],
+      quickAnswer: 'A clear problem, a specific plan and benefits for the reader',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'A proposal persuades a person who can say yes — a head teacher, manager or committee — to approve a future change. It is not an essay about opinions and not a report about the past: it looks forward and ends with a clear recommendation.',
+      whenToUseEn: 'A proposal persuades a person who can say yes — a head teacher, manager or committee — to approve a future change. It is not an essay about opinions and not a report about the past: it looks forward and ends with a clear recommendation.',
+      structure: 'Use a title and short headings: 1. Introduction — the aim in one or two sentences. 2. Current situation — the problem, briefly, with a fact or example. 3. Proposed plan — what, who, when and roughly how, in specific detail. 4. Benefits — who gains and how; answer one likely drawback, such as cost or time. 5. Recommendation — the exact decision you ask for now.',
+      rulesBn: [
+        'Headings are a feature of proposals: Introduction, Current situation, Proposed plan, Benefits, Recommendation.',
+        'Keep the current situation short. Most of the space belongs to the plan and its benefits.',
+        'Be specific: "open until 7 pm on weekdays for a one-month trial" persuades; "open longer" does not.',
+        'Use would and could for future results: "This would help students who work in the afternoon."',
+        'Formal patterns: It is proposed that..., It is recommended that..., We suggest opening..., We recommend that the library stay open...',
+        'Answer the reader\'s worry before they raise it: name the cost, time or staffing problem and show how the plan handles it.',
+      ],
+      commonMistake: {
+        wrong: 'I suggest to open the library later. You should do it because students want it.',
+        right: 'It is suggested that the library stay open until 7 pm on weekdays. This would give working students time to study.',
+        noteBn: 'Suggest is followed by -ing or a that-clause, never suggest to do. You should sounds like an order to the decision-maker; a proposal recommends.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Title: Proposal for Longer Library Opening Hours', bn: 'A short title names the change at once.' },
+        { en: 'Introduction: The aim of this proposal is to suggest longer evening opening hours for the school library.', bn: 'State the aim in the first section.' },
+        { en: 'Current situation: At present, the library closes at 4 pm, so students with afternoon classes cannot use it.', bn: 'Problem plus who it affects.' },
+        { en: 'Proposed plan: It is proposed that the library stay open until 7 pm from Monday to Thursday, starting with a one-month trial.', bn: 'What, when and a safe trial.' },
+        { en: 'Two senior students could work as assistants, supervised by one teacher on a rota.', bn: 'Who would run it — a detail readers ask about.' },
+        { en: 'Benefits: This would give about 200 students a quiet place to study and would make better use of books the school already owns.', bn: 'Would + benefit for named people.' },
+        { en: 'The extra cost would be small, because the building is already open for evening classes.', bn: 'Answer the cost drawback directly.' },
+        { en: 'Recommendation: It is therefore recommended that the one-month trial begin next month and be reviewed at the end of term.', bn: 'End with the exact decision you want.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-45-p1', lessonId: 'advanced-45', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'It is proposed that the library stay open until seven in the evening.',
+          answer: 'It is proposed that the library stay open until seven in the evening.',
+          explanationBn: 'It is proposed that is a formal, impersonal proposal pattern.',
+          explanationEn: 'It is proposed that is a formal, impersonal proposal pattern.',
+        },
+        {
+          id: 'advanced-45-p2', lessonId: 'advanced-45', type: 'fill_blank',
+          prompt: 'Fill in the missing word: We suggest ___ the club on Saturday mornings instead. (one word, the -ing form of hold)',
+          promptBn: 'Fill in the missing word: We suggest ___ the club on Saturday mornings instead. (one word, the -ing form of hold)',
+          answer: 'holding',
+          explanationBn: 'Suggest + -ing: suggest holding. Never suggest to hold.',
+          explanationEn: 'Suggest + -ing: suggest holding. Never suggest to hold.',
+        },
+        {
+          id: 'advanced-45-p3', lessonId: 'advanced-45', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "This would help students who cannot study during the day."',
+          promptBn: 'Speaking: say aloud, "This would help students who cannot study during the day."',
+          answer: 'This would help students who cannot study during the day.',
+          explanationBn: 'Would presents the benefit as a future result of the plan.',
+          explanationEn: 'Would presents the benefit as a future result of the plan.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: write a proposal of 140-180 words to your head teacher or manager suggesting one improvement at your school or workplace. Use a title and the headings Introduction, Current situation, Proposed plan, Benefits and Recommendation. Make the plan specific (what, who, when), answer one drawback, and end with the exact decision you ask for.',
+      promptEn: 'Writing task: write a proposal of 140-180 words to your head teacher or manager suggesting one improvement at your school or workplace. Use a title and the headings Introduction, Current situation, Proposed plan, Benefits and Recommendation. Make the plan specific (what, who, when), answer one drawback, and end with the exact decision you ask for.',
+      sampleAnswer:
+        'Proposal for a Weekly English Speaking Club. Introduction: The aim of this proposal is to suggest a weekly English speaking club for students. Current situation: At present, students practise grammar in class but rarely speak, so many feel nervous in real conversations. Proposed plan: It is proposed that the club meet every Thursday from 4 to 5 pm in Room 12, led by two teachers in turn, starting with a six-week trial. Benefits: This would give students regular speaking practice and would build confidence before exams. The cost would be almost zero, because no new materials are needed. Recommendation: It is therefore recommended that the six-week trial begin next month.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-45-q1', lessonId: 'advanced-45', type: 'mcq',
+          prompt: 'What is the main purpose of a proposal?',
+          options: ['To persuade a decision-maker to approve a future change', 'To describe events that already happened', 'To entertain readers with a story'],
+          answer: 'To persuade a decision-maker to approve a future change',
+          explanationBn: 'A proposal looks forward and asks for a decision.',
+          explanationEn: 'A proposal looks forward and asks for a decision.',
+        },
+        {
+          id: 'advanced-45-q2', lessonId: 'advanced-45', type: 'mcq',
+          prompt: 'Which plan is specific enough to persuade?',
+          options: ['The library should open longer.', 'Open the library until 7 pm, Monday to Thursday, for a one-month trial.', 'Students need more time.'],
+          answer: 'Open the library until 7 pm, Monday to Thursday, for a one-month trial.',
+          explanationBn: 'Specific what, when and trial details let the reader say yes.',
+          explanationEn: 'Specific what, when and trial details let the reader say yes.',
+        },
+        {
+          id: 'advanced-45-q3', lessonId: 'advanced-45', type: 'fill_blank',
+          prompt: 'Fill in the missing word: It is ___ that the trial begin next month. (one word, meaning advised)',
+          answer: 'recommended',
+          explanationBn: 'It is recommended that is a formal proposal pattern.',
+          explanationEn: 'It is recommended that is a formal proposal pattern.',
+        },
+        {
+          id: 'advanced-45-q4', lessonId: 'advanced-45', type: 'mcq',
+          prompt: 'Why should a proposal mention a drawback such as cost?',
+          options: ['To make the text longer', 'To answer the reader\'s worry and build trust', 'To show the plan is impossible'],
+          answer: 'To answer the reader\'s worry and build trust',
+          explanationBn: 'Handling cost or time honestly makes the recommendation stronger.',
+          explanationEn: 'Handling cost or time honestly makes the recommendation stronger.',
+        },
+        {
+          id: 'advanced-45-q5', lessonId: 'advanced-45', type: 'matching',
+          prompt: 'Match each heading with its job:',
+          promptBn: 'Match each heading with its job:',
+          pairs: [
+            ['Current situation', 'the problem now'],
+            ['Proposed plan', 'what, who and when'],
+            ['Recommendation', 'the decision you ask for'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Headings move the reader from problem to plan to decision.',
+          explanationEn: 'Headings move the reader from problem to plan to decision.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -10550,7 +10691,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

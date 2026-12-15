@@ -11,7 +11,7 @@ describe('inference reading pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-44')).toHaveLength(1);
     expect(getNextLessonId('advanced-43')).toBe('advanced-44');
-    expect(getNextLessonId('advanced-44')).toBeUndefined();
+    expect(getNextLessonId('advanced-44')).toBe('advanced-45');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-44');
