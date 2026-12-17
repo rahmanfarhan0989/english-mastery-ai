@@ -13802,6 +13802,148 @@ const moneyVocabularyLesson: LessonContent = {
   },
 };
 
+const compareSourcesReadingLesson: LessonContent = {
+  id: 'advanced-68',
+  courseId: 'advanced',
+  order: 68,
+  titleEn: 'Reading: Compare Two Sources — Shared Points, Differences & Reliability',
+  titleBn: 'Reading: Compare Two Sources — Shared Points, Differences & Reliability',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: two websites give different advice about studying English. Before you believe either one, what three things do you check? Say them aloud.',
+      promptBn: 'Warm-up: two websites give different advice. What three things do you check before you believe either one?',
+      quickQuestion: 'Which source is usually more reliable for exam rules?',
+      quickOptions: ['An official exam website with a recent date', 'An unknown post with no date or author', 'A comment that only says "trust me"'],
+      quickAnswer: 'An official exam website with a recent date',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this method when two texts talk about the same topic: news reports, study advice, product reviews or research summaries. You compare what they agree on, where they differ, and which one gives stronger evidence.',
+      whenToUseEn: 'Use this method when two texts talk about the same topic: news reports, study advice, product reviews or research summaries. You compare what they agree on, where they differ, and which one gives stronger evidence.',
+      structure: 'Four steps. 1. Same question: write the one question both sources answer, for example "Does a short daily review help memory?" 2. Claim and evidence: for each source note the main claim and the evidence: numbers, a named study, an example, or only an opinion. 3. Agreement and difference: both sources agree that...; however, Source A says..., while Source B says... 4. Reliability check: who wrote it, when, why (to inform or to sell), and does it name its evidence? Then conclude carefully: The evidence suggests..., but more research is needed.',
+      rulesBn: [
+        'Compare the same question. Two texts about "studying" are not comparable if one is about memory and the other is about motivation.',
+        'Separate claim from evidence. "Daily review works" is a claim; "students remembered 20 percent more after one week" is evidence.',
+        'Agreement between two independent sources is stronger than the same claim copied twice.',
+        'Check author, date and purpose. A company page may be correct, but its purpose is to sell, so look for independent evidence too.',
+        'Numbers need a group and a time: 80 percent of whom, measured when? Without that, a number proves very little.',
+        'Use careful conclusion language: suggests, seems, may help. Do not turn one small study into a fact for everyone.',
+        'Useful frames: Both sources agree that... / In contrast, ... / Unlike Source A, Source B... / Source B is more convincing because...',
+      ],
+      commonMistake: {
+        wrong: 'This website says it, so it is true for everyone. The two texts use the same words, so they agree.',
+        right: 'This source suggests it may help some learners. The texts mention the same topic, but their claims are different.',
+        noteBn: 'One source is not proof for everyone, and shared topic words do not mean shared claims.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Source A: "A ten-minute review each evening helped our students remember new words a week later."', bn: 'Claim with a clear result and time.' },
+        { en: 'Source B: "Reviewing is a waste of time. Just watch videos and words will stay in your head."', bn: 'Strong claim, but no evidence is given.' },
+        { en: 'Both sources agree that learners need to meet new words more than once.', bn: 'Agreement frame: Both sources agree that...' },
+        { en: 'However, they differ on how: Source A recommends short daily review, while Source B prefers only watching videos.', bn: 'Difference frame: However... while...' },
+        { en: 'Source A names its group: 60 beginner students tested after seven days.', bn: 'Numbers with a group and a time are stronger evidence.' },
+        { en: 'Source B gives no author, no date and no numbers, so its claim is hard to check.', bn: 'Reliability check: author, date, evidence.' },
+        { en: 'Unlike Source B, Source A admits a limit: the benefit was smaller for advanced students.', bn: 'Admitting a limit usually increases trust.' },
+        { en: 'Overall, the evidence suggests short daily review may help beginners, but one small study is not proof for everyone.', bn: 'Careful conclusion: suggests, may help.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-68-p1', lessonId: 'advanced-68', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'Both sources agree that learners need regular review.',
+          answer: 'Both sources agree that learners need regular review.',
+          explanationBn: 'Both sources agree that + shared claim.',
+          explanationEn: 'Both sources agree that + shared claim.',
+        },
+        {
+          id: 'advanced-68-p2', lessonId: 'advanced-68', type: 'fill_blank',
+          prompt: 'Fill in the linking word: Source A recommends daily review. ___, Source B says review is a waste of time.',
+          promptBn: 'Fill in the linking word: Source A recommends daily review. ___, Source B says review is a waste of time.',
+          answer: 'However',
+          explanationBn: 'However introduces a contrasting claim.',
+          explanationEn: 'However introduces a contrasting claim.',
+        },
+        {
+          id: 'advanced-68-p3', lessonId: 'advanced-68', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Source A is more convincing because it gives numbers and a date."',
+          promptBn: 'Speaking: say aloud, "Source A is more convincing because it gives numbers and a date."',
+          answer: 'Source A is more convincing because it gives numbers and a date.',
+          explanationBn: 'More convincing because + evidence reason.',
+          explanationEn: 'More convincing because + evidence reason.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: find two short texts about the same topic, for example two study tips, two reviews or two news reports. Write 6-8 sentences: the shared question, each main claim, one point of agreement, one difference, which source is more reliable and why, and a careful conclusion with suggests or may.',
+      promptEn: 'Writing task: find two short texts about the same topic, for example two study tips, two reviews or two news reports. Write 6-8 sentences: the shared question, each main claim, one point of agreement, one difference, which source is more reliable and why, and a careful conclusion with suggests or may.',
+      sampleAnswer:
+        'Both texts answer the same question: does a short daily review help learners remember new words? Source A claims that ten minutes of review each evening improved memory after one week. Source B claims that review is unnecessary and that watching videos is enough. The two sources agree that learners must meet new words more than once. However, they differ on the method, because Source A recommends planned review while Source B rejects it. Source A is more reliable because it names its group of 60 students, gives a date and admits a limit. Overall, the evidence suggests daily review may help beginners, although more research is needed.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-68-q1', lessonId: 'advanced-68', type: 'mcq',
+          prompt: 'What is the first step when comparing two sources?',
+          options: ['Write the one question both sources answer', 'Choose the longer text', 'Copy the sentence with the biggest number'],
+          answer: 'Write the one question both sources answer',
+          explanationBn: 'A fair comparison needs the same question for both sources.',
+          explanationEn: 'A fair comparison needs the same question for both sources.',
+        },
+        {
+          id: 'advanced-68-q2', lessonId: 'advanced-68', type: 'mcq',
+          prompt: 'Which sentence gives evidence, not only a claim?',
+          options: ['Daily review definitely works for everyone.', 'In the test, 60 students remembered more words after seven days.', 'Trust me, videos are the best method.'],
+          answer: 'In the test, 60 students remembered more words after seven days.',
+          explanationBn: 'Evidence gives a group, a result and a time that others can check.',
+          explanationEn: 'Evidence gives a group, a result and a time that others can check.',
+        },
+        {
+          id: 'advanced-68-q3', lessonId: 'advanced-68', type: 'fill_blank',
+          prompt: 'Fill in the word: Both sources ___ that learners need regular review.',
+          answer: 'agree',
+          explanationBn: 'Both sources agree that + shared claim.',
+          explanationEn: 'Both sources agree that + shared claim.',
+        },
+        {
+          id: 'advanced-68-q4', lessonId: 'advanced-68', type: 'mcq',
+          prompt: 'Which conclusion is careful and correct after one small study?',
+          options: ['This proves the method works for every learner.', 'The evidence suggests the method may help some learners.', 'Nobody should ever use another method.'],
+          answer: 'The evidence suggests the method may help some learners.',
+          explanationBn: 'Suggests and may keep the conclusion at the right strength.',
+          explanationEn: 'Suggests and may keep the conclusion at the right strength.',
+        },
+        {
+          id: 'advanced-68-q5', lessonId: 'advanced-68', type: 'matching',
+          prompt: 'Match each word with its meaning:',
+          promptBn: 'Match each word with its meaning:',
+          pairs: [
+            ['claim', 'what a source says is true'],
+            ['evidence', 'facts or numbers that support a claim'],
+            ['reliable', 'able to be trusted'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Claim is the statement, evidence supports it, reliable means trustworthy.',
+          explanationEn: 'Claim is the statement, evidence supports it, reliable means trustworthy.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -13847,7 +13989,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson, b2Quiz8Lesson, ieltsListeningMultipleChoiceLesson, participleClausesLesson, explainHowLesson, moneyVocabularyLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson, b2Quiz8Lesson, ieltsListeningMultipleChoiceLesson, participleClausesLesson, explainHowLesson, moneyVocabularyLesson, compareSourcesReadingLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,

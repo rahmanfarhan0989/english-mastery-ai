@@ -11,7 +11,7 @@ describe('money and budget vocabulary pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-67')).toHaveLength(1);
     expect(getNextLessonId('advanced-66')).toBe('advanced-67');
-    expect(getNextLessonId('advanced-67')).toBeUndefined();
+    expect(getNextLessonId('advanced-67')).toBe('advanced-68');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-67');
