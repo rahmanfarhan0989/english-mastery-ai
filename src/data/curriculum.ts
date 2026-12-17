@@ -13944,6 +13944,149 @@ const compareSourcesReadingLesson: LessonContent = {
   },
 };
 
+const forAgainstEssayLesson: LessonContent = {
+  id: 'advanced-69',
+  courseId: 'advanced',
+  order: 69,
+  titleEn: 'Writing: Write a For-and-Against Essay — Both Sides, Then Your View',
+  titleBn: 'Writing: Write a For-and-Against Essay — Both Sides, Then Your View',
+  durationMin: 20,
+  unlockThreshold: 70,
+  isFree: true,
+  isReady: true,
+  stages: {
+    warmUp: {
+      durationMin: 2,
+      promptEn: 'Warm-up: should companies move to a four-day working week? Say one good point and one problem aloud before you choose your own view.',
+      promptBn: 'Warm-up: should companies move to a four-day working week? Say one good point and one problem aloud.',
+      quickQuestion: 'In a for-and-against essay, when do you give your own view most clearly?',
+      quickOptions: ['In the conclusion, after both sides', 'In every sentence', 'Never, the reader must guess'],
+      quickAnswer: 'In the conclusion, after both sides',
+    },
+    explanation: {
+      durationMin: 4,
+      whenToUseBn: 'Use this essay type when a question has two reasonable sides and the reader wants a fair discussion before a judgement: school rules, working hours, city transport or new technology.',
+      whenToUseEn: 'Use this essay type when a question has two reasonable sides and the reader wants a fair discussion before a judgement: school rules, working hours, city transport or new technology.',
+      structure: 'Four paragraphs, about 180-220 words. 1. Introduction: restate the question in your own words and say you will look at both sides; do not give your final view yet. 2. Arguments for: two points, each developed as point, explanation, example. 3. Arguments against: signal the turn with On the other hand or However, then two developed points of similar length. 4. Conclusion: weigh the sides with On balance, give your view, and add a condition if needed: This could work provided that...',
+      rulesBn: [
+        'Plan in two columns first: for and against. Choose your two strongest points on each side, not every idea you can think of.',
+        'Keep the sides balanced. If the for side gets ten lines and the against side gets two, the essay looks biased, not fair.',
+        'Develop every point: point, explanation, example. "It saves time" is only a label; say whose time, how, and why it matters.',
+        'Use neutral language for other people\'s views: Supporters argue that... / Critics point out that... Save I think for the conclusion.',
+        'Signpost the turn clearly: On the one hand... On the other hand... / In contrast... Do not switch sides without a signal.',
+        'Do not use on the contrary for the other side; it means the opposite of what was just said is true.',
+        'In the conclusion, weigh, do not repeat: On balance, the benefits seem stronger, provided that... A condition makes your view more precise.',
+        'Keep a formal register: full forms instead of contractions, and no chat words such as gonna or a lot of stuff.',
+      ],
+      commonMistake: {
+        wrong: 'I totally agree and the other side is stupid. On the contrary, there are also some problems.',
+        right: 'Supporters argue that the change would help families. On the other hand, critics point out that some services must stay open every day.',
+        noteBn: 'Present both sides fairly and neutrally first; give your own view in the conclusion, and use on the other hand for the second side.',
+      },
+    },
+    examples: {
+      durationMin: 3,
+      items: [
+        { en: 'Many companies are discussing whether a four-day working week should become normal.', bn: 'Introduction: restate the question in your own words.' },
+        { en: 'This essay will look at the arguments for and against the change before reaching a conclusion.', bn: 'Introduction: promise both sides, no final view yet.' },
+        { en: 'Supporters argue that an extra free day would give workers more time for family and rest.', bn: 'For side, neutral reporting: Supporters argue that...' },
+        { en: 'For example, a parent could use that day for school visits without asking for special leave.', bn: 'Develop the point with a concrete example.' },
+        { en: 'On the other hand, critics point out that hospitals and shops cannot simply close for an extra day.', bn: 'Signal the turn: On the other hand, critics point out that...' },
+        { en: 'Another drawback is that the same work may be squeezed into four longer, more tiring days.', bn: 'Second against point: Another drawback is that...' },
+        { en: 'However, this problem could be reduced if teams planned cover for each other.', bn: 'A fair answer to a problem, with a condition.' },
+        { en: 'On balance, a four-day week seems worth trying, provided that pay and essential services are protected.', bn: 'Conclusion: weigh the sides and add your condition.' },
+      ],
+    },
+    practice: {
+      durationMin: 6,
+      drills: [
+        {
+          id: 'advanced-69-p1', lessonId: 'advanced-69', type: 'listen_type',
+          prompt: 'Listening: listen and type the sentence.',
+          promptBn: 'Listening: listen and type the sentence.',
+          audioText: 'On the other hand, critics point out that costs may rise.',
+          answer: 'On the other hand, critics point out that costs may rise.',
+          explanationBn: 'On the other hand signals the second side.',
+          explanationEn: 'On the other hand signals the second side.',
+        },
+        {
+          id: 'advanced-69-p2', lessonId: 'advanced-69', type: 'fill_blank',
+          prompt: 'Fill in the phrase: ___ balance, the benefits seem stronger than the drawbacks.',
+          promptBn: 'Fill in the phrase: ___ balance, the benefits seem stronger than the drawbacks.',
+          answer: 'On',
+          explanationBn: 'On balance introduces a weighed conclusion.',
+          explanationEn: 'On balance introduces a weighed conclusion.',
+        },
+        {
+          id: 'advanced-69-p3', lessonId: 'advanced-69', type: 'speak_check',
+          prompt: 'Speaking: say aloud, "Supporters argue that the change would save time, but critics point out that it may cost more."',
+          promptBn: 'Speaking: say aloud, "Supporters argue that the change would save time, but critics point out that it may cost more."',
+          answer: 'Supporters argue that the change would save time, but critics point out that it may cost more.',
+          explanationBn: 'Neutral reporting for both sides: supporters argue, critics point out.',
+          explanationEn: 'Neutral reporting for both sides: supporters argue, critics point out.',
+        },
+      ],
+    },
+    task: {
+      durationMin: 3,
+      mode: 'writing',
+      promptBn: 'Writing task: plan two columns, then write a for-and-against essay of 180-220 words in four paragraphs on this question: Should secondary schools start later in the morning? Introduction without your final view, two developed points for, two developed points against, and an on-balance conclusion with a condition.',
+      promptEn: 'Writing task: plan two columns, then write a for-and-against essay of 180-220 words in four paragraphs on this question: Should secondary schools start later in the morning? Introduction without your final view, two developed points for, two developed points against, and an on-balance conclusion with a condition.',
+      sampleAnswer:
+        'Many schools are discussing whether lessons for teenagers should begin later in the morning. This essay will look at the arguments for and against a later start before reaching a conclusion. Supporters argue that teenagers naturally fall asleep late, so an early start leaves many of them tired in the first lesson. For example, a student who sleeps until eight may concentrate better and remember more. A later start could also make the journey calmer, because buses would be less crowded after the morning rush. On the other hand, critics point out that a later start usually means a later finish, which leaves less time for sport, homework and family life. Another drawback is that parents who leave for work early may find it harder to supervise younger teenagers in the morning. However, schools could open a supervised study room for students who must arrive early. On balance, a later start seems worth trying, provided that the school day does not finish too late and early arrivals have a safe place to study.',
+    },
+    quiz: {
+      durationMin: 2,
+      questions: [
+        {
+          id: 'advanced-69-q1', lessonId: 'advanced-69', type: 'mcq',
+          prompt: 'What should the introduction of a for-and-against essay do?',
+          options: ['Restate the question and promise both sides', 'Give the final view in the first sentence', 'List every idea from the plan'],
+          answer: 'Restate the question and promise both sides',
+          explanationBn: 'The introduction frames the question; the final view comes in the conclusion.',
+          explanationEn: 'The introduction frames the question; the final view comes in the conclusion.',
+        },
+        {
+          id: 'advanced-69-q2', lessonId: 'advanced-69', type: 'mcq',
+          prompt: 'Which sentence reports the other side fairly?',
+          options: ['Critics point out that the change may cost more.', 'Only foolish people disagree with this idea.', 'I hate this argument, so it does not count.'],
+          answer: 'Critics point out that the change may cost more.',
+          explanationBn: 'Neutral reporting language keeps both sides fair.',
+          explanationEn: 'Neutral reporting language keeps both sides fair.',
+        },
+        {
+          id: 'advanced-69-q3', lessonId: 'advanced-69', type: 'fill_blank',
+          prompt: 'Fill in the missing word: On the other ___, a later finish leaves less time for homework.',
+          answer: 'hand',
+          explanationBn: 'On the other hand signals the second side.',
+          explanationEn: 'On the other hand signals the second side.',
+        },
+        {
+          id: 'advanced-69-q4', lessonId: 'advanced-69', type: 'mcq',
+          prompt: 'Which conclusion weighs both sides?',
+          options: ['On balance, the idea is worth trying, provided that costs are controlled.', 'That is all I have to say about this topic.', 'Everyone must agree with me now.'],
+          answer: 'On balance, the idea is worth trying, provided that costs are controlled.',
+          explanationBn: 'On balance plus a condition gives a precise, weighed view.',
+          explanationEn: 'On balance plus a condition gives a precise, weighed view.',
+        },
+        {
+          id: 'advanced-69-q5', lessonId: 'advanced-69', type: 'matching',
+          prompt: 'Match each phrase with its job:',
+          promptBn: 'Match each phrase with its job:',
+          pairs: [
+            ['Supporters argue that', 'report the for side'],
+            ['Another drawback is that', 'add a point against'],
+            ['On balance', 'weigh both sides in the conclusion'],
+          ],
+          answer: 'matched',
+          explanationBn: 'Each phrase has one clear job in the essay structure.',
+          explanationEn: 'Each phrase has one clear job in the essay structure.',
+        },
+      ],
+    },
+  },
+};
+
 const upperSyllabus: Array<{
   id: string;
   courseId: StageId;
@@ -13989,7 +14132,7 @@ const upperBuilt = [presentPerfectLesson, hotelDialogueLesson, phrasalVerbsLesso
     fillAnswer: 'since',
     reorderWords: ['is', 'Practice', 'key', 'the'],
     reorderAnswer: ['Practice', 'is', 'the', 'key'],
-  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson, b2Quiz8Lesson, ieltsListeningMultipleChoiceLesson, participleClausesLesson, explainHowLesson, moneyVocabularyLesson, compareSourcesReadingLesson];
+  })), presentationSpeakingLesson, strongAdjectivesLesson, opinionArticleReadingLesson, opinionEssayWritingLesson, meetingActionPointsLesson, b2Quiz2Lesson, ieltsSummaryCompletionLesson, jobInterviewLesson, contextCluesReadingLesson, reportWritingLesson, politeComplaintLesson, b2Quiz3Lesson, ieltsMapLabellingLesson, inversionLesson, negotiateDeadlineLesson, wordFormationLesson, skimScanReadingLesson, reviewWritingLesson, constructiveFeedbackLesson, b2Quiz4Lesson, ieltsTrueFalseNotGivenLesson, causativeLesson, clarifyQuestionLesson, dependentPrepositionsLesson, discussionListeningLesson, articleWritingLesson, politeRefusalLesson, b2Quiz5Lesson, ieltsSpeakingPart2Lesson, wishIfOnlyLesson, phoneMessageLesson, registerVocabularyLesson, inferenceReadingLesson, proposalWritingLesson, politeInterruptLesson, b2Quiz6Lesson, ieltsSpeakingPart3Lesson, modalDeductionLesson, storytellingLesson, environmentVocabularyLesson, lectureListeningLesson, coverLetterWritingLesson, apologyLesson, b2Quiz7Lesson, ieltsWritingTask2Lesson, futureFormsLesson, compareOptionsLesson, technologyVocabularyLesson, newsReportReadingLesson, summaryWritingLesson, adviceLesson, b2Quiz8Lesson, ieltsListeningMultipleChoiceLesson, participleClausesLesson, explainHowLesson, moneyVocabularyLesson, compareSourcesReadingLesson, forAgainstEssayLesson];
 
 export const ALL_LESSONS: LessonContent[] = [
   ...foundationBuilt,
