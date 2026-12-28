@@ -78,7 +78,7 @@ export const PublicLayout: React.FC = () => {
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-slate-900 font-display text-lg font-bold text-amber-400 dark:bg-amber-400 dark:text-slate-950">
               E
             </span>
-            <span className="font-display text-lg font-bold tracking-tight">English Mastery AI</span>
+            <span className="font-display text-lg font-bold tracking-tight">Tasfiqur’s English<span className="hidden sm:inline"> + IELTS Practice</span></span>
           </Link>
 
           {/* Unified Desktop Nav (zero duplicates) */}
@@ -210,16 +210,6 @@ export const PublicLayout: React.FC = () => {
             </div>
 
             <NavLink
-              to="/pricing"
-              className={({ isActive }) =>
-                isActive
-                  ? 'text-emerald-600 font-semibold'
-                  : 'text-slate-600 dark:text-slate-300 hover:text-emerald-600 transition'
-              }
-            >
-              Pricing
-            </NavLink>
-            <NavLink
               to="/blog"
               className={({ isActive }) =>
                 isActive
@@ -332,13 +322,6 @@ export const PublicLayout: React.FC = () => {
                 {authUser ? 'My Account' : 'Sign in / Create account'}
               </Link>
               <Link
-                to="/pricing"
-                onClick={() => setMobileOpen(false)}
-                className="flex-1 rounded-full border border-slate-200 dark:border-slate-800 py-2 text-center text-xs font-semibold"
-              >
-                Pricing
-              </Link>
-              <Link
                 to="/blog"
                 onClick={() => setMobileOpen(false)}
                 className="flex-1 rounded-full border border-slate-200 dark:border-slate-800 py-2 text-center text-xs font-semibold"
@@ -370,7 +353,7 @@ export const PublicLayout: React.FC = () => {
                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-slate-900 font-display text-lg font-bold text-amber-400 dark:bg-amber-400 dark:text-slate-950">
                   E
                 </span>
-                <span className="font-display text-lg font-bold tracking-tight">English Mastery AI</span>
+                <span className="font-display text-lg font-bold tracking-tight">Tasfiqur’s English<span className="hidden sm:inline"> + IELTS Practice</span></span>
               </Link>
               <p className="mt-3 max-w-xs text-sm leading-6 text-slate-500 dark:text-slate-400">
                 Bangla-first English learning, basics to IELTS — one small step every day.
@@ -400,7 +383,6 @@ export const PublicLayout: React.FC = () => {
                 <li><Link to="/ielts/" className="hover:text-emerald-600">IELTS Hub</Link></li>
                 <li><Link to="/ielts/faq/" className="hover:text-emerald-600">IELTS FAQ</Link></li>
                 <li><Link to="/free-test" className="hover:text-emerald-600">Free Level Test</Link></li>
-                <li><Link to="/pricing" className="hover:text-emerald-600">Pricing</Link></li>
                 <li><Link to="/blog" className="hover:text-emerald-600">Blog</Link></li>
               </ul>
             </div>

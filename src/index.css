@@ -84,7 +84,11 @@
 @layer base {
   body {
     font-family: var(--font-sans);
-    background-color: #faf9f6;
+    /* Warm personal practice room, not a public course sales page */
+    background:
+      radial-gradient(900px 420px at 15% -5%, rgba(242, 183, 5, 0.14), transparent 60%),
+      radial-gradient(700px 380px at 95% 0%, rgba(30, 158, 106, 0.08), transparent 55%),
+      #faf9f6;
     color: #111111;
   }
   .dark body {

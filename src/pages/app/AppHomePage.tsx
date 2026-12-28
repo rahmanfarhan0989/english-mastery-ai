@@ -15,11 +15,10 @@ import {
   Target,
   Zap,
 } from 'lucide-react';
-import { GamificationHubCards } from '../../components/WeeklyLeaguesCard';
+import { PersonalPlatform } from '../../components/PersonalPlatform';
 import { useApp } from '../../context/AppContext';
 import { ALL_LESSONS } from '../../data/curriculum';
 import {
-  buildDailyMission,
   EXPERT_ROADMAP_LEVELS,
   roadmapLevelForProfile,
 } from '../../data/expertRoadmap';
@@ -68,18 +67,6 @@ export const AppHomePage: React.FC = () => {
   ).length;
   const paths = useMemo(() => buildPathProgress(ALL_LESSONS, progress), [progress]);
 
-  const mission = useMemo(
-    () =>
-      buildDailyMission({
-        placementDone: profile.placementDone,
-        dueReviews: dueSrs.length,
-        nextLessonTitle: nextLesson?.titleEn,
-        completedGates,
-        totalGates,
-      }),
-    [completedGates, dueSrs.length, nextLesson, profile.placementDone, totalGates],
-  );
-  const missionMinutes = mission.reduce((sum, item) => sum + item.minutes, 0);
 
   const primaryCta = !profile.placementDone
     ? { to: '/free-test', label: 'Step 1: Find my level' }
@@ -95,20 +82,21 @@ export const AppHomePage: React.FC = () => {
       {/* First screen: start here */}
       <section className="hero-grid overflow-hidden rounded-3xl border border-emerald-500/30 bg-gradient-to-br from-emerald-500/15 via-white to-indigo-500/10 p-6 shadow-sm dark:via-slate-900 sm:p-8">
         <p className="eyebrow">
-          Start here today
+          Tasfiqur er personal platform
         </p>
         <div className="mt-3 flex flex-wrap items-end justify-between gap-5">
           <div className="max-w-2xl">
             <h1 className="text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl">
-              Welcome back, {profile.name}. Here is what to do next.
+              Assalamu alaikum, Tasfiqur. Eita tomar personal practice platform.
             </h1>
             <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-300 sm:text-base">
-              You are on the{' '}
+              Public course na — eita sudhu tomar English + IELTS practice er jayga. Basics first,
+              protidin 30 minute, vul dhore correction, score diye proof. Band guarantee nai,
+              result daily practice thekei asbe. Level:{' '}
               <strong className="text-slate-900 dark:text-white">
-                {profile.placementDone ? profile.level : 'starting'}
-              </strong>{' '}
-              path. Follow today’s steps in order — basics first, then one step at a time toward
-              expert level. Your daily goal is {profile.dailyGoalMin} minutes.
+                {profile.placementDone ? profile.level : 'baseline test baki'}
+              </strong>
+              .
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
               <Link
@@ -148,47 +136,7 @@ export const AppHomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* Today's mission, in order */}
-      <section className={cardClass} aria-label="Today's mission">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div>
-            <p className="eyebrow">
-              Today’s mission
-            </p>
-            <h2 className="mt-1 text-2xl font-extrabold text-slate-900 dark:text-white">
-              Do these {mission.length} steps in order
-            </h2>
-          </div>
-          <p className="rounded-full bg-indigo-500/10 px-3 py-1.5 text-xs font-extrabold text-indigo-600 dark:text-indigo-300">
-            About {missionMinutes} minutes total
-          </p>
-        </div>
-        <ol className="mt-5 grid gap-3 md:grid-cols-2">
-          {mission.map((item, index) => (
-            <li key={`${item.title}-${index}`}>
-              <Link
-                to={item.href}
-                className="flex h-full gap-3 rounded-2xl border border-slate-200 p-4 transition hover:border-emerald-500 dark:border-slate-800"
-              >
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-emerald-500 text-base font-extrabold text-slate-950">
-                  {index + 1}
-                </span>
-                <span>
-                  <span className="block font-bold text-slate-900 dark:text-white">
-                    {item.title}{' '}
-                    <span className="text-xs font-bold text-emerald-600 dark:text-emerald-300">
-                      • {item.minutes} min
-                    </span>
-                  </span>
-                  <span className="mt-1 block text-sm leading-5 text-slate-500 dark:text-slate-400">
-                    {item.detail}
-                  </span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ol>
-      </section>
+      <PersonalPlatform />
 
       {/* Next lesson + review / Word Bank */}
       <section className="grid gap-6 md:grid-cols-2">
@@ -428,7 +376,6 @@ export const AppHomePage: React.FC = () => {
         </div>
       </section>
 
-      <GamificationHubCards xp={profile.xp} streak={profile.streak} />
     </div>
   );
 };

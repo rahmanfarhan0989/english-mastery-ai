@@ -2,7 +2,7 @@ import React from 'react';
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import { AppProvider } from './context/AppContext';
 import { PublicLayout } from './components/PublicLayout';
-import { HomePage } from './pages/public/HomePage';
+import { SeoHead } from './components/SeoHead';
 import { CoursesPage } from './pages/public/CoursesPage';
 import { SkillsPage } from './pages/public/SkillsPage';
 import { PricingPage } from './pages/public/PricingPage';
@@ -28,14 +28,20 @@ import { LessonPlayer } from './features/learn/LessonPlayer';
 import { StoryLessonPlayer } from './features/stories/StoryLessonPlayer';
 import { legacyAppRedirectTarget } from './utils/legacyAppRedirect';
 
-/** Root page: public home and the learning dashboard in one place. */
+/**
+ * Root page: Tasfiqur's personal English + IELTS learning and practice
+ * platform. No public course marketing on the homepage; all lesson,
+ * IELTS, pricing and blog routes stay reachable as before.
+ */
 const CombinedHomePage: React.FC = () => (
   <>
-    {/* Guided dashboard first: entering the site says what to do today. */}
+    <SeoHead
+      title="Tasfiqur's Personal English + IELTS Practice Platform"
+      description="Personal English and IELTS learning and practice platform: daily 30-minute plan, IELTS Listening, Reading, Writing and Speaking, baseline test, 7-day challenge and mistake notebook. No band guarantee; results come from daily practice."
+    />
     <section id="dashboard" className="mx-auto w-full max-w-6xl px-4 py-6 sm:py-8">
       <AppHomePage />
     </section>
-    <HomePage />
   </>
 );
 
