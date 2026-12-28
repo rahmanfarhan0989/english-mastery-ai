@@ -71,11 +71,11 @@ export const PublicLayout: React.FC = () => {
   const [mobileAccordion, setMobileAccordion] = useState<'learn' | 'practice' | 'ielts' | null>(null);
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 pb-16 md:pb-0">
+    <div className="flex min-h-screen flex-col pb-20 text-slate-900 dark:bg-slate-950 dark:text-slate-100 md:pb-0">
       <header className="sticky top-3 z-40 px-3 sm:px-4">
-        <div className="mx-auto flex max-w-[1100px] items-center justify-between gap-2 rounded-full border border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 px-3 py-2 shadow-md backdrop-blur-md sm:px-4">
+        <div className="mx-auto flex max-w-[1120px] items-center justify-between gap-2 rounded-full border border-teal-900/10 bg-white/85 px-3 py-2 shadow-[0_18px_45px_rgba(7,51,47,0.14)] backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/85 sm:px-4">
           <Link to="/" className="flex items-center gap-2.5">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-slate-900 font-display text-lg font-bold text-amber-400 dark:bg-amber-400 dark:text-slate-950">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-teal-600 via-teal-800 to-amber-500 font-display text-lg font-bold text-white shadow-md">
               E
             </span>
             <span className="font-display text-lg font-bold tracking-tight">Tasfiqur’s English<span className="hidden sm:inline"> + IELTS Practice</span></span>
@@ -88,8 +88,8 @@ export const PublicLayout: React.FC = () => {
               end
               className={({ isActive }) =>
                 isActive
-                  ? 'text-emerald-600 font-semibold'
-                  : 'text-slate-600 dark:text-slate-300 hover:text-emerald-600 transition'
+                  ? 'rounded-full bg-gradient-to-r from-teal-600 to-teal-700 px-3.5 py-2 font-bold text-white shadow-sm'
+                  : 'rounded-full px-3.5 py-2 font-semibold text-slate-600 transition hover:bg-teal-500/10 hover:text-teal-800 dark:text-slate-300 dark:hover:text-teal-200'
               }
             >
               Home
@@ -105,13 +105,13 @@ export const PublicLayout: React.FC = () => {
                 type="button"
                 aria-expanded={openMenu === 'learn'}
                 onClick={() => setOpenMenu((m) => (m === 'learn' ? null : 'learn'))}
-                className="inline-flex items-center gap-1 text-slate-600 dark:text-slate-300 hover:text-emerald-600 transition font-medium"
+                className="inline-flex items-center gap-1 rounded-full px-3.5 py-2 font-semibold text-slate-600 transition hover:bg-teal-500/10 hover:text-teal-800 dark:text-slate-300 dark:hover:text-teal-200"
               >
                 Learn <ChevronDown className="h-3.5 w-3.5" />
               </button>
               {openMenu === 'learn' && (
                 <div className="absolute left-0 top-full pt-2 w-60 z-50">
-                  <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-2 shadow-xl">
+                  <div className="rounded-3xl border border-teal-900/10 bg-white/95 p-2 shadow-[0_24px_55px_rgba(7,51,47,0.18)] backdrop-blur-xl dark:border-white/10 dark:bg-slate-900/95">
                     {LEARN_SUBMENU.map((sub) => (
                       <NavLink
                         key={sub.to}
@@ -120,7 +120,7 @@ export const PublicLayout: React.FC = () => {
                         className={({ isActive }) =>
                           `block rounded-xl px-3 py-2 text-xs font-semibold transition ${
                             isActive
-                              ? 'bg-emerald-500/15 text-emerald-600'
+                              ? 'bg-gradient-to-r from-teal-500/15 to-amber-400/15 text-teal-800 dark:text-teal-200'
                               : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
                           }`
                         }
@@ -143,13 +143,13 @@ export const PublicLayout: React.FC = () => {
                 type="button"
                 aria-expanded={openMenu === 'practice'}
                 onClick={() => setOpenMenu((m) => (m === 'practice' ? null : 'practice'))}
-                className="inline-flex items-center gap-1 text-slate-600 dark:text-slate-300 hover:text-emerald-600 transition font-medium"
+                className="inline-flex items-center gap-1 rounded-full px-3.5 py-2 font-semibold text-slate-600 transition hover:bg-teal-500/10 hover:text-teal-800 dark:text-slate-300 dark:hover:text-teal-200"
               >
                 Practice <ChevronDown className="h-3.5 w-3.5" />
               </button>
               {openMenu === 'practice' && (
                 <div className="absolute left-0 top-full pt-2 w-60 z-50">
-                  <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-2 shadow-xl">
+                  <div className="rounded-3xl border border-teal-900/10 bg-white/95 p-2 shadow-[0_24px_55px_rgba(7,51,47,0.18)] backdrop-blur-xl dark:border-white/10 dark:bg-slate-900/95">
                     {PRACTICE_SUBMENU.map((sub) => (
                       <NavLink
                         key={sub.to}
@@ -158,7 +158,7 @@ export const PublicLayout: React.FC = () => {
                         className={({ isActive }) =>
                           `block rounded-xl px-3 py-2 text-xs font-semibold transition ${
                             isActive
-                              ? 'bg-emerald-500/15 text-emerald-600'
+                              ? 'bg-gradient-to-r from-teal-500/15 to-amber-400/15 text-teal-800 dark:text-teal-200'
                               : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
                           }`
                         }
@@ -181,13 +181,13 @@ export const PublicLayout: React.FC = () => {
                 type="button"
                 aria-expanded={openMenu === 'ielts'}
                 onClick={() => setOpenMenu((m) => (m === 'ielts' ? null : 'ielts'))}
-                className="inline-flex items-center gap-1 text-slate-600 dark:text-slate-300 hover:text-emerald-600 transition font-medium"
+                className="inline-flex items-center gap-1 rounded-full px-3.5 py-2 font-semibold text-slate-600 transition hover:bg-teal-500/10 hover:text-teal-800 dark:text-slate-300 dark:hover:text-teal-200"
               >
                 IELTS <ChevronDown className="h-3.5 w-3.5" />
               </button>
               {openMenu === 'ielts' && (
                 <div className="absolute left-0 top-full pt-2 w-56 z-50">
-                  <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-2 shadow-xl">
+                  <div className="rounded-3xl border border-teal-900/10 bg-white/95 p-2 shadow-[0_24px_55px_rgba(7,51,47,0.18)] backdrop-blur-xl dark:border-white/10 dark:bg-slate-900/95">
                     {IELTS_SUBMENU.map((sub) => (
                       <NavLink
                         key={sub.to}
@@ -196,7 +196,7 @@ export const PublicLayout: React.FC = () => {
                         className={({ isActive }) =>
                           `block rounded-xl px-3 py-2 text-xs font-semibold transition ${
                             isActive
-                              ? 'bg-emerald-500/15 text-emerald-600'
+                              ? 'bg-gradient-to-r from-teal-500/15 to-amber-400/15 text-teal-800 dark:text-teal-200'
                               : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
                           }`
                         }
@@ -213,8 +213,8 @@ export const PublicLayout: React.FC = () => {
               to="/blog"
               className={({ isActive }) =>
                 isActive
-                  ? 'text-emerald-600 font-semibold'
-                  : 'text-slate-600 dark:text-slate-300 hover:text-emerald-600 transition'
+                  ? 'rounded-full bg-gradient-to-r from-teal-600 to-teal-700 px-3.5 py-2 font-bold text-white shadow-sm'
+                  : 'rounded-full px-3.5 py-2 font-semibold text-slate-600 transition hover:bg-teal-500/10 hover:text-teal-800 dark:text-slate-300 dark:hover:text-teal-200'
               }
             >
               Blog
@@ -226,7 +226,7 @@ export const PublicLayout: React.FC = () => {
             <Link
               to="/profile"
               title="Streak & Profile"
-              className="hidden sm:inline-flex items-center gap-1 rounded-full bg-amber-500/15 px-2.5 py-1.5 text-xs font-bold text-amber-600 dark:text-amber-300"
+              className="hidden min-h-[36px] items-center gap-1 rounded-full bg-gradient-to-r from-amber-400/25 to-amber-500/15 px-3 py-1.5 text-xs font-extrabold text-amber-700 dark:text-amber-300 sm:inline-flex"
             >
               <Flame className="h-3.5 w-3.5" />
               {profile.streak}
@@ -234,7 +234,7 @@ export const PublicLayout: React.FC = () => {
             <Link
               to="/"
               title="XP & Dashboard"
-              className="hidden sm:inline-flex items-center gap-1 rounded-full bg-indigo-500/15 px-2.5 py-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-300"
+              className="hidden min-h-[36px] items-center gap-1 rounded-full bg-gradient-to-r from-teal-500/20 to-teal-600/10 px-3 py-1.5 text-xs font-extrabold text-teal-800 dark:text-teal-200 sm:inline-flex"
             >
               <Zap className="h-3.5 w-3.5" />
               {profile.xp} XP
@@ -255,7 +255,7 @@ export const PublicLayout: React.FC = () => {
             </Link>
             <Link
               to="/get-started"
-              className="hidden sm:inline-flex rounded-full bg-slate-900 px-4 py-2.5 text-xs font-bold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-100"
+              className="hidden min-h-[42px] items-center rounded-full bg-gradient-to-r from-amber-400 to-amber-500 px-5 py-2.5 text-xs font-extrabold text-slate-950 shadow-[0_12px_28px_rgba(245,158,11,0.35)] transition hover:brightness-105 sm:inline-flex"
             >
               Get Started
             </Link>
@@ -263,7 +263,7 @@ export const PublicLayout: React.FC = () => {
               type="button"
               aria-label="Toggle mobile menu"
               onClick={() => setMobileOpen((v) => !v)}
-              className="lg:hidden rounded-full border border-slate-200 dark:border-slate-800 p-2"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-teal-900/15 dark:border-white/15 lg:hidden"
             >
               {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
             </button>
@@ -272,7 +272,7 @@ export const PublicLayout: React.FC = () => {
 
         {/* Mobile Collapsible Accordion Drawer */}
         {mobileOpen && (
-          <div className="mx-auto mt-2 max-w-[1100px] rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-4 space-y-2 shadow-lg lg:hidden">
+          <div className="mx-auto mt-2 max-w-[1120px] space-y-2 rounded-[1.75rem] border border-teal-900/10 bg-white/95 px-4 py-4 shadow-[0_24px_55px_rgba(7,51,47,0.18)] backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/95 lg:hidden">
             {(
               [
                 { id: 'learn', title: 'Learn (Dashboard, 40 Stories, Library)', items: LEARN_SUBMENU },
@@ -333,7 +333,7 @@ export const PublicLayout: React.FC = () => {
             <Link
               to="/get-started"
               onClick={() => setMobileOpen(false)}
-              className="block rounded-full bg-emerald-500 px-4 py-2.5 text-center text-sm font-bold text-slate-950 shadow-gold"
+              className="btn-primary flex w-full"
             >
               60-Second Personalized Setup →
             </Link>
@@ -341,68 +341,68 @@ export const PublicLayout: React.FC = () => {
         )}
       </header>
 
-      <main className={isLearningRoute ? 'mx-auto w-full max-w-6xl flex-1 px-4 py-6' : 'flex-1'}>
+      <main className={isLearningRoute ? 'mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6 sm:py-8' : 'flex-1'}>
         <Outlet />
       </main>
 
-      <footer className="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 py-12">
+      <footer className="mt-10 bg-gradient-to-br from-[#0a2422] via-[#07332f] to-[#0b3d3a] py-14 text-teal-50">
         <div className="mx-auto max-w-6xl px-4">
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             <div>
               <Link to="/" className="flex items-center gap-2.5">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-slate-900 font-display text-lg font-bold text-amber-400 dark:bg-amber-400 dark:text-slate-950">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-teal-600 via-teal-800 to-amber-500 font-display text-lg font-bold text-white shadow-md">
                   E
                 </span>
                 <span className="font-display text-lg font-bold tracking-tight">Tasfiqur’s English<span className="hidden sm:inline"> + IELTS Practice</span></span>
               </Link>
-              <p className="mt-3 max-w-xs text-sm leading-6 text-slate-500 dark:text-slate-400">
+              <p className="mt-3 max-w-xs text-sm leading-6 text-teal-50/75">
                 Bangla-first English learning, basics to IELTS — one small step every day.
               </p>
             </div>
             <div>
-              <h4 className="font-display text-base font-bold text-slate-900 dark:text-white">Learn</h4>
-              <ul className="mt-3 space-y-2 text-sm text-slate-500 dark:text-slate-400">
-                <li><Link to="/my-learning" className="hover:text-emerald-600">My Learning</Link></li>
-                <li><Link to="/learn" className="hover:text-emerald-600">Course Roadmap (A0–C1)</Link></li>
-                <li><Link to="/basic-training" className="hover:text-emerald-600">Step-by-Step Basic Training</Link></li>
-                <li><Link to="/stories" className="hover:text-emerald-600">40 Stories System</Link></li>
+              <h4 className="font-display text-base font-bold text-white">Learn</h4>
+              <ul className="mt-3 space-y-2.5 text-sm text-teal-50/75">
+                <li><Link to="/my-learning" className="transition hover:text-amber-300">My Learning</Link></li>
+                <li><Link to="/learn" className="transition hover:text-amber-300">Course Roadmap (A0–C1)</Link></li>
+                <li><Link to="/basic-training" className="transition hover:text-amber-300">Step-by-Step Basic Training</Link></li>
+                <li><Link to="/stories" className="transition hover:text-amber-300">40 Stories System</Link></li>
               </ul>
             </div>
             <div>
-              <h4 className="font-display text-base font-bold text-slate-900 dark:text-white">Practice</h4>
-              <ul className="mt-3 space-y-2 text-sm text-slate-500 dark:text-slate-400">
-                <li><Link to="/practice" className="hover:text-emerald-600">AI Chat Coach</Link></li>
-                <li><Link to="/skills" className="hover:text-emerald-600">Career Skills</Link></li>
-                <li><Link to="/live" className="hover:text-emerald-600">Live Speaking Rooms</Link></li>
-                <li><Link to="/read-listen" className="hover:text-emerald-600">Read &amp; Listen Library</Link></li>
+              <h4 className="font-display text-base font-bold text-white">Practice</h4>
+              <ul className="mt-3 space-y-2.5 text-sm text-teal-50/75">
+                <li><Link to="/practice" className="transition hover:text-amber-300">AI Chat Coach</Link></li>
+                <li><Link to="/skills" className="transition hover:text-amber-300">Career Skills</Link></li>
+                <li><Link to="/live" className="transition hover:text-amber-300">Live Speaking Rooms</Link></li>
+                <li><Link to="/read-listen" className="transition hover:text-amber-300">Read &amp; Listen Library</Link></li>
               </ul>
             </div>
             <div>
-              <h4 className="font-display text-base font-bold text-slate-900 dark:text-white">IELTS &amp; Help</h4>
-              <ul className="mt-3 space-y-2 text-sm text-slate-500 dark:text-slate-400">
-                <li><Link to="/ielts/" className="hover:text-emerald-600">IELTS Hub</Link></li>
-                <li><Link to="/ielts/faq/" className="hover:text-emerald-600">IELTS FAQ</Link></li>
-                <li><Link to="/free-test" className="hover:text-emerald-600">Free Level Test</Link></li>
-                <li><Link to="/blog" className="hover:text-emerald-600">Blog</Link></li>
+              <h4 className="font-display text-base font-bold text-white">IELTS &amp; Help</h4>
+              <ul className="mt-3 space-y-2.5 text-sm text-teal-50/75">
+                <li><Link to="/ielts/" className="transition hover:text-amber-300">IELTS Hub</Link></li>
+                <li><Link to="/ielts/faq/" className="transition hover:text-amber-300">IELTS FAQ</Link></li>
+                <li><Link to="/free-test" className="transition hover:text-amber-300">Free Level Test</Link></li>
+                <li><Link to="/blog" className="transition hover:text-amber-300">Blog</Link></li>
               </ul>
             </div>
           </div>
-          <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-slate-200 dark:border-slate-800 pt-6 text-sm text-slate-500 dark:text-slate-400 sm:flex-row">
+          <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/15 pt-6 text-sm text-teal-50/70 sm:flex-row">
             <p>© 2026 English Mastery AI · Practice material created for learning.</p>
             <div className="flex flex-wrap gap-5">
-              <Link to="/my-learning" className="hover:text-emerald-600">My Learning</Link>
-              <Link to="/stories" className="hover:text-emerald-600">40 Stories</Link>
-              <Link to="/practice" className="hover:text-emerald-600">AI Practice</Link>
-              <Link to="/ielts/" className="hover:text-emerald-600">IELTS</Link>
-              <Link to="/ielts/faq/" className="hover:text-emerald-600">IELTS FAQ</Link>
-              <Link to="/free-test" className="hover:text-emerald-600">Free Level Test</Link>
+              <Link to="/my-learning" className="transition hover:text-amber-300">My Learning</Link>
+              <Link to="/stories" className="transition hover:text-amber-300">40 Stories</Link>
+              <Link to="/practice" className="transition hover:text-amber-300">AI Practice</Link>
+              <Link to="/ielts/" className="transition hover:text-amber-300">IELTS</Link>
+              <Link to="/ielts/faq/" className="transition hover:text-amber-300">IELTS FAQ</Link>
+              <Link to="/free-test" className="transition hover:text-amber-300">Free Level Test</Link>
             </div>
           </div>
         </div>
       </footer>
 
       {/* Unified Mobile Bottom Bar */}
-      <nav className="fixed bottom-0 inset-x-0 z-40 grid grid-cols-5 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md md:hidden">
+      <nav className="fixed inset-x-3 bottom-3 z-40 grid grid-cols-5 rounded-full border border-teal-900/10 bg-white/90 p-1.5 shadow-[0_20px_50px_rgba(7,51,47,0.22)] backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/90 md:hidden">
         {[
           { to: '/', label: 'Home', icon: Home, end: true },
           { to: '/my-learning', label: 'My Learning', icon: BookOpen, end: false },
@@ -417,8 +417,10 @@ export const PublicLayout: React.FC = () => {
               to={tab.to}
               end={tab.end}
               className={({ isActive }) =>
-                `flex flex-col items-center justify-center py-2 text-[11px] font-semibold ${
-                  isActive ? 'text-emerald-600' : 'text-slate-500 dark:text-slate-400'
+                `flex min-h-[52px] flex-col items-center justify-center rounded-full py-2 text-[11px] font-bold transition ${
+                  isActive
+                    ? 'bg-gradient-to-br from-teal-600 to-teal-800 text-white shadow-md'
+                    : 'text-slate-500 dark:text-slate-400'
                 }`
               }
             >

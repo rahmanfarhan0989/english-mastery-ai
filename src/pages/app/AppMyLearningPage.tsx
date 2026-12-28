@@ -37,13 +37,12 @@ import type { CefrLevel } from '../../types/domain';
 const LEVELS: Array<CefrLevel | 'all'> = ['all', 'A0-A1', 'A2', 'B1', 'B2'];
 const DAILY_GOALS = [10, 20, 30, 45];
 
-const cardClass =
-  'rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6';
+const cardClass = 'dash-card';
 const chipClass = (active: boolean) =>
-  `rounded-full px-3 py-1.5 text-xs font-bold transition ${
+  `min-h-[40px] rounded-full px-4 py-2 text-xs font-extrabold transition ${
     active
-      ? 'bg-emerald-500 text-slate-950'
-      : 'border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-emerald-500'
+      ? 'bg-gradient-to-r from-teal-600 to-teal-700 text-white shadow-sm'
+      : 'border border-teal-900/15 bg-white/70 text-slate-600 hover:border-amber-500 dark:border-white/15 dark:bg-white/5 dark:text-slate-300'
   }`;
 
 export const AppMyLearningPage: React.FC = () => {
@@ -97,44 +96,42 @@ export const AppMyLearningPage: React.FC = () => {
   };
 
   return (
-    <div className="space-y-6">
-      <header className={cardClass}>
-        <p className="eyebrow">
-          My Learning • Basic to expert, step by step
-        </p>
+    <div className="space-y-8 pb-4">
+      <header className="hero-ink p-6 sm:p-9">
+        <p className="eyebrow-on-dark">My Learning • Basic to expert, step by step</p>
         <div className="mt-2 flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h1 className="text-3xl font-extrabold text-slate-900 dark:text-white">
+            <h1 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
               Your learning home base
             </h1>
-            <p className="mt-2 max-w-2xl text-sm text-slate-500 dark:text-slate-400">
+            <p className="mt-3 max-w-2xl text-sm leading-7 text-teal-50/85">
               Continue where you left off, choose lessons by level and skill, save what matters,
               and build your own Word Bank. Your personal lists stay saved on this device.
             </p>
           </div>
           <div className="flex gap-3 text-center">
-            <div className="rounded-2xl bg-emerald-500/10 px-4 py-3">
-              <p className="text-lg font-extrabold text-emerald-600">{profile.level}</p>
-              <p className="text-[11px] text-slate-500">Current level</p>
+            <div className="glass-tile">
+              <p className="text-xl font-extrabold text-white">{profile.level}</p>
+              <p className="text-[11px] font-bold text-teal-50/70">Current level</p>
             </div>
-            <div className="rounded-2xl bg-amber-500/10 px-4 py-3">
-              <p className="flex items-center gap-1 text-lg font-extrabold text-amber-600">
+            <div className="glass-tile">
+              <p className="flex items-center justify-center gap-1 text-xl font-extrabold text-amber-300">
                 <Flame className="h-5 w-5" /> {profile.streak}
               </p>
-              <p className="text-[11px] text-slate-500">Day streak</p>
+              <p className="text-[11px] font-bold text-teal-50/70">Day streak</p>
             </div>
-            <div className="rounded-2xl bg-indigo-500/10 px-4 py-3">
-              <p className="flex items-center gap-1 text-lg font-extrabold text-indigo-600">
+            <div className="glass-tile">
+              <p className="flex items-center justify-center gap-1 text-xl font-extrabold text-teal-200">
                 <Zap className="h-5 w-5" /> {profile.xp}
               </p>
-              <p className="text-[11px] text-slate-500">XP</p>
+              <p className="text-[11px] font-bold text-teal-50/70">XP</p>
             </div>
           </div>
         </div>
 
         <div className="mt-5 flex flex-wrap items-center gap-2">
-          <span className="inline-flex items-center gap-1 text-xs font-bold text-slate-500">
-            <Target className="h-4 w-4 text-emerald-600" /> Daily goal
+          <span className="inline-flex items-center gap-1 text-xs font-extrabold text-teal-50/85">
+            <Target className="h-4 w-4 text-amber-300" /> Daily goal
           </span>
           {DAILY_GOALS.map((minutes) => (
             <button
@@ -146,7 +143,7 @@ export const AppMyLearningPage: React.FC = () => {
               {minutes} min
             </button>
           ))}
-          <span className="text-xs text-slate-500">
+          <span className="text-xs font-semibold text-teal-50/75">
             {completedCount}/{ALL_LESSONS.length} core lessons completed
           </span>
         </div>

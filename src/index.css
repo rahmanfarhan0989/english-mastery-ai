@@ -28,6 +28,16 @@
   --color-body: #3d3d3d;
   --color-muted: #6b6b6b;
 
+  /* Stylish personal dashboard tokens (2026-12-29) */
+  --color-teal-deep: #07332f;
+  --color-teal-ink: #0a2422;
+  --color-teal-brand: #0f766e;
+  --color-teal-bright: #14b8a6;
+  --color-amber-brand: #f59e0b;
+  --color-amber-bright: #fbbf24;
+  --shadow-card: 0 18px 45px rgba(7, 51, 47, 0.1);
+  --shadow-lift: 0 24px 55px rgba(7, 51, 47, 0.16);
+
   /* Success green (kept for correct-answer feedback, not branding) */
   --color-success-300: #6fcf97;
   --color-success-400: #34c77b;
@@ -86,9 +96,9 @@
     font-family: var(--font-sans);
     /* Warm personal practice room, not a public course sales page */
     background:
-      radial-gradient(900px 420px at 15% -5%, rgba(242, 183, 5, 0.14), transparent 60%),
-      radial-gradient(700px 380px at 95% 0%, rgba(30, 158, 106, 0.08), transparent 55%),
-      #faf9f6;
+      radial-gradient(900px 460px at 12% -6%, rgba(20, 184, 166, 0.16), transparent 60%),
+      radial-gradient(760px 420px at 96% -2%, rgba(245, 158, 11, 0.18), transparent 55%),
+      linear-gradient(180deg, #fdfaf2 0%, #faf9f6 320px, #f6f3ea 100%);
     color: #111111;
   }
   .dark body {
@@ -242,6 +252,270 @@
   }
   .dark .table-box tbody td {
     border-top-color: #1f1f1f;
+  }
+}
+
+/*
+ * Stylish personal dashboard system (2026-12-29, design skills:
+ * ui-ux-designer, dashboard-designer, web-designer).
+ * One primary action per screen, KPI band on top, consistent tokens,
+ * mobile-first, accessible contrast/tap targets, no heavy assets.
+ */
+@layer components {
+  /* Deep ink-teal hero with warm amber glow */
+  .hero-ink {
+    position: relative;
+    overflow: hidden;
+    border-radius: 2rem;
+    color: #ffffff;
+    background:
+      radial-gradient(560px 300px at 88% -10%, rgba(251, 191, 36, 0.38), transparent 62%),
+      radial-gradient(520px 340px at -8% 110%, rgba(20, 184, 166, 0.42), transparent 60%),
+      linear-gradient(135deg, #0a2422 0%, #07332f 52%, #0b3d3a 100%);
+    box-shadow: 0 30px 70px rgba(7, 51, 47, 0.32);
+  }
+  .hero-ink::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(180deg, black, transparent 88%);
+  }
+  .hero-ink > * {
+    position: relative;
+    z-index: 1;
+  }
+  .eyebrow-on-dark {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid rgba(251, 191, 36, 0.45);
+    background: rgba(251, 191, 36, 0.14);
+    color: #fde68a;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+  }
+
+  /* Glass KPI tiles inside the hero / KPI band */
+  .glass-tile {
+    border-radius: 1.25rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: rgba(255, 255, 255, 0.09);
+    backdrop-filter: blur(10px);
+    padding: 0.9rem 1rem;
+    text-align: center;
+  }
+  .kpi-tile {
+    border-radius: 1.5rem;
+    border: 1px solid rgba(7, 51, 47, 0.08);
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.92), rgba(255, 251, 235, 0.75));
+    box-shadow: var(--shadow-card);
+    padding: 1rem 1.1rem;
+  }
+  .dark .kpi-tile {
+    border-color: rgba(255, 255, 255, 0.1);
+    background: linear-gradient(160deg, rgba(31, 31, 31, 0.95), rgba(7, 51, 47, 0.55));
+  }
+
+  /* Standard dashboard card */
+  .dash-card {
+    border-radius: 1.75rem;
+    border: 1px solid rgba(7, 51, 47, 0.09);
+    background: linear-gradient(165deg, #ffffff 0%, #fffdf6 100%);
+    box-shadow: var(--shadow-card);
+    padding: 1.5rem;
+  }
+  .dark .dash-card {
+    border-color: rgba(255, 255, 255, 0.1);
+    background: linear-gradient(165deg, #161616 0%, #0d2422 100%);
+  }
+  @media (min-width: 640px) {
+    .dash-card {
+      padding: 1.75rem;
+    }
+  }
+
+  /* Icon-led tiles */
+  .icon-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 1rem;
+    color: #ffffff;
+    box-shadow: 0 12px 26px rgba(7, 51, 47, 0.22);
+  }
+  .chip-teal { background: linear-gradient(140deg, #14b8a6, #0f766e); }
+  .chip-amber { background: linear-gradient(140deg, #fbbf24, #d97706); }
+  .chip-rose { background: linear-gradient(140deg, #fb7185, #e11d48); }
+  .chip-violet { background: linear-gradient(140deg, #a78bfa, #7c3aed); }
+  .chip-sky { background: linear-gradient(140deg, #38bdf8, #0284c7); }
+  .chip-ink { background: linear-gradient(140deg, #134e4a, #0a2422); }
+
+  .tile-lift {
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .tile-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lift);
+    border-color: rgba(245, 158, 11, 0.55);
+  }
+
+  /* Buttons: one amber primary, quiet ghost secondary */
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    min-height: 52px;
+    padding: 0.85rem 1.6rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #fbbf24, #f59e0b 55%, #ea8a04);
+    color: #1c1206;
+    font-size: 0.95rem;
+    font-weight: 800;
+    box-shadow: 0 16px 36px rgba(245, 158, 11, 0.38);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+  }
+  .btn-primary:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+    box-shadow: 0 20px 42px rgba(245, 158, 11, 0.45);
+  }
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    min-height: 52px;
+    padding: 0.85rem 1.5rem;
+    border-radius: 999px;
+    border: 1px solid rgba(7, 51, 47, 0.18);
+    background: rgba(255, 255, 255, 0.75);
+    color: #0a2422;
+    font-size: 0.9rem;
+    font-weight: 700;
+    transition: border-color 0.18s ease, background-color 0.18s ease;
+  }
+  .btn-ghost:hover {
+    border-color: rgba(245, 158, 11, 0.7);
+  }
+  .dark .btn-ghost {
+    border-color: rgba(255, 255, 255, 0.22);
+    background: rgba(255, 255, 255, 0.06);
+    color: #f3f1ea;
+  }
+  .btn-glass {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    min-height: 52px;
+    padding: 0.85rem 1.5rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 700;
+    backdrop-filter: blur(8px);
+    transition: background-color 0.18s ease, border-color 0.18s ease;
+  }
+  .btn-glass:hover {
+    background: rgba(255, 255, 255, 0.18);
+    border-color: rgba(251, 191, 36, 0.7);
+  }
+
+  .badge-soft {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.4rem 0.85rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(20, 184, 166, 0.16), rgba(245, 158, 11, 0.16));
+    color: #0b4f49;
+    font-size: 0.75rem;
+    font-weight: 800;
+  }
+  .dark .badge-soft {
+    color: #99f6e4;
+  }
+
+  /* Progress */
+  .progress-track {
+    height: 0.65rem;
+    overflow: hidden;
+    border-radius: 999px;
+    background: rgba(7, 51, 47, 0.1);
+  }
+  .dark .progress-track {
+    background: rgba(255, 255, 255, 0.14);
+  }
+  .progress-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #14b8a6, #f59e0b);
+    transition: width 0.35s ease;
+  }
+
+  /* Form fields */
+  .field {
+    min-height: 50px;
+    border-radius: 1rem;
+    border: 1px solid rgba(7, 51, 47, 0.18);
+    background: rgba(255, 255, 255, 0.85);
+    padding: 0.8rem 1.05rem;
+    font-size: 0.9rem;
+    color: #111111;
+  }
+  .field::placeholder {
+    color: #8a8578;
+  }
+  .field:focus {
+    outline: 3px solid rgba(245, 158, 11, 0.45);
+    outline-offset: 1px;
+    border-color: #f59e0b;
+  }
+  .dark .field {
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.06);
+    color: #f3f1ea;
+  }
+
+  /* Section label */
+  .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: #0f766e;
+  }
+  .dark .section-label {
+    color: #5eead4;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile-lift,
+  .btn-primary,
+  .progress-fill {
+    transition: none;
+  }
+  .tile-lift:hover,
+  .btn-primary:hover {
+    transform: none;
   }
 }
 

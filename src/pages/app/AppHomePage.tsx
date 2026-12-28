@@ -41,8 +41,7 @@ function loadCheckedGates(): Record<string, boolean> {
   }
 }
 
-const cardClass =
-  'rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900';
+const cardClass = 'dash-card';
 
 /**
  * Guided home dashboard: the first screen tells the student exactly
@@ -78,62 +77,67 @@ export const AppHomePage: React.FC = () => {
       : { to: '/my-learning', label: 'Open my lesson library' };
 
   return (
-    <div className="space-y-6">
-      {/* First screen: start here */}
-      <section className="hero-grid overflow-hidden rounded-3xl border border-emerald-500/30 bg-gradient-to-br from-emerald-500/15 via-white to-indigo-500/10 p-6 shadow-sm dark:via-slate-900 sm:p-8">
-        <p className="eyebrow">
-          Tasfiqur er personal platform
-        </p>
-        <div className="mt-3 flex flex-wrap items-end justify-between gap-5">
-          <div className="max-w-2xl">
-            <h1 className="text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl">
-              Assalamu alaikum, Tasfiqur. Eita tomar personal practice platform.
-            </h1>
-            <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-300 sm:text-base">
-              Public course na — eita sudhu tomar English + IELTS practice er jayga. Basics first,
-              protidin 30 minute, vul dhore correction, score diye proof. Band guarantee nai,
-              result daily practice thekei asbe. Level:{' '}
-              <strong className="text-slate-900 dark:text-white">
-                {profile.placementDone ? profile.level : 'baseline test baki'}
-              </strong>
-              .
-            </p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <Link
-                to={primaryCta.to}
-                className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-6 py-3.5 text-sm font-extrabold text-slate-950 shadow-gold transition hover:bg-emerald-400"
-              >
-                <PlayCircle className="h-5 w-5" /> {primaryCta.label}
-              </Link>
-              <Link
-                to="/my-learning"
-                className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white/80 px-6 py-3.5 text-sm font-bold text-slate-800 transition hover:border-emerald-500 dark:border-slate-700 dark:bg-slate-900/80 dark:text-slate-100"
-              >
-                <Library className="h-5 w-5" /> Lesson Library
-              </Link>
-            </div>
+    <div className="space-y-8 pb-4">
+      {/* First screen: who this is for + one primary action */}
+      <section className="hero-ink p-6 sm:p-10">
+        <p className="eyebrow-on-dark">Tasfiqur er personal platform</p>
+        <div className="mt-5 max-w-2xl">
+          <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl">
+            Assalamu alaikum, Tasfiqur.
+            <span className="block bg-gradient-to-r from-amber-200 via-amber-400 to-teal-300 bg-clip-text text-transparent">
+              Eita tomar personal practice platform.
+            </span>
+          </h1>
+          <p className="mt-4 max-w-xl text-sm leading-7 text-teal-50/85 sm:text-base">
+            Public course na — sudhu tomar English + IELTS practice er jayga. Basics first,
+            protidin 30 minute, vul dhore correction, score diye proof. Band guarantee nai,
+            result daily practice thekei asbe.
+          </p>
+          <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <Link to={primaryCta.to} className="btn-primary">
+              <PlayCircle className="h-5 w-5" /> Start today&rsquo;s 30 minutes
+            </Link>
+            <Link to="/my-learning" className="btn-glass">
+              <Library className="h-5 w-5" /> Lesson Library
+            </Link>
           </div>
-          <div className="grid grid-cols-3 gap-3 text-center">
-            <div className="rounded-2xl bg-white/85 px-4 py-3 dark:bg-slate-900/85">
-              <p className="flex items-center justify-center gap-1 text-lg font-extrabold text-amber-600">
-                <Flame className="h-5 w-5" /> {profile.streak}
-              </p>
-              <p className="text-[11px] font-semibold text-slate-500">Day streak</p>
-            </div>
-            <div className="rounded-2xl bg-white/85 px-4 py-3 dark:bg-slate-900/85">
-              <p className="flex items-center justify-center gap-1 text-lg font-extrabold text-indigo-600">
-                <Zap className="h-5 w-5" /> {profile.xp}
-              </p>
-              <p className="text-[11px] font-semibold text-slate-500">XP</p>
-            </div>
-            <div className="rounded-2xl bg-white/85 px-4 py-3 dark:bg-slate-900/85">
-              <p className="flex items-center justify-center gap-1 text-lg font-extrabold text-emerald-600">
-                <Target className="h-5 w-5" /> {completedCount}
-              </p>
-              <p className="text-[11px] font-semibold text-slate-500">Lessons done</p>
-            </div>
-          </div>
+          <p className="mt-4 text-xs font-semibold text-teal-50/70">
+            Next step: {primaryCta.label} · Level:{' '}
+            {profile.placementDone ? profile.level : 'baseline test baki'}
+          </p>
         </div>
+      </section>
+
+      {/* KPI band: the numbers that matter, up top */}
+      <section aria-label="Your progress" className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+        {[
+          { icon: Flame, chip: 'chip-amber', value: String(profile.streak), label: 'Day streak', hint: 'Protidin aslei barbe' },
+          { icon: Zap, chip: 'chip-violet', value: String(profile.xp), label: 'XP', hint: 'Practice point' },
+          { icon: Target, chip: 'chip-teal', value: `${completedCount}/${ALL_LESSONS.length}`, label: 'Lessons done', hint: '108 lesson library' },
+          {
+            icon: GraduationCap,
+            chip: 'chip-sky',
+            value: profile.placementDone ? profile.level : 'Baseline',
+            label: 'Current level',
+            hint: profile.placementDone ? 'Placement test done' : 'Baseline test baki ache',
+          },
+        ].map((kpi) => {
+          const Icon = kpi.icon;
+          return (
+            <div key={kpi.label} className="kpi-tile tile-lift">
+              <span className={`icon-chip ${kpi.chip} !h-11 !w-11`}>
+                <Icon className="h-5 w-5" />
+              </span>
+              <p className="mt-3 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+                {kpi.value}
+              </p>
+              <p className="text-xs font-extrabold uppercase tracking-wide text-slate-600 dark:text-slate-300">
+                {kpi.label}
+              </p>
+              <p className="mt-0.5 text-[11px] text-slate-500 dark:text-slate-400">{kpi.hint}</p>
+            </div>
+          );
+        })}
       </section>
 
       <PersonalPlatform />
@@ -142,7 +146,7 @@ export const AppHomePage: React.FC = () => {
       <section className="grid gap-6 md:grid-cols-2">
         <div className={`${cardClass} flex flex-col justify-between`}>
           <div>
-            <p className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-emerald-600">
+            <p className="inline-flex items-center gap-2 section-label">
               <BookOpen className="h-4 w-4" /> Your next lesson
             </p>
             {nextLesson ? (
@@ -167,7 +171,7 @@ export const AppHomePage: React.FC = () => {
           </div>
           <Link
             to={nextLesson ? `/lesson/${nextLesson.id}` : '/my-learning'}
-            className="mt-5 inline-flex items-center justify-center gap-2 rounded-full bg-emerald-500 px-5 py-3 text-sm font-extrabold text-slate-950 shadow-gold transition hover:bg-emerald-400"
+            className="btn-primary mt-6 w-full sm:w-auto"
           >
             {nextLesson ? 'Start this lesson' : 'Open lesson library'}{' '}
             <ArrowRight className="h-4 w-4" />
@@ -176,7 +180,7 @@ export const AppHomePage: React.FC = () => {
 
         <div className={`${cardClass} flex flex-col justify-between`}>
           <div>
-            <p className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-amber-600">
+            <p className="inline-flex items-center gap-2 section-label">
               <RefreshCw className="h-4 w-4" /> Review &amp; Word Bank
             </p>
             <h2 className="mt-2 text-2xl font-extrabold text-slate-900 dark:text-white">
@@ -194,13 +198,13 @@ export const AppHomePage: React.FC = () => {
           <div className="mt-5 flex flex-wrap gap-3">
             <Link
               to="/practice"
-              className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-slate-300 px-5 py-3 text-sm font-bold transition hover:border-emerald-500 dark:border-slate-700"
+              className="btn-ghost flex-1 !min-h-[48px]"
             >
               Review now <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               to="/my-learning"
-              className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-slate-300 px-5 py-3 text-sm font-bold transition hover:border-emerald-500 dark:border-slate-700"
+              className="btn-ghost flex-1 !min-h-[48px]"
             >
               <Bookmark className="h-4 w-4" /> Word Bank
             </Link>
@@ -234,7 +238,7 @@ export const AppHomePage: React.FC = () => {
                 key={level.id}
                 className={`rounded-2xl border p-4 ${
                   isCurrent
-                    ? 'border-emerald-500 bg-emerald-500/10'
+                    ? 'border-amber-400 bg-gradient-to-br from-teal-500/10 to-amber-400/15 shadow-md'
                     : 'border-slate-200 bg-slate-50 dark:border-slate-800 dark:bg-slate-950/60'
                 }`}
               >
@@ -242,7 +246,7 @@ export const AppHomePage: React.FC = () => {
                   <span
                     className={`rounded-full px-2.5 py-1 text-xs font-extrabold ${
                       isCurrent
-                        ? 'bg-emerald-500 text-slate-950'
+                        ? 'bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950'
                         : 'bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
                     }`}
                   >
@@ -258,7 +262,7 @@ export const AppHomePage: React.FC = () => {
                   {level.canDo}
                 </p>
                 <div
-                  className="mt-3 h-2 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800"
+                  className="progress-track mt-3"
                   role="progressbar"
                   aria-valuenow={lessonPath?.percent ?? 0}
                   aria-valuemin={0}
@@ -266,7 +270,7 @@ export const AppHomePage: React.FC = () => {
                   aria-label={`${level.id} lesson progress`}
                 >
                   <div
-                    className="h-full rounded-full bg-emerald-500"
+                    className="progress-fill"
                     style={{ width: `${lessonPath?.percent ?? 0}%` }}
                   />
                 </div>
@@ -360,10 +364,12 @@ export const AppHomePage: React.FC = () => {
               <Link
                 key={`${tool.to}-${tool.title}`}
                 to={tool.to}
-                className="rounded-2xl border border-slate-200 bg-white p-5 transition hover:-translate-y-1 hover:border-emerald-500 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
+                className="dash-card tile-lift !p-5"
               >
-                <Icon className="h-6 w-6 text-emerald-600" />
-                <p className="mt-3 text-[11px] font-extrabold uppercase tracking-wide text-indigo-600">
+                <span className="icon-chip chip-teal !h-11 !w-11">
+                  <Icon className="h-5 w-5" />
+                </span>
+                <p className="mt-4 text-[11px] font-extrabold uppercase tracking-wide text-teal-700 dark:text-teal-300">
                   {tool.badge}
                 </p>
                 <h3 className="mt-1 font-extrabold text-slate-900 dark:text-white">{tool.title}</h3>
