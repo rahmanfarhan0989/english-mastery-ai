@@ -118,7 +118,7 @@ export const AppHomePage: React.FC = () => {
         {[
           { icon: Flame, chip: 'chip-amber', value: String(profile.streak), label: 'Day streak', hint: 'Protidin aslei barbe' },
           { icon: Zap, chip: 'chip-violet', value: String(profile.xp), label: 'XP', hint: 'Practice point' },
-          { icon: Target, chip: 'chip-teal', value: `${completedCount}/${ALL_LESSONS.length}`, label: 'Lessons done', hint: '108 lesson library' },
+          { icon: Target, chip: 'chip-teal', value: `${completedCount}/${ALL_LESSONS.length}`, label: 'Lessons done', hint: 'lesson library' },
           {
             icon: GraduationCap,
             chip: 'chip-sky',

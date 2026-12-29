@@ -11,7 +11,7 @@ describe('for-and-against essay writing pack', () => {
     expect(lesson?.isReady).toBe(true);
     expect(ALL_LESSONS.filter((item) => item.id === 'advanced-69')).toHaveLength(1);
     expect(getNextLessonId('advanced-68')).toBe('advanced-69');
-    expect(getNextLessonId('advanced-69')).toBeUndefined();
+    expect(getNextLessonId('advanced-69')).toBe('advanced-70');
   });
   it('contains examples, practice, a writing task and answerable quiz questions', () => {
     const lesson = getLessonById('advanced-69');
