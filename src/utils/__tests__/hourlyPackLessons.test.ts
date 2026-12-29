@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_LESSONS, getLessonById } from '../../data/curriculum';
 
-const hourlyIds = Array.from({ length: 17 }, (_, i) => `advanced-${70 + i}`);
+const hourlyIds = Array.from({ length: 18 }, (_, i) => `advanced-${70 + i}`);
 
 describe('Rhea hourly pack lessons 2026-12-29', () => {
-  it('adds 17 unique lessons for a 125 lesson library', () => {
-    expect(ALL_LESSONS).toHaveLength(125);
-    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(125);
-    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(125);
+  it('adds 18 unique lessons for a 126 lesson library', () => {
+    expect(ALL_LESSONS).toHaveLength(126);
+    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(126);
+    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(126);
     for (const id of hourlyIds) {
       expect(ALL_LESSONS.filter((l) => l.id === id)).toHaveLength(1);
     }
@@ -33,5 +33,6 @@ describe('Rhea hourly pack lessons 2026-12-29', () => {
     expect(getLessonById('advanced-84')?.titleEn).toContain('Vocabulary Health');
     expect(getLessonById('advanced-85')?.titleEn).toContain('Progress Update');
     expect(getLessonById('advanced-86')?.titleEn).toContain('Connected Speech');
+    expect(getLessonById('advanced-87')?.titleEn).toContain('Drop the Extra Word');
   });
 });
