@@ -14753,6 +14753,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: I have ___ questions. (a few / a little)', fillAnswer: 'a few',
     reorderWords: ['meaning', 'Small', 'opposite', 'A'], reorderAnswer: ['Small', 'A', 'opposite', 'meaning'],
   },
+  {
+    id: 'advanced-93', courseId: 'advanced', order: 93,
+    titleEn: 'Vocabulary Education Chunks: System, Learning, Result',
+    titleBn: 'Vocabulary Education Chunk: System, Learning, Result',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Education IELTS-e bar bar ashe: Speaking Part 1-e study, Part 3-te university, Writing Task 2-te school niye essay. Ekla word na shikhe 3 box-e chunk shikhle sentence banano shohoj hoy: System ki, Learning kemne hoy, Result ki hoy.',
+    whenToUseEn: 'Use these education chunks to talk about school, study and university in IELTS Speaking and Writing.',
+    structure: '3 box: 1 System — compulsory education, higher education, the curriculum, tuition fees. 2 Learning — gain practical skills, rote learning, keep up with the class, fall behind. 3 Result — improve academic performance, graduate from university, drop out of school. Proti box theke 1 chunk nilei ekta pura idea hoy.',
+    rulesBn: ['Compulsory education mane badhyotamulok shikkha; higher education mane university porjay. Primary / secondary education chhoto class-er jonno.', 'The curriculum mane ki ki porano hobe tar talika; tuition fees mane porar khoroch. Fees barle access kome — ei jora ta essay-te kaj kore.', 'Gain practical skills mane hate-kolome kajer dokkhota paowa. Rote learning mane na bujhe mukhosto kora — ulta dik.', 'Keep up with the class mane class-er gotir shathe thaka; fall behind mane pichiye pora. Dui tai speaking-e nijer golpo bolte lage.', 'Graduate from university, drop out of school — preposition shoho chunk mone rakho. Improve academic performance mane result bhalo kora.'],
+    wrong: 'Education is good and students learn many things in school. I graduated university and fees are high.',
+    right: 'Compulsory education gives every child basic skills, but rising tuition fees can limit access to higher education. Students who only rely on rote learning may fall behind when they need practical skills.',
+    mistakeNoteBn: 'Mistake notebook: graduate from, drop out of, keep up with — preposition bhul hoy beshi. Chunk-er shathe preposition-tao underline kore rakho, ekla verb na.',
+    examples: [
+      { en: 'Primary education should be compulsory and free.', bn: 'System box: compulsory education chunk.' },
+      { en: 'High tuition fees stop some students from entering higher education.', bn: 'System box: fees + higher education jora.' },
+      { en: 'Rote learning helps in exams, but it does not build practical skills.', bn: 'Learning box: mukhosto vs dokkhota.' },
+      { en: 'She fell behind in maths, so she studied every evening to keep up with the class.', bn: 'Learning box: fall behind, keep up with.' },
+    ],
+    taskMode: 'writing',
+    taskBn: '3 box theke 1 kore chunk niye 3 sentence likho: 1 System (compulsory education / tuition fees), 2 Learning (rote learning / practical skills), 3 Result (academic performance / graduate from). Tarpor mukhe bolo: tomar porashona niye 30 second, keep up with ba fall behind use kore.',
+    taskEn: 'Write three sentences, one chunk from each box, then speak for 30 seconds about your own study.',
+    sampleAnswer: 'Compulsory education should be free for every child. Schools should teach practical skills, not only rote learning. With good teachers, students can improve their academic performance and graduate from university with confidence.',
+    mcqPrompt: '"Rote learning" mane ki?',
+    mcqOptions: ['Na bujhe mukhosto kora', 'Hate-kolome shikha', 'Online class kora'], mcqAnswer: 'Na bujhe mukhosto kora',
+    fillPrompt: 'Gap-e boshao: She graduated ___ university last year. (from / of)', fillAnswer: 'from',
+    reorderWords: ['skills', 'Gain', 'practical'], reorderAnswer: ['Gain', 'practical', 'skills'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 

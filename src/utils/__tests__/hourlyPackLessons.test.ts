@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_LESSONS, getLessonById } from '../../data/curriculum';
 
-const hourlyIds = Array.from({ length: 23 }, (_, i) => `advanced-${70 + i}`);
+const hourlyIds = Array.from({ length: 24 }, (_, i) => `advanced-${70 + i}`);
 
 describe('Rhea hourly pack lessons 2026-12-29', () => {
-  it('adds 23 unique lessons for a 131 lesson library', () => {
-    expect(ALL_LESSONS).toHaveLength(131);
-    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(131);
-    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(131);
+  it('adds 24 unique lessons for a 132 lesson library', () => {
+    expect(ALL_LESSONS).toHaveLength(132);
+    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(132);
+    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(132);
     for (const id of hourlyIds) {
       expect(ALL_LESSONS.filter((l) => l.id === id)).toHaveLength(1);
     }
@@ -39,5 +39,6 @@ describe('Rhea hourly pack lessons 2026-12-29', () => {
     expect(getLessonById('advanced-90')?.titleEn).toContain('Body Paragraph');
     expect(getLessonById('advanced-91')?.titleEn).toContain('Self-Correct');
     expect(getLessonById('advanced-92')?.titleEn).toContain('Quantifiers');
+    expect(getLessonById('advanced-93')?.titleEn).toContain('Education Chunks');
   });
 });
