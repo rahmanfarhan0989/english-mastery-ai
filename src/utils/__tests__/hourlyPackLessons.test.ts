@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_LESSONS, getLessonById } from '../../data/curriculum';
 
-const hourlyIds = Array.from({ length: 19 }, (_, i) => `advanced-${70 + i}`);
+const hourlyIds = Array.from({ length: 20 }, (_, i) => `advanced-${70 + i}`);
 
 describe('Rhea hourly pack lessons 2026-12-29', () => {
-  it('adds 19 unique lessons for a 127 lesson library', () => {
-    expect(ALL_LESSONS).toHaveLength(127);
-    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(127);
-    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(127);
+  it('adds 20 unique lessons for a 128 lesson library', () => {
+    expect(ALL_LESSONS).toHaveLength(128);
+    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(128);
+    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(128);
     for (const id of hourlyIds) {
       expect(ALL_LESSONS.filter((l) => l.id === id)).toHaveLength(1);
     }
@@ -35,5 +35,6 @@ describe('Rhea hourly pack lessons 2026-12-29', () => {
     expect(getLessonById('advanced-86')?.titleEn).toContain('Connected Speech');
     expect(getLessonById('advanced-87')?.titleEn).toContain('Drop the Extra Word');
     expect(getLessonById('advanced-88')?.titleEn).toContain('Sentence Completion');
+    expect(getLessonById('advanced-89')?.titleEn).toContain('Matching Information');
   });
 });
