@@ -14726,6 +14726,33 @@ const hourlyPackLessons: LessonContent[] = ([
     reorderWords: ['fix', 'Small', 'keep', 'going', 'and'],
     reorderAnswer: ['Small', 'fix', 'and', 'keep', 'going'],
   },
+  {
+    id: 'advanced-92', courseId: 'advanced', order: 92,
+    titleEn: 'Grammar Quantifiers: A Few vs Few — Small A, Opposite Meaning',
+    titleBn: 'Grammar Quantifiers: A Few vs Few, Chhoto A-te Meaning Ulta',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Koto ache bolte gele Bangla-te koyekta / ektu bollei hoy, kintu English-e a few ar few ek na. A thakle kichu ache, cholbe; a na thakle pray nai, kom bole kharap lagche. Ekta chhoto a puro feeling ulta kore dey, tai IELTS Writing ar Speaking-e eta khub important.',
+    whenToUseEn: 'Use this to say a small amount is enough, or almost none and not enough, without flipping your meaning.',
+    structure: '2 question test: 1 Noun gona jay? Gona gele few family (friends, books, minutes), gona na gele little family (time, money, water, work). 2 Feeling positive na negative? A few / a little = kichu ache, enough. Few / little = pray nai, not enough. Tai age noun, tarpor a lagbe kina decide koro.',
+    rulesBn: ['A few + plural countable noun: a few questions, a few clients. A little + uncountable noun: a little time, a little help. A few time ba a little friends hobe na.', 'A few / a little positive: kichu ache, kaj cholbe. I have a few ideas mane idea ache. I have a little time mane ektu somoy ache, help korte parbo.', 'Few / little negative: pray nai. Few people came mane lok pray ashei nai. We have little time mane somoy pray nai, hurry koro.', 'Only jog korle chhoto bhab aro joralo hoy: only a few students, only a little money. Kintu a bad dile meaning aro negative hoye jay.', 'IELTS Writing-e careful claim: many people, a few countries, little evidence — quantifier diye bolo kotota, sobai / sobsomoy bolbe na.'],
+    wrong: 'I have a few time, so I can help you. Few friends helped me, so I was happy.',
+    right: 'I have a little time, so I can help you. A few friends helped me, so I was happy. But we had little money, so we walked home.',
+    mistakeNoteBn: 'Mistake notebook: 2 bhul alada rakho — noun bhul (a few time) ar feeling bhul (few friends helped me, happy). Lekhar age noun-er niche C ba U likho, tarpor nijeke jigges koro: kichu ache, na pray nai?',
+    examples: [
+      { en: 'I have a few questions about the report.', bn: 'Questions gona jay, kichu question ache — positive.' },
+      { en: 'Few students understood the lesson, so the teacher explained it again.', bn: 'Pray keu bujhe nai — negative, tai abar bojhate holo.' },
+      { en: 'We still have a little time before the call.', bn: 'Time gona jay na, ektu ache — cholbe.' },
+      { en: 'There is little evidence for that claim.', bn: 'Evidence pray nai — IELTS Writing-e careful claim.' },
+    ],
+    taskMode: 'writing',
+    taskBn: 'Niche 4-ta gap-e a few / few / a little / little boshao, karon shoho: 1 I need ___ help with this form. (kichu help holei cholbe) 2 ___ people joined the meeting, so we cancelled it. (pray keu ashe nai) 3 She has ___ close friends and she is happy with them. 4 We have ___ time left, so hurry. Tarpor nijer 2 sentence likho: ekta a few diye, ekta a little diye.',
+    taskEn: 'Choose a few, few, a little or little for four gaps, then write two sentences of your own.',
+    sampleAnswer: '1 a little help (uncountable, some is enough). 2 Few people (countable, almost none). 3 a few close friends (countable, positive). 4 little time (uncountable, almost none). Own: I have a few clients this month. I need a little more practice every day.',
+    mcqPrompt: '"I have a little time" mane ki?',
+    mcqOptions: ['Somoy pray nai, hurry koro', 'Ektu somoy ache, kaj cholbe', 'Onek somoy ache'], mcqAnswer: 'Ektu somoy ache, kaj cholbe',
+    fillPrompt: 'Gap-e boshao: I have ___ questions. (a few / a little)', fillAnswer: 'a few',
+    reorderWords: ['meaning', 'Small', 'opposite', 'A'], reorderAnswer: ['Small', 'A', 'opposite', 'meaning'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
