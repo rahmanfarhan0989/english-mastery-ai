@@ -1,10 +1,53 @@
-export function speakText(text: string, rate = 0.95): void {
+const NATURAL_VOICE_HINTS = [
+  'google uk english female',
+  'google us english',
+  'microsoft aria',
+  'microsoft jenny',
+  'microsoft sonia',
+  'samantha',
+  'karen',
+  'moira',
+  'natural',
+  'neural',
+];
+
+/** Prefer a natural-sounding English voice when the browser offers one. */
+function pickEnglishVoice(): SpeechSynthesisVoice | undefined {
+  const voices = window.speechSynthesis.getVoices();
+  const english = voices.filter((voice) => voice.lang.toLowerCase().startsWith('en'));
+  if (english.length === 0) return undefined;
+  const scored = english
+    .map((voice) => {
+      const name = voice.name.toLowerCase();
+      const hintIndex = NATURAL_VOICE_HINTS.findIndex((hint) => name.includes(hint));
+      let score = hintIndex === -1 ? 0 : NATURAL_VOICE_HINTS.length - hintIndex;
+      if (voice.lang.toLowerCase().startsWith('en-gb')) score += 2;
+      if (voice.lang.toLowerCase().startsWith('en-us')) score += 1;
+      return { voice, score };
+    })
+    .sort((a, b) => b.score - a.score);
+  return scored[0]?.voice;
+}
+
+export function speakText(text: string, rate = 1): void {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
   window.speechSynthesis.cancel();
   const utter = new SpeechSynthesisUtterance(text);
-  utter.lang = 'en-US';
+  const voice = pickEnglishVoice();
+  if (voice) {
+    utter.voice = voice;
+    utter.lang = voice.lang;
+  } else {
+    utter.lang = 'en-GB';
+  }
   utter.rate = rate;
+  utter.pitch = 1;
   window.speechSynthesis.speak(utter);
+}
+
+export function stopSpeaking(): void {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
 }
 
 export function isSpeechRecognitionSupported(): boolean {

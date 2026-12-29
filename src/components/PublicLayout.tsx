@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import {
   BookOpen,
@@ -26,6 +26,7 @@ const LEARN_SUBMENU = [
 ];
 
 const PRACTICE_SUBMENU = [
+  { to: '/#maya-teacher', label: 'Maya Teacher (Voice + Writing)' },
   { to: '/practice', label: 'AI Chat Coach & Debate Arena' },
   { to: '/skills', label: 'Career, Marketing & Sales' },
   { to: '/live', label: 'Live Speaking Rooms' },
@@ -67,6 +68,19 @@ export const PublicLayout: React.FC = () => {
   );
 
   const [mobileOpen, setMobileOpen] = useState(false);
+
+  // Hash links (e.g. /#maya-teacher) scroll to the section after navigation.
+  useEffect(() => {
+    if (!location.hash) return;
+    const target = document.querySelector(location.hash);
+    if (target) {
+      const timer = window.setTimeout(
+        () => target.scrollIntoView({ behavior: 'smooth', block: 'start' }),
+        60,
+      );
+      return () => window.clearTimeout(timer);
+    }
+  }, [location.hash, location.pathname]);
   const [openMenu, setOpenMenu] = useState<'learn' | 'practice' | 'ielts' | null>(null);
   const [mobileAccordion, setMobileAccordion] = useState<'learn' | 'practice' | 'ielts' | null>(null);
 

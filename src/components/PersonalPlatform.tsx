@@ -84,6 +84,13 @@ export const PersonalPlatform: React.FC = () => {
   const [note, setNote] = useState('');
   const [baselineLevel, setBaselineLevel] = useState('');
 
+  // Maya Teacher saves corrections into the same notebook storage.
+  useEffect(() => {
+    const reload = () => setState(loadState());
+    window.addEventListener('em-personal-platform-updated', reload);
+    return () => window.removeEventListener('em-personal-platform-updated', reload);
+  }, []);
+
   useEffect(() => {
     try {
       window.localStorage.setItem(PERSONAL_PLATFORM_STORAGE_KEY, JSON.stringify(state));

@@ -9,6 +9,7 @@ import {
   GraduationCap,
   Library,
   MessageCircle,
+  Mic,
   PlayCircle,
   RefreshCw,
   Sparkles,
@@ -16,6 +17,7 @@ import {
   Zap,
 } from 'lucide-react';
 import { PersonalPlatform } from '../../components/PersonalPlatform';
+import { MayaTeacher } from '../../components/MayaTeacher';
 import { useApp } from '../../context/AppContext';
 import { ALL_LESSONS } from '../../data/curriculum';
 import {
@@ -100,6 +102,9 @@ export const AppHomePage: React.FC = () => {
             <Link to="/my-learning" className="btn-glass">
               <Library className="h-5 w-5" /> Lesson Library
             </Link>
+            <a href="#maya-teacher" className="btn-glass">
+              <Mic className="h-5 w-5" /> Maya Teacher
+            </a>
           </div>
           <p className="mt-4 text-xs font-semibold text-teal-50/70">
             Next step: {primaryCta.label} · Level:{' '}
@@ -139,6 +144,8 @@ export const AppHomePage: React.FC = () => {
           );
         })}
       </section>
+
+      <MayaTeacher />
 
       <PersonalPlatform />
 

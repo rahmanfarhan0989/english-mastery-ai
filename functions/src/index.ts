@@ -14,3 +14,5 @@ export type PlanTier = keyof typeof DAILY_AI_LIMITS;
 export function canUseAiFeature(plan: PlanTier, usedToday: number): boolean {
   return usedToday < DAILY_AI_LIMITS[plan];
 }
+
+export { handleTeacherChat } from './teacherChat';

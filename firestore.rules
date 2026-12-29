@@ -40,6 +40,29 @@ service cloud.firestore {
       allow create: if request.auth != null && request.resource.data.uid == request.auth.uid;
     }
 
+    // Maya Teacher bridge queue: website -> Maya (Muse side) -> reply.
+    // A signed-in owner may create a pending message and read their own.
+    // Clients can never write a reply; Maya's side uses Admin SDK access
+    // (service account in secure setup, never in the repo/frontend).
+    match /teacherMessages/{messageId} {
+      allow read: if request.auth != null && resource.data.uid == request.auth.uid;
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.mode in ['speaking', 'writing']
+        && request.resource.data.message is string
+        && request.resource.data.message.size() > 0
+        && request.resource.data.message.size() <= 2000
+        && request.resource.data.promptQuestion is string
+        && request.resource.data.promptQuestion.size() <= 500
+        && request.resource.data.status == 'pending'
+        && request.resource.data.reply == ''
+        && request.resource.data.repliedAt == null
+        && request.resource.data.keys().hasOnly(
+          ['uid', 'mode', 'message', 'promptQuestion', 'status', 'reply', 'createdAt', 'repliedAt']
+        );
+      allow update, delete: if false;
+    }
+
     // Subscriptions managed only by server-side Cloud Functions
     match /subscriptions/{uid} {
       allow read: if isOwner(uid);
