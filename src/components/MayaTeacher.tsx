@@ -20,10 +20,14 @@ import { useApp } from '../context/AppContext';
 import { askMayaTeacher } from '../services/teacherService';
 import { isBridgeConfigured, watchTeacherReply } from '../services/teacherBridge';
 import {
+  getPreferredVoiceName,
   isSpeechRecognitionSupported,
+  listEnglishVoices,
+  setPreferredVoiceName,
   speakText,
   startSpeechRecognition,
   stopSpeaking,
+  type EnglishVoiceOption,
 } from '../utils/speech';
 
 interface ChatMessage {
@@ -72,6 +76,8 @@ export const MayaTeacher: React.FC = () => {
   const [isListening, setIsListening] = useState(false);
   const [isSending, setIsSending] = useState(false);
   const [voiceOn, setVoiceOn] = useState(true);
+  const [voiceOptions, setVoiceOptions] = useState<EnglishVoiceOption[]>([]);
+  const [preferredVoice, setPreferredVoice] = useState('');
   const [micNote, setMicNote] = useState('');
   const [messages, setMessages] = useState<ChatMessage[]>(() => [
     msg(
@@ -95,6 +101,16 @@ export const MayaTeacher: React.FC = () => {
       stopSpeaking();
       unsubscribers.forEach((unsubscribe) => unsubscribe());
     };
+  }, []);
+
+  useEffect(() => {
+    const loadVoices = () => {
+      setVoiceOptions(listEnglishVoices());
+      setPreferredVoice(getPreferredVoiceName());
+    };
+    loadVoices();
+    window.speechSynthesis?.addEventListener?.('voiceschanged', loadVoices);
+    return () => window.speechSynthesis?.removeEventListener?.('voiceschanged', loadVoices);
   }, []);
 
   useEffect(() => {
@@ -275,6 +291,37 @@ export const MayaTeacher: React.FC = () => {
           >
             {voiceOn ? <Volume2 className="h-4 w-4" /> : <VolumeX className="h-4 w-4" />}
             Maya voice {voiceOn ? 'on' : 'off'}
+          </button>
+        </div>
+
+        <div className="mt-3 flex flex-wrap items-center gap-2">
+          <label className="text-xs font-extrabold text-teal-950 dark:text-teal-50" htmlFor="maya-voice-picker">
+            Maya voice choose koro
+          </label>
+          <select
+            id="maya-voice-picker"
+            value={preferredVoice}
+            onChange={(event) => {
+              setPreferredVoice(event.target.value);
+              setPreferredVoiceName(event.target.value);
+            }}
+            className="min-h-[48px] max-w-full rounded-full border border-teal-900/15 bg-white/80 px-4 text-sm font-bold text-teal-950 dark:border-white/15 dark:bg-slate-900 dark:text-teal-50"
+          >
+            <option value="">Auto — most natural voice</option>
+            {voiceOptions.map((voice) => (
+              <option key={`${voice.name}-${voice.lang}`} value={voice.name}>
+                {voice.label}
+              </option>
+            ))}
+          </select>
+          <button
+            type="button"
+            onClick={() =>
+              speakText('Assalamu alaikum Tasfiqur. I am Maya, your English teacher. Let us practise speaking together, one small step at a time.')
+            }
+            className="btn-ghost !min-h-[48px] !px-4 text-sm"
+          >
+            <Volume2 className="h-4 w-4" /> Voice test shuno
           </button>
         </div>
 
