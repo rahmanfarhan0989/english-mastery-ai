@@ -14834,6 +14834,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: Yesterday I ___ late and watched a video. (worked / work)', fillAnswer: 'worked',
     reorderWords: ['sound', 'last', 'the', 'Listen', 'to'], reorderAnswer: ['Listen', 'to', 'the', 'last', 'sound'],
   },
+  {
+    id: 'advanced-96', courseId: 'advanced', order: 96,
+    titleEn: 'Bangla Mistake Fix: One of My Friends Is — Plural Noun, Singular Verb',
+    titleBn: 'Bangla Mistake Fix: One of My Friends Is — Noun Plural, Verb Singular',
+    isFree: true, isReady: true,
+    whenToUseBn: 'One of my friend is a teacher — ei ek sentence-e dui bhul thakte pare. Group theke ekjon choose korle noun plural hobe, kintu verb singular. IELTS Speaking/Writing ar client call-e nijer team, client, friend niye bolte giye ei bhul khub common.',
+    whenToUseEn: 'Use one of + plural noun + singular verb when you pick one person or thing from a group.',
+    structure: 'Formula: One of + plural noun (friends / students / clients) + singular verb (is / was / has / lives / works). Real subject holo One, friends na. Same family: Each of the students has..., Every student has..., Everyone is... — each/every/everyone-o singular.',
+    rulesBn: ['Age group, tarpor ekjon: friends onek, tader moddhe one. Tai noun-e s thakbe: one of my friends, kokhono one of my friend na.', 'Verb One-er sathe milbe: One of my friends is a teacher. Friends dekhe are bolbe na, nearest noun verb decide kore na.', '2-second finger test: of my friends ongsho angul diye dhako. Baki thake One ... is. Shunte thik lagle verb thik ache.', 'Present simple-e singular verb-e s ashe: One of my clients lives in London. One of the students works hard. Lives/works-e s mane subject singular.', 'Each of / every / everyone-o ek-i family: Each of the boys has a book. Every client needs a report. Everyone is ready. Egulor poreo plural verb na.'],
+    wrong: 'One of my friend are a teacher. Each of the students have a book. Everyone are ready.',
+    right: 'One of my friends is a teacher. Each of the students has a book. Everyone is ready.',
+    mistakeNoteBn: 'Mistake notebook: One of dekhlei 2 check — noun-e s ache to? verb singular to? Nijer 3 ta bhul sentence likhe finger test diye thik koro.',
+    examples: [
+      { en: 'One of my friends lives in Chattogram.', bn: 'Friends plural, lives singular — subject One.' },
+      { en: 'One of our clients has a new website.', bn: 'Clients plural, has singular.' },
+      { en: 'Each of the students has a notebook.', bn: 'Each singular, tai has.' },
+      { en: 'Every report needs a clear title.', bn: 'Every + singular noun + singular verb needs.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'Nijer life niye 4 sentence mukhe bolo ar likho: 2 ta One of my friends/clients is/has/lives diye, 1 ta Each of diye, 1 ta Everyone is diye. Protekta finger test diye check koro.',
+    taskEn: 'Say and write four sentences about your life using one of, each of and everyone, then finger-test each verb.',
+    sampleAnswer: 'One of my friends is a teacher. One of my clients has a small shop in Chattogram. Each of my students has a notebook. Everyone is ready for the class.',
+    mcqPrompt: 'Sothik sentence konta?',
+    mcqOptions: ['One of my friend is a doctor.', 'One of my friends are a doctor.', 'One of my friends is a doctor.'], mcqAnswer: 'One of my friends is a doctor.',
+    fillPrompt: 'Gap-e boshao: Each of the students ___ a book. (has / have)', fillAnswer: 'has',
+    reorderWords: ['friends', 'my', 'of', 'One', 'is', 'here'], reorderAnswer: ['One', 'of', 'my', 'friends', 'is', 'here'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
