@@ -14942,6 +14942,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: Conclusion-e notun ___ ana jabe na, body-te ja ache tai abar bolo. (idea / word)', fillAnswer: 'idea',
     reorderWords: ['position', 'Same', 'idea', 'no', 'new'], reorderAnswer: ['Same', 'position', 'no', 'new', 'idea'],
   },
+  {
+    id: 'advanced-100', courseId: 'advanced', order: 100,
+    titleEn: 'IELTS Speaking Past vs Now: Same Action, Two Times',
+    titleBn: 'IELTS Speaking Past vs Now: Ek Kaj, Dui Somoy',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Speaking Part 1/3-te change question ashe: childhood vs now, shopping/family/communication age kemon chilo ekhon kemon. Answer lomba na, clear compare lagbe: same action, dui somoy.',
+    whenToUseEn: 'Answer change questions by comparing the same action in the past and now, with the right tense for each time.',
+    structure: '5 move: 1) Direct answer: It has changed a lot / a little. 2) Then: used to + verb ba past simple. 3) Now: nowadays + present simple, change bojhate have/has changed. 4) Ekta real example: nijer family/town. 5) Opinion: better, worse, ba both. 30-45 second, tarpor tham.',
+    rulesBn: ['Same action dhore rakho: age ticket station-e kinte, ekhon online kene — compare clear. Majhkhane topic bodle felle (ticket theke hotel price) compare bhenge jay.', 'Used to + verb = ager habit ja ekhon nai: People used to write letters. Be used to + -ing = obbhash ache: I am used to waking early. Dui ta alada, mix koro na.', 'Tense-er kaj alada: past simple = sesh somoy, present perfect = ekhon porjonto change (Prices have risen), present simple = ekhonkar habit.', 'Na janle honestly bolo source: From what my parents describe... ba In my family... Boro history invent koro na, chhoto true example-i strong.', 'Sobai/sob somoy claim koro na: most people, usually, in many families — hedge korle answer biswasjoggo hoy.'],
+    wrong: 'I am used to go to the market with my father. Now mobile phones are expensive. (be used to bhul + topic switch, compare nai)',
+    right: 'Shopping has changed a lot. My parents used to buy everything at the local market, but nowadays we order many things online because it saves time. In my family, we still buy fresh fish in person, so it is a mix.',
+    mistakeNoteBn: 'Mistake notebook: prottek practice answer-e 3 check likho: same action ache? used to thik? now part-e present tense? Jeta miss, oita tick dao.',
+    examples: [
+      { en: 'Children used to play outside until dark, but now many spend their evenings on screens.', bn: 'Same action: khelar jayga, then vs now.' },
+      { en: 'Communication has become much faster. We used to wait days for a letter; now a message arrives in seconds.', bn: 'Present perfect change + used to habit.' },
+      { en: 'I am used to working on a laptop all day. (familiar now, not a past habit)', bn: 'Be used to + -ing, past habit na.' },
+      { en: 'From what my mother describes, families used to eat together every night, whereas now work schedules make that harder.', bn: 'Source honestly bola, invent na.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'Ekta topic nao: shopping, communication ba children playing. Age 4 line likho: direct answer, then (used to), now (nowadays), opinion. Tarpor na dekhe 30-45 second bolo, record koro. Sesh-e 3 check: same action, used to thik, now present tense.',
+    taskEn: 'Write four lines comparing then and now on one topic, then speak for 30-45 seconds without reading.',
+    sampleAnswer: 'Family time has changed a little. When I was a child, we used to eat dinner together almost every night. Nowadays, my work often finishes late, so we eat together mainly on Fridays. I think the change is a bit sad, but we still talk every day, so the connection is there.',
+    mcqPrompt: 'Kon sentence-e past habit thik ache?',
+    mcqOptions: ['I am used to go to school by bus.', 'I used to go to school by bus.', 'I use to going to school by bus.'], mcqAnswer: 'I used to go to school by bus.',
+    fillPrompt: 'Gap-e boshao: ___ , most people pay by phone instead of cash. (Nowadays / Yesterday)', fillAnswer: 'Nowadays',
+    reorderWords: ['action', 'Same', 'times', 'two'], reorderAnswer: ['Same', 'action', 'two', 'times'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
