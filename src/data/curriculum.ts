@@ -14861,6 +14861,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: Each of the students ___ a book. (has / have)', fillAnswer: 'has',
     reorderWords: ['friends', 'my', 'of', 'One', 'is', 'here'], reorderAnswer: ['One', 'of', 'my', 'friends', 'is', 'here'],
   },
+  {
+    id: 'advanced-97', courseId: 'advanced', order: 97,
+    titleEn: 'IELTS Listening Short Answer: Question Word Decides, Shortest Answer Wins',
+    titleBn: 'IELTS Listening Short Answer: Question Word-i Map, Chhoto Answer-i Mark',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Short Answer question-e sentence frame thake na, tai oneke full sentence ba extra word likhe mark haray. Asol kaj shohoj: question word bole dey ki shunte hobe, ar answer hobe shona word diye shobcheye chhoto kore, limit-er bhetore.',
+    whenToUseEn: 'Use the question word to predict the fact type, then write the shortest answer in the speaker words inside the word limit.',
+    structure: '3-step: 1) Limit circle koro (NO MORE THAN TWO WORDS AND/OR A NUMBER). 2) Question word + specific word underline: Where = place, How many = number, Which TWO = 2 alada item. 3) Answer chhoto: the/a bad, speaker-er word, spelling + plural check.',
+    rulesBn: ['Limit target na, maximum: 2 word limit mane 1 word holeo cholbe. The/a-o word hishebe count hoy — the city museum 3 word, city museum 2 word.', 'Question word-i map: What time = time, Where = place, How much = price, How = method/transport. Audio shurur age pashe likho ki type answer ashbe.', 'Specific word underline koro: this year, for members, on Sundays — speaker 2-3 ta same type fact bolbe, specific word-i bole konta answer.', 'Nijer word na, speaker-er word: speaker deposit bolle deposit likho, payment likhle mark nai. Synonym bujhleo answer shona word-ei.', 'Which TWO/THREE hole prottek item alada number-e alada answer. Ar no need to / provided / not any more shunle oi item bad — list trap ekhanei.'],
+    wrong: 'Question: Where does the tour start? Answer: The tour starts at the city museum. (full sentence + limit cross)',
+    right: 'Answer: city museum (2 word, speaker-er word, limit-er bhetore).',
+    mistakeNoteBn: 'Mistake notebook: prottek practice-e 3 check likho — limit cross korlam? the/a extra dilam? spelling/plural thik? Bhul hole karon shoho likho.',
+    examples: [
+      { en: 'Q: What time do the gates open? A: 9.30', bn: 'What time = time predict, number digit-e likhle safe.' },
+      { en: 'Q: How much is a ticket for members? A: 4 pounds', bn: 'For members specific — non-member price trap.' },
+      { en: 'Q: Which TWO things should visitors bring? A: (1) passport (2) photo', bn: 'TWO mane 2 alada answer, ek line-e 2 ta na.' },
+      { en: 'Q: Where can visitors collect maps? A: information desk', bn: 'Collect question-e, speaker pick up bolte pare — paraphrase shuno, answer shona word.' },
+    ],
+    taskMode: 'listening',
+    taskBn: 'Nijer banano 5 short-answer question likho (What time / Where / How much / How many / Which TWO). Protekta-r pashe predict type + specific word underline koro, tarpor 2-word limit-e answer sajao. Ekta-te ichha kore the diye bhul kore thik koro.',
+    taskEn: 'Write five short-answer questions, predict each answer type, underline the specific word, and answer each inside a two-word limit.',
+    sampleAnswer: 'What time does the class start? 10.30. Where is the class? Room 204. How much is the book? 12 pounds. How many students joined? 25. Which TWO things do I bring? (1) notebook (2) pen. Each answer uses the speaker words, no extra the, inside the limit.',
+    mcqPrompt: 'Limit NO MORE THAN TWO WORDS. Speaker: collect it from the information desk. Best answer konta?',
+    mcqOptions: ['the information desk', 'information desk', 'collect the map'], mcqAnswer: 'information desk',
+    fillPrompt: 'Gap-e boshao: Which TWO items = ___ alada answer, prottekta alada number-e. (2 / 1)', fillAnswer: '2',
+    reorderWords: ['word', 'Question', 'decides', 'answer', 'the', 'type'], reorderAnswer: ['Question', 'word', 'decides', 'the', 'answer', 'type'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
