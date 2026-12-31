@@ -15212,6 +15212,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: It ___ on the city. Boro city-te rent beshi, chhoto town-e kom.', fillAnswer: 'depends',
     reorderWords: ['to', 'tend', 'People', 'save'], reorderAnswer: ['People', 'tend', 'to', 'save'],
   },
+  {
+    id: 'advanced-110', courseId: 'advanced', order: 110,
+    titleEn: 'Grammar Used To vs Be Used To: Past Habit or Familiar Now',
+    titleBn: 'Grammar Used To vs Be Used To: Past Habit or Familiar Now',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Tin ta form dekhte ek rokom, mane alada. Used to mane age kortam ekhon kori na. Be used to mane ovvas ache, normal lage. Get used to mane ovvas hocche, aste aste normal hocche.',
+    whenToUseEn: 'Three look-alike forms, three meanings: past habit, familiar now, becoming familiar.',
+    structure: '3 box: 1 used to + base verb = age sotti chilo, ekhon na. 2 be used to + -ing ba noun = ovvas ache. 3 get used to + -ing ba noun = ovvas hocche.',
+    rulesBn: ['Used to-er pore base verb: I used to play. Used to playing hobe na.', 'Be/get used to-er pore -ing ba noun: I am used to waking up early. I am used to wake up hobe na, karon ekhane to holo preposition.', 'Present habit-e used to na: I usually wake up at 6. I use to wake up bhul.', 'Question/negative-e did ashle d chole jay: Did you use to play? I did not use to like coffee.', 'Age kar word ta dekho: age kichu na thakle past habit, be thakle ovvas ache, get thakle ovvas hocche.'],
+    wrong: 'I am used to wake up early, and when I was a child I use to play cricket every day.',
+    right: 'I am used to waking up early now. When I was a child, I used to play cricket almost every day, but now I rarely play.',
+    mistakeNoteBn: 'Mistake notebook: used to likhlei pashe likho past habit na ovvas. Verb-er form tai proof: base verb hole past, -ing hole ovvas.',
+    examples: [
+      { en: 'I used to live in a village, but now I live in Chattogram.', bn: 'Age gram-e thaktam, ekhon na. Past habit/state.' },
+      { en: 'I am used to the traffic in this city.', bn: 'Traffic-e ovvas ache, normal lage.' },
+      { en: 'I am getting used to speaking English on client calls.', bn: 'Ovvas hocche, ekhono process cholche.' },
+      { en: 'Did you use to walk to school?', bn: 'Did ashle use to, d nai.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: '3 ta sentence bolo: 1) Chhoto belay ja korte ekhon koro na — used to diye. 2) Ekhon ja normal lage — I am used to diye. 3) Ja ovvas hocche — I am getting used to diye.',
+    taskEn: 'Say three sentences: a past habit with used to, a familiar thing with be used to, and a becoming-familiar thing with get used to.',
+    sampleAnswer: 'I used to play cricket every afternoon, but now I work in the afternoon. I am used to working on a computer for long hours. I am getting used to speaking English with clients, and it feels easier every week.',
+    mcqPrompt: 'Which sentence is correct?',
+    mcqOptions: ['I am used to wake up early.', 'I used to waking up early as a child.', 'I am used to waking up early.'], mcqAnswer: 'I am used to waking up early.',
+    fillPrompt: 'Gap-e boshao: I used to ___ football every Friday, but now I do not.', fillAnswer: 'play',
+    reorderWords: ['used', 'am', 'I', 'to', 'noise', 'the'], reorderAnswer: ['I', 'am', 'used', 'to', 'the', 'noise'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
