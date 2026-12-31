@@ -15374,6 +15374,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Signpost boshao: ___ this is done, the material is heated. (ager stage shesh hole)', fillAnswer: 'Once',
     reorderWords: ['arrows', 'the', 'follow', 'first'], reorderAnswer: ['follow', 'the', 'arrows', 'first'],
   },
+  {
+    id: 'advanced-116', courseId: 'advanced', order: 116,
+    titleEn: 'IELTS Reading Matching Sentence Endings: Grammar Cuts, Passage Decides',
+    titleBn: 'IELTS Reading Matching Sentence Endings: Grammar Bad Dey, Passage-i Final',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Sentence-er prothom ordhek deya thake, shesh ordhek list theke bachhte hoy. List-e ending beshi thake, koyekta use-i hobe na. Shudhu grammar mile gelei answer na, passage ja bole shetai answer.',
+    whenToUseEn: 'Use grammar to cross out endings that cannot attach, then let the passage meaning choose between the survivors.',
+    structure: '3 step: 1 Age shob beginning poro, prottekta passage-er order-e thake, tai answer-o por por paba. 2 Beginning-er shesh word dekhe grammar diye impossible ending bad dao: because-er pore full clause, to-er pore verb, a-er pore singular noun. 3 Baki 2-3 tar moddhe passage-er jayga khuje nijer word-e ending ta age bolo, tarpor list-e shei mane-r ending nao.',
+    rulesBn: ['Grammar shudhu bad deyar kaj kore, choose korar na. 2-3 ta ending grammar-e milbei, passage-i final.', 'Passage-er word hubohu repeat kora ending onek somoy trap: word same, kintu subject ba mane alada.', 'True kintu onno jaygar kotha: ending ta passage-e sotti, kintu ei beginning-er jonno na, taholeo bhul.', 'Not X but Y, rather than, instead of dekhle sabdhan: X ta rejected idea, ending-e shetai trap hishebe thake.', 'Ekta ending ekbar-i use hoy. Dui beginning-e ek-i ending lagle bujho ekta bhul hocche, use kora letter kete dao.'],
+    wrong: 'Ending list age pore prottekta boshanor cheshta kora, grammar millei tick deya, ar passage-er word repeat dekhlei sheta neya.',
+    right: 'Beginning age pora, grammar diye bad deya, passage-e jayga khuje nijer word-e shesh ta bola, tarpor mane miliye ending neya.',
+    mistakeNoteBn: 'Mistake notebook: matching sentence endings-e bhul hole likho konta chilo: grammar-fit trap, word-repeat trap, na true-but-onno-jayga. Porer practice-e shei trap ta age khujo.',
+    examples: [
+      { en: 'Beginning: "The library stayed open later because..." Ending must be a full clause: "students needed a quiet place to study."', bn: 'Because-er pore subject+verb lagbe, shudhu noun phrase cholbe na.' },
+      { en: 'Beginning: "The new bridge was built to..." Ending: "carry heavy trucks safely."', bn: 'To-er pore verb: carry, carrying ba carried na.' },
+      { en: 'Passage: "Costs fell by half, but crime stayed the same." Trap ending: "crime fell by half."', bn: 'Word repeat, kintu subject bodle geche: fell by half costs-er, crime-er na.' },
+      { en: 'Passage: "He chose the train, not the bus, to save money." Correct ending keeps the train and the reason.', bn: 'Not the bus rejected idea, ending-e bus nile trap-e porla.' },
+    ],
+    taskMode: 'reading',
+    taskBn: 'Nijer 3 ta beginning banao GBP audit niye, jemon: "The profile lost calls because...", "We added photos to...", "The owner decided to..." Tarpor 5 ta ending lekho, 2 ta trap shoho. Ekdin pore nije match koro: age grammar diye bad, tarpor mane.',
+    taskEn: 'Write three sentence beginnings about a GBP audit and five endings including two traps, then match them the next day using grammar first, meaning second.',
+    sampleAnswer: 'The profile lost calls because the phone number was wrong. We added photos to show real work. The owner decided to reply to every review.',
+    mcqPrompt: 'Beginning: "The course was moved online because..." Which ending can follow grammatically?',
+    mcqOptions: ['the main hall needed repair', 'to save money', 'a cheaper option'], mcqAnswer: 'the main hall needed repair',
+    fillPrompt: 'Rule ta puron koro: Grammar cuts, passage ___ . (shesh siddhanto ke ney?)', fillAnswer: 'decides',
+    reorderWords: ['decides', 'passage', 'grammar', 'cuts'], reorderAnswer: ['grammar', 'cuts', 'passage', 'decides'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
