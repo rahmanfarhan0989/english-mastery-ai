@@ -15131,6 +15131,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: phone-e "oh-one-seven, double five" = ___ (digit-e likho)', fillAnswer: '01755',
     reorderWords: ['letter', 'Write', 'by', 'letter'], reorderAnswer: ['Write', 'letter', 'by', 'letter'],
   },
+  {
+    id: 'advanced-107', courseId: 'advanced', order: 107,
+    titleEn: 'IELTS Reading Yes/No/Not Given: Whose View Is It',
+    titleBn: 'IELTS Reading Yes/No/Not Given: Kar Motamot',
+    isFree: true, isReady: true,
+    whenToUseBn: 'True/False/Not Given fact check kore, kintu Yes/No/Not Given writer-er motamot check kore. Onno karo kotha writer-er motamot bole dhore nile answer bhul hobe.',
+    whenToUseEn: 'Yes/No/Not Given checks the writer view or claim, not facts and not another person opinion quoted in the text.',
+    structure: '3 step: 1 Kar kotha? Writer nije, na critic/researcher? 2 Writer agree koreche kina dekho: however, rightly, should, sadly signal. 3 Same view YES, opposite view NO, writer bole-i nai NOT GIVEN.',
+    rulesBn: ['Instruction poro age: views/claims of the writer likha thakle YES/NO/NOT GIVEN, TRUE/FALSE likhbe na.', 'Passage-e onno karo motamot ashle seta tar-i. Writer jodi rightly bole ba agree kore, tokhon seta writer-er-o. Writer chup thakle NOT GIVEN.', 'NO mane writer ulta motamot diyeche, proman ache. Shudhu khuje pai nai mane NO na, NOT GIVEN hote pare.', 'Nijer gyan ba nijer motamot use korbe na. Tumi agree korleo writer disagree korle answer NO.', 'Answer passage order-e ashe. Ekta statement-er proof pele porer ta tar pore khujo, ager jaygay fire jabe na.'],
+    wrong: 'Critics say the plan is useless, so writer thinks it is useless: YES. Writer never gave that view.',
+    right: 'Critics say it is useless, but the writer says it deserves more time. Statement: writer thinks it is useless: NO.',
+    mistakeNoteBn: 'Mistake notebook: prottek bhul-e likho kar motamot chilo — writer, critic, researcher. Kar kotha bhul dhora-i ei type-er main trap.',
+    examples: [
+      { en: 'Some shop owners call the new market a failure. In my view, it simply needs one more year.', bn: 'Writer failure mane na, aro time chay. Failure statement-e NO.' },
+      { en: 'As Dr Rahman rightly argues, small classes help shy students speak.', bn: 'Rightly mane writer Dr Rahman-er sathe agree. Tai YES hote pare.' },
+      { en: 'Critics dislike the bus plan. The writer reports their words and moves on.', bn: 'Writer nijer motamot dey nai. Tai NOT GIVEN.' },
+      { en: 'Sadly, the library closed early. Cities should keep libraries open late.', bn: 'Sadly + should = writer-er motamot, library late khola uchit.' },
+    ],
+    taskMode: 'reading',
+    taskBn: 'Nijer banano 4 line poro: Critics say online classes are boring. I disagree: short live classes keep students awake. Statement 1: Writer thinks online classes are boring. Statement 2: Writer likes short live classes. Statement 3: Writer wants classes every day. YES/NO/NOT GIVEN dao, karon shoho.',
+    taskEn: 'Answer YES, NO or NOT GIVEN for three statements about the writer view and give the proof word.',
+    sampleAnswer: '1 NO: writer says I disagree. 2 YES: short live classes keep students awake. 3 NOT GIVEN: every day bola nai.',
+    mcqPrompt: 'Passage: Critics call the plan useless. The writer says it deserves more time. Statement: The writer thinks the plan is useless.',
+    mcqOptions: ['YES', 'NO', 'NOT GIVEN'], mcqAnswer: 'NO',
+    fillPrompt: 'Gap-e boshao: Writer nijer motamot dey nai, shudhu onner kotha report koreche = ___', fillAnswer: 'NOT GIVEN',
+    reorderWords: ['view', 'Whose', 'it', 'is'], reorderAnswer: ['Whose', 'view', 'is', 'it'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
