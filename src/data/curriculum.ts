@@ -15293,6 +15293,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: Could you send the photos ___ Friday morning?', fillAnswer: 'by',
     reorderWords: ['anything', 'I', 'did', 'miss'], reorderAnswer: ['did', 'I', 'miss', 'anything'],
   },
+  {
+    id: 'advanced-113', courseId: 'advanced', order: 113,
+    titleEn: 'Pronunciation TH Sounds: Think Is Air, This Is Buzz',
+    titleBn: 'Pronunciation TH Sounds: Think-e Hawa, This-e Buzz',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Bangla থ-te jihba daat-e lege hawa bondho hoy, tai think hoye jay tink, this hoye jay dis. English TH-te hawa bondho hoy na: jihbar matha daat-e halka chhuye hawa berote thake. Ek position, dui sound: voice off hole think, voice on hole this.',
+    whenToUseEn: 'Use one tongue position for both TH sounds: air only for think, air plus voice for this.',
+    structure: '3 step: 1 Jihbar matha uporer daat-er dhare halka rakho, ayna-te ektu dekha jabe. 2 Hawa ber koro, bondho koro na: thhh-ink, thhh-ree, thhh-ank. 3 Ek-i position-e gola-te voice on koro: this, the, they. Golay haat dile this-e buzz, think-e buzz nai.',
+    rulesBn: ['TH mane থ na: hawa atke gele t/d hobe (tink, dis). Hawa cholte thakle-i TH.', 'Voice off TH: think, three, thank, Thursday, month, health. Golay buzz nai.', 'Voice on TH: chhoto grammar word-e beshi: the, this, that, they, them, there. Majhkhane mother, weather, other.', 'Ayna check: think bolle jihbar matha ektu dekha jabe. Dekha na gele sink/tink hocche.', 'Pair diye practice: think/sink, three/tree, thank/tank, they/day. Age slow, tarpor normal speed-e sentence.'],
+    wrong: 'I tink dis is tree times better dan dat one, tank you.',
+    right: 'I think this is three times better than that one. Thank you for the help on Thursday.',
+    mistakeNoteBn: 'Mistake notebook: record-e tink/dis shunle likho hawa bondho hoyeche. Sink/zis shunle jihba daat-e ashe nai. Proti din 2 minute: 3 pair + 1 sentence record.',
+    examples: [
+      { en: 'I think this plan is better than the old one.', bn: 'Think voice off, this/than/the voice on. Ek sentence-e dui TH.' },
+      { en: 'Three of them are coming on Thursday.', bn: 'Three/Thursday voice off, them voice on.' },
+      { en: 'Thank you, that is exactly what I needed.', bn: 'Thank voice off, that voice on.' },
+      { en: 'My mother walks every day for her health.', bn: 'Mother voice on, health voice off sheshe.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'Ayna-r shamne 3 pair bolo: think/sink, three/tree, they/day. Tarpor record koro: I think this is the third time this month. Shune check koro: think-e buzz nai to? this-e buzz ache to? Tink/dis shunle slow kore abar.',
+    taskEn: 'Say three minimal pairs in a mirror, then record one sentence with both TH sounds and check the throat buzz.',
+    sampleAnswer: 'Think, not sink. Three, not tree. They, not day. I think this is the third time this month, and I thank them for their help.',
+    mcqPrompt: 'Which word has the voice-off TH, like think?',
+    mcqOptions: ['this', 'Thursday', 'they'], mcqAnswer: 'Thursday',
+    fillPrompt: 'Gap-e boshao: I ___ this is the right way. (mone kori)', fillAnswer: 'think',
+    reorderWords: ['this', 'think', 'I', 'better', 'is'], reorderAnswer: ['I', 'think', 'this', 'is', 'better'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
