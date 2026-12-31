@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_LESSONS, getLessonById } from '../../data/curriculum';
 
-const hourlyIds = Array.from({ length: 41 }, (_, i) => `advanced-${70 + i}`);
+const hourlyIds = Array.from({ length: 42 }, (_, i) => `advanced-${70 + i}`);
 
 describe('Rhea hourly pack lessons 2026-12-29', () => {
-  it('adds 41 unique lessons for a 149 lesson library', () => {
-    expect(ALL_LESSONS).toHaveLength(149);
-    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(149);
-    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(149);
+  it('adds 42 unique lessons for a 150 lesson library', () => {
+    expect(ALL_LESSONS).toHaveLength(150);
+    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(150);
+    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(150);
     for (const id of hourlyIds) {
       expect(ALL_LESSONS.filter((l) => l.id === id)).toHaveLength(1);
     }
@@ -57,5 +57,6 @@ describe('Rhea hourly pack lessons 2026-12-29', () => {
     expect(getLessonById('advanced-108')?.titleEn).toContain('Last Line Decides');
     expect(getLessonById('advanced-109')?.titleEn).toContain('Soft Opinion');
     expect(getLessonById('advanced-110')?.titleEn).toContain('Used To vs Be Used To');
+    expect(getLessonById('advanced-111')?.titleEn).toContain('City Transport Chunks');
   });
 });

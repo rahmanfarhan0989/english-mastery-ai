@@ -15239,6 +15239,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: I used to ___ football every Friday, but now I do not.', fillAnswer: 'play',
     reorderWords: ['used', 'am', 'I', 'to', 'noise', 'the'], reorderAnswer: ['I', 'am', 'used', 'to', 'the', 'noise'],
   },
+  {
+    id: 'advanced-111', courseId: 'advanced', order: 111,
+    titleEn: 'Vocabulary City Transport Chunks: Problem, Journey, Solution',
+    titleBn: 'Vocabulary City Transport Chunks: Problem, Journey, Solution',
+    isFree: true, isReady: true,
+    whenToUseBn: 'IELTS Writing/Speaking-e city, traffic, bus niye question ashei. Ek ek word na, chunk shikhle sentence natural hoy: heavy traffic, rely on public transport, ease congestion. Chattogram-er jam diyei practice hobe.',
+    whenToUseEn: 'Use transport chunks in three boxes: the problem, your daily journey, and the solution.',
+    structure: '3 box: 1 Problem: heavy traffic, traffic congestion, rush hour, get stuck in traffic. 2 Journey: commute to work, rely on public transport, affordable fares, buses run frequently. 3 Solution: invest in public transport, ease congestion, reduce car use.',
+    rulesBn: ['Traffic heavy ba light hoy, big/strong traffic hobe na: Heavy traffic near GEC Circle delays every bus.', 'Speaking-e get stuck in traffic natural, Writing-e traffic congestion formal: I got stuck in traffic. / Traffic congestion wastes working hours.', 'Rely on public transport — on miss koro na. Commute to work, kintu go to work-er moto commute mane regular jawa-asha.', 'Fare holo journey-r price, fine holo penalty: affordable fares, a rise in fares. Dui ta mix koro na.', 'Solution-e verb chunk: invest in public transport, ease congestion. Congestion uncountable, congestions hobe na.'],
+    wrong: 'There is big traffic in my city and people depend public transport because fare is cheap price.',
+    right: 'Heavy traffic is a daily problem in my city, especially during the rush hour. Many workers rely on public transport, so the city should invest in buses that run frequently at affordable fares. This would ease congestion and shorten the commute.',
+    mistakeNoteBn: 'Mistake notebook: transport sentence likhlei 3 check — heavy traffic likhecho? rely on-e on ache? fare/fine thik? Jeta miss, oita tick dao.',
+    examples: [
+      { en: 'I got stuck in traffic on my way home, so the journey took two hours.', bn: 'Speaking style: get stuck in traffic.' },
+      { en: 'Traffic congestion in the city centre wastes time and fuel every day.', bn: 'Writing style: traffic congestion.' },
+      { en: 'Students rely on public transport because the fares are affordable.', bn: 'Rely on + affordable fares.' },
+      { en: 'If buses ran more frequently, fewer people would drive, and this would ease congestion.', bn: 'Solution: run frequently + ease congestion.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: '3 box theke 1 ta kore chunk niye Chattogram niye 4 sentence bolo: 1 problem (heavy traffic ba rush hour), 1 journey (commute ba rely on), 1 solution (invest in ba ease congestion), 1 nijer opinion. Record kore shuno.',
+    taskEn: 'Speak four sentences about your city: one problem chunk, one journey chunk, one solution chunk, and your opinion.',
+    sampleAnswer: 'Heavy traffic is the biggest problem in my city during the rush hour. I commute by bus and often get stuck in traffic near the main road. Many people rely on public transport, but the buses do not run frequently enough. In my opinion, investing in better buses would ease congestion faster than building more roads.',
+    mcqPrompt: 'Which sentence is correct?',
+    mcqOptions: ['There is strong traffic today.', 'There is heavy traffic today.', 'There is big traffic today.'], mcqAnswer: 'There is heavy traffic today.',
+    fillPrompt: 'Gap-e boshao: Many students rely ___ public transport to reach college.', fillAnswer: 'on',
+    reorderWords: ['congestion', 'ease', 'would', 'buses', 'better'], reorderAnswer: ['better', 'buses', 'would', 'ease', 'congestion'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
