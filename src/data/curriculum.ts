@@ -15266,6 +15266,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: Many students rely ___ public transport to reach college.', fillAnswer: 'on',
     reorderWords: ['congestion', 'ease', 'would', 'buses', 'better'], reorderAnswer: ['better', 'buses', 'would', 'ease', 'congestion'],
   },
+  {
+    id: 'advanced-112', courseId: 'advanced', order: 112,
+    titleEn: 'Client Call Closing: Recap, Who Does What, By When',
+    titleBn: 'Client Call Closing: Recap, Ke Ki Korbe, Kobe',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Call bhalo holo, kintu sheshe sudhu Thank you, bye bolle kaj theme jay: ke ki korbe, kobe korbe, keu jane na. Shesh 1 minute-e 4 step-e close korle client bujhe next step clear.',
+    whenToUseEn: 'Use the last minute of a client call to recap the decision and agree who does what by when.',
+    structure: '4 step: 1 Signal end: Before we finish, let me recap. 2 Recap decision ek line: We agreed to start with the Google profile audit. 3 Who + what + by when: I will send the audit by Thursday evening. Could you share the login access by Wednesday? 4 Check: Did I miss anything? Does that work for you? Tarpor same day chhoto follow-up email.',
+    rulesBn: ['We will soon bolba na: we-te owner nai, soon-e date nai. I will ba Could you diye owner clear koro, by Thursday diye date clear koro.', 'Recap-e puro call repeat na, sudhu decision: We agreed to... ek line-i enough.', 'Client-er kaj polite request-e bolo: Could you send the photos by Friday? Order-er moto You must send bolba na.', 'By mane deadline: by Thursday evening = Thursday shondhar agei. On Thursday mane oi din, by Thursday mane oi diner moddhe ba age.', 'Call sheshe same day 3-line email: decision, amar kaj + date, client-er kaj + date. Likha thakle pore bhul bojha kom hoy.'],
+    wrong: 'Okay thank you. We will do the work soon and you send the things. Bye.',
+    right: 'Before we finish, let me recap. We agreed to start with the profile audit. I will send the audit by Thursday evening. Could you share the shop photos by Wednesday? Did I miss anything?',
+    mistakeNoteBn: 'Mistake notebook: we will soon / I will send soon dekhlei bodle dao I will send it by + day. Proti call sheshe nijeke jiggesh koro: owner ke? date kobe?',
+    examples: [
+      { en: 'Before we finish, let me recap what we agreed.', bn: 'Step 1+2: shesh signal + recap shuru.' },
+      { en: 'I will send the audit report by Thursday evening.', bn: 'Amar kaj: I will + kaj + by + date.' },
+      { en: 'Could you send the menu photos by Wednesday morning?', bn: 'Client-er kaj polite bhabe: Could you + kaj + by + date?' },
+      { en: 'Did I miss anything? Does that timeline work for you?', bn: 'Step 4: check, client-er sommati nao.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'GBP audit call-er shesh 45 second bolo: 1 recap line, 1 amar kaj by + day, 1 client-er kaj Could you diye, 1 check question. Record kore shuno: soon word ache naki? Thakle date diye abar bolo.',
+    taskEn: 'Speak a 45-second call close: one recap line, your action with a date, one polite client action, and one check question.',
+    sampleAnswer: 'Before we finish, let me recap. We agreed that the first step is a full profile audit, and price comes after the audit. I will send the audit by Thursday evening. Could you share the shop photos and opening hours by Wednesday? Did I miss anything, and does that timeline work for you?',
+    mcqPrompt: 'Which closing line is clearest?',
+    mcqOptions: ['We will send it soon.', 'I will send the audit by Thursday evening.', 'The audit will be sent sometime.'], mcqAnswer: 'I will send the audit by Thursday evening.',
+    fillPrompt: 'Gap-e boshao: Could you send the photos ___ Friday morning?', fillAnswer: 'by',
+    reorderWords: ['anything', 'I', 'did', 'miss'], reorderAnswer: ['did', 'I', 'miss', 'anything'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
