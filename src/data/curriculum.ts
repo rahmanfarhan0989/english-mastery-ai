@@ -15185,6 +15185,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: Do the advantages ___ the disadvantages? Mane konta boro, verdict lagbe.', fillAnswer: 'outweigh',
     reorderWords: ['line', 'last', 'The', 'decides'], reorderAnswer: ['The', 'last', 'line', 'decides'],
   },
+  {
+    id: 'advanced-109', courseId: 'advanced', order: 109,
+    titleEn: 'IELTS Speaking Part 3 Soft Opinion: Generally, Tend To, It Depends',
+    titleBn: 'IELTS Speaking Part 3 Soft Opinion: Generally, Tend To, It Depends',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Part 3-te society niye kotha, nijer kotha na. Everyone, always, never bolle kotha ta khub hard shunay ar bhul-o hote pare. Soft word dile answer natural hoy.',
+    whenToUseEn: 'In Part 3 talk about people in general, and soften big claims so they sound true, not absolute.',
+    structure: '3 tool: 1 Generally speaking = beshir bhag khetre sotti. 2 Tend to = sadharonoto kore, shobai na. 3 It depends on = condition-er upor nirbhor kore, tarpor condition ta bolo.',
+    rulesBn: ['Everyone/always/never shunlei nijeke thamau. Bodle bolo most people, generally, usually, tend to.', 'Tend to-er pore verb-er base form: people tend to save, tend to saves na.', 'It depends ekla bolle answer shesh na. It depends on the job, on the city, on the age — condition shoho bolo, tarpor karon dao.', 'Soft mane durbol na. Position clear rakho, shudhu claim ta bastob rakho: Generally, yes, because...', 'Ek answer-e 1-2 ta soft tool-i jothesto. Prottek sentence-e generally bolle memorised shunay.'],
+    wrong: 'Everyone loves social media and young people always waste time on it.',
+    right: 'Generally speaking, many people enjoy social media, and younger people tend to spend more time on it than older people.',
+    mistakeNoteBn: 'Mistake notebook: practice-er somoy everyone/always/never bollei likhe rakho, pashe soft version likho. Porer bar soft tai age mukhe ashbe.',
+    examples: [
+      { en: 'Generally speaking, people in big cities travel longer to work.', bn: 'Boro claim, kintu generally diye soft.' },
+      { en: 'Parents tend to worry more about safety than teenagers do.', bn: 'Tend to = sadharonoto, shob parent na.' },
+      { en: 'It depends on the job. Office work can be done from home, but factory work cannot.', bn: 'It depends on + condition, tarpor example.' },
+      { en: 'To some extent, yes. Online classes help, but students still need a teacher sometimes.', bn: 'To some extent = kichu poriman-e ha.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: '3 ta hard sentence soft kore bolo: 1) Everyone hates traffic. 2) Old people never use smartphones. 3) Working from home is always better. Prottekta-te generally, tend to ba it depends on use koro, tarpor ekta karon dao.',
+    taskEn: 'Soften three absolute sentences with generally, tend to or it depends on, then give a reason.',
+    sampleAnswer: 'Generally speaking, most people dislike traffic because it wastes time. Older people tend to use smartphones less, although many use them for calls. It depends on the job: working from home suits office work, but not work that needs machines.',
+    mcqPrompt: 'Which sentence sounds best in Part 3?',
+    mcqOptions: ['All young people are lazy.', 'Young people tend to sleep later than older people.', 'Young people never work hard.'], mcqAnswer: 'Young people tend to sleep later than older people.',
+    fillPrompt: 'Gap-e boshao: It ___ on the city. Boro city-te rent beshi, chhoto town-e kom.', fillAnswer: 'depends',
+    reorderWords: ['to', 'tend', 'People', 'save'], reorderAnswer: ['People', 'tend', 'to', 'save'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
