@@ -15158,6 +15158,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: Writer nijer motamot dey nai, shudhu onner kotha report koreche = ___', fillAnswer: 'NOT GIVEN',
     reorderWords: ['view', 'Whose', 'it', 'is'], reorderAnswer: ['Whose', 'view', 'is', 'it'],
   },
+  {
+    id: 'advanced-108', courseId: 'advanced', order: 108,
+    titleEn: 'IELTS Writing Task 2 Question Type: The Last Line Decides Your Job',
+    titleBn: 'IELTS Writing Task 2 Question Type: Shesh Line-i Kaj Bole Dey',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Topic dekhe essay shuru korle bhul hote pare. Shesh line-e instruction thake: agree/disagree, discuss both views, outweigh, problem/solution, ba two-part. Oi line-i bole dey koto gula kaj korte hobe.',
+    whenToUseEn: 'Read the last line first: it names the essay type and how many jobs your answer must do.',
+    structure: '3 step: 1 Shesh line poro, type cheno. 2 Kaj guno: opinion = 1 position, discuss both = 3 kaj (view A, view B, nijer opinion), outweigh = 2 side + verdict, problem/solution = 2 part, two-part = 2 answer. 3 Plan-e prottek kaj-er jonno paragraph map koro, ekta kaj-o bad na.',
+    rulesBn: ['To what extent do you agree or disagree mane ekta position nao ar shesh porjonto dhore rakho. Partly agree hole bolo kon part mancho, kon part mancho na.', 'Discuss both these views and give your own opinion mane 3 kaj. Nijer opinion na dile essay incomplete, joto bhalo English-i hok.', 'Do the advantages outweigh the disadvantages mane shudhu list na, shesh-e verdict lagbe: konta boro, karon shoho.', 'Problem/solution ba causes/measures-e solution problem-er sathe milte hobe. Two-part question-e 2 question-er alada answer, ekta boro ekta chhoto na.', 'Plan korar somoy prottek kaj-er pashe tick dao. Lekha shesh-e check koro: prottek kaj-er paragraph ache to?'],
+    wrong: 'Discuss both views question-e shudhu nijer opinion likhlam, onno view explain korlam na.',
+    right: 'Discuss both views: body 1 view A fair bhabe, body 2 view B fair bhabe, intro ar conclusion-e nijer opinion clear.',
+    mistakeNoteBn: 'Mistake notebook: prottek practice-e age likho type ki ar kaj koyta. Ekta kaj miss hole seta likhe rakho, porer bar plan-e tick diye check koro.',
+    examples: [
+      { en: 'Some people think university should be free. To what extent do you agree or disagree?', bn: 'Opinion type: 1 position, agree ba partly agree, shesh porjonto same.' },
+      { en: 'Some prefer online classes, others prefer classrooms. Discuss both views and give your own opinion.', bn: 'Discussion type: 3 kaj — view A, view B, nijer opinion.' },
+      { en: 'Do the advantages of working from home outweigh the disadvantages?', bn: 'Outweigh type: 2 side + verdict konta boro.' },
+      { en: 'Why are more people living alone? Is this a positive or negative development?', bn: 'Two-part type: 2 question, 2 alada answer.' },
+    ],
+    taskMode: 'writing',
+    taskBn: '3 ta question-er type ar kajer shongkhya likho: 1) Children should learn a foreign language early. Do you agree or disagree? 2) Some say zoos protect animals, others say zoos are cruel. Discuss both views and give your own opinion. 3) Traffic is getting worse in big cities. What problems does this cause and what can be done?',
+    taskEn: 'Name the type and count the jobs for three Task 2 questions.',
+    sampleAnswer: '1 Opinion, 1 job: clear position. 2 Discussion, 3 jobs: view A, view B, my opinion. 3 Problem/solution, 2 jobs: problems, then matching solutions.',
+    mcqPrompt: 'Question ends: Discuss both these views and give your own opinion. How many jobs must the essay do?',
+    mcqOptions: ['One: only my opinion', 'Two: view A and view B', 'Three: view A, view B and my opinion'], mcqAnswer: 'Three: view A, view B and my opinion',
+    fillPrompt: 'Gap-e boshao: Do the advantages ___ the disadvantages? Mane konta boro, verdict lagbe.', fillAnswer: 'outweigh',
+    reorderWords: ['line', 'last', 'The', 'decides'], reorderAnswer: ['The', 'last', 'line', 'decides'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
