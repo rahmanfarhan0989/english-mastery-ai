@@ -15347,6 +15347,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: I will call you ___ . (aj raat, ek word)', fillAnswer: 'tonight',
     reorderWords: ['morning', 'this', 'called', 'I', 'him'], reorderAnswer: ['I', 'called', 'him', 'this', 'morning'],
   },
+  {
+    id: 'advanced-115', courseId: 'advanced', order: 115,
+    titleEn: 'IELTS Listening Flow-Chart: Follow the Arrows, Catch the Signpost',
+    titleBn: 'IELTS Listening Flow-Chart: Arrow Follow Koro, Signpost Dhoro',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Flow-chart mane ekta process-er stage gulo box-e sajano, arrow diye jora. Audio ekbar-i shunba, tai age route ta bujhe nile prottek gap-e ki dhoroner word ashbe seta agei jana jay. Box hariye fela-i ekhane boro trap.',
+    whenToUseEn: 'Use the arrows to read the process route before the audio, predict each gap type, then move box to box on signpost words.',
+    structure: '3 step: 1 Audio-r age arrow follow kore prothom box theke shesh box porjonto route ta poro, title dekhe process ta bujho. 2 Prottek gap-er pashe chhoto kore type lekho: verb, noun, number na place. Box-er age-pore word-i bole dey. 3 Audio-te signpost shunlei porer box-e jao: first, next, after that, once this is done, finally.',
+    rulesBn: ['Gap onek somoy verb chay, karon prottek box ekta action: ___ the data hole analyse, analysis na.', 'Word limit age circle koro. NO MORE THAN TWO WORDS hole the shoho 3 word likhle mark zero.', 'Speaker step bodle dile final version-i answer: normally two days, but this time three hole three.', 'Ekta gap miss hole theme jeo na. Signpost shune porer box-e chole jao, na hole porer answer-o harabe.', 'Answer list theke choose korte hole speaker-er word hubohu nao aste pare, mane miliye nao.'],
+    wrong: 'Audio shuru hole prothom box-e atke thaka, gap-e noun bosano jekhane verb lagbe, ar miss kora gap niye vabte vabte porer stage hariye fela.',
+    right: 'Age route pora, gap-er type lekha, signpost shune box bodlano, correction hole final version lekha.',
+    mistakeNoteBn: 'Mistake notebook: flow-chart-e hariye gele karon ekta-i, signpost miss. Practice-e prottek stage word (first/next/once/finally) shunlei kolom porer box-e nao, ei ovvash ta banao.',
+    examples: [
+      { en: 'First, collect the samples. Next, remove the damaged ones.', bn: 'First ar next signpost: box bodlanor signal.' },
+      { en: 'Once this is done, the material is heated for two hours.', bn: 'Once this is done mane ager stage shesh, notun box.' },
+      { en: 'Normally we dry it for two days, but this time we left it for three.', bn: 'Correction: final version three-i answer.' },
+      { en: 'Finally, the results are compared with last year.', bn: 'Finally mane shesh box-e pouche gecho.' },
+    ],
+    taskMode: 'listening',
+    taskBn: 'Nijer kajer ekta process 5 box-e sajao: jemon GBP audit. Prottek box-e ekta action lekho, 2 ta box-e gap rakho, pashe type lekho. Tarpor jore pore record koro signpost diye: first, next, once this is done, finally. Shune gap 2 ta puron koro.',
+    taskEn: 'Draw your own 5-box process with two gaps, label each gap type, record it with signpost words, then listen and fill the gaps.',
+    sampleAnswer: 'First, check the profile. Next, compare the competitors. Once this is done, write the audit. After that, share the plan. Finally, send the custom quote.',
+    mcqPrompt: 'In a flow-chart, the gap is "___ the data". Which answer type fits?',
+    mcqOptions: ['analysis (noun)', 'analyse (verb)', 'analytical (adjective)'], mcqAnswer: 'analyse (verb)',
+    fillPrompt: 'Signpost boshao: ___ this is done, the material is heated. (ager stage shesh hole)', fillAnswer: 'Once',
+    reorderWords: ['arrows', 'the', 'follow', 'first'], reorderAnswer: ['follow', 'the', 'arrows', 'first'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
