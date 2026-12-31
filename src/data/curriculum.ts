@@ -15320,6 +15320,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: I ___ this is the right way. (mone kori)', fillAnswer: 'think',
     reorderWords: ['this', 'think', 'I', 'better', 'is'], reorderAnswer: ['I', 'think', 'this', 'is', 'better'],
   },
+  {
+    id: 'advanced-114', courseId: 'advanced', order: 114,
+    titleEn: 'Bangla Mistake Fix: This Morning, Last Night — Time Words Change Shape',
+    titleBn: 'Bangla Mistake Fix: This Morning, Last Night — Somoy-er Word Shape Bodlay',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Bangla aj sokale, aj rate, goto rate word-by-word translate korle today morning, today night, yesterday night hoye jay. International English-e ei 3 ta chole na. Somoy-er word ekhane fixed chunk: ajker ongsho this, asha raat tonight, goto raat last night.',
+    whenToUseEn: 'Use fixed time chunks: this morning, tonight and last night, not today morning, today night or yesterday night.',
+    structure: '3 box mone rakho: 1 Ajker ongsho = this + morning/afternoon/evening, kintu raat hole ek word tonight. 2 Gotokal-er ongsho = yesterday + morning/afternoon/evening, kintu raat hole last night. 3 Agamikal = tomorrow + morning/afternoon/evening/night, shob-i chole. Age chunk ta bolo, tarpor baki sentence.',
+    rulesBn: ['Today morning na, this morning. Today afternoon na, this afternoon. Today evening na, this evening.', 'Aj raat = tonight ek word. I will send the file tonight. Today night bolba na.', 'Goto raat = last night. Yesterday morning/afternoon/evening thik ache, shudhu night-e last boshe.', 'Tomorrow morning, tomorrow night duitai thik. Ekhan-e shape bodlay na.', 'Ei chunk-er age in/on/at boshe na: I called him last night, in the last night na.'],
+    wrong: 'Today morning I sent the file, and today night I will call you. Yesterday night the client replied.',
+    right: 'I sent the file this morning, and I will call you tonight. The client replied last night.',
+    mistakeNoteBn: 'Mistake notebook: today morning / today night / yesterday night dekhlei 3 ta chunk diye bodle dao: this morning, tonight, last night. Client message pathanor age somoy-er word ta ekbar check koro.',
+    examples: [
+      { en: 'I checked your profile this morning.', bn: 'Aj sokale: this morning, today morning na.' },
+      { en: 'I will share the audit plan tonight.', bn: 'Aj raat: tonight ek word.' },
+      { en: 'The client replied last night.', bn: 'Goto raat: last night, yesterday night na.' },
+      { en: 'We can talk tomorrow morning or tomorrow night.', bn: 'Agamikal: tomorrow diye duitai chole.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'Nijer din niye 4 line bolo: 1 this morning ki korecho, 2 tonight ki korba, 3 last night ki hoyechilo, 4 tomorrow morning-er plan. Record kore shuno: today morning ba yesterday night dhuke gelo naki?',
+    taskEn: 'Say four lines about your day using this morning, tonight, last night and tomorrow morning, then check the recording.',
+    sampleAnswer: 'This morning I checked a client profile. Last night the client replied to my message. Tonight I will prepare the audit plan, and tomorrow morning I will send it.',
+    mcqPrompt: 'Which sentence is natural international English?',
+    mcqOptions: ['Yesterday night I sent the report.', 'I sent the report last night.', 'I sent the report in last night.'], mcqAnswer: 'I sent the report last night.',
+    fillPrompt: 'Gap-e boshao: I will call you ___ . (aj raat, ek word)', fillAnswer: 'tonight',
+    reorderWords: ['morning', 'this', 'called', 'I', 'him'], reorderAnswer: ['I', 'called', 'him', 'this', 'morning'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
