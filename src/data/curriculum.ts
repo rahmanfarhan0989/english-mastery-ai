@@ -15401,6 +15401,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Rule ta puron koro: Grammar cuts, passage ___ . (shesh siddhanto ke ney?)', fillAnswer: 'decides',
     reorderWords: ['decides', 'passage', 'grammar', 'cuts'], reorderAnswer: ['grammar', 'cuts', 'passage', 'decides'],
   },
+  {
+    id: 'advanced-117', courseId: 'advanced', order: 117,
+    titleEn: 'IELTS Writing Task 1 Map: Dates Decide Tense, Areas Decide Paragraphs',
+    titleBn: 'IELTS Writing Task 1 Map: Date-e Tense, Area diye Paragraph',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Map-e number nai, tai oneke shudhu there is / there was diye list banay. Asol kaj holo dui somoyer comparison: ki gelo, ki elo, ki bodlalo, ki ek-i roilo, ar overview-te jayga ta ki theke ki holo.',
+    whenToUseEn: 'Read the two dates first to choose your tense, write an overview naming the overall transformation, then describe changes area by area in passive forms.',
+    structure: '4 step: 1 Date dekho: past+past hole past simple passive (was built), past+today hole present perfect passive (has been built), today+plan hole will be built. 2 Overview: jayga ta ki theke ki holo ek line-e, jemon farming village theke residential town, shathe konta ek-i roilo. 3 Body area diye sajao: north/south ba river-er east/west, prottek sentence-e purano + notun ekshathe. 4 Verb precise rakho: demolished, converted into, replaced by, extended, relocated, remains unchanged.',
+    rulesBn: ['Prothom map puro, tarpor dwitiyo map puro likhle comparison hariye jay. Ek area dhore purano-notun ekshathe bolo.', 'Overview chara shudhu list likhle Task Achievement-e marks kome. Overview-te compass point na, boro bodol ta bolo.', 'Ke baniyeche jana nai, tai passive: a school was built, fields have been replaced. People built a school type active durbol.', 'Location precise bolo: in the north-west, to the east of the river, opposite the station, along the main road. Shudhu near/in the map durbol.', 'Ja bodlay nai shetao feature: the church remains unchanged. Ekta unchanged jinish overview ar body dui jaygatei kaj kore.'],
+    wrong: 'There is a school. There is a road. There was a field. Evabe there is list, overview nai, date na dekhe tense ulta-palta.',
+    right: 'Date dekhe tense thik kora, overview-te boro bodol bola, tarpor area dhore passive verb diye purano-notun compare kora.',
+    mistakeNoteBn: 'Mistake notebook: map practice-e bhul hole likho konta: tense bhul, overview nai, na location vague. Porer map-e shei 3 ta age check koro.',
+    examples: [
+      { en: 'Overview: Overall, the village has changed from a farming community into a residential area, although the church and the river remain unchanged.', bn: 'Ki theke ki holo + ki ek-i roilo, compass point nai.' },
+      { en: 'In 2000, fields lay to the east of the river. They have since been replaced by houses.', bn: 'Past+today: lay past simple, have been replaced present perfect passive.' },
+      { en: 'The old market in the north was demolished in 2010, and a car park now occupies the site.', bn: 'Past+past hole was demolished, location north shoho.' },
+      { en: 'Under the plan, the warehouse will be converted into flats, while the park will be extended to the south.', bn: 'Future plan: will be converted / will be extended.' },
+    ],
+    taskMode: 'writing',
+    taskBn: 'Nijer elakar 2 ta chhoto map mone mone banao: 2010 ar ajke. Age 1 line overview lekho (ki theke ki holo). Tarpor north ar south 2 paragraph-e 3 ta kore change lekho passive diye: was built / has been replaced / remains unchanged. Date onujayi tense check koro.',
+    taskEn: 'Sketch your own area in 2010 and today. Write a one-line overview, then two area paragraphs with three passive change sentences each, checking tense against the dates.',
+    sampleAnswer: 'Overall, my area has become more commercial, although the mosque remains unchanged. In the north, the old field has been replaced by shops. In the south, a new road has been built along the river, and the small market has been extended.',
+    mcqPrompt: 'Maps show a town in 2005 and today. Which sentence is correct?',
+    mcqOptions: ['The factory has been demolished.', 'The factory is demolish yesterday.', 'The factory will demolished in 2005.'], mcqAnswer: 'The factory has been demolished.',
+    fillPrompt: 'Overview puron koro: Overall, the village has changed from a farming community ___ a residential area.', fillAnswer: 'into',
+    reorderWords: ['decide', 'dates', 'tense', 'the'], reorderAnswer: ['the', 'dates', 'decide', 'tense'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 

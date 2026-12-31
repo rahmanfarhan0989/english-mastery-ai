@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_LESSONS, getLessonById } from '../../data/curriculum';
 
-const hourlyIds = Array.from({ length: 47 }, (_, i) => `advanced-${70 + i}`);
+const hourlyIds = Array.from({ length: 48 }, (_, i) => `advanced-${70 + i}`);
 
 describe('Rhea hourly pack lessons 2026-12-29', () => {
-  it('adds 47 unique lessons for a 155 lesson library', () => {
-    expect(ALL_LESSONS).toHaveLength(155);
-    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(155);
-    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(155);
+  it('adds 48 unique lessons for a 156 lesson library', () => {
+    expect(ALL_LESSONS).toHaveLength(156);
+    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(156);
+    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(156);
     for (const id of hourlyIds) {
       expect(ALL_LESSONS.filter((l) => l.id === id)).toHaveLength(1);
     }
@@ -63,5 +63,6 @@ describe('Rhea hourly pack lessons 2026-12-29', () => {
     expect(getLessonById('advanced-114')?.titleEn).toContain('This Morning, Last Night');
     expect(getLessonById('advanced-115')?.titleEn).toContain('Flow-Chart');
     expect(getLessonById('advanced-116')?.titleEn).toContain('Matching Sentence Endings');
+    expect(getLessonById('advanced-117')?.titleEn).toContain('Dates Decide Tense');
   });
 });
