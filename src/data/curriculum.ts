@@ -15104,6 +15104,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Gap-e boshao: I didn\'t ___ the email. (see / saw)', fillAnswer: 'see',
     reorderWords: ['once', 'Past', 'only', 'shows'], reorderAnswer: ['Past', 'shows', 'only', 'once'],
   },
+  {
+    id: 'advanced-106', courseId: 'advanced', order: 106,
+    titleEn: 'IELTS Listening Spelling Names and Numbers: Letter by Letter, Digit by Digit',
+    titleBn: 'IELTS Listening Spelling: Naam Letter Letter, Number Digit Digit',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Part 1-e naam spell kore bole, phone number, date, price ashe. Shune bujhleo spelling bhul hole mark nai. Tai shonar shathe shathe letter ar digit likhe felte hoy, mone rakhar try na.',
+    whenToUseEn: 'In Listening Part 1 a name is spelled letter by letter and numbers arrive fast. Write each letter and digit as you hear it; a misspelt answer earns no mark.',
+    structure: '4 step: 1 Naam: prottek letter shune likho, double mane same letter dubar. 2 Number: word na digit likho, oh mane 0. 3 Teen vs ty: shesh-e jor hole -teen (13), age jor hole -ty (30). 4 Date/price: 17 March, 12.50 — form-e chhapa £/$ abar likho na.',
+    rulesBn: ['Recording ekbar-i baje. Naam spell korle mathay sajabe na, pencil chalao: M-O-double-R-I-S shunlei Morris likhe felo.', 'Guliye jay emon letter jora alada kore cheno: A (day) vs E (see), G (jee) vs J (jay), M (thot bondho) vs N, B vs V. Z holo zed, W double-u.', 'Number shobshomoy digit-e: fifteen na 15. Phone-e oh mane 0, double five mane 55. Group kore likhle check shohoj.', 'Thirteen vs thirty stress-e dhoro: thirTEEN shesh-e jor = 13, THIRty age jor = 30. Same fifTEEN 15, FIFty 50.', 'Date digit + month word: 17 March. Price digit-e: 12.50. Gap-er age £ chhapa thakle shudhu 12.50, £12.50 likhle limit par hote pare. Plural shunle s miss koro na.'],
+    wrong: 'Name: Moris, phone: o17-double5 written as words, age: thirty (heard thirteen), price: £12.50 after a printed £.',
+    right: 'Name: Morris, phone: 01755..., age: 13, price: 12.50 after a printed £, date: 17 March.',
+    mistakeNoteBn: 'Mistake notebook: prottek practice-e spelling bhul gula alada list koro — letter bhul, digit bhul, teen/ty bhul. Ek-i bhul dubar hole oi jora 10 bar jore bolo.',
+    examples: [
+      { en: 'That is P-E-double-N, Penn. My number is oh-one-seven, double five.', bn: 'Double N = NN, oh = 0, double five = 55.' },
+      { en: 'She is thirteen, not thirty. The class starts on 17 March.', bn: 'ThirTEEN shesh-e jor, tai 13. Date 17 March.' },
+      { en: 'The ticket is twelve pounds fifty: 12.50.', bn: 'Price digit-e, pounds word likhar dorkar nai.' },
+      { en: 'My email starts with G, not J: G for green.', bn: 'G/J gulale speaker nijei example dey, oi muhurte likhe felo.' },
+    ],
+    taskMode: 'listening',
+    taskBn: 'Nijer naam, phone number ar boyosh English-e spell kore record koro: naam letter letter, phone digit digit (oh/double use kore), boyosh teen/ty clear kore. Tarpor shune nije likho, ekta letter-o bhul ache kina check koro.',
+    taskEn: 'Record yourself spelling your name, saying your phone number digit by digit and your age, then write what you hear and check every letter.',
+    sampleAnswer: 'My name is F-A-R-H-A-N. My number is oh-one-five, double eight. I am twenty-six. The lesson is on 17 March and it costs 12.50.',
+    mcqPrompt: 'Speaker bollo: M-O-double-R-I-S. Naam konta?',
+    mcqOptions: ['Moris', 'Morris', 'Morriss'], mcqAnswer: 'Morris',
+    fillPrompt: 'Gap-e boshao: phone-e "oh-one-seven, double five" = ___ (digit-e likho)', fillAnswer: '01755',
+    reorderWords: ['letter', 'Write', 'by', 'letter'], reorderAnswer: ['Write', 'letter', 'by', 'letter'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
