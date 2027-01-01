@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_LESSONS, getLessonById } from '../../data/curriculum';
 
-const hourlyIds = Array.from({ length: 57 }, (_, i) => `advanced-${70 + i}`);
+const hourlyIds = Array.from({ length: 59 }, (_, i) => `advanced-${70 + i}`);
 
 describe('Rhea hourly pack lessons 2026-12-29', () => {
-  it('adds 58 unique lessons for a 166 lesson library', () => {
-    expect(ALL_LESSONS).toHaveLength(166);
-    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(166);
-    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(166);
+  it('adds 59 unique lessons for a 167 lesson library', () => {
+    expect(ALL_LESSONS).toHaveLength(167);
+    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(167);
+    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(167);
     for (const id of hourlyIds) {
       expect(ALL_LESSONS.filter((l) => l.id === id)).toHaveLength(1);
     }
@@ -74,5 +74,6 @@ describe('Rhea hourly pack lessons 2026-12-29', () => {
     expect(getLessonById('advanced-125')?.titleEn).toContain('Matching Features');
     expect(getLessonById('advanced-126')?.titleEn).toContain('Pie Chart');
     expect(getLessonById('advanced-127')?.titleEn).toContain('Question Word Decides');
+    expect(getLessonById('advanced-128')?.titleEn).toContain('Unless Means If Not');
   });
 });

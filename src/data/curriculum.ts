@@ -15699,6 +15699,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: Why diye proshno korle uttore ___ diye karon dite hoy.', fillAnswer: 'because',
     reorderWords: ['word', 'the', 'question', 'listen', 'for'], reorderAnswer: ['listen', 'for', 'the', 'question', 'word'],
   },
+  {
+    id: 'advanced-128', courseId: 'advanced', order: 128,
+    titleEn: 'Grammar Unless Means If Not: One Negative Is Already Inside',
+    titleBn: 'Grammar Unless Means If Not: One Negative Is Already Inside',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Unless mane if not, mane negative ta shobder bhitorei ache. Tai unless er pore abar dont ba not bosale meaning ulta hoye jay. IELTS Writing ar Speaking-e condition bojhate unless bhalo, kintu ekta extra negative puro sentence noshto kore.',
+    whenToUseEn: 'Unless already means if not, so keep the unless clause positive and use present simple for a future condition.',
+    structure: '3 step: 1 If not diye sentence bhabo: If you do not hurry, we will be late. 2 Unless bosao, negative ta fele dao: Unless you hurry, we will be late. 3 Tense check: unless clause-e present simple (you hurry, it rains), result clause-e will. Unless diye shuru hole majhkhane comma.',
+    rulesBn: ['Unless er pore dont, doesnt, not bosbe na. Unless you dont hurry bhul, unless you hurry thik.', 'Unless clause-e will bosbe na, future bujhaleo present simple: unless it rains, unless he calls.', 'Result clause-e will thakte pare: We will start unless the client asks for more time.', 'Unless mane exception: shob thik ache, shudhu ekta jinish hole plan bodlabe. Shei feeling na thakle if not-i shohoj.', 'Unless sentence er shurute hole comma dao, majhkhane hole comma lagbe na.'],
+    wrong: 'Unless you do not send the report today, the client will wait.',
+    right: 'Unless you send the report today, the client will have to wait.',
+    mistakeNoteBn: 'Mistake notebook: unless likhlei porer verb ta check koro, positive ache to? Negative dekhle theme jao, ekta negative-i jothesto, karon unless nijei negative.',
+    examples: [
+      { en: 'Unless it rains, we will play outside this evening.', bn: 'If it does not rain, eki kotha.' },
+      { en: 'I will call you unless I get stuck in a meeting.', bn: 'Exception ekta: meeting-e atke gele call hobe na.' },
+      { en: 'Unless the price is fair, customers will not return.', bn: 'Unless clause positive, result negative hote pare.' },
+      { en: 'She will not pass unless she practises every day.', bn: 'Will shudhu result-e, unless clause-e present simple.' },
+    ],
+    taskMode: 'writing',
+    taskBn: 'Nicher 3 ta if not sentence ke unless diye abar likho, negative fele diye: 1 If you do not sleep well, you will feel tired. 2 If the bus does not come soon, I will walk. 3 If we do not finish the audit, we cannot send the quote. Tarpor nijer jibon niye 1 ta unless sentence banao.',
+    taskEn: 'Rewrite three if-not sentences with unless, dropping the negative, then write one true sentence about your own life.',
+    sampleAnswer: 'Unless you sleep well, you will feel tired. Unless the bus comes soon, I will walk. Unless we finish the audit, we cannot send the quote. I practise English every night unless I finish work very late.',
+    mcqPrompt: 'Which sentence is correct?',
+    mcqOptions: ['Unless you hurry, we will miss the train.', 'Unless you do not hurry, we will miss the train.', 'Unless you will hurry, we will miss the train.'], mcqAnswer: 'Unless you hurry, we will miss the train.',
+    fillPrompt: 'Puron koro: Unless mane ___ ___, tai pore ar negative lage na.', fillAnswer: 'if not',
+    reorderWords: ['hurry', 'unless', 'late', 'you', 'will', 'we', 'be'], reorderAnswer: ['unless', 'you', 'hurry', 'we', 'will', 'be', 'late'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
