@@ -15753,6 +15753,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: Basha kenar loan neowa bujhale ___ out a mortgage.', fillAnswer: 'take',
     reorderWords: ['shortage', 'of', 'a', 'housing', 'affordable'], reorderAnswer: ['a', 'shortage', 'of', 'affordable', 'housing'],
   },
+  {
+    id: 'advanced-130', courseId: 'advanced', order: 130,
+    titleEn: 'Client Call Explain the Finding: Problem, Evidence, Effect, Next Step',
+    titleBn: 'Client Call Explain the Finding: Problem, Evidence, Effect, Next Step',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Audit-e ja peyecha, client ke sheta bujhiye bolte gele shudhu technical word bolle client bujhe na, abar shudhu problem bolle bhoy pay. Tai 4 step-e bolo: problem ki, proof ki, client-er ki khoti hocche, ar next step ki. Ete kotha chhoto thake, client decision nite pare.',
+    whenToUseEn: 'Explain one audit finding in four short steps: the problem, the evidence, the effect on the client, and the next step.',
+    structure: '4 step: 1 Problem: plain English-e bolo ki thik nai. The profile has no photos. 2 Evidence: ja dekhecho sheta bolo, number thakle number. I checked today and found zero photos, while the top three competitors have many. 3 Effect: client-er bhashay khoti. So customers trust competitors more and call them first. 4 Next step: ekta kaj, ke korbe. I recommend adding ten real photos this week.',
+    rulesBn: ['Technical word age na, plain kotha age. Dorkar hole pore bracket-e technical word: the page Google shows first (the title tag).', 'Evidence mane ja sotti dekhecho. Na dekhe number ba result banaba na, guess ke fact bolba na.', 'Effect-e ranking ba call guarantee dio na. Bolba may, can, makes it harder: this can reduce trust.', 'Ek finding-e ek next step. Paanch ta kaj ekshathe bolle client kichui mone rakhe na.', 'Client ke dosh dio na. You did not add photos na bole, the profile has no photos bolo.'],
+    wrong: 'Your GBP is not optimised and the NAP and category signals are weak, so ranking is impossible.',
+    right: 'The profile has no photos. I checked today, and the top three competitors all show recent photos. Customers may trust them more, so I recommend adding ten real photos this week.',
+    mistakeNoteBn: 'Mistake notebook: finding bolar age 4 word likhe nao: problem, evidence, effect, next step. Ekta miss hole client hoy bujhe na, noy bhoy pay, noy jane na ekhon ki korte hobe.',
+    examples: [
+      { en: 'The opening hours are missing. I checked the profile today and the hours section is empty. Customers may think you are closed, so let us add the correct hours first.', bn: 'Problem, evidence, effect, next step ekshathe.' },
+      { en: 'There are only two reviews. Your nearest competitor has over one hundred. That gap can make new customers hesitate, so I recommend asking recent happy customers for honest reviews.', bn: 'Number evidence hishebe, kintu guarantee nai.' },
+      { en: 'The service page has no clear heading. Visitors cannot tell in five seconds what you offer. A clear heading will help them stay and contact you.', bn: 'Technical word charai plain English.' },
+      { en: 'I found two different phone numbers online. Customers may call the wrong one and give up. The next step is to use one correct number everywhere.', bn: 'Effect client-er khoti diye bujhano.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'Ekta kalponik ba nijer audit finding niye 4 sentence mukhe bolo: 1 problem plain English-e, 2 evidence ja dekhecho, 3 effect may ba can diye, 4 ekta next step. Tarpor arekta finding niye abar bolo. Technical word shudhu plain kothar pore.',
+    taskEn: 'Explain two findings aloud, each in four sentences: problem, evidence, effect with may or can, and one next step.',
+    sampleAnswer: 'The profile has no service list. I checked it today, and customers can only see the business name. They may not know what you offer, so they may call a competitor instead. I recommend adding the main services this week.',
+    mcqPrompt: 'Which explanation is best for a client call?',
+    mcqOptions: ['Your signals are weak and optimisation is bad.', 'The profile has no photos, so customers may trust competitors more. I recommend adding ten real photos.', 'I guarantee first position if you add photos.'], mcqAnswer: 'The profile has no photos, so customers may trust competitors more. I recommend adding ten real photos.',
+    fillPrompt: 'Puron koro: Problem, evidence, effect, tarpor ___ step.', fillAnswer: 'next',
+    reorderWords: ['evidence', 'problem', 'effect', 'next', 'step'], reorderAnswer: ['problem', 'evidence', 'effect', 'next', 'step'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
