@@ -15834,6 +15834,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: The news ___ good today. (is / are)', fillAnswer: 'is',
     reorderWords: ['advice', 'piece', 'a', 'of', 'useful'], reorderAnswer: ['a', 'useful', 'piece', 'of', 'advice'],
   },
+  {
+    id: 'advanced-133', courseId: 'advanced', order: 133,
+    titleEn: 'IELTS Listening Note Completion: Headings Are the Map',
+    titleBn: 'IELTS Listening Note Completion: Heading-i Map',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Listening-e note completion ashle (Part 1 ba Part 4 lecture notes) heading gula holo talk-er map. Heading dhore egole bujhba speaker ekhon kothay ache, gap miss holeo porer heading diye abar line-e firte parba.',
+    whenToUseEn: 'In IELTS Listening note completion, the headings show how the talk is organised and which gap the speaker has reached.',
+    structure: '3 step: 1 WORD LIMIT AGE: ONE WORD ONLY na NO MORE THAN TWO WORDS — instruction line age poro, limit vanghle answer thik holeo mark nai. 2 HEADING = MAP: recording shurur age sob heading poro, prottek gap-er jonno predict koro noun/number/plural konta lagbe, pasher word grammar bole dey (a ___ = singular, ___ are = plural). 3 EXACT WORD: speaker ja bollo tai lekho, synonym na; printed word repeat korba na (pound sign thakle shudhu number), spelling ar final -s check koro sheshe.',
+    rulesBn: ['Heading paraphrase hoy: notes-e Costs thakle speaker price ba fee bolte pare — exact heading word khujba na, meaning khujba.', 'Gap miss hole theme thakba na: porer heading-er dike chokh nao, speaker sekhane pouchale abar dhorte parba. Ekta gap-er jonno duto haraba na.', 'Article-o word: ONE WORD ONLY hole the library likhle 2 word, mark nai. Shudhu library.', 'Plural final -s durbol shona jay: pasher grammar diye check koro — these ___ hole plural lagbei.', 'Part 4-e majhkhane break nai, tai shurur reading time-e sob gap predict kore nao.'],
+    wrong: 'Notes: Main cost: the ticket (ONE WORD ONLY) — 2 word, ar heading na pore prothom number-i likhe fela.',
+    right: 'Notes: Main cost: ticket — 1 word, heading Costs dhore speaker-er final price shune lekha.',
+    mistakeNoteBn: 'Mistake notebook: note completion = limit age, heading map, predict type, exact word, printed word repeat na, final -s check.',
+    examples: [
+      { en: 'Heading: Opening hours. Gap: closes at ___ on Sundays.', bn: 'Predict: time/number lagbe, heading bole dicche ekhon hours niye kotha.' },
+      { en: 'Heading: What to bring. Gap: a ___ and a towel.', bn: 'A ache, tai singular countable noun predict koro.' },
+      { en: 'Heading: Course fees. Gap: total cost £___.', bn: 'Pound sign printed, tai shudhu number lekho, pounds word na.' },
+      { en: 'Heading: Results. Gap: most students improved their ___.', bn: 'Their-er por noun, speaker exact je word bolbe tai, synonym na.' },
+    ],
+    taskMode: 'writing',
+    taskBn: 'Nijer banano chhoto notes lekho: 2 heading (Course details, Costs), prottek heading-e 2 gap. Prottek gap-er pashe predict lekho: noun/number/plural, ar word limit ONE WORD ONLY dhore answer boshao.',
+    taskEn: 'Write short notes with two headings and two gaps each. Predict the word type for every gap and keep answers to one word.',
+    sampleAnswer: 'Course details: starts in September, teacher is Rahman. Costs: total fee 5000, book price 800. Predictions: month, name, number, number.',
+    mcqPrompt: 'Instruction: ONE WORD ONLY. Gap: Main problem: ___. Speaker says: the main problem is noise. Answer ki?',
+    mcqOptions: ['the noise', 'noise', 'main noise'], mcqAnswer: 'noise',
+    fillPrompt: 'Puron koro: Gap-e a ___ thakle predict koro ___ noun. (singular / plural)', fillAnswer: 'singular',
+    reorderWords: ['map', 'headings', 'the', 'are'], reorderAnswer: ['headings', 'are', 'the', 'map'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
