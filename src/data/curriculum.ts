@@ -15509,6 +15509,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: The charity will ___ an advertising campaign to raise awareness.', fillAnswer: 'launch',
     reorderWords: ['opinion', 'shape', 'public', 'can'], reorderAnswer: ['can', 'shape', 'public', 'opinion'],
   },
+  {
+    id: 'advanced-121', courseId: 'advanced', order: 121,
+    titleEn: 'Client Call Opening: Thanks, Purpose, Time, Agenda Check',
+    titleBn: 'Client Call Opening: Thanks, Purpose, Time, Agenda Check',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Call er prothom 30 second-e client bujhte chay: keno call, koto khon, ki ki hobe. Ei 4 step bolle tumi confident shonabe, ar call topic theke sorbe na.',
+    whenToUseEn: 'Open a client call in four steps: thank them, state the purpose, confirm the time, and check the agenda.',
+    structure: '4 step, 30 second: 1 THANKS: Thanks for joining. 2 PURPOSE: The purpose today is to review your profile and agree the next steps. 3 TIME: We have 30 minutes. Does that still work for you? 4 AGENDA CHECK: I suggest three points: results, problems, next steps. Is there anything you would like to add?',
+    rulesBn: ['Purpose ek line-e: The purpose today is to + verb. Lombba golpo na.', 'Time confirm koro proshno diye: Does that still work for you? Client busy thakle agei jante parbe.', 'Agenda 3 point-er beshi na. First, second, finally diye order bolo.', 'Sheshe client-ke add korte dao: Is there anything you would like to add? Tahole tar priority bad porbe na.', 'Small talk 1 line-i jotheshto. Tarpor purpose-e chole jao.'],
+    wrong: 'Hello sir, so today we will talk many things about your business and maybe marketing and other things also, I think it will take some time, okay let us start.',
+    right: 'Thanks for joining. The purpose today is to review your Google profile and agree the next steps. We have 30 minutes; does that still work for you? I suggest three points: results, problems, and next steps. Is there anything you would like to add?',
+    mistakeNoteBn: 'Mistake notebook: call shurute purpose/time na bole soja details-e gele likho. Porer call-e age 4 step, tarpor details.',
+    examples: [
+      { en: 'Thanks for making time today. Shall we get started?', bn: 'Step 1: thanks + start.' },
+      { en: 'The purpose of this call is to check the audit findings together.', bn: 'Step 2: purpose ek line-e.' },
+      { en: 'We have 20 minutes. Does that still work for you?', bn: 'Step 3: time confirm.' },
+      { en: 'I suggest two points: reviews and photos. Anything you would like to add?', bn: 'Step 4: agenda + client-er point.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'Nijer porer client call bhebe 4 line mukhe bolo: 1 thanks, 2 purpose, 3 time confirm, 4 agenda 3 point + add question. 30 second-er moddhe sesh koro, 3 bar practice.',
+    taskEn: 'Say a four-line call opening: thanks, purpose, time check, and a three-point agenda with an add question, in under 30 seconds.',
+    sampleAnswer: 'Thanks for joining. The purpose today is to review your profile results and agree the next steps. We have 30 minutes; does that still work for you? I suggest three points: results, problems, and next steps. Is there anything you would like to add?',
+    mcqPrompt: 'Which opening is best?',
+    mcqOptions: ['Thanks for joining. The purpose today is to review the results. We have 30 minutes; does that still work for you?', 'Hello, today we talk many things, maybe long time, let us start.', 'Sorry sir, I will tell everything, please do not ask questions.'], mcqAnswer: 'Thanks for joining. The purpose today is to review the results. We have 30 minutes; does that still work for you?',
+    fillPrompt: 'Puron koro: The purpose today is ___ review your profile.', fillAnswer: 'to',
+    reorderWords: ['work', 'that', 'still', 'does', 'you', 'for'], reorderAnswer: ['does', 'that', 'still', 'work', 'for', 'you'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
