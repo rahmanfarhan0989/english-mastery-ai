@@ -15563,6 +15563,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: ssss-treet bolte bolte hiss chhoto korle word hobe ___.', fillAnswer: 'street',
     reorderWords: ['study', 'students', 'school', 'at'], reorderAnswer: ['students', 'study', 'at', 'school'],
   },
+  {
+    id: 'advanced-123', courseId: 'advanced', order: 123,
+    titleEn: 'Bangla Mistake Fix: One Negative Only — Do Not Know Anything',
+    titleBn: 'Bangla Mistake Fix: One Negative Only — Do Not Know Anything',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Bangla-te "ami kichui jani na" — na ekbar, kintu English-e translate korte giye duibar negative hoye jay: I do not know nothing. Standard English-e ek sentence-e negative ekbar-i. Hoy verb-e not, noy nothing/nobody/nowhere — duita ekshathe na.',
+    whenToUseEn: 'Use one negative only: negative verb plus anything/anyone/anywhere, or positive verb plus nothing/no one/nowhere.',
+    structure: '2 pattern, jekono ekta: A NEGATIVE VERB + ANY: I do not know anything. I did not see anyone. We did not go anywhere. B POSITIVE VERB + NO-WORD: I know nothing. I saw no one. We went nowhere. A ar B mix korba na.',
+    rulesBn: ['Check trick: sentence-e not / do not / did not / cannot ache? Tahole anything, anyone, anywhere boshao. Nothing, nobody, nowhere boshaio na.', 'Nothing, nobody, nowhere nijei negative. Egula thakle verb positive rakho: Nobody called. Nothing happened. Nobody did not call na.', 'Jinis = anything / nothing. Manush = anyone / no one. Jayga = anywhere / nowhere.', 'Question-e any-word normal: Did you see anyone? Have you found anything?', 'Client call-e safe line: I have not received anything yet. I do not know anyone there. Ek negative, clear meaning.'],
+    wrong: 'I do not know nothing about it, and I did not see nobody there.',
+    right: 'I do not know anything about it, and I did not see anyone there.',
+    mistakeNoteBn: 'Mistake notebook: nijer lekha te do not / did not / cannot khujo. Tar pore nothing/nobody/nowhere thakle any-word diye bodle dao. Ek line-e ek negative — ei check ta likhe rakho.',
+    examples: [
+      { en: 'I have not received anything from the client yet.', bn: 'have not ache, tai anything. Nothing na.' },
+      { en: 'Nobody answered my message last night.', bn: 'Nobody nijei negative, verb positive: answered.' },
+      { en: 'We did not go anywhere on Friday.', bn: 'did not + anywhere. Nowhere boshaile double negative.' },
+      { en: 'There is nothing new in the report.', bn: 'nothing thakle is positive thakbe, is not hobe na.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'Age 4 bhul thik kore jore bolo: 1 I do not know nothing. 2 She did not call nobody. 3 We cannot go nowhere today. 4 Nobody did not come. Tarpor nijer kaj diye 2 sentence: ekta do not + anything, ekta nobody diye.',
+    taskEn: 'Fix four double-negative sentences aloud, then make two sentences about your own work.',
+    sampleAnswer: 'I do not know anything. She did not call anyone. We cannot go anywhere today. Nobody came. I have not received anything from the client yet, and nobody answered my message.',
+    mcqPrompt: 'Which sentence is correct?',
+    mcqOptions: ['I do not know anything about the price.', 'I do not know nothing about the price.', 'Nobody did not tell me.'], mcqAnswer: 'I do not know anything about the price.',
+    fillPrompt: 'Puron koro: I did not see ___ at the office. (manush, any-word)', fillAnswer: 'anyone',
+    reorderWords: ['anything', 'not', 'I', 'received', 'have'], reorderAnswer: ['I', 'have', 'not', 'received', 'anything'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
