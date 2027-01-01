@@ -4,10 +4,10 @@ import { ALL_LESSONS, getLessonById } from '../../data/curriculum';
 const hourlyIds = Array.from({ length: 57 }, (_, i) => `advanced-${70 + i}`);
 
 describe('Rhea hourly pack lessons 2026-12-29', () => {
-  it('adds 57 unique lessons for a 165 lesson library', () => {
-    expect(ALL_LESSONS).toHaveLength(165);
-    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(165);
-    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(165);
+  it('adds 58 unique lessons for a 166 lesson library', () => {
+    expect(ALL_LESSONS).toHaveLength(166);
+    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(166);
+    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(166);
     for (const id of hourlyIds) {
       expect(ALL_LESSONS.filter((l) => l.id === id)).toHaveLength(1);
     }
@@ -73,5 +73,6 @@ describe('Rhea hourly pack lessons 2026-12-29', () => {
     expect(getLessonById('advanced-124')?.titleEn).toContain('Table Completion');
     expect(getLessonById('advanced-125')?.titleEn).toContain('Matching Features');
     expect(getLessonById('advanced-126')?.titleEn).toContain('Pie Chart');
+    expect(getLessonById('advanced-127')?.titleEn).toContain('Question Word Decides');
   });
 });

@@ -15672,6 +15672,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: 25% mane a ___.', fillAnswer: 'quarter',
     reorderWords: ['slices', 'the', 'rank', 'first'], reorderAnswer: ['rank', 'the', 'slices', 'first'],
   },
+  {
+    id: 'advanced-127', courseId: 'advanced', order: 127,
+    titleEn: 'IELTS Speaking Question Word Decides: How Often, Why, Did You',
+    titleBn: 'IELTS Speaking Question Word Decides: How Often, Why, Did You',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Speaking-e onekei topic shune ready answer bole, kintu proshno ta ki chaiche sheta shone na. How often chaile frequency, why chaile karon, did you chaile past. Prothom sentence-ei proshner uttor na thakle examiner bujhe answer ta mukhosto ba ulta dike jacche.',
+    whenToUseEn: 'Listen for the question word and the helper verb first: how often needs a frequency, why needs a reason, and did you needs a past answer.',
+    structure: '3 step: 1 Question word dhoro: how often = kotobar, why = karon, when = kokhon, what kind = ki dhoroner, who with = kar sathe. 2 Helper verb dhoro: do = ekhoner ovvash, did = past, have you ever = jibone kokhono, would you = kalponik ichha. 3 Prothom sentence-e direct uttor, tarpor ekta karon ba detail. Topic niye lomba kotha pore, age proshno.',
+    rulesBn: ['How often er uttore shudhu yes ba I like it bolle hobe na, frequency lagbei: every day, twice a week, hardly ever.', 'Why er uttore because diye karon dao, shudhu jinish tar bornona dile proshno baki theke jay.', 'Did you shunle past tense-e jao: I did, I went, it was. Do you shunle present ovvash: I usually go.', 'Have you ever er uttor dui dhap: age yes, I have ba no, never, tarpor ekta past detail: the last time was...', 'Would you like to mane sotti plan na, ichha. Uttor: I would love to, especially if...'],
+    wrong: 'Question: How often do you read books? Answer: Yes, I like books very much. Books are very important for knowledge.',
+    right: 'I read almost every night, usually for about twenty minutes before sleep, because it helps me relax after work.',
+    mistakeNoteBn: 'Mistake notebook: answer shuru korar age mone mone bolo, proshno ki chaiche: frequency, karon, naki past? Prothom sentence-e shei jinish tai na thakle theme abar shuru koro.',
+    examples: [
+      { en: 'How often do you cook? About four times a week, mostly simple meals after work.', bn: 'Frequency prothome, detail pore.' },
+      { en: 'Why do you enjoy walking? Mainly because it clears my head and costs nothing.', bn: 'Why mane because lagbei.' },
+      { en: 'Did you play outside as a child? Yes, we played in the field almost every afternoon.', bn: 'Did shunle past: played.' },
+      { en: 'Have you ever travelled by train? Yes, I have. The last time was a trip to Dhaka with my brother.', bn: 'Age yes I have, tarpor past detail.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'Nijer 4 proshner uttor mukhe bolo, prottekbar age bolo proshno ki chaiche: 1 How often do you use English at work? 2 Why do you want to improve it? 3 Did you study English at school? 4 Would you like to travel abroad one day? Prothom sentence-e direct uttor, dwitiyo sentence-e karon ba detail.',
+    taskEn: 'Answer four questions, matching each first sentence to its question word and helper verb.',
+    sampleAnswer: 'I use English at work almost every day, mainly in short messages and client calls. I want to improve it because clear English helps me explain my work with confidence. Yes, I studied it at school, but I mostly memorised grammar rules then. I would love to travel abroad one day, especially if I get a chance to meet clients in person.',
+    mcqPrompt: 'Examiner asks: How often do you watch films? Which opening answers the question?',
+    mcqOptions: ['About twice a month, usually on Friday night.', 'Yes, films are very entertaining.', 'I watched a film last year.'], mcqAnswer: 'About twice a month, usually on Friday night.',
+    fillPrompt: 'Puron koro: Why diye proshno korle uttore ___ diye karon dite hoy.', fillAnswer: 'because',
+    reorderWords: ['word', 'the', 'question', 'listen', 'for'], reorderAnswer: ['listen', 'for', 'the', 'question', 'word'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
