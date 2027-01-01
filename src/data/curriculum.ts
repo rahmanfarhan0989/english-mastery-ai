@@ -15590,6 +15590,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: I did not see ___ at the office. (manush, any-word)', fillAnswer: 'anyone',
     reorderWords: ['anything', 'not', 'I', 'received', 'have'], reorderAnswer: ['I', 'have', 'not', 'received', 'anything'],
   },
+  {
+    id: 'advanced-124', courseId: 'advanced', order: 124,
+    titleEn: 'IELTS Listening Table Completion: Row x Column Tells the Answer',
+    titleBn: 'IELTS Listening Table Completion: Row x Column Tells the Answer',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Table completion-e khali box dekhe voy paba na. Prottek khali cell ekta row ar ekta column er majhe boshe ache. Row bole kar/kiser kotha, column bole ki dhoroner answer lagbe: time, price, place, day. Audio shurur agei tumi jano ki khujcho.',
+    whenToUseEn: 'In table completion, read each gap as row x column: the row names the item, the column names the answer type such as time, price, place or day.',
+    structure: '3 step: 1 Column heading poro, answer type bolo: Cost = price, Time = clock time, Place = jaygar naam. 2 Row label poro, kar detail seta bolo. 3 Duto miliye chhoto question banao: "Drawing class-er cost koto?" Tarpor audio te oi row er naam shunlei ready thako. Pashher bhora cell gula format dekhay: 8.30 am, \u00a312, Friday.',
+    rulesBn: ['Word limit age poro: NO MORE THAN TWO WORDS AND/OR A NUMBER mane 3 word likhle mark nai, idea thik holeo.', 'Gap number order follow koro. Number gula bole dey speaker kon dike jacche: row dhore naki column dhore.', 'Bhora cell anchor: speaker jodi bhora cell er detail bole, bujhba tumi thik row-te acho, khali cell ta kachei.', 'Correction trap: speaker price ba time bodle bolte pare, but / actually / instead shunle final tai nao.', 'Ekta miss hole theme jeo na. Porer row er naam dhore egiye jao, ekta miss jeno duita na hoy.'],
+    wrong: 'Table-e Drawing row, Cost column khali. Student shudhu number shune boshalo 8, kintu seta chilo class er length 8 weeks, cost na.',
+    right: 'Drawing x Cost mane price khujbo. Speaker bollo: Drawing costs 40 pounds. Answer: 40 / \u00a340 format-e jeta table chay.',
+    mistakeNoteBn: 'Mistake notebook: prottek khali cell er pashe chhoto kore type likho: price / day / place. Audio-r por check koro, kono answer onno row theke esheche kina. Row x column na mille answer vul.',
+    examples: [
+      { en: 'Column: Day. Row: Photography. Question in my head: Which day is photography?', bn: 'Row x column miliye question banale ki khujcho clear hoy.' },
+      { en: 'The other cells say 9.00 am and 8.30 am, so my gap needs a clock time too.', bn: 'Bhora cell format dekhay, guess na kore type dhoro.' },
+      { en: 'It was 50 pounds, but this year it is 45 pounds. Answer: 45.', bn: 'but er pore final price, prothom ta trap.' },
+      { en: 'I missed the Drawing cost, so I listen for the next row name: Photography.', bn: 'Miss hole porer row dhoro, pichone atke theko na.' },
+    ],
+    taskMode: 'listening',
+    taskBn: 'Nijer banano chhoto table nao: 3 class (Drawing, Photography, Cooking), column Day / Time / Cost. Prottek khali cell er type bolo, row x column question banao. Tarpor bondhu ba nijer voice-e detail bole shune boshao, ekta correction shoho.',
+    taskEn: 'Make a 3-row table, predict each gap type from row x column, then listen and fill it with one correction included.',
+    sampleAnswer: 'Drawing x Cost: price. Photography x Day: weekday. Cooking x Time: clock time. Speaker: Drawing is 40 pounds, photography is on Saturday, cooking starts at 6.30, actually 7.00. Answers: 40, Saturday, 7.00.',
+    mcqPrompt: 'Table: row = Cooking, column = Cost. What are you listening for?',
+    mcqOptions: ['The price of the cooking class.', 'The day of the cooking class.', 'Any number the speaker says first.'], mcqAnswer: 'The price of the cooking class.',
+    fillPrompt: 'Puron koro: Row bole kar kotha, column bole answer er ___.', fillAnswer: 'type',
+    reorderWords: ['column', 'row', 'the', 'read', 'and'], reorderAnswer: ['read', 'the', 'row', 'and', 'column'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
