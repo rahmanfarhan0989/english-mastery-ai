@@ -15807,6 +15807,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: W bolte thot ___ hobe, daat lagbe na.', fillAnswer: 'gol',
     reorderWords: ['well', 'Very', 'websites', 'visit', 'we'], reorderAnswer: ['Very', 'well', 'we', 'visit', 'websites'],
   },
+  {
+    id: 'advanced-132', courseId: 'advanced', order: 132,
+    titleEn: 'Bangla Mistake Fix: No S on Information, Advice, Furniture',
+    titleBn: 'Bangla Mistake Fix: Information, Advice, Furniture-e S Hobe Na',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Bangla-te ekta tottho, duto poramorsho bola jay, tai English-e informations, advices bole feli. Kintu information, advice, furniture, equipment, luggage, homework, news — egula uncountable: s hobe na, a/an hobe na, verb singular hobe.',
+    whenToUseEn: 'Some English nouns never take a plural -s or a/an: information, advice, furniture, equipment, luggage, homework and news.',
+    structure: '3 step: 1 NO S: information, advice, furniture, equipment, luggage, homework, news — shesh-e s jog korba na. 2 NO A/AN: an advice na, some advice; a furniture na, some furniture. 3 GUNTE HOLE PIECE: a piece of advice, two pieces of furniture, an item of luggage. Verb singular: The news is good, this information is correct.',
+    rulesBn: ['Two test: word-er age two boshaile kane bajle bujhba uncountable. Two advices baje, two chairs baje na.', 'Many na, much / a lot of: much information, a lot of advice. Many shudhu countable-e: many chairs, many ideas.', 'News dekhte plural, kintu verb singular: The news is good. News are bolba na.', 'Ekta bujhate piece/item: a piece of information, a piece of advice, an item of equipment.', 'Client call-e khub kajer: Can you share some information? I need your advice. Informations/advices bolle professional shonay na.'],
+    wrong: 'I need some informations and two advices about the furnitures.',
+    right: 'I need some information and two pieces of advice about the furniture.',
+    mistakeNoteBn: 'Mistake notebook: information/advice/furniture/equipment/luggage/homework/news — s nai, a/an nai, verb is/was. Gunte hole piece of.',
+    examples: [
+      { en: 'Can you share some information about the price?', bn: 'Informations na, some information.' },
+      { en: 'He gave me a useful piece of advice.', bn: 'An advice na, a piece of advice.' },
+      { en: 'The furniture in this room is new.', bn: 'Furniture-te s nai, verb is.' },
+      { en: 'The news was good, but the luggage was heavy.', bn: 'News ar luggage, duitar verb-i singular.' },
+    ],
+    taskMode: 'writing',
+    taskBn: 'Nijer kaj niye 3 sentence lekho: ekta information diye, ekta advice diye, ekta furniture ba equipment diye. Prottekta check koro: s ache kina, a/an ache kina, verb singular kina.',
+    taskEn: 'Write three sentences about your work using information, advice, and furniture or equipment. Check: no -s, no a/an, singular verb.',
+    sampleAnswer: 'I need some information about the audit. My teacher gave me a good piece of advice. The equipment in my room is old.',
+    mcqPrompt: 'Which sentence is correct?',
+    mcqOptions: ['She gave me many advices.', 'She gave me a lot of advice.', 'She gave me an advice.'], mcqAnswer: 'She gave me a lot of advice.',
+    fillPrompt: 'Puron koro: The news ___ good today. (is / are)', fillAnswer: 'is',
+    reorderWords: ['advice', 'piece', 'a', 'of', 'useful'], reorderAnswer: ['a', 'useful', 'piece', 'of', 'advice'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
