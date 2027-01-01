@@ -15726,6 +15726,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: Unless mane ___ ___, tai pore ar negative lage na.', fillAnswer: 'if not',
     reorderWords: ['hurry', 'unless', 'late', 'you', 'will', 'we', 'be'], reorderAnswer: ['unless', 'you', 'hurry', 'we', 'will', 'be', 'late'],
   },
+  {
+    id: 'advanced-129', courseId: 'advanced', order: 129,
+    titleEn: 'Vocabulary Housing Chunks: Place, Cost, Problem and Solution',
+    titleBn: 'Vocabulary Housing Chunks: Place, Cost, Problem and Solution',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Basha-bari IELTS Speaking Part 1-e pray-i ashe, ar Writing-e housing essay-o common. Ekla word na shikhe 3 box-e chunk shikhle duita jaygay-i kaj korbe: basha kothay, khoroch kemon, somossa ar somadhan ki.',
+    whenToUseEn: 'Learn housing chunks in three boxes: place, cost, and problem-solution, for Speaking Part 1 and Writing essays.',
+    structure: 'Box 1 Place: in the heart of the city (shohorer majhe), on the outskirts (shohorer dhare), a residential area (basha-barir elaka). Box 2 Cost: rent a flat (flat bhara neowa), affordable housing (shadhher moddhe basha), take out a mortgage (basha kenar loan neowa). Box 3 Problem/Solution: a housing shortage (bashar ovab), soaring rents (bhara khub bere jawa), living conditions (thakar obostha).',
+    rulesBn: ['Accommodation uncountable, accommodations hobe na. Cheap accommodation thik.', 'Housing-o uncountable, housings hobe na. Ekta basha bujhale home ba house bolo.', 'Rent verb hishebe: rent a flat. Bhara dewa bujhale landlord rents out, bhara neowa bujhale tenant rents.', 'Mortgage-er shathe take out boshe: take out a mortgage, make a mortgage na.', 'Speaking-e home ushno shona jay, essay-te housing ba accommodation formal.'],
+    wrong: 'Many accommodations are expensive because housings are less in the city.',
+    right: 'Accommodation in the city is expensive because there is a shortage of affordable housing.',
+    mistakeNoteBn: 'Mistake notebook: accommodation ar housing, duitar porei s bosbe na. Likhar age mone mone bolo, uncountable, s nai.',
+    examples: [
+      { en: 'I live in a residential area on the outskirts of Chattogram.', bn: 'Place box: elaka + obosthan ek sentence-e.' },
+      { en: 'Many young workers rent a flat because buying a home is too expensive.', bn: 'Cost box: rent a flat chunk.' },
+      { en: 'Soaring rents make it hard for students to find affordable housing near campus.', bn: 'Problem + solution word ekshathe.' },
+      { en: 'Better public transport could improve living conditions in crowded areas.', bn: 'Solution sentence-e living conditions.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'Nijer basha niye 4 sentence mukhe bolo: 1 Place box theke 1 chunk, 2 Cost box theke 1 chunk, 3 ekta somossa, 4 ekta somadhan. Tarpor housing niye 2 sentence likho, accommodation ba housing-e s dio na.',
+    taskEn: 'Speak four sentences about your home using one chunk from each box, then write two essay sentences without adding s to accommodation or housing.',
+    sampleAnswer: 'I live in a quiet residential area on the outskirts of the city. My family rents a flat, and the rent has risen in recent years. Soaring rents are a problem for many young workers. More affordable housing near workplaces would improve their living conditions.',
+    mcqPrompt: 'Which sentence is correct?',
+    mcqOptions: ['Student accommodation near the campus is limited.', 'Student accommodations near the campus are limited.', 'Housings near the campus is limited.'], mcqAnswer: 'Student accommodation near the campus is limited.',
+    fillPrompt: 'Puron koro: Basha kenar loan neowa bujhale ___ out a mortgage.', fillAnswer: 'take',
+    reorderWords: ['shortage', 'of', 'a', 'housing', 'affordable'], reorderAnswer: ['a', 'shortage', 'of', 'affordable', 'housing'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
