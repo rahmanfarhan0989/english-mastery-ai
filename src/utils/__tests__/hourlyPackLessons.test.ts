@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_LESSONS, getLessonById } from '../../data/curriculum';
 
-const hourlyIds = Array.from({ length: 50 }, (_, i) => `advanced-${70 + i}`);
+const hourlyIds = Array.from({ length: 51 }, (_, i) => `advanced-${70 + i}`);
 
 describe('Rhea hourly pack lessons 2026-12-29', () => {
-  it('adds 50 unique lessons for a 158 lesson library', () => {
-    expect(ALL_LESSONS).toHaveLength(158);
-    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(158);
-    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(158);
+  it('adds 51 unique lessons for a 159 lesson library', () => {
+    expect(ALL_LESSONS).toHaveLength(159);
+    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(159);
+    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(159);
     for (const id of hourlyIds) {
       expect(ALL_LESSONS.filter((l) => l.id === id)).toHaveLength(1);
     }
@@ -66,5 +66,6 @@ describe('Rhea hourly pack lessons 2026-12-29', () => {
     expect(getLessonById('advanced-117')?.titleEn).toContain('Dates Decide Tense');
     expect(getLessonById('advanced-118')?.titleEn).toContain('Thinking Phrases');
     expect(getLessonById('advanced-119')?.titleEn).toContain('So vs Such');
+    expect(getLessonById('advanced-120')?.titleEn).toContain('Media and Advertising Chunks');
   });
 });

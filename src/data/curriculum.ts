@@ -15482,6 +15482,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: There were ___ many reviews that the profile looked trusted.', fillAnswer: 'so',
     reorderWords: ['noun', 'such', 'a', 'before'], reorderAnswer: ['such', 'before', 'a', 'noun'],
   },
+  {
+    id: 'advanced-120', courseId: 'advanced', order: 120,
+    titleEn: 'Vocabulary Media and Advertising Chunks: Influence, Trust, Persuasion',
+    titleBn: 'Vocabulary Media and Advertising Chunks: Influence, Trust, Persuasion',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Media/advertising topic Writing Task 2 ar Speaking Part 3 te bar bar ashe. Ekla word na shikhe 3 box-e chunk shikho: influence, trust problem, persuasion. Tahole nijer sentence-e bosano shohoj.',
+    whenToUseEn: 'Learn media vocabulary in three chunk boxes: influence, trust problems, and persuasion, so each phrase fits your own sentence.',
+    structure: '3 box: 1 INFLUENCE: shape public opinion, reach a wide audience, go viral. 2 TRUST PROBLEM: biased reporting, spread misinformation, misleading claims, a reliable source. 3 PERSUASION: target audience, launch an advertising campaign, raise awareness, celebrity endorsement. Chunk puro ta mone rakho, verb bodlabena.',
+    rulesBn: ['Opinion shape hoy: shape public opinion. Make opinion na.', 'Misinformation spread hoy: spread misinformation. Misinformation uncountable, a misinformation na.', 'Audience target hoy: target a young audience. Campaign launch hoy, open a campaign na.', 'Biased adjective: biased reporting. Bias noun: media bias. Duto ulta-palta korbana.', 'Ek sentence-e 1-2 chunk-i jotheshto. Sob chunk ekshathe bosale memorised shonabe.'],
+    wrong: 'Adverts make public opinion and spread a misinformation. The campaign was opened for target people.',
+    right: 'Adverts can shape public opinion, and social media can spread misinformation quickly. The campaign was launched to raise awareness among a young target audience.',
+    mistakeNoteBn: 'Mistake notebook: chunk bhul hole verb ta underline kore likho. Porer bar noun dekhei verb mone porbe: opinion-shape, misinformation-spread, campaign-launch.',
+    examples: [
+      { en: 'Short videos can reach a wide audience within a few hours.', bn: 'Influence box: reach a wide audience.' },
+      { en: 'Biased reporting makes it harder for readers to trust the news.', bn: 'Trust box: biased reporting.' },
+      { en: 'Before sharing a post, check whether it comes from a reliable source.', bn: 'Trust box: a reliable source.' },
+      { en: 'The brand used a celebrity endorsement to target younger buyers.', bn: 'Persuasion box: celebrity endorsement + target.' },
+    ],
+    taskMode: 'writing',
+    taskBn: 'Media niye 4 line lekho: 1 influence chunk, 2 trust problem chunk, 3 persuasion chunk, 4 nijer opinion. Prottek line-e ekta kore chunk, beshi na.',
+    taskEn: 'Write four lines about media using one influence chunk, one trust chunk, one persuasion chunk, and your own opinion.',
+    sampleAnswer: 'Social media can shape public opinion faster than newspapers. However, it can also spread misinformation before facts are checked. Advertisers target a young audience with short, emotional videos. In my view, people should check a reliable source before sharing news.',
+    mcqPrompt: 'Which sentence is correct?',
+    mcqOptions: ['False posts can spread misinformation very quickly.', 'False posts can spread a misinformation very quickly.', 'False posts can make misinformation very quickly.'], mcqAnswer: 'False posts can spread misinformation very quickly.',
+    fillPrompt: 'Puron koro: The charity will ___ an advertising campaign to raise awareness.', fillAnswer: 'launch',
+    reorderWords: ['opinion', 'shape', 'public', 'can'], reorderAnswer: ['can', 'shape', 'public', 'opinion'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
