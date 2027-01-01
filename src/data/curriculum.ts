@@ -15536,6 +15536,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: The purpose today is ___ review your profile.', fillAnswer: 'to',
     reorderWords: ['work', 'that', 'still', 'does', 'you', 'for'], reorderAnswer: ['does', 'that', 'still', 'work', 'for', 'you'],
   },
+  {
+    id: 'advanced-122', courseId: 'advanced', order: 122,
+    titleEn: 'Pronunciation Consonant Clusters: School, Not Ischool',
+    titleBn: 'Pronunciation Consonant Clusters: School, Not Ischool',
+    isFree: true, isReady: true,
+    whenToUseBn: 'School, street, station, speak — Bangla-te word evabe shuru hoy na, tai age ekta extra vowel chole ashe: ischool, istreet. Examiner accent dekhe na, clear kina dekhe. Extra vowel bad dile word clear hobe.',
+    whenToUseEn: 'Say st, sk and sp words without adding a vowel before them: school, street, station, speak.',
+    structure: '3 step: 1 HISS FIRST: lomba ssss bolo. 2 NO VOWEL: ssss theke soja next consonant-e jao — ssss-kool, ssss-treet, ssss-port. 3 SHORTEN: hiss chhoto korte korte normal word bolo: school, street, sport. Majhkhane vowel dhukbe na: sa-port na, sport.',
+    rulesBn: ['Age hiss: ssss. Tarpor vowel chara t/k/p/m/l-e jao.', 'st: student, study, station, street. sk: school, skill. sp: speak, sport, special.', 'Kothin lagle pichon theke banao: treet, street. Ek syllable-i thakbe, extra beat na.', 'Sentence-e link koro: go to school, not go to ischool.', 'Accent change korte hobe na. Shudhu extra vowel ta bad dao, clear hobe.'],
+    wrong: 'I isstudy in a ischool near istation, and I ispeak English every day.',
+    right: 'I study in a school near the station, and I speak English every day.',
+    mistakeNoteBn: 'Mistake notebook: nijer voice record kore shono. Word-er age i/e sound shunle likho konta: ischool, istreet. Porer bar hiss diye shuru koro.',
+    examples: [
+      { en: 'Students study special skills at school.', bn: 'st + sp + sk ek sentence-e. Age hiss, vowel na.' },
+      { en: 'The station is on a small street.', bn: 'station, small, street — tin tai cluster.' },
+      { en: 'I speak English with my students every day.', bn: 'speak, students — ispeak, istudents na.' },
+      { en: 'Sport helps me stay strong and smart.', bn: 'sport, stay, strong, smart — hiss diye shuru.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'Age 6 word hiss diye bolo: school, street, station, speak, student, special. Tarpor sentence bolo: Students study special skills at school. Phone-e record kore shono extra vowel ache kina. 3 bar practice.',
+    taskEn: 'Say six cluster words starting with a hiss, then the practice sentence. Record yourself and check for an extra vowel.',
+    sampleAnswer: 'School, street, station, speak, student, special. Students study special skills at school, and I speak English with them every day.',
+    mcqPrompt: 'Which start is correct for school?',
+    mcqOptions: ['Start with a hiss: ssss-kool, no vowel first.', 'Start with i: ischool.', 'Start with sa: sa-kool.'], mcqAnswer: 'Start with a hiss: ssss-kool, no vowel first.',
+    fillPrompt: 'Puron koro: ssss-treet bolte bolte hiss chhoto korle word hobe ___.', fillAnswer: 'street',
+    reorderWords: ['study', 'students', 'school', 'at'], reorderAnswer: ['students', 'study', 'at', 'school'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 

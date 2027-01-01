@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_LESSONS, getLessonById } from '../../data/curriculum';
 
-const hourlyIds = Array.from({ length: 52 }, (_, i) => `advanced-${70 + i}`);
+const hourlyIds = Array.from({ length: 53 }, (_, i) => `advanced-${70 + i}`);
 
 describe('Rhea hourly pack lessons 2026-12-29', () => {
-  it('adds 52 unique lessons for a 160 lesson library', () => {
-    expect(ALL_LESSONS).toHaveLength(160);
-    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(160);
-    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(160);
+  it('adds 53 unique lessons for a 161 lesson library', () => {
+    expect(ALL_LESSONS).toHaveLength(161);
+    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(161);
+    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(161);
     for (const id of hourlyIds) {
       expect(ALL_LESSONS.filter((l) => l.id === id)).toHaveLength(1);
     }
@@ -68,5 +68,6 @@ describe('Rhea hourly pack lessons 2026-12-29', () => {
     expect(getLessonById('advanced-119')?.titleEn).toContain('So vs Such');
     expect(getLessonById('advanced-120')?.titleEn).toContain('Media and Advertising Chunks');
     expect(getLessonById('advanced-121')?.titleEn).toContain('Client Call Opening');
+    expect(getLessonById('advanced-122')?.titleEn).toContain('Consonant Clusters');
   });
 });
