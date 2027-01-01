@@ -15780,6 +15780,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: Problem, evidence, effect, tarpor ___ step.', fillAnswer: 'next',
     reorderWords: ['evidence', 'problem', 'effect', 'next', 'step'], reorderAnswer: ['problem', 'evidence', 'effect', 'next', 'step'],
   },
+  {
+    id: 'advanced-131', courseId: 'advanced', order: 131,
+    titleEn: 'Pronunciation V vs W: Teeth for V, Round Lips for W',
+    titleBn: 'Pronunciation V vs W: V-te Daat, W-te Gol Thot',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Very bolte giye wery, ar well bolte giye vell hoye gele listener word-i ulta bujhe. Bangla-te V ar W alada sound na, tai duita ek hoye jay. Fix shohoj: V-te uporer daat nicher thote, W-te thot gol, daat lagbe na.',
+    whenToUseEn: 'Separate V and W with two visible mouth shapes: teeth on lip for V, round lips with no teeth for W.',
+    structure: '2 shape: 1 V = TEETH + BUZZ: uporer daat halka kore nicher thote rakho, hawa ber koro, gola kapbe: vvv-very, vvv-voice, vvv-video. Sound lomba kora jay. 2 W = ROUND + OPEN: thot chhoto gol koro jeno oo bolcho, tarpor khule vowel-e jao: w-well, w-website, w-work. Daat thote lagbe na, sound lomba hobe na.',
+    rulesBn: ['Mirror test: very bolle daat dekhba thoter upore, well bolle gol thot dekhba, daat na.', 'V lomba kora jay vvvvv, W lomba kora jay na, chhoto glide. Eta diyei bujhba thik hocche kina.', 'Minimal pair diye practice: vest/west, vet/wet, vine/wine, verse/worse. Age aste, pore normal speed-e.', 'Word-er shesh-e V buzz thakbe: have, love, five. Haf, luf bolba na.', 'Silent W mone rakho: write, wrong, answer, two — ekhane W bolba na.'],
+    wrong: 'Wery good, we visited the wevsite yesterday.',
+    right: 'Very good. We visited the website yesterday.',
+    mistakeNoteBn: 'Mistake notebook: V dekhlei daat-thot, W dekhlei gol thot. Client call-er age 4 pair bolo: very/well, voice/website, visit/work, video/window.',
+    examples: [
+      { en: 'Very well, we will visit the website.', bn: 'V ar W ek sentence-e, shape bodle bodle bolo.' },
+      { en: 'The vet said the dog was wet.', bn: 'Vet daat diye, wet gol thot diye.' },
+      { en: 'We have five new videos this week.', bn: 'Have, five, videos-te V buzz, we, week-e gol thot.' },
+      { en: 'Your voice is very clear on the call.', bn: 'Voice ar very, duitai V.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'Mirror-er shamne 4 pair 3 bar kore bolo: vest/west, vet/wet, very/well, voice/website. Tarpor sentence bolo: Very well, we will visit the website. Phone-e record kore shono daat ar gol thot alada shona jay kina.',
+    taskEn: 'Say four V/W pairs three times in a mirror, then the practice sentence. Record and check the two shapes sound different.',
+    sampleAnswer: 'Vest, west. Vet, wet. Very, well. Voice, website. Very well, we will visit the website this week.',
+    mcqPrompt: 'How do you make the V sound in very?',
+    mcqOptions: ['Round your lips like oo, no teeth.', 'Top teeth lightly on the bottom lip, with a buzz.', 'Close both lips and pop them open.'], mcqAnswer: 'Top teeth lightly on the bottom lip, with a buzz.',
+    fillPrompt: 'Puron koro: W bolte thot ___ hobe, daat lagbe na.', fillAnswer: 'gol',
+    reorderWords: ['well', 'Very', 'websites', 'visit', 'we'], reorderAnswer: ['Very', 'well', 'we', 'visit', 'websites'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
