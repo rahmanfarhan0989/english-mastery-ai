@@ -16134,6 +16134,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: A blank scores zero, so always write a ___. (guess / nothing)', fillAnswer: 'guess',
     reorderWords: ['stuck', 'never', 'one', 'on'], reorderAnswer: ['never', 'stuck', 'on', 'one'],
   },
+  {
+    id: 'advanced-144', courseId: 'advanced', order: 144,
+    titleEn: 'IELTS Writing Task 1 Line Graph: Three Points Per Line, Not Every Year',
+    titleBn: 'IELTS Writing Task 1 Line Graph: Proti Line-e 3 Point, Proti Year Na',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Line graph-e proti year-er number likhle answer list hoye jay, examiner main trend bujhe na. Tai proti line-e matro 3 point dhoro: start, turning/crossing point, end. Overview-e number na, direction bolo.',
+    whenToUseEn: 'In a line graph, reporting every year turns your answer into a list. Pick three points per line: the start, a turning or crossing point, and the end. The overview gives direction, not figures.',
+    structure: '4 paragraph: 1 Intro (title paraphrase, unit + period) 2 Overview (ke uthlo, ke namlo, ke cross korlo — number chara) 3 Body 1 (utho line group: start -> turning -> end, figure shoho) 4 Body 2 (namo/alada line, compare). Mot ~150+ word, ~20 minute.',
+    rulesBn: ['Age 2 minute graph poro: unit ki, period koto, proti line uthche na namche na flat, kothay cross/peak.', 'Overview-e figure na: "Overall, X rose steadily, whereas Y fell and was overtaken by X." Number body-te.', 'Proti line-e 3 point-i jothesto: start figure, turning/crossing figure, end figure. Majher proti year bad.', 'Line group koro pattern diye: utho line ek paragraph, namo line arek paragraph — legend order-e ekta ekta kore na.', 'Karon bolo na: graph bole ki holo, keno holo bole na. Opinion/reason dile Task Achievement kome.'],
+    wrong: 'In 2018 it was 10. In 2019 it was 12. In 2020 it was 11. In 2021 it was 14... (proti year list, overview nai)',
+    right: 'Overall, bus use fell steadily, whereas metro use rose and overtook it. Bus journeys dropped from 40% in 2015 to 25% in 2025.',
+    mistakeNoteBn: 'Mistake notebook: practice-e lekho koyta figure use korla. 12-er beshi hole bujho list likhcho — 3 point per line-e namiye ano.',
+    examples: [
+      { en: 'Overall, metro use rose steadily, whereas bus use fell over the period.', bn: 'Overview: direction, number nai.' },
+      { en: 'Metro journeys climbed from 10% in 2015 to 35% in 2025.', bn: 'Start + end figure, majher year bad.' },
+      { en: 'The two lines crossed in 2021, after which the metro was more popular.', bn: 'Crossing point holo turning point.' },
+      { en: 'Bus use peaked at 42% in 2017 before declining to 25%.', bn: 'Peak + end, 2 point-ei golpo clear.' },
+    ],
+    taskMode: 'writing',
+    taskBn: 'Nijer banano data nao: Bus 2015=40%, 2021=30%, 2025=25%. Metro 2015=10%, 2021=30%, 2025=35%. Overview 1 line + body 4 line lekho, mot figure 6-tar beshi na.',
+    taskEn: 'Using the bus/metro figures in the Bangla task, write a one-line overview with no figures, then four body lines using at most six figures.',
+    sampleAnswer: 'Overall, bus use fell steadily, whereas metro use rose and overtook it. Bus journeys dropped from 40% in 2015 to 30% in 2021 and 25% in 2025. Metro use climbed from 10% to 30% in 2021, when the lines crossed, and reached 35% in 2025.',
+    mcqPrompt: 'Line graph overview-te konta thakbe?',
+    mcqOptions: ['Proti year-er figure', 'Direction + crossing, figure chara', 'Keno emon holo tar karon'], mcqAnswer: 'Direction + crossing, figure chara',
+    fillPrompt: 'Puron koro: Pick three points per line: start, turning point and ___. (end / every year)', fillAnswer: 'end',
+    reorderWords: ['every', 'not', 'year', 'three', 'points'], reorderAnswer: ['three', 'points', 'not', 'every', 'year'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
