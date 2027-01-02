@@ -15999,6 +15999,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: Heavy fines can act ___ a deterrent. (as / like)', fillAnswer: 'as',
     reorderWords: ['the', 'address', 'causes', 'root'], reorderAnswer: ['address', 'the', 'root', 'causes'],
   },
+  {
+    id: 'advanced-139', courseId: 'advanced', order: 139,
+    titleEn: 'Client Call Extra Work: Polite No With a Route Add Swap or Later',
+    titleBn: 'Client Call Extra Work: Polite No, Kintu Route Diye Add Swap ba Later',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Client majhe majhe bole, just ekta chhoto kaj aro kore dao. Sathe sathe ha bolle kaj bare, date pichay, taka thik thake na. Abar shudhu na bolle rude shonay. Tai 4 step: idea ta valo bolo, scope-er baire seta porishkar bolo, 3 route dao (add with quote, swap, later phase), sheshe client ke choice dao.',
+    whenToUseEn: 'When a client asks for extra work, acknowledge the idea, place it outside the agreed scope, offer add, swap or later, then let the client choose.',
+    structure: '4 step: 1 ACKNOWLEDGE: That is a good idea / I can see why that would help. 2 LOCATE: It sits outside what we agreed for this phase. 3 ROUTE: We can add it with a custom quote, swap it for a lower-priority item, or keep it for the next phase. 4 CHOICE: Which route would you prefer?',
+    rulesBn: ['Scope mane age theke thik kora kajer sima. Outside the agreed scope = chukti-r baire, client ke dosh na diye bola jay.', 'Shudhu That is not possible bolle door bondho hoy. Route dile na-tao polite hoy, decision client-er hate jay.', 'Add route-e guess price bolbe na: age kaj bujhe custom quote, date change hole setao bolo.', 'Swap mane ekta kaj dhukle arekta ber hobe, jate date ar budget same thake.', 'Chhoto kaj free kore dileo bole dao eta extra chilo, na hole protibar free expect korbe.'],
+    wrong: 'No, that is not in my contract. I cannot do extra work. (shudhu na, kono route nai, rude shonay)',
+    right: 'That would help, and it sits outside what we agreed for this phase. We can add it with a custom quote, swap it for a lower-priority item, or keep it for the next phase. Which route would you prefer?',
+    mistakeNoteBn: 'Mistake notebook: acknowledge, outside what we agreed, add / swap / later, which route would you prefer. Na bolleo route dao.',
+    examples: [
+      { en: 'That is a useful addition. It sits outside what we agreed for this phase, so I will check the time it needs and send a custom quote.', bn: 'Add route: age check, tarpor quote, guess na.' },
+      { en: 'We can include the new page if we swap it for the lower-priority page, so the date stays the same.', bn: 'Swap route: ekta dhukbe, ekta ber hobe.' },
+      { en: 'Let us keep that for the next phase so the current launch date stays safe.', bn: 'Later route: date bachanoi karon.' },
+      { en: 'This one is small, so I will include it this time. I am flagging it as extra so we both see the plan clearly.', bn: 'Free dileo extra bole flag koro.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'Client bollo: Can you also write ten more posts this week? 4 step-e mukhe bolo: idea valo, scope-er baire, add/swap/later route, choice question. Price guess korbe na.',
+    taskEn: 'Reply aloud in four steps: acknowledge, locate outside the agreed scope, offer add, swap or later, and ask which route the client prefers. Do not guess a price.',
+    sampleAnswer: 'Ten more posts would certainly help, and that sits outside what we agreed for this week. We can add them with a custom quote, swap them for a lower-priority task, or schedule them for next week. Which route would you prefer?',
+    mcqPrompt: 'Extra work-e konta best reply?',
+    mcqOptions: ['No, that is not my job.', 'Sure, no problem, I will do everything free.', 'That would help. It is outside what we agreed, so we can add, swap, or do it later. Which route do you prefer?'], mcqAnswer: 'That would help. It is outside what we agreed, so we can add, swap, or do it later. Which route do you prefer?',
+    fillPrompt: 'Puron koro: It sits outside what we ___ for this phase. (agreed / agree yesterday)', fillAnswer: 'agreed',
+    reorderWords: ['route', 'which', 'prefer', 'would', 'you'], reorderAnswer: ['which', 'route', 'would', 'you', 'prefer'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 

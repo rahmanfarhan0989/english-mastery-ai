@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_LESSONS, getLessonById } from '../../data/curriculum';
 
-const hourlyIds = Array.from({ length: 69 }, (_, i) => `advanced-${70 + i}`);
+const hourlyIds = Array.from({ length: 70 }, (_, i) => `advanced-${70 + i}`);
 
 describe('Rhea hourly pack lessons 2026-12-29', () => {
-  it('adds 69 unique lessons for a 177 lesson library', () => {
-    expect(ALL_LESSONS).toHaveLength(177);
-    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(177);
-    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(177);
+  it('adds 70 unique lessons for a 178 lesson library', () => {
+    expect(ALL_LESSONS).toHaveLength(178);
+    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(178);
+    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(178);
     for (const id of hourlyIds) {
       expect(ALL_LESSONS.filter((l) => l.id === id)).toHaveLength(1);
     }
@@ -85,5 +85,6 @@ describe('Rhea hourly pack lessons 2026-12-29', () => {
     expect(getLessonById('advanced-136')?.titleEn).toContain('Cause vs Effect');
     expect(getLessonById('advanced-137')?.titleEn).toContain('Both Either Neither');
     expect(getLessonById('advanced-138')?.titleEn).toContain('Crime and Law Chunks');
+    expect(getLessonById('advanced-139')?.titleEn).toContain('Extra Work');
   });
 });
