@@ -16161,6 +16161,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: Pick three points per line: start, turning point and ___. (end / every year)', fillAnswer: 'end',
     reorderWords: ['every', 'not', 'year', 'three', 'points'], reorderAnswer: ['three', 'points', 'not', 'every', 'year'],
   },
+  {
+    id: 'advanced-145', courseId: 'advanced', order: 145,
+    titleEn: 'IELTS Speaking Prefer vs Would Rather: Prefer A to B, Rather Do Than Do',
+    titleBn: 'IELTS Speaking Prefer vs Would Rather: Prefer A to B, Rather Do Than Do',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Part 1-e "Do you prefer A or B?" ashle oneke bole "I prefer A than B" — eta bhul. Prefer-er pore to, would rather-er pore soja verb (to chara). Ei 2 pattern thik hole preference answer clean hoy.',
+    whenToUseEn: 'When Part 1 asks Do you prefer A or B, many learners say I prefer A than B, which is wrong. Prefer takes to; would rather takes the base verb with no to.',
+    structure: '3 step: 1 Choice bolo (I prefer A to B / I would rather do A than do B) 2 Because diye karon 3 Chhoto detail ba other side ek line.',
+    rulesBn: ['Prefer A to B: I prefer tea to coffee. Than na, to. Dui pashei noun ba -ing: prefer working alone to working in a noisy room.', 'Would rather + base verb: I would rather work alone than join a noisy room. Rather-er pore to na, -ing na.', 'General obbhash = prefer; ekhonkar specific choice = would rather / would prefer to. I generally prefer mornings, but today I would rather start late.', 'Comparative hole than thik: Mornings are quieter than evenings. Than comparative-er, prefer-er na.', 'Answer lomba koro na: choice + because + detail, 2-3 sentence-i Part 1-er jonno jothesto.'],
+    wrong: 'I prefer tea than coffee. I would rather to work alone.',
+    right: 'I prefer tea to coffee because it feels lighter. Today I would rather work alone than join a noisy room.',
+    mistakeNoteBn: 'Mistake notebook: prefer dekhlei pashe to lekho, rather dekhlei to kete dao. Ei ek jora-i mone rakho.',
+    examples: [
+      { en: 'I prefer studying in the morning to studying late at night.', bn: 'Prefer + -ing + to + -ing, general obbhash.' },
+      { en: 'I would rather take the bus than drive in heavy traffic.', bn: 'Would rather + base verb + than + base verb, ekhonkar choice.' },
+      { en: 'Online classes are more flexible than fixed classes.', bn: 'Comparative more flexible, tai than thik ache.' },
+      { en: 'I prefer short videos to long lectures because I can replay the hard part.', bn: 'Choice + because + detail, Part 1 size.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: '3 ta preference mukhe bolo: 1 prefer A to B (general) 2 would rather do A than do B (ajker choice) 3 ekta comparative than diye. Protitar pore because diye karon dao.',
+    taskEn: 'Say three preferences aloud: one general prefer A to B, one would rather choice for today, and one comparative with than, each with a because reason.',
+    sampleAnswer: 'I prefer working in the morning to working at night because my mind is fresh. Today I would rather finish the audit than start a new report, because the client is waiting. Mornings are quieter than evenings in my area.',
+    mcqPrompt: 'Konta thik?',
+    mcqOptions: ['I prefer tea than coffee', 'I prefer tea to coffee', 'I would rather to drink tea'], mcqAnswer: 'I prefer tea to coffee',
+    fillPrompt: 'Puron koro: I would rather stay home ___ go out in the rain. (than / to)', fillAnswer: 'than',
+    reorderWords: ['to', 'prefer', 'coffee', 'tea', 'I'], reorderAnswer: ['I', 'prefer', 'tea', 'to', 'coffee'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
