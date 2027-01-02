@@ -16026,6 +16026,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: It sits outside what we ___ for this phase. (agreed / agree yesterday)', fillAnswer: 'agreed',
     reorderWords: ['route', 'which', 'prefer', 'would', 'you'], reorderAnswer: ['which', 'route', 'would', 'you', 'prefer'],
   },
+  {
+    id: 'advanced-140', courseId: 'advanced', order: 140,
+    titleEn: 'Pronunciation Intonation Yes/No Rises Wh Falls',
+    titleBn: 'Pronunciation Intonation: Yes/No-te Voice Up, Wh-te Voice Down',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Intonation mane kotha bolar somoy voice up-down kora, speech-er music. Shob sentence ek tone-e bolle flat/robotic shonay, abar statement-er sheshe voice up kore dile unsure shonay, jeno approval chaccho. Tai 2 arrow mone rakho: Yes/No question-e voice up (rise), Wh-question ar statement-e voice down (fall). List-e majher item up, shesh item down.',
+    whenToUseEn: 'Use rising intonation for most yes/no questions and non-final list items, and falling intonation for wh-questions, statements and the last list item, so you sound finished and sure.',
+    structure: '2 arrow: RISE up = Yes/No question (Are you READY? up), list-er majher item (tea up, coffee up...). FALL down = Wh-question (Where do you LIVE? down), statement (I live in Chattogram. down), list-er shesh item (...or JUICE? down). Movement ta shesh important word-e hoy.',
+    rulesBn: ['Yes/No question mane uttor ha/na: Do you, Are you, Can you diye shuru, sheshe voice up koro, jeno uttorer jonno dorja khola.', 'Wh-question mane information chai: What, Where, Why, How diye shuru, sheshe voice down koro, confident shonabe.', 'Statement mane nijer kotha sesh: sheshe voice down. Up kore dile mone hoy question korcho ba sure na.', 'List bolle: prothom item-gulo up (aro ache bujhay), shesh item down (sesh bujhay).', 'Eta starting pattern, strict law na: attitude onujayi tone bodlay, kintu practice-er jonno ei 2 arrow-i age dhoro.'],
+    wrong: 'I live in Chattogram? (statement-e voice up, unsure shonay) / Where do you live? (khub beshi up, jeno abar shunte chaccho)',
+    right: 'I live in Chattogram. (voice down, finished) / Where do you LIVE? (voice down) / Are you READY? (voice up)',
+    mistakeNoteBn: 'Mistake notebook: Yes/No = up, Wh + statement = down, list = up up down. Statement-er sheshe up na.',
+    examples: [
+      { en: 'Are you ready for the call? (voice up on ready)', bn: 'Yes/No question, uttor chai, voice up.' },
+      { en: 'What time does the call start? (voice down on start)', bn: 'Wh-question, information chai, voice down.' },
+      { en: 'I finished the audit yesterday. (voice down on yesterday)', bn: 'Statement sesh, confident fall.' },
+      { en: 'We checked the title, the photos, and the reviews. (up, up, down)', bn: 'List: majhe up, sheshe down.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: 'Mukhe 4 line bolo arrow shoho: 1 Yes/No question voice up, 2 Wh-question voice down, 3 statement voice down, 4 three-item list up-up-down. Record kore shuno, statement-e up hole abar bolo.',
+    taskEn: 'Say four lines aloud: a yes/no question with a rise, a wh-question with a fall, a statement with a fall, and a three-item list rise-rise-fall. Record and check no statement ends rising.',
+    sampleAnswer: 'Are you ready for the call? What time does it start? I finished the audit yesterday. We checked the title, the photos, and the reviews.',
+    mcqPrompt: 'Konta thik intonation?',
+    mcqOptions: ['Statement-er sheshe voice up, jeno question', 'Yes/No question-e voice up, Wh-question-e voice down', 'Shob sentence ek flat tone-e'], mcqAnswer: 'Yes/No question-e voice up, Wh-question-e voice down',
+    fillPrompt: 'Puron koro: Where do you live? voice ___ jabe. (down / up)', fillAnswer: 'down',
+    reorderWords: ['ready', 'are', 'you'], reorderAnswer: ['are', 'you', 'ready'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
