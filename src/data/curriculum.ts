@@ -16107,6 +16107,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: Question-e cost, audio-te speaker bolte pare ___. (fee / window)', fillAnswer: 'fee',
     reorderWords: ['meaning', 'for', 'listen', 'I'], reorderAnswer: ['I', 'listen', 'for', 'meaning'],
   },
+  {
+    id: 'advanced-143', courseId: 'advanced', order: 143,
+    titleEn: 'IELTS Reading Time Plan: 17-20-21 Minutes, Never Stuck on One',
+    titleBn: 'IELTS Reading Time Plan: 17-20-21 Minute, Ekta-te Atke Theko Na',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Reading-e 60 minute-e 40 question, 3 passage, answer sheet-e tolar alada time nai. Passage 1-e beshi time dile Passage 3 half khali thake — mark haray knowledge-er jonno na, time-er jonno. Tai agei minute vag kore nao, ekta question-e atke theko na.',
+    whenToUseEn: 'IELTS Reading gives 60 minutes for 40 questions across three passages, with no extra time to transfer answers. Budget the minutes before you start and never let one hard question eat the clock.',
+    structure: 'Minute plan: Passage 1 = 17 minute (shohoj, druto mark nao), Passage 2 = 20 minute, Passage 3 = 21 minute (kothin, beshi time rakho), sheshe 2 minute check. Prottek passage-e: age question type dekho, 2-3 minute skim kore map banao, tarpor answer.',
+    rulesBn: ['20-20-20 soman vag na: Passage 1 shohoj bole 17 minute-e shesh kore minute bachao, Passage 3 kothin bole sekhane 21 minute dao.', '90-second rule: ekta question-e 90 second khujeo answer na pele best guess likhe mark diye egiye jao. Sheshe time thakle phire asho.', 'Blank kokhonoi na: wrong answer-e negative mark nai, tai guess-e mark pete paro, khali box-e kokhonoi na.', 'Checkpoint dekho: 17 minute-e Passage 2, 37 minute-e Passage 3 shuru na hole bujho pichiye acho — guess diye egiye jao.', 'Shesher 2 minute notun question na: khali box puron, spelling ar word limit check — ei 2 minute-i free mark.'],
+    wrong: 'Passage 1-er ekta kothin question-e 4 minute, Passage 3-te matro 10 minute baki, 6 ta box khali.',
+    right: '17 minute-e Passage 1 chere Passage 2-te jai, atke gele guess likhe egiye jai, sheshe 2 minute khali box puron kori.',
+    mistakeNoteBn: 'Mistake notebook: prottek timed practice-e lekho kon passage koto minute-e shuru korla ar koyta box khali chilo. Khali box 0 holei time plan kaj korche.',
+    examples: [
+      { en: 'Minute 17: two answers unsure in Passage 1, so I guess, mark them and start Passage 2.', bn: 'Checkpoint-e guess diye egiye jao, atke theko na.' },
+      { en: 'I have looked for 90 seconds and found nothing, so I write my best guess and move on.', bn: '90-second rule: khuje na pele guess + move.' },
+      { en: 'Passage 3 gets 21 minutes because it is usually the hardest text.', bn: 'Kothin passage-e beshi minute rakho.' },
+      { en: 'In the last two minutes I fill every empty box; a guess can score, a blank cannot.', bn: 'Shesher 2 minute khali box puron.' },
+    ],
+    taskMode: 'writing',
+    taskBn: 'Nijer plan lekho: Passage 1/2/3 koto minute kore, checkpoint koy minute-e, ar atke gele ki korba — 4 line-e lekho. Tarpor ekta passage timer diye 17 minute-e practice kore khali box gono.',
+    taskEn: 'Write your 17-20-21 plan with checkpoints and your stuck rule, then do one timed passage in 17 minutes and count empty boxes.',
+    sampleAnswer: 'Passage 1: 17 minutes. Passage 2: 20 minutes. Passage 3: 21 minutes. Last 2 minutes: fill blanks and check. If I am stuck for 90 seconds, I guess, mark it and move on. Empty boxes: 0.',
+    mcqPrompt: 'Reading-e 17 minute hoye gelo, Passage 1-e 2 ta answer sure na. Ki korba?',
+    mcqOptions: ['Aro 5 minute oi 2 ta niyei thakbo', 'Guess likhe mark diye Passage 2 shuru korbo', 'Box khali rekhe chole jabo'], mcqAnswer: 'Guess likhe mark diye Passage 2 shuru korbo',
+    fillPrompt: 'Puron koro: A blank scores zero, so always write a ___. (guess / nothing)', fillAnswer: 'guess',
+    reorderWords: ['stuck', 'never', 'one', 'on'], reorderAnswer: ['never', 'stuck', 'on', 'one'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
