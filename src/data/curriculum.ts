@@ -15972,6 +15972,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: We can meet either today ___ tomorrow. (or / nor)', fillAnswer: 'or',
     reorderWords: ['of', 'neither', 'them', 'is', 'ready'], reorderAnswer: ['neither', 'of', 'them', 'is', 'ready'],
   },
+  {
+    id: 'advanced-138', courseId: 'advanced', order: 138,
+    titleEn: 'Vocabulary Crime and Law Chunks: Offence, Punishment, Prevention',
+    titleBn: 'Vocabulary Crime and Law Chunk: Offence, Punishment, Prevention',
+    isFree: true, isReady: true,
+    whenToUseBn: 'IELTS Writing Task 2 ar Speaking Part 3-te crime topic bar bar ashe: prison kaj kore kina, young offender, law strict hobe kina. Ekla word mukhosto korle sentence-e boshe na. Tin box-e chunk shikho: offence (ki ghotlo), punishment (ki shasti), prevention (kivabe kombe).',
+    whenToUseEn: 'For IELTS crime and law questions, learn chunks in three boxes: the offence, the punishment, and prevention.',
+    structure: '3 box: 1 OFFENCE: commit an offence / commit a crime (do/make a crime na), break the law, the crime rate rises/falls, a repeat offender. 2 PUNISHMENT: impose a fine on someone, serve a sentence, community service, act as a deterrent (bhoy dekhiye thamano). 3 PREVENTION: tackle crime, address the root causes, rehabilitate offenders, reduce reoffending.',
+    rulesBn: ['Crime-er verb commit: commit a crime, do a crime ba make a crime na.', 'Fine impose hoy on diye: impose a fine on careless drivers.', 'Deterrent fixed chunk: act as a deterrent, make a deterrent na.', 'Speaking-e halka register: break the law, get caught, get into trouble. Custodial sentence, recidivism writing-e, tao sure hole.', 'Idiom (behind bars, face the music) essay-te na, formal tone nosto hoy.'],
+    wrong: 'The government should make a deterrent and do punishments so people do not make crimes. (verb partner vul: make/do)',
+    right: 'Heavier fines may act as a deterrent, but they will not reduce crime unless the root causes are also addressed.',
+    mistakeNoteBn: 'Mistake notebook: commit a crime, impose a fine on, act as a deterrent, address the root causes. Chunk-er verb partner-i ashol mark.',
+    examples: [
+      { en: 'Most people who commit a minor offence for the first time do not need a prison sentence.', bn: 'Offence box: commit + minor offence.' },
+      { en: 'Courts can impose a heavy fine on drivers who repeatedly break traffic laws.', bn: 'Punishment box: impose a fine on.' },
+      { en: 'Community service may help young offenders understand the harm they caused.', bn: 'Punishment box: prison chara shasti.' },
+      { en: 'Training in prison can rehabilitate offenders and reduce reoffending after release.', bn: 'Prevention box: rehabilitate + reoffending.' },
+    ],
+    taskMode: 'writing',
+    taskBn: 'Tin box theke ekta kore chunk niye 3 sentence likho ekta chhoto paragraph-e: 1 offence niye, 2 punishment niye, 3 prevention niye. Verb partner check koro: commit, impose on, act as.',
+    taskEn: 'Write three sentences, one from each box: offence, punishment, prevention. Check the verb partners commit, impose on and act as.',
+    sampleAnswer: 'People who commit minor offences should not always be sent to prison. A proportionate penalty, such as community service or a fine imposed on the offender, can act as a deterrent without destroying their chance of work. At the same time, governments should address the root causes of crime, such as unemployment, to reduce reoffending.',
+    mcqPrompt: 'Konta thik chunk?',
+    mcqOptions: ['make a crime', 'commit a crime', 'do a deterrent'], mcqAnswer: 'commit a crime',
+    fillPrompt: 'Puron koro: Heavy fines can act ___ a deterrent. (as / like)', fillAnswer: 'as',
+    reorderWords: ['the', 'address', 'causes', 'root'], reorderAnswer: ['address', 'the', 'root', 'causes'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
