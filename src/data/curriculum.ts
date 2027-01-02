@@ -16053,6 +16053,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: Where do you live? voice ___ jabe. (down / up)', fillAnswer: 'down',
     reorderWords: ['ready', 'are', 'you'], reorderAnswer: ['are', 'you', 'ready'],
   },
+  {
+    id: 'advanced-141', courseId: 'advanced', order: 141,
+    titleEn: 'Bangla Mistake Fix: I Know, Not I Am Knowing',
+    titleBn: 'Bangla Mistake Fix: I Know, I Am Knowing Na — State Verb-e -ing Na',
+    isFree: true, isReady: true,
+    whenToUseBn: 'Bangla-te boli "ami jani, ami bujhi, amar ache" — egulo kaj na, obostha. English-e ei state verb-gulo te -ing boshe na: I know, I understand, I have a car. I am knowing / I am understanding / I am having two brothers bolle IELTS ar client call-e bhul dhora pore, jodio deshe shobai bujhe.',
+    whenToUseEn: 'Use simple forms for state verbs such as know, understand, want and have for possession. Continuous -ing is for actions in progress, not for a state that simply exists.',
+    structure: '3 box: (1) Matha: know, believe, understand, remember, agree — I know the answer. (2) Mon: want, need, like, prefer — I want some help. (3) Malikana: have, own, belong — She has a laptop. Test: chokhe dekha jay emon kaj hocche? Na hole -ing na, simple form.',
+    rulesBn: ['State mane obostha, kaj na: jana, bojha, chawa, malik howa minute-minute chole na. Tai simple form: I know, she wants, it belongs to me.', 'Now bolleo -ing na: I need help now thik, I am needing help now bhul. Right now jog korlei -ing hoye jay na.', 'Past-eo same: I did not know thik, I was not knowing bhul. Onek din dhore janle: I have known him for years, I have been knowing na.', 'Kichu verb meaning bodlale -ing chole: I have a car (malikana, simple) kintu I am having lunch (khaowa kaj, -ing). I think you are right (mot) kintu I am thinking about your offer (bhebe dekha).', 'Question-eo simple: Do you understand? thik, Are you understanding? bhul. Client call-e bolo: I understand. I need one more day.'],
+    wrong: 'I am knowing him. I am not understanding. I am having two brothers.',
+    right: 'I know him. I do not understand. I have two brothers. (Kintu: I am having lunch. — khaowa kaj bole thik)',
+    mistakeNoteBn: 'Mistake notebook: know / understand / want / have (malikana) — ei 4 ta te -ing dekhlei kete simple koro. Shudhu kaj hole -ing: having lunch, thinking about it.',
+    examples: [
+      { en: 'I know this area well, and I understand your problem.', bn: 'Matha box: know, understand — simple form.' },
+      { en: 'I need the login details, and I want to check the reviews first.', bn: 'Mon box: need, want — -ing na.' },
+      { en: 'She has a small shop, and the page belongs to her.', bn: 'Malikana box: has, belongs to.' },
+      { en: 'We are having lunch now, then I will check the report.', bn: 'Having lunch kaj, tai -ing thik ache.' },
+    ],
+    taskMode: 'speaking',
+    taskBn: '4 ta bhul thik kore jore bolo: 1 I am knowing the answer. 2 She is wanting a new phone. 3 Are you understanding me? 4 I am having a laptop. Tarpor nijer kaj diye 2 sentence: I know diye ekta, I need diye ekta.',
+    taskEn: 'Correct four sentences aloud, then say two true sentences about your work, one with I know and one with I need, with no -ing on the state verb.',
+    sampleAnswer: 'I know the answer. She wants a new phone. Do you understand me? I have a laptop. I know how to check a Google profile. I need one more day to finish the audit.',
+    mcqPrompt: 'Konta thik sentence?',
+    mcqOptions: ['I am knowing him for two years.', 'I have known him for two years.', 'I am having two brothers.'], mcqAnswer: 'I have known him for two years.',
+    fillPrompt: 'Puron koro: I ___ your point now. (understand / am understanding)', fillAnswer: 'understand',
+    reorderWords: ['know', 'I', 'answer', 'the'], reorderAnswer: ['I', 'know', 'the', 'answer'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
