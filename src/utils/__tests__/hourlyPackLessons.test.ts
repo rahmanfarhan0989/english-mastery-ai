@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_LESSONS, getLessonById } from '../../data/curriculum';
 
-const hourlyIds = Array.from({ length: 72 }, (_, i) => `advanced-${70 + i}`);
+const hourlyIds = Array.from({ length: 73 }, (_, i) => `advanced-${70 + i}`);
 
 describe('Rhea hourly pack lessons 2026-12-29', () => {
-  it('adds 72 unique lessons for a 180 lesson library', () => {
-    expect(ALL_LESSONS).toHaveLength(180);
-    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(180);
-    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(180);
+  it('adds 73 unique lessons for a 181 lesson library', () => {
+    expect(ALL_LESSONS).toHaveLength(181);
+    expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(181);
+    expect(new Set(ALL_LESSONS.map((l) => l.titleEn)).size).toBe(181);
     for (const id of hourlyIds) {
       expect(ALL_LESSONS.filter((l) => l.id === id)).toHaveLength(1);
     }
@@ -88,5 +88,6 @@ describe('Rhea hourly pack lessons 2026-12-29', () => {
     expect(getLessonById('advanced-139')?.titleEn).toContain('Extra Work');
     expect(getLessonById('advanced-140')?.titleEn).toContain('Intonation');
     expect(getLessonById('advanced-141')?.titleEn).toContain('I Know, Not I Am Knowing');
+    expect(getLessonById('advanced-142')?.titleEn).toContain('Paraphrase Bridge');
   });
 });

@@ -16080,6 +16080,33 @@ const hourlyPackLessons: LessonContent[] = ([
     fillPrompt: 'Puron koro: I ___ your point now. (understand / am understanding)', fillAnswer: 'understand',
     reorderWords: ['know', 'I', 'answer', 'the'], reorderAnswer: ['I', 'know', 'the', 'answer'],
   },
+  {
+    id: 'advanced-142', courseId: 'advanced', order: 142,
+    titleEn: 'IELTS Listening Paraphrase Bridge: Question Word Changes, Meaning Stays',
+    titleBn: 'IELTS Listening Paraphrase Bridge: Question-er Word Bodlay, Meaning Ek Thake',
+    isFree: true, isReady: true,
+    whenToUseBn: 'IELTS Listening-e question-e lekha word audio-te pray kokhonoi exact shona jay na. Question bole cost, speaker bole fee ba charge. Exact word khujte thakle answer par hoye jay. Tai audio shurur agei meaning dhoro, 2 ta possible synonym bhebe rakho, tarpor meaning shune answer nao.',
+    whenToUseEn: 'In IELTS Listening the recording usually paraphrases the question: same meaning, different words. Predict two likely synonyms before the audio starts and listen for the idea, not the exact printed word.',
+    structure: '3-step bridge: (1) Idea dhoro: question-er key word underline kore mane bolo — cost mane taka. (2) 2 synonym bhebo: cost -> fee, charge, price. problem -> issue, drawback. start -> begin, launch. (3) Exact heard word lekho: completion gap-e nijer synonym na, speaker ja bollo tai lekho.',
+    rulesBn: ['Audio shurur reading time-e prottek question-er 1 ta key idea underline koro, tar pashe 2 ta possible synonym chhoto kore lekho.', 'Paraphrase 4 bhabe ashe: synonym (buy = purchase), word family (decide -> decision), negative flip (not many = few), general-specific (transport = bus and train).', 'Exact word match dekhlei sabdhan: same word onno meaning-e distractor hote pare. Puro idea milche kina check koro — ke, kokhon, ha na na.', 'Completion answer-e paraphrase cholbe na: speaker bolle aluminium, answer aluminium-i, metal na. Question paraphrase hoy, answer exact heard word.', 'Ekta answer miss hole theme jeo na: porer question-er idea-te chole jao, audio theme thake na.'],
+    wrong: 'Question-e cost ache, audio-te cost shunbo bole wait kori, fee bole par hoye gelo bujhlam-i na.',
+    right: 'Agei bhebe rakhi cost mane fee/charge/price, tai fee shunlei bujhi ei jaygata-i answer.',
+    mistakeNoteBn: 'Mistake notebook: prottek practice-er por question word -> audio word jora likhe rakho, jemon cost -> fee, local people -> residents. 10 ta jora holei pattern chokhe porbe.',
+    examples: [
+      { en: 'Question: What is the cost? Speaker: The fee is 40 dollars for the whole course.', bn: 'Cost question-e, fee audio-te — meaning ek.' },
+      { en: 'Question: a problem with the plan. Speaker: The main drawback is the time it takes.', bn: 'Problem -> drawback, negative idea.' },
+      { en: 'Question: local people. Speaker: Residents asked for a safer crossing.', bn: 'Local people -> residents.' },
+      { en: 'Question: The course starts in June. Speaker: It begins on the first Monday of June.', bn: 'Starts -> begins, answer June-i thake.' },
+    ],
+    taskMode: 'writing',
+    taskBn: 'Audio chara practice: 4 ta question word-er jonno 2 kore synonym lekho: 1 cost 2 problem 3 start 4 buy. Tarpor ekta sentence bolo: I listen for meaning, not exact words.',
+    taskEn: 'Write two likely synonyms for cost, problem, start and buy, the words a speaker might use instead, then say the rule aloud.',
+    sampleAnswer: 'Cost: fee, charge. Problem: issue, drawback. Start: begin, launch. Buy: purchase, pay for. I listen for meaning, not exact words.',
+    mcqPrompt: 'Question-e ache "local people", audio-te konta shunle answer-er jayga bujhba?',
+    mcqOptions: ['Residents asked for a safer crossing.', 'The building is very tall.', 'Tickets cost ten dollars.'], mcqAnswer: 'Residents asked for a safer crossing.',
+    fillPrompt: 'Puron koro: Question-e cost, audio-te speaker bolte pare ___. (fee / window)', fillAnswer: 'fee',
+    reorderWords: ['meaning', 'for', 'listen', 'I'], reorderAnswer: ['I', 'listen', 'for', 'meaning'],
+  },
 ] as LessonSeed[]).map(buildLesson);
 
 
